@@ -10,6 +10,7 @@
 */
 
 const kit = require("./sensor-kit.js");
+const M3 = require("./model3d.js");
 const n2 = (v) => String(Math.round(v * 100) / 100);
 
 function esc(v) {
@@ -299,21 +300,20 @@ function productHeroSvg(t) {
   s += `<path class="ph-live" d="${ok}"/>`;
   s += `<path class="ph-live ph-live-bad" d="${bad}"/>`;
   s += `<circle class="ph-flag" cx="${f1(end[0])}" cy="${f1(end[1])}" r="4"/>`;
-  // stage 3: building twin, five floors and two risers
-  const bx = 425, bw = 100, by = 120, fh = 35, bb = by + fh * 5;
-  let floors = "";
-  for (let f = 1; f < 5; f++) floors += `M${bx} ${by + f * fh} H${bx + bw} `;
-  s += `<line class="ph-ground" x1="410" y1="${bb}" x2="540" y2="${bb}"/>`;
-  s += `<rect class="ph-bldg" x="${bx}" y="${by}" width="${bw}" height="${fh * 5}" rx="3"/>`;
-  s += `<path class="ph-floor" d="${floors.trim()}"/>`;
-  const rA = 455, rB = 495, fc = (n) => bb - (n - 0.5) * fh; // centre of floor n, counted from the ground
-  s += `<path class="ph-riser" d="M${rA} ${by} V${bb} M${rB} ${by} V${bb}"/>`;
-  s += `<line class="ph-riser-glow" x1="${rB}" y1="${fc(5)}" x2="${rB}" y2="${fc(3)}"/>`;
-  s += `<line class="ph-riser-bad" x1="${rB}" y1="${fc(5)}" x2="${rB}" y2="${fc(3)}"/>`;
-  [1, 3, 5].forEach((n) => {
-    s += `<circle class="ph-dot" cx="${rA}" cy="${fc(n)}" r="3"/>`;
-    s += `<circle class="${n >= 3 ? "ph-dot-bad" : "ph-dot"}" cx="${rB}" cy="${fc(n)}" r="3"/>`;
-  });
+  // stage 3: the building twin, Rithvik's tower (src/model3d.js) seen from his camera. Riser e is flagged: its
+  // segment between the sensors at levels 8 and 11 is red, those two sensors are red, every other sensor is blue.
+  const bb = 295;
+  {
+    const H = M3.baseY(M3.RITHVIK.floors);
+    const S = M3.scene3(M3.camera([29, 26, 61], [-0.4, H / 2, 0.5], 45));
+    const m = M3.tower(S, M3.RITHVIK, [0, 0], 3);
+    const D = M3.draw3d(S, [412, 100, 128, bb - 100], { ay: 1 });
+    const k = D.ppu;
+    const w = { line: 0.55, top: 1, col: Math.max(0.9, 0.22 * k), cold: Math.max(1.3, 0.23 * k * 1.5), hot: Math.max(0.9, 0.19 * k * 1.4), ret: Math.max(0.8, 0.15 * k * 1.4), branch: Math.max(0.6, 0.12 * k * 1.3), collar: 0.6, edge: 0.4 };
+    const Ls = M3.modelLayers(D, w, true);
+    const A = M3.alertMarks(D, m, "e", 8, 11, [8, 11], w.cold);
+    s += `<g class="ph-twin r3">${Ls.base}${Ls.back}${Ls.body}<path class="r3-led" d="${D.d("led", null, 1.1)}"/>${A.band}${A.seg}${A.sensors}</g>`;
+  }
   // alert chip above the building (text width estimated so longer languages fit)
   const cw = Math.max(100, Math.ceil(String(L.alert).length * 7.8) + 34);
   // the connector continues the red line straight along its final direction until it meets the chip's lower edge
@@ -333,7 +333,7 @@ function productHeroSvg(t) {
   s += `<text class="vi-text vi-text-muted" x="${psx}" y="${pc + pR + 30}" text-anchor="middle">${esc(L.sensor)}</text>`;
   s += `<line class="ph-key-live" x1="214" y1="113" x2="230" y2="113"/><text class="vi-text" x="236" y="117">${esc(L.live)}</text>`;
   s += `<rect class="ph-key-band" x="214" y="126" width="16" height="9" rx="2"/><text class="vi-text vi-text-muted" x="236" y="134">${esc(L.baseline)}</text>`;
-  s += `<text class="vi-text vi-text-muted" x="475" y="${bb + 26}" text-anchor="middle">${esc(L.twin)}</text>`;
+  s += `<text class="vi-text vi-text-muted" x="476" y="${bb + 26}" text-anchor="middle">${esc(L.twin)}</text>`;
   s += `<text class="vi-text vi-text-bad ph-chip-text" x="${f1(cx + 22)}" y="${cy + 16}">${esc(L.alert)}</text>`;
   s += `</g>`;
   return `<svg class="vis vis-product-hero" viewBox="0 0 560 380" role="img" aria-label="${esc(L.alt)}" focusable="false">${s}</svg>`;

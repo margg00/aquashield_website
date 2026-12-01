@@ -130,7 +130,7 @@ function homeLocateSvg(t) {
   const sc = 2.6;
   const m = tower(S, RITHVIK, [0, 0], sc);
   const lo = m.sensors.find((q) => q.r === "e" && q.l === 8), hi = m.sensors.find((q) => q.r === "e" && q.l === 11);
-  const D = draw3d(S, [12, 10, 376, 282]);
+  const D = draw3d(S, [10, -16, 380, 326]); // a little larger than the card: the tower fills it, roof plant and base just cropped
   const k = D.ppu;
   const w = { line: 0.75, top: 1.3, col: Math.max(1.2, 0.22 * k), cold: Math.max(1.6, 0.23 * k * 1.5), hot: Math.max(1.2, 0.19 * k * 1.4), ret: Math.max(1, 0.15 * k * 1.4), branch: Math.max(0.8, 0.12 * k * 1.3), collar: 0.9, edge: 0.6 };
   const Ls = modelLayers(D, w, true);
@@ -142,11 +142,11 @@ function homeLocateSvg(t) {
   const segD = `M${n1(a[0])} ${n1(a[1])}L${n1(b[0])} ${n1(b[1])}`;
   const body = hull([lo.body[0], lo.body[1], [lo.body[0][0], lo.body[1][1], lo.body[0][2]], [lo.body[1][0], lo.body[0][1], lo.body[1][2]], [lo.body[0][0], lo.body[0][1], lo.body[1][2]], [lo.body[1][0], lo.body[1][1], lo.body[0][2]], [lo.body[0][0], lo.body[1][1], lo.body[1][2]], [lo.body[1][0], lo.body[0][1], lo.body[0][2]]].map(D.pt));
   const c = D.pt(lo.c), led = D.pt(lo.led), hr = 0.32 * sc * k;
-  s += `<path class="hm-lc-band" d="${band}"/>`;
-  s += `<path class="hm-lc-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.6)}" d="${segD}"/><path class="hm-lc-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
-  s += `<g class="hm-lc-hot"><circle class="hm-lc-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="hm-lc-halo hm-lc-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>` +
-    `<path class="hm-lc-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="hm-lc-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
-  const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  s += `<path class="r3-band" d="${band}"/>`;
+  s += `<path class="r3-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.6)}" d="${segD}"/><path class="r3-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
+  s += `<g class="hm-lc-hot"><circle class="r3-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="r3-halo r3-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>` +
+    `<path class="r3-hot-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="r3-hot-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
+  const mid = [a[0] + (b[0] - a[0]) * 0.85, a[1] + (b[1] - a[1]) * 0.85]; // high on the segment, so the pin leaves it in view
   s += `<g class="hm-pin"><path class="hm-pin-body" d="${pinPath(mid, 30)}"/><circle class="hm-pin-hole" cx="${n1(mid[0])}" cy="${n1(mid[1] - 30 + 10.8)}" r="3.8"/></g>`;
   return svgOpen("hm-locate r3", "0 0 400 300", t.home.how.steps[2].alt) + s + `</svg>`;
 }
@@ -166,7 +166,7 @@ const TOWERS = {
     plan: [[-8, -5.5], [8, -5.5], [8, 1.5], [-2, 1.5], [-2, 6.5], [-8, 6.5]],
     upper: [[-8, -5.5], [4.5, -5.5], [4.5, 1.5], [-2, 1.5], [-2, 6.5], [-8, 6.5]],
     risers: [{ id: "a", x: -5, z: -3.2, top: 15, dir: 1 }, { id: "c", x: 2, z: -3.2, top: 15, dir: -1 }, { id: "d", x: 6.3, z: -3.2, top: 12, dir: -1 }, { id: "b", x: -4.6, z: 4.4, top: 15, dir: 1, bz: 1.1 }] },
-  low: { floors: 7, hdrZ: -1, core: [0, -1, 1.4, 1.6],
+  low: { floors: 6, hdrZ: -1, core: [0, -1, 1.4, 1.6],
     plan: [[-9, -4.5], [9, -4.5], [9, 4.5], [-9, 4.5]],
     risers: [{ id: "a", x: -5.5, z: -2.4, top: 6, dir: 1 }, { id: "b", x: 0.5, z: -2.4, top: 6, dir: -1 }, { id: "c", x: 6, z: -2.4, top: 6, dir: -1 }] },
   mid: { floors: 14, setback: 11, hdrZ: 0, core: [0, 0.5, 1.4, 1.6],
@@ -178,7 +178,7 @@ const TOWERS = {
 function stage(t, layout) {
   const T = t.home.portfolio;
   const phone = layout === "phone";
-  const VBW = phone ? 400 : 1120, VBH = phone ? 470 : 470;
+  const VBW = phone ? 400 : 1120, VBH = phone ? 372 : 440;
   const order = phone ? ["rithvik", "flag", "low"] : ["tee", "rithvik", "slim", "flag", "low", "mid"];
   // one camera for the whole row, Rithvik's direction raised to look a little down on the roofs
   const dir = V.unit([29.4, 21, 60.5]), right = V.unit(V.cross(V.unit([-29.4, 0, -60.5]), [0, 1, 0]));
@@ -186,14 +186,13 @@ function stage(t, layout) {
   const P = camera([target[0] + dir[0] * 260, target[1] + dir[1] * 260, target[2] + dir[2] * 260], target, 16);
   const S = scene3(P);
   const sc = phone ? 2.8 : 2.6;
-  const gap = phone ? 25 : 25.5;
   const towers = order.map((key, i) => {
-    const along = (i - (order.length - 1) / 2) * gap, jitter = [0, 3, -2, 2, -1.5, 1][i] * (phone ? 0.5 : 1);
+    const along = (phone ? [0, 25, 52][i] - 26 : [0, 25.5, 51, 76.5, 104, 137][i] - 68.5), jitter = [0, 3, -2, 2, -1.5, 1][i] * (phone ? 0.5 : 1);
     S.tag = i;
     const m = tower(S, TOWERS[key], [right[0] * along + dir[0] * jitter, right[2] * along + dir[2] * jitter], sc);
     return { key, m, i };
   });
-  const box = phone ? [14, 14, 372, 300] : [24, 26, 1072, 420];
+  const box = phone ? [14, 14, 372, 236] : [24, 22, 1072, 396];
   const D = draw3d(S, box, { ay: 1 });
   const k = D.ppu;
   const w = { line: phone ? 0.6 : 0.7, top: 1.2, col: Math.max(1, 0.22 * k), cold: Math.max(1.4, 0.23 * k * 1.6), hot: Math.max(1, 0.19 * k * 1.4), ret: Math.max(0.9, 0.15 * k * 1.4), branch: Math.max(0.6, 0.12 * k * 1.2), collar: 0.7, edge: 0.5 };
@@ -224,11 +223,11 @@ function stage(t, layout) {
   const corners = [];
   [0, 1].forEach((i) => [0, 1].forEach((j) => [0, 1].forEach((kk) => corners.push(D.pt([lo.body[i][0], lo.body[j][1], lo.body[kk][2]])))));
   const body = hull(corners.map((q) => [q[0], q[1]]));
-  s += `<g class="pfs-alert"><path class="pfs-band" d="${band}"/>`;
-  s += `<path class="pfs-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.4)}" d="${segD}"/><path class="pfs-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
-  const hr = Math.max(6, 0.32 * sc * k);
-  s += `<circle class="pfs-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="pfs-halo pfs-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>`;
-  s += `<path class="pfs-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="pfs-led-hot" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
+  s += `<g class="pfs-alert"><path class="r3-band" d="${band}"/>`;
+  s += `<path class="r3-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.4)}" d="${segD}"/><path class="r3-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
+  const hr = Math.max(8, 0.32 * sc * k);
+  s += `<circle class="r3-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="r3-halo r3-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>`;
+  s += `<path class="r3-hot-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="r3-hot-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
 
   // the scan line
   s += `<rect class="pfs-scan" x="${scanFrom}" y="0" width="140" height="${VBH}" fill="url(#pfs-scan-g)" style="--scan:${scanDur}s;--dx:${scanTo - scanFrom}px"/>`;

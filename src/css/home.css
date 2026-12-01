@@ -159,30 +159,44 @@
 .hm-band { fill: rgb(var(--accent-rgb) / 0.13); }
 .hm-live { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
 
+/* The team's 3D model (src/model3d.js, after Rithvik's demo). Shared by the Locate step, the portfolio stage and the Product hero. */
+.r3-roof { fill: #273342; }
+.r3-sline { fill: none; stroke: #56758b; stroke-opacity: 0.55; stroke-linejoin: round; }
+.r3-rline { fill: none; stroke: #77a9bf; stroke-opacity: 0.75; stroke-linejoin: round; }
+.r3-slab { fill: #324357; fill-opacity: 0.23; }
+.r3-facade { fill: #4a6275; fill-opacity: 0.08; }
+.r3-core { fill: #61788c; fill-opacity: 0.11; }
+.r3-col { fill: none; stroke: #4a596c; stroke-linecap: round; }
+.r3-plant { fill: #303c4c; }
+.r3-cap { fill: #6e8295; }
+.r3-cold { fill: none; stroke: #4a7092; stroke-linecap: round; stroke-linejoin: round; }
+.r3-hot { fill: none; stroke: #dc2626; stroke-opacity: 0.4; stroke-linecap: round; stroke-linejoin: round; }
+.r3-ret { fill: none; stroke: #f97316; stroke-opacity: 0.4; stroke-linecap: round; stroke-linejoin: round; }
+.r3-collar { fill: none; stroke: #c5ccd6; }
+.r3-sbody { fill: #3a4555; stroke: #0b121b; }
+.r3-led { fill: #3fbded; }
+.r3-seg-glow { fill: none; stroke: rgb(var(--anomaly-rgb) / 0.3); stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.r3-seg { fill: none; stroke: var(--anomaly); stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.r3-band { fill: rgb(var(--anomaly-rgb) / 0.12); stroke: rgb(var(--anomaly-rgb) / 0.55); stroke-width: 0.8; stroke-linejoin: round; }
+.r3-halo { fill: rgb(239 68 68 / 0.35); opacity: 0.6; transform-box: fill-box; transform-origin: center; }
+.r3-halo-2 { opacity: 0; }
+.r3-hot-body { fill: #ef4444; stroke: #3a0d0d; stroke-width: 0.6; }
+.r3-hot-led { fill: #ffd6cc; }
+
 /* 3 locate */
-.hm-ground { fill: rgb(var(--accent-rgb) / 0.04); stroke: rgba(255, 255, 255, 0.07); }
-.hm-wall-back { fill: rgb(var(--accent-rgb) / 0.03); stroke: rgba(255, 255, 255, 0.12); }
-.hm-floors { fill: rgba(255, 255, 255, 0.03); stroke: rgba(255, 255, 255, 0.16); stroke-linejoin: round; }
-.hm-zone { fill: rgb(var(--anomaly-rgb) / 0.18); stroke: rgb(var(--anomaly-rgb) / 0.55); }
-.hm-riser { fill: none; stroke: #1d77ad; }
-.hm-riser-hi { fill: none; stroke: #bfe9ff; stroke-width: 1.1; opacity: 0.75; }
-.hm-riser-cap { fill: #7fd0ff; }
-.hm-hot-glow { fill: none; stroke: rgb(var(--anomaly-rgb) / 0.3); }
-.hm-hot-line { fill: none; stroke: var(--anomaly); }
-.hm-glass { fill: rgb(var(--accent-rgb) / 0.03); }
-.hm-outline { fill: none; stroke: rgba(255, 255, 255, 0.5); stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
-.hm-pin-body { fill: var(--anomaly); stroke: #0d0d0d; stroke-width: 1.5; }
-.hm-pin-hole { fill: #0d0d0d; }
-.hm-ping-ring { fill: none; stroke: var(--anomaly); stroke-width: 1.6; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.hm-vis.hm-vis-3d { background: radial-gradient(75% 70% at 50% 45%, #0f1c2b 0%, #0a1420 60%, #08111d 100%); }
+.hm-pin-body { fill: var(--anomaly); stroke: #08111d; stroke-width: 1.5; }
+.hm-pin-hole { fill: #08111d; }
 
 @media (prefers-reduced-motion: no-preference) {
   body.has-reveal .hm-play:not(.is-playing) .hm-sensor,
   body.has-reveal .hm-play:not(.is-playing) .hm-learn-in,
-  body.has-reveal .hm-play:not(.is-playing) .hm-hot,
-  body.has-reveal .hm-play:not(.is-playing) .hm-zone,
+  body.has-reveal .hm-play:not(.is-playing) .hm-lc-hot,
+  body.has-reveal .hm-play:not(.is-playing) .r3-band,
   body.has-reveal .hm-play:not(.is-playing) .hm-pin { opacity: 0; }
   body.has-reveal .hm-play:not(.is-playing) .hm-live,
-  body.has-reveal .hm-play:not(.is-playing) .hm-outline { stroke-dashoffset: 1; }
+  body.has-reveal .hm-play:not(.is-playing) .r3-seg,
+  body.has-reveal .hm-play:not(.is-playing) .r3-seg-glow { stroke-dashoffset: 1; }
 
   .hm-play.is-playing .hm-sensor { animation: hm-drop 0.75s cubic-bezier(0.3, 1.45, 0.5, 1) 0.15s both; }
   .hm-play.is-playing .hm-led { animation: hm-led 2.4s ease-in-out 0.9s infinite; }
@@ -192,29 +206,32 @@
   .hm-play.is-playing .hm-live { animation: hm-draw 2.2s cubic-bezier(0.3, 0, 0.2, 1) 0.2s both; }
   .hm-play.is-playing .hm-drift { animation: hm-drift 9s linear infinite; }
 
-  .hm-play.is-playing .hm-outline { animation: hm-draw 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-  .hm-play.is-playing .hm-hot { animation: hm-blink 0.9s ease-out 1.2s both; }
-  .hm-play.is-playing .hm-zone { animation: hm-fade 0.6s ease-out 1.5s both; }
-  .hm-play.is-playing .hm-pin { animation: hm-pin 0.8s cubic-bezier(0.3, 1.4, 0.5, 1) 1.7s both; }
-  .hm-play.is-playing .hm-ping-ring { animation: hm-ping 2.8s ease-out 2.4s infinite; }
+  .hm-play.is-playing .hm-lc-leds { animation: hm-breathe 2.6s ease-in-out infinite; }
+  .hm-play.is-playing .hm-lc-hot { animation: hm-fade 0.35s ease-out 1.3s both; }
+  .hm-play.is-playing .r3-halo { animation: hm-halo 1.8s ease-out 1.3s infinite both; }
+  .hm-play.is-playing .r3-halo-2 { animation-delay: 2.2s; }
+  .hm-play.is-playing .r3-seg, .hm-play.is-playing .r3-seg-glow { animation: hm-draw-up 1s cubic-bezier(0.4, 0, 0.2, 1) 1.7s both; }
+  .hm-play.is-playing .r3-band { animation: hm-fade 0.6s ease-out 2.4s both; }
+  .hm-play.is-playing .hm-pin { animation: hm-pin 0.8s cubic-bezier(0.3, 1.4, 0.5, 1) 2.8s both; }
 }
 @keyframes hm-drop { from { opacity: 0; transform: translateY(-44px); } 60% { opacity: 1; } to { opacity: 1; transform: translateY(0); } }
 @keyframes hm-led { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
 @keyframes hm-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes hm-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes hm-drift { from { transform: translateX(0); } to { transform: translateX(-170px); } }
-@keyframes hm-blink { 0% { opacity: 0; } 25% { opacity: 1; } 45% { opacity: 0.3; } 70%, 100% { opacity: 1; } }
 @keyframes hm-pin { from { opacity: 0; transform: translateY(-60px); } 40% { opacity: 1; } to { opacity: 1; transform: translateY(0); } }
-@keyframes hm-ping { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: scale(2.4); } }
+@keyframes hm-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+@keyframes hm-halo { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: scale(2.3); } }
+@keyframes hm-draw-up { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
-/* ---------- Portfolio stage ---------- */
+/* ---------- Portfolio stage: towers in the 3D model style (src/visuals/home.js) ---------- */
 .pf-line { margin-top: 16px; }
 .pf-stage {
   margin-top: clamp(32px, 4vw, 48px);
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background: radial-gradient(70% 70% at 45% 40%, #131b21 0%, #0f1214 60%, #0d0d0d 100%);
+  background: radial-gradient(70% 75% at 50% 40%, #0f1c2b 0%, #0a1420 55%, #08111d 100%);
 }
 .pf-svg { display: block; width: 100%; height: auto; }
 .pf-phone { display: none; }
@@ -223,47 +240,38 @@
   .pf-phone { display: block; }
   .pf-stage { border-radius: var(--radius-md); }
 }
+/* .pf-ground and .pf-ring also style portfolioSvg (src/visuals.js), kept as they were */
 .pf-ground { fill: rgb(var(--accent-rgb) / 0.03); stroke: rgba(255, 255, 255, 0.06); }
-.pf-l { fill: #121b22; }
-.pf-r { fill: #0d1419; }
-.pf-t { fill: #1a2731; }
-.pf-fl { fill: none; stroke: rgba(255, 255, 255, 0.07); }
-.pf-e { fill: none; stroke: rgba(255, 255, 255, 0.3); stroke-linejoin: round; stroke-linecap: round; }
-.pf-node { fill: var(--accent); }
 .pf-ring { fill: none; stroke: var(--accent); stroke-width: 1.4; opacity: 0; transform-box: fill-box; transform-origin: center; }
-.pf-alert-face { fill: rgb(var(--anomaly-rgb) / 0.14); }
-.pf-alert-ring { fill: none; stroke: var(--anomaly); stroke-width: 1.8; transform-box: fill-box; transform-origin: center; opacity: 0.6; }
-.pf-alert-node { fill: var(--anomaly); }
-.pf-check { opacity: 0; }
-.pf-check circle { fill: var(--ok); }
-.pf-check path { fill: none; stroke: #062014; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.pf-leader { fill: none; stroke: rgba(255, 255, 255, 0.35); stroke-width: 1; }
-.pf-card-bg { fill: #151515; stroke: rgba(255, 255, 255, 0.16); }
-.pf-card-dot { fill: var(--anomaly); }
-.pf-card-title { fill: #fff; font: 700 16px Inter, system-ui, sans-serif; }
-.pf-card-text { fill: rgba(255, 255, 255, 0.7); font: 500 15px Inter, system-ui, sans-serif; }
-.pf-card-done { opacity: 0; }
-.pf-card-ok { fill: var(--ok); }
-.pf-card-tick { fill: none; stroke: #062014; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.pfs-flow { fill: none; stroke: #bfe9ff; stroke-opacity: 0.75; stroke-dasharray: 2 10; stroke-linecap: round; opacity: 0; }
+.pfs-scan { opacity: 0; }
+.pfs-leader { fill: none; stroke: rgb(var(--anomaly-rgb) / 0.6); stroke-width: 1.2; }
+.pfs-leader-dot { fill: var(--anomaly); }
+.pfs-card-bg { fill: #0e1824; stroke: rgb(var(--anomaly-rgb) / 0.55); }
+.pfs-card-dot { fill: var(--anomaly); }
+.pfs-card-title { fill: #fff; font: 700 16px Inter, system-ui, sans-serif; }
+.pfs-card-text { fill: rgba(255, 255, 255, 0.75); font: 500 15px Inter, system-ui, sans-serif; }
 
+/* The scan passes once, each tower's sensors light up as it does, water starts to flow, then Building 14 flags
+   and its card slides in. Held. Afterwards only the LEDs breathe, the water flows and the red halo pulses. */
 @media (prefers-reduced-motion: no-preference) {
-  body.has-reveal .pf-stage:not(.is-playing) .pf-b,
-  body.has-reveal .pf-stage:not(.is-playing) .pf-card { opacity: 0; }
-  .pf-stage.is-playing .pf-b { animation: pf-rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 55ms) both; }
-  .pf-stage.is-playing .pf-ring { animation: pf-pulse 4.2s ease-out calc(1.2s + var(--i) * 300ms) infinite; }
-  .pf-stage.is-playing .pf-alert-face,
-  .pf-stage.is-playing .pf-alert-node,
-  .pf-stage.is-playing .pf-card-alert { animation: pf-flag 4.4s linear 2.2s both; }
-  .pf-stage.is-playing .pf-alert-ring { animation: pf-alarm 1.4s ease-out 2.2s 3 both; }
-  .pf-stage.is-playing .pf-card { animation: pf-card 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 2.7s both; }
-  .pf-stage.is-playing .pf-card-done,
-  .pf-stage.is-playing .pf-check { animation: hm-fade 0.5s ease-out 6.5s both; }
+  body.has-reveal .pf-stage:not(.is-playing) .pfs-leds,
+  body.has-reveal .pf-stage:not(.is-playing) .pfs-alert,
+  body.has-reveal .pf-stage:not(.is-playing) .pfs-card { opacity: 0; }
+  .pf-stage.is-playing .pfs-scan { animation: pfs-scan var(--scan) cubic-bezier(0.45, 0, 0.55, 1) 0.3s both; }
+  .pf-stage.is-playing .pfs-leds { animation: pfs-on 0.35s ease-out var(--d) both, hm-breathe 3.2s ease-in-out calc(var(--d) + 0.35s) infinite; }
+  .pf-stage.is-playing .pfs-flow { animation: hm-fade 0.8s ease-out 2.4s both, pfs-flow 1.2s linear 2.4s infinite; }
+  .pf-stage.is-playing .pfs-alert { animation: hm-fade 0.35s ease-out 3.6s both; }
+  .pf-stage.is-playing .r3-halo { animation: hm-halo 1.8s ease-out 3.6s infinite both; }
+  .pf-stage.is-playing .r3-halo-2 { animation-delay: 4.5s; }
+  .pf-stage.is-playing .r3-seg, .pf-stage.is-playing .r3-seg-glow { animation: hm-draw-up 0.9s cubic-bezier(0.4, 0, 0.2, 1) 3.9s both; }
+  .pf-stage.is-playing .r3-band { animation: hm-fade 0.6s ease-out 4.5s both; }
+  .pf-stage.is-playing .pfs-card { animation: pfs-card 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 4.7s both; }
 }
-@keyframes pf-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes pf-pulse { 0% { opacity: 0.8; transform: scale(0.6); } 30%, 100% { opacity: 0; transform: scale(2.2); } }
-@keyframes pf-flag { 0% { opacity: 0; } 6%, 90% { opacity: 1; } 100% { opacity: 0; } }
-@keyframes pf-alarm { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: scale(2); } }
-@keyframes pf-card { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes pfs-scan { 0% { opacity: 1; transform: translateX(0); } 85% { opacity: 1; } 100% { opacity: 0; transform: translateX(var(--dx)); } }
+@keyframes pfs-on { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pfs-flow { from { stroke-dashoffset: 12; } to { stroke-dashoffset: 0; } }
+@keyframes pfs-card { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: translateX(0); } }
 
 /* ---------- Who it is for: three large text links, hairlines instead of cards ---------- */
 .sector-links { list-style: none; border-top: 1px solid rgba(255, 255, 255, 0.1); }
@@ -275,6 +283,29 @@
 .sector-link:hover .sector-name, .sector-link:focus-visible .sector-name { color: var(--accent-light); }
 .sector-link:hover .sector-arrow { transform: translateX(6px); }
 @media (min-width: 900px) { .sector-link { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) auto; padding: 34px 0; } .sector-line { grid-column: 2; grid-row: 1; } .sector-arrow { grid-column: 3; grid-row: 1; } }
+
+/* Two labelled groups: industries, then who it serves. Stacked, or side by side (3 to 2) with .is-split. */
+.sector-label { margin-bottom: 4px; color: var(--text-muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.sector-group + .sector-group { margin-top: clamp(40px, 5vw, 64px); }
+.sector-label + .sector-links { margin-top: 14px; }
+@media (min-width: 1100px) {
+  .sector-groups.is-split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 56px; }
+  .sector-groups.is-split .sector-group + .sector-group { margin-top: 0; }
+  .sector-groups.is-split .sector-link { grid-template-columns: minmax(0, 1fr) auto; }
+  .sector-groups.is-split .sector-line { grid-column: 1; grid-row: 2; }
+  .sector-groups.is-split .sector-arrow { grid-column: 2; grid-row: 1 / span 2; }
+  .sector-groups.is-split .sector-name { font-size: clamp(1.6rem, 0.9rem + 1.2vw, 2.2rem); }
+}
+
+/* ---------- Built by researchers: the team beside the backers and universities ---------- */
+.hm-built { align-items: start; }
+.hm-team-line { margin-top: 16px; max-width: 46ch; color: var(--text-secondary); }
+.hm-faces { display: flex; flex-wrap: wrap; margin-top: 28px; padding-left: 4px; list-style: none; }
+.hm-faces li { margin-left: -12px; border-radius: 999px; }
+.hm-faces li:first-child { margin-left: 0; }
+.hm-faces img, .hm-face-initials { display: block; width: 56px; height: 56px; border: 3px solid #0b0b0b; border-radius: 999px; box-shadow: 0 0 0 2px var(--accent); object-fit: cover; background: #14202a; }
+.hm-face-initials { display: flex; align-items: center; justify-content: center; color: var(--accent); font-weight: 700; font-size: 0.9rem; }
+.hm-faces + p { margin-top: 24px; }
 
 /* ---------- Launch video (renders only when assets/video/launch.mp4 exists) ---------- */
 .video-title { margin-bottom: 24px; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.2rem); }

@@ -207,4 +207,30 @@ const pinPath = (c, h) => {
 };
 
 
-module.exports = { n1, n2, V, GF, FH, baseY, servY, SVC, RITHVIK, camera, hull, scene3, tower, draw3d, modelLayers, pinPath };
+// Red marks for an alert on riser rid between its sensors at levels l0 and l1: the floors in between, the riser
+// segment (drawn upward) and the red sensors at the given levels. Returns markup pieces and screen points.
+function alertMarks(D, m, rid, l0, l1, redLevels, w) {
+  const ss = m.sensors.filter((q) => q.r === rid);
+  const lo = ss.find((q) => q.l === l0), hi = ss.find((q) => q.l === l1);
+  const pts = (arr) => arr.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L");
+  let band = "";
+  for (let l = l0 + 1; l <= l1; l++) band += `M${pts(m.ring(m.planAt(l), baseY(l)).map(D.pt))}Z`;
+  const a = D.pt(lo.axis), b = D.pt(hi.axis);
+  const segD = `M${n1(a[0])} ${n1(a[1])}L${n1(b[0])} ${n1(b[1])}`;
+  let bodies = "", leds = "";
+  ss.filter((q) => redLevels.includes(q.l)).forEach((q) => {
+    const c = [];
+    [0, 1].forEach((i) => [0, 1].forEach((j) => [0, 1].forEach((k) => c.push(D.pt([q.body[i][0], q.body[j][1], q.body[k][2]])))));
+    bodies += `M${pts(hull(c))}Z`;
+    const e = D.pt(q.led);
+    leds += `M${n1(e[0] - 1.5)} ${n1(e[1])}a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0`;
+  });
+  return {
+    band: `<path class="r3-band" d="${band}"/>`,
+    seg: `<path class="r3-seg-glow" pathLength="1" stroke-width="${n2(w * 3.4)}" d="${segD}"/><path class="r3-seg" pathLength="1" stroke-width="${n2(w * 1.5)}" d="${segD}"/>`,
+    sensors: `<path class="r3-hot-body" d="${bodies}"/><path class="r3-hot-led" d="${leds}"/>`,
+    lo: D.pt(lo.c), mid: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], top: b
+  };
+}
+
+module.exports = { n1, n2, V, GF, FH, baseY, servY, SVC, RITHVIK, camera, hull, scene3, tower, draw3d, modelLayers, pinPath, alertMarks };
