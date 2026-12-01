@@ -128,7 +128,7 @@ Run `node build.js` after adding files, then commit.
 
 ### Small leftovers
 
-- `COPY.md`, `REVIEW.md` and `SEO.md` are from early November and partly outdated. The locale files are the source of truth for copy.
+- `COPY.md` and `REVIEW.md` are from early November and partly outdated. The locale files are the source of truth for copy. `SEO.md` was rewritten on 1 December 2026 (ICPs, keywords, open steps).
 
 ## 7. Limits of the cloud environment
 

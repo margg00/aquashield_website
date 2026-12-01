@@ -8,7 +8,8 @@
   "tagline": "Der Rauchmelder für das Wassersystem Ihres Gebäudes.",
   "service": {
     "name": "AquaShield Leckageerkennung und Ortung",
-    "type": "KI-Leckageerkennung und Ortung für Gebäude"
+    "type": "KI-Leckageerkennung und Ortung für Gebäude",
+    "topics": ["Leckageerkennung", "Leckageortung", "nicht-invasive Leckageerkennung", "Clamp-on-Ultraschall-Durchflusssensoren", "Leitungswasserschäden", "digitaler Zwilling der Rohrinstallation", "Leckageerkennung für Flüssigkühlung"]
   },
   "nav": {
     "home": "Start",
@@ -148,30 +149,30 @@
     },
     "home": {
       "title": "AquaShield: KI-Leckageerkennung für Gebäude",
-      "description": "AquaShield erkennt und ortet Lecks in komplexen Rohrnetzen mit nicht-invasiven Sensoren und KI. Clamp-on, kein Rohrschnitt, Ortung bis zur Steigleitung."
+      "description": "KI-Leckageerkennung für grosse Immobilienportfolios. AquaShield erkennt und ortet Wasserlecks mit Clamp-on-Sensoren, ohne Rohrschnitt, bis zur Steigleitung."
     },
     "product": {
-      "title": "AquaShield erklärt: Sensoren, KI, digitaler Zwilling",
-      "description": "Eigene Clamp-on-Sensoren, eigene Machine-Learning-Modelle und ein digitaler Zwilling, der das Leck auf eine Steigleitung eingrenzt."
+      "title": "Nicht-invasive Leckageerkennung: So funktioniert AquaShield",
+      "description": "Clamp-on-Ultraschallsensoren, eigene Machine-Learning-Modelle und ein digitaler Zwilling, der ein Wasserleck auf eine Steigleitung eingrenzt. Ohne Rohrschnitt."
     },
     "real-estate": {
       "title": "Leckageerkennung für Immobilienportfolios | AquaShield",
-      "description": "KI-Leckageerkennung für Wohn- und Büroportfolios. Clamp-on-Sensoren, kein Rohrschnitt, Ortung bis zur Steigleitung. Live in Europa und den USA."
+      "description": "KI-Leckageerkennung für Wohn- und Büroportfolios. Leitungswasserschäden früh erkennen, mit Clamp-on-Sensoren ohne Rohrschnitt und Ortung bis zur Steigleitung."
     },
     "insurance": {
-      "title": "Schadenhöhe bei Wasserschäden und Risikodaten | AquaShield",
-      "description": "Frühere Erkennung verkürzt die Schadendauer und senkt Folgeschäden. Live-Gebäudedaten für das Risikoscoring. Fünf Kooperationsmodelle für Sachversicherer."
+      "title": "Leitungswasserschäden: Schadenhöhe senken | AquaShield",
+      "description": "Frühere Leckageerkennung verkürzt die Schadendauer und senkt die Schadenhöhe bei Leitungswasserschäden. Live-Gebäudedaten für das Risikoscoring der Sachversicherer."
     },
     "data-centers": {
-      "title": "Kühlkreislauf-Lecks in Rechenzentren erkennen | AquaShield",
-      "description": "Vernetzte Durchflussmessung pro Rack für flüssigkeitsgekühlte Rechenzentren. Das Leck im Kühlkreislauf erkennen, bevor der Ausfall kommt. Erste Standorte in der Schweiz."
+      "title": "Leckageerkennung für Flüssigkühlung im Rechenzentrum | AquaShield",
+      "description": "Leckageerkennung für flüssigkeitsgekühlte Rechenzentren. Durchflussmessung an jedem Rack-Abzweig erkennt das Leck im Kühlkreislauf vor dem Ausfall."
     },
     "team": {
       "title": "Team | AquaShield",
       "description": "Lernen Sie das AquaShield-Team kennen: Robotikforscher und Ingenieure von MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco KI-Leckageerkennung entwickeln. Werden Sie Teil des Teams."
     },
     "blog": {
-      "title": "Blog | AquaShield",
+      "title": "Blog zur Leckageerkennung | AquaShield",
       "description": "Leckageerkennung, Wasserschäden und Gebäudedaten, geschrieben von den AquaShield-Gründern. Ein Beitrag alle zwei Wochen."
     },
     "book-a-call": {

@@ -262,6 +262,9 @@ function fieldPhotos() {
 }
 
 // --- JSON-LD -----------------------------------------------------------
+// "Europe and the US", the same wording as on the pages.
+const AREA_SERVED = [{ "@type": "Place", name: "Europe" }, { "@type": "Country", name: "United States" }];
+
 function organizationLd(t) {
   return {
     "@type": "Organization",
@@ -273,7 +276,12 @@ function organizationLd(t) {
     description: t.canonical,
     email: "founders@aquashieldai.com",
     sameAs: ["https://www.linkedin.com/company/aquashieldinc/"],
-    address: { "@type": "PostalAddress", streetAddress: "Technoparkstrasse 1", postalCode: "8005", addressLocality: "Zürich", addressCountry: "CH" }
+    address: [
+      { "@type": "PostalAddress", streetAddress: "500 Sansome Street", postalCode: "94111", addressLocality: "San Francisco", addressRegion: "CA", addressCountry: "US" },
+      { "@type": "PostalAddress", streetAddress: "Technoparkstrasse 1", postalCode: "8005", addressLocality: "Zürich", addressCountry: "CH" }
+    ],
+    areaServed: AREA_SERVED,
+    knowsAbout: t.service.topics
   };
 }
 
@@ -284,7 +292,7 @@ function jsonLdFor(pageKey, t, lang, url, extra) {
     graph.push({ "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL + "/", name: "AquaShield", inLanguage: lang, publisher: { "@id": `${SITE_URL}/#organization` } });
   }
   if (["home", "real-estate", "insurance", "data-centers"].includes(pageKey)) {
-    graph.push({ "@type": "Service", name: t.service.name, serviceType: t.service.type, description: t.canonical, provider: { "@id": `${SITE_URL}/#organization` }, areaServed: ["CH", "DE", "US"], url });
+    graph.push({ "@type": "Service", name: t.service.name, serviceType: t.service.type, description: t.canonical, provider: { "@id": `${SITE_URL}/#organization` }, areaServed: AREA_SERVED, url });
   }
   if (pageKey !== "home" && pageKey !== "404") {
     graph.push({ "@type": "BreadcrumbList", itemListElement: [
@@ -356,7 +364,7 @@ function relativize(html, outRel) {
 }
 
 function copyStatic() {
-  const items = ["theme.css", "styles.css", "script.js", "favicon.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "privacy-policy.html", "terms.html", "robots.txt", "llms.txt", "assets/img", "assets/video", "logos", "animations"];
+  const items = ["theme.css", "styles.css", "script.js", "favicon.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "privacy-policy.html", "terms.html", "robots.txt", "assets/img", "assets/video", "logos", "animations"];
   items.forEach((item) => {
     const from = path.join(ROOT, item);
     if (!fs.existsSync(from)) return;
@@ -422,6 +430,16 @@ function displayTitle(title, lang) {
 
 function readingMinutes(words) {
   return Math.max(1, Math.round(words / 220));
+}
+
+// Pages without their own cover: size and Twitter copy of the default share image.
+function defaultHeadMeta(html) {
+  return html.replace(/<meta property="og:image" content="([^"]*)">/, (tag, src) => [
+    tag,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
+    `<meta name="twitter:image" content="${src}">`
+  ].join("\n  "));
 }
 
 // Per-post head tags: the layout carries the site defaults, posts swap in their own.
@@ -549,13 +567,13 @@ function build() {
       const trace = `${lang}/${pageKey}${slugOverride ? "/" + slugOverride : ""}`;
       const content = render(read(`src/pages/${templateName}.html`), [ctx], trace);
       let html = render(layout, [{ ...ctx, content }], trace);
-      if (pageVars.isPost) html = postHeadMeta(html, pageVars.post);
+      html = pageVars.isPost && pageVars.post.cover ? postHeadMeta(html, pageVars.post) : defaultHeadMeta(html);
       const outRel = outPathFor(pageKey, lang, slugOverride);
       if (PREVIEW) html = relativize(html, outRel);
       writeOut(outRel, html);
       if (pageKey !== "404") {
         sitemapEntries[lang] = sitemapEntries[lang] || [];
-        sitemapEntries[lang].push({ url, alternates, image: pageVars.isPost && pageVars.post.cover ? SITE_URL + pageVars.post.cover.src : "" });
+        sitemapEntries[lang].push({ url, alternates, lastmod: pageVars.isPost ? String(pageVars.post.updatedIso || pageVars.post.dateIso || "").slice(0, 10) : "", image: pageVars.isPost && pageVars.post.cover ? SITE_URL + pageVars.post.cover.src : "" });
       }
     };
 
@@ -582,6 +600,13 @@ function build() {
     });
   });
 
+  // llms.txt: the hand-written part in src/llms.txt plus the list of English posts, newest first
+  if (posts[DEFAULT_LANG] && fs.existsSync(path.join(ROOT, "src", "llms.txt"))) {
+    const list = posts[DEFAULT_LANG].slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))
+      .map((p) => `- [${p.title}](${SITE_URL}${urlFor("blog", DEFAULT_LANG, `${ROUTES.blog[DEFAULT_LANG]}/${p.slug}`)}): ${p.description}`).join("\n");
+    writeOut("llms.txt", read("src/llms.txt").replace("{{posts}}", list));
+  }
+
   // sitemaps
   const sitemapIndex = langsBuilt.map((l) => `  <sitemap><loc>${SITE_URL}/sitemap-${l}.xml</loc></sitemap>`).join("\n");
   writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapIndex}\n</sitemapindex>\n`);
@@ -589,7 +614,8 @@ function build() {
     const urls = (sitemapEntries[l] || []).map((e) => {
       const alts = e.alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${a.url}"/>`).join("\n");
       const img = e.image ? `\n    <image:image><image:loc>${e.image}</image:loc></image:image>` : "";
-      return `  <url>\n    <loc>${e.url}</loc>\n${alts}${img}\n  </url>`;
+      const mod = e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : "";
+      return `  <url>\n    <loc>${e.url}</loc>${mod}\n${alts}${img}\n  </url>`;
     }).join("\n");
     writeOut(`sitemap-${l}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
   });

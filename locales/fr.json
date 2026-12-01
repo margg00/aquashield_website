@@ -8,7 +8,8 @@
   "tagline": "Le détecteur de fumée du réseau d'eau de votre bâtiment.",
   "service": {
     "name": "Détection et localisation de fuites AquaShield",
-    "type": "Détection et localisation de fuites par IA pour les bâtiments"
+    "type": "Détection et localisation de fuites par IA pour les bâtiments",
+    "topics": ["détection de fuites d'eau", "localisation de fuites", "détection de fuites non invasive", "capteurs de débit ultrasoniques à pince", "dégâts des eaux", "jumeau numérique de la plomberie", "détection de fuites pour refroidissement liquide"]
   },
   "nav": {
     "home": "Accueil",
@@ -147,31 +148,31 @@
       "description": "Cette page n'est pas ici."
     },
     "home": {
-      "title": "AquaShield : détection de fuites par IA pour bâtiments",
-      "description": "Détection et localisation de fuites par capteurs non invasifs et IA. Capteurs à pince, sans découpe de tuyau, localisation à la colonne montante."
+      "title": "AquaShield : détection de fuites d'eau par IA pour bâtiments",
+      "description": "Détection de fuites d'eau par IA pour les grands parcs immobiliers. Capteurs à pince, sans découpe de tuyau, localisation à la colonne montante."
     },
     "product": {
-      "title": "AquaShield : capteurs, IA et jumeau numérique",
-      "description": "Des capteurs à pince propriétaires, nos propres modèles d'apprentissage automatique et un jumeau numérique qui ramène une fuite à une colonne montante."
+      "title": "Détection de fuites d'eau non invasive | AquaShield",
+      "description": "Des capteurs ultrasoniques à pince, nos propres modèles d'apprentissage automatique et un jumeau numérique qui ramène une fuite d'eau à une colonne montante."
     },
     "real-estate": {
-      "title": "Détection de fuites pour parcs immobiliers | AquaShield",
-      "description": "Détection de fuites par IA pour l'immobilier résidentiel et de bureaux. Capteurs à pince, sans découpe. En service en Europe et aux États-Unis."
+      "title": "Détection de fuites d'eau pour parcs immobiliers | AquaShield",
+      "description": "Détection de fuites d'eau par IA pour l'immobilier résidentiel et de bureaux. Limitez les dégâts des eaux avec des capteurs à pince, sans découpe de tuyau."
     },
     "insurance": {
-      "title": "Sinistres eau : gravité et données de risque | AquaShield",
-      "description": "Détecter plus tôt raccourcit la durée du sinistre et limite les dommages secondaires. Données de bâtiment en direct pour le risque. Cinq façons de collaborer."
+      "title": "Dégâts des eaux : réduire la gravité des sinistres | AquaShield",
+      "description": "Détecter les fuites plus tôt raccourcit la durée du sinistre et réduit la gravité des dégâts des eaux. Données de bâtiment en direct pour les assureurs dommages."
     },
     "data-centers": {
-      "title": "Centres de données : fuites de refroidissement | AquaShield",
-      "description": "Mesure de débit en réseau par rack pour les centres de données à refroidissement liquide. Détecter la fuite de la boucle de refroidissement avant la panne. Premiers sites en Suisse."
+      "title": "Détection de fuites pour refroidissement liquide | AquaShield",
+      "description": "Détection de fuites pour les centres de données à refroidissement liquide. La mesure de débit sur chaque dérivation de rack repère la fuite avant la panne."
     },
     "team": {
       "title": "Équipe | AquaShield",
       "description": "Découvrez l'équipe AquaShield : chercheurs en robotique et ingénieurs issus du MIT, de Harvard, de l'EPFL, de la RWTH Aachen et de Tsinghua, qui développent la détection de fuites par IA à Zurich et San Francisco. Rejoignez-nous."
     },
     "blog": {
-      "title": "Blog | AquaShield",
+      "title": "Blog sur la détection de fuites d'eau | AquaShield",
       "description": "Détection de fuites, dégâts des eaux et données de bâtiment, par les fondateurs d'AquaShield. Un article toutes les deux semaines."
     },
     "book-a-call": {

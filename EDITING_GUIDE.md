@@ -72,6 +72,12 @@ Save the video as `assets/video/launch.mp4` and a still frame as `assets/video/l
 
 Save each photo as a WebP in `assets/img/field/`, named with a number and a short caption, for example `01-test-bench.webp` or `02-riser-in-basement.webp` (about 1200px wide, under 200 KB), then run the build. They appear in that number order in a section "From the lab and the field" on the Team page, above the people cards, and the caption is made from the file name ("Riser in basement"). The caption is the same in all three languages. With no photos in the folder the section is not on the page.
 
+## Search engines and AI assistants
+
+Page titles and descriptions are in the locale files under `pages`. The plan behind them (who we want to reach, which keywords belong to which page) is in `SEO.md`.
+
+`llms.txt` is the summary that AI assistants read. Edit `src/llms.txt`, never the `llms.txt` in the main folder. The build adds the list of blog posts and writes the final file.
+
 ## Change colours or type
 
 `theme.css` holds the tokens (`--accent`, `--bg-primary`, text colours, radii). `styles.css` holds the components. Both are inlined into every page by the build, so run `node build.js` after any change.
