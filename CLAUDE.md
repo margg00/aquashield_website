@@ -1,5 +1,7 @@
 # AquaShield website: rules for Claude
 
+> **Rebuild in progress:** on branch `site/rebuild-2026-11-05`, read `HANDOVER.md` first. It overrides the branch and build parts below for that branch.
+
 Static site (plain HTML/CSS/JS, no build step) served by GitHub Pages at aquashieldai.com.
 Anything merged to `main` goes live within about a minute. The person you are working with
 is Felix, who is not technical: plain words, no jargon, one next step at a time.
