@@ -1398,7 +1398,7 @@ body.has-reveal .pin-on .problem-band [data-reveal] { opacity: 1; transform: non
 .ph-pulse-glow { fill: rgb(var(--accent-rgb) / 0.25); offset-distance: 100%; offset-rotate: 0deg; }
 .vis-product-hero .vi-text, .vis-product-hero .vi-text-muted { font-size: 13.5px; }
 .vis-product-hero .ph-chip-text { font-size: 13.5px; }
-@media (max-width: 639px) { .vis-product-hero .vi-labels { display: none; } }
+@media (max-width: 639px) { .vis-product-hero .vi-labels, .vis-product-hero .ph-alert { display: none; } }
 @media (prefers-reduced-motion: no-preference) {
   .ph-pulse, .ph-pulse-glow { animation: ph-travel 6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
   .ph-arc { animation: ph-arc 6s ease-out infinite; }

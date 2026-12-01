@@ -197,7 +197,7 @@ function stage(t, layout) {
   const k = D.ppu;
   const w = { line: phone ? 0.6 : 0.7, top: 1.2, col: Math.max(1, 0.22 * k), cold: Math.max(1.4, 0.23 * k * 1.6), hot: Math.max(1, 0.19 * k * 1.4), ret: Math.max(0.9, 0.15 * k * 1.4), branch: Math.max(0.6, 0.12 * k * 1.2), collar: 0.7, edge: 0.5 };
   const Ls = modelLayers(D, w, false);
-  let s = `<defs><linearGradient id="pfs-scan-g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3fbded" stop-opacity="0"/><stop offset="0.7" stop-color="#3fbded" stop-opacity="0.16"/><stop offset="0.96" stop-color="#9fe3ff" stop-opacity="0.5"/><stop offset="1" stop-color="#3fbded" stop-opacity="0"/></linearGradient></defs>`;
+  let s = `<defs><linearGradient id="pfs-scan-${layout}" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3fbded" stop-opacity="0"/><stop offset="0.7" stop-color="#3fbded" stop-opacity="0.16"/><stop offset="0.96" stop-color="#9fe3ff" stop-opacity="0.5"/><stop offset="1" stop-color="#3fbded" stop-opacity="0"/></linearGradient></defs>`;
   s += Ls.base + Ls.body;
   // water flowing up the cold risers: one dashed path over all of them
   let flow = "";
@@ -230,7 +230,7 @@ function stage(t, layout) {
   s += `<path class="r3-hot-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="r3-hot-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
 
   // the scan line
-  s += `<rect class="pfs-scan" x="${scanFrom}" y="0" width="140" height="${VBH}" fill="url(#pfs-scan-g)" style="--scan:${scanDur}s;--dx:${scanTo - scanFrom}px"/>`;
+  s += `<rect class="pfs-scan" x="${scanFrom}" y="0" width="140" height="${VBH}" fill="url(#pfs-scan-${layout})" style="--scan:${scanDur}s;--dx:${scanTo - scanFrom}px"/>`;
 
   // alert card, beside the building
   const fs = phone ? 17 : 15;
