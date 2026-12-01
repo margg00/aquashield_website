@@ -41,7 +41,7 @@ Chaque point de mesure a son propre modèle, qui passe les premières semaines �
 
 ## Étape 4 : détecter
 
-La détection tourne toutes les 10 minutes. Les écarts sont classés par gravité et localisés par le jumeau à la colonne montante et aux étages à vérifier en premier. L'équipe de maintenance reçoit un endroit où aller. Chaque alerte est examinée avec l'équipe et le résultat revient dans le modèle.
+La détection tourne jour et nuit. Les écarts sont classés par gravité et localisés par le jumeau à la colonne montante et aux étages à vérifier en premier. L'équipe de maintenance reçoit un endroit où aller. Chaque alerte est examinée avec l'équipe et le résultat revient dans le modèle.
 
 ## Puis déployer
 

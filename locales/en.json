@@ -8,7 +8,8 @@
   "tagline": "The smoke detector for your building's water system.",
   "service": {
     "name": "AquaShield leak detection and localization",
-    "type": "AI leak detection and localization for buildings"
+    "type": "AI leak detection and localization for buildings",
+    "topics": ["water leak detection", "leak localization", "non-invasive leak detection", "clamp-on ultrasonic flow sensors", "water damage in buildings", "digital twin of building plumbing", "liquid cooling leak detection"]
   },
   "nav": {
     "home": "Home",
@@ -147,31 +148,31 @@
       "description": "That page is not here."
     },
     "home": {
-      "title": "AquaShield: AI leak detection for buildings",
-      "description": "AquaShield detects and localizes leaks in complex pipe networks using non-invasive sensors and AI. Clamp-on, no pipe cutting, riser-level localization."
+      "title": "AquaShield: AI water leak detection for buildings",
+      "description": "AI water leak detection for large building portfolios. AquaShield detects and localizes leaks with clamp-on sensors, no pipe cutting, down to the riser."
     },
     "product": {
-      "title": "How AquaShield works: sensors, AI, digital twin",
-      "description": "Proprietary clamp-on sensors, our own machine learning models and a digital twin that narrows a leak to a riser."
+      "title": "Non-invasive water leak detection: how AquaShield works",
+      "description": "Clamp-on ultrasonic flow sensors, our own machine learning models and a digital twin that narrows a water leak to a riser. No pipe cutting."
     },
     "real-estate": {
-      "title": "Leak detection for real estate portfolios | AquaShield",
-      "description": "AI leak detection for apartment and office portfolios. Clamp-on sensors and riser-level localization. Live in Europe and the US."
+      "title": "Water leak detection for real estate portfolios | AquaShield",
+      "description": "AI water leak detection for apartment and office portfolios. Clamp-on sensors and riser-level localization. Live in 25+ buildings in Europe and the US."
     },
     "insurance": {
-      "title": "Water claim severity and risk data | AquaShield",
-      "description": "Earlier detection shortens loss duration and cuts secondary damage. Live building data for risk scoring. Five ways for property insurers to work with AquaShield."
+      "title": "Leak detection for property insurers | AquaShield",
+      "description": "Earlier leak detection shortens loss duration and lowers water damage claim severity. Live building data for risk scoring, built for property insurers."
     },
     "data-centers": {
-      "title": "Cooling-loop leak detection for data centers | AquaShield",
-      "description": "Networked flow sensing per rack for liquid-cooled data centers. Catch the cooling-loop leak before the outage. First sites in Switzerland."
+      "title": "Liquid cooling leak detection for data centers | AquaShield",
+      "description": "Leak detection for liquid-cooled data centers. Clamp-on flow sensing on every rack branch catches the cooling-loop leak before the outage."
     },
     "team": {
       "title": "Team | AquaShield",
       "description": "Meet the AquaShield team: robotics researchers and engineers from MIT, Harvard, EPFL, RWTH Aachen and Tsinghua, building AI leak detection in Zurich and San Francisco. Join us."
     },
     "blog": {
-      "title": "Blog | AquaShield",
+      "title": "Water leak detection blog | AquaShield",
       "description": "Leak detection, water damage and building data, written by the AquaShield founders. One post every two weeks."
     },
     "book-a-call": {
@@ -185,7 +186,7 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "AI leak detection for buildings",
+      "eyebrow": "AI water leak detection for buildings",
       "h1": "The first leak detection for large portfolios.",
       "visualAlt": "Inside a water pipe, a clamp-on sensor sends sound waves across the flow. The view pulls back to a glass building where riser B lights up at floor 3, then to a city block of monitored buildings.",
       "sub": "Localize leaks before damage happens."

@@ -1,0 +1,108 @@
+---
+id: methods-compared
+slug: leckageerkennung-fuer-gebaeude-methoden-im-vergleich
+title: Leckageerkennung für Gebäude: sechs Methoden im Vergleich
+description: Punktsensoren, Leckagekabel, intelligente Zähler, Absperrventile, akustische Ortung und durchflussbasierte Erkennung. Was jede Methode sieht, was sie übersieht und welche zu einem grossen Portfolio passt.
+date: 2026-12-01
+updated: 2026-12-01
+author: Paul Beckers
+authorId: paul-beckers
+segment: product
+segmentLabel: Produkt
+coverAlt: Sechs senkrechte Rohre nebeneinander im Dunkeln, fünf davon matt und das sechste erleuchtet mit einem hellen Punkt auf halber Höhe.
+answer: Leckageerkennung ist jedes System, das bemerkt, wenn Wasser aus den Leitungen eines Gebäudes austritt. Sechs Methoden sind im Einsatz: Punktsensoren, Leckagekabel, intelligente Zähler, automatische Absperrventile, akustische Ortung und durchflussbasierte Erkennung. Für ein grosses Portfolio findet die durchflussbasierte Erkennung an Steigleitungen und Versorgungsleitungen die versteckten Lecks und nennt den Ort zum Prüfen.
+statValue: 89.000 $
+statLabel: kostet ein gewerblicher Wasserschaden in den USA im Durchschnitt.
+statSource: NAIOP
+statDate: 2024
+definition: Leckageerkennung heisst zu bemerken, dass Wasser ein Rohrnetz dort verlässt, wo es nicht hingehört. Ein System erkennt entweder das Wasser, nachdem es ausgetreten ist, oder die Veränderung des Durchflusses im Rohr, während es austritt.
+faq1q: Welche Leckageerkennung ist die beste für ein Gewerbe- oder Wohngebäude?
+faq1a: Das hängt davon ab, wo das Risiko liegt. Für einen einzelnen Raum genügt ein Punktsensor. In einem ganzen Gebäude oder einem Portfolio entstehen die grossen Schäden durch versteckte Lecks in Steigleitungen und Versorgungsleitungen, und die durchflussbasierte Erkennung ist die Methode, die diese beobachtet.
+faq2q: Lässt sich Leckageerkennung ohne Rohrschnitt installieren?
+faq2a: Ja. Clamp-on-Ultraschallsensoren sitzen aussen auf dem Rohr. Die Sensoren von AquaShield brauchen etwa 30 Sekunden pro Stück, und das Wasser bleibt an.
+faq3q: Sagt die Leckageerkennung, wo das Leck ist?
+faq3a: Die meisten Methoden melden, dass Wasser einen Sensor erreicht hat. Durchflussbasierte Erkennung mit einem digitalen Zwilling ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
+faq4q: Erkennen intelligente Wasserzähler Lecks?
+faq4a: Sie erkennen Verschwendung innerhalb einer Einheit, zum Beispiel eine laufende Toilettenspülung. Ein Leck in einer Steigleitung oder Versorgungsleitung gehört zu keiner Einheit und erscheint deshalb in keinem Wohnungszähler.
+---
+## Was Leckageerkennung leisten muss
+
+Ein System zur Leckageerkennung hat drei Aufgaben. Es muss das Leck bemerken. Es muss sagen, wo das Leck ist. Und es muss beides in jedem Ihrer Gebäude leisten, ohne Installateur und Wasserabstellung in jedem einzelnen.
+
+Ein gewerblicher Wasserschaden kostet in den USA im Durchschnitt 89.000 $. Der grösste Teil dieser Kosten ist Zeit. Ein geplatztes Rohr ist laut und wird schnell repariert. Teuer ist das langsame Leck in der Wand, das wochenlang läuft, bevor jemand einen Fleck sieht.
+
+Die nützliche Frage lautet deshalb nicht, welcher Sensor der beste ist. Sie lautet, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll.
+
+## Die sechs Methoden
+
+### 1. Punktsensoren
+
+Ein kleines Gerät auf dem Boden, unter einem Waschbecken oder neben einem Boiler. Es meldet, sobald Wasser es berührt.
+
+- **Sieht:** Wasser genau an dieser Stelle.
+- **Übersieht:** alles in Wänden und Schächten und jedes Leck, dessen Wasser den Sensor nie erreicht.
+- **Passt zu:** einzelnen Räumen und Technikräumen.
+
+### 2. Leckagekabel
+
+Ein Sensorkabel, das auf dem Boden oder unter einem Doppelboden liegt. Es meldet, sobald Flüssigkeit es irgendwo auf seiner Länge berührt.
+
+- **Sieht:** Flüssigkeit auf dem Boden entlang des Kabels.
+- **Übersieht:** das Leck selbst. Das Kabel reagiert, nachdem das Wasser das Rohr verlassen und den Boden erreicht hat.
+- **Passt zu:** Serverräumen und Archiven. Zur Flüssigkühlung lesen Sie [wie Sie ein Leck im flüssigkeitsgekühlten Rechenzentrum erkennen](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/).
+
+### 3. Intelligente Wasserzähler
+
+Ein Zähler pro Einheit, der den Verbrauch für die Abrechnung zählt.
+
+- **Sieht:** wie viel jede Einheit verbraucht, und Verschwendung innerhalb einer Einheit.
+- **Übersieht:** Lecks im gemeinsamen Netz. Wasser, das aus einer Steigleitung austritt, passiert keinen Wohnungszähler.
+- **Passt zu:** der Abrechnung. Mehr dazu in [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
+
+### 4. Automatische Absperrventile
+
+Ein Ventil, das in die Versorgungsleitung eingebaut wird und schliesst, wenn der Durchfluss auffällig ist.
+
+- **Sieht:** einen Rohrbruch, und stoppt ihn.
+- **Kostet:** Jedes Ventil braucht einen Installateur, einen Rohrschnitt und eine Wasserabstellung. An einer gemeinsamen Leitung stellt das geschlossene Ventil allen Mietern dahinter das Wasser ab.
+- **Passt zu:** Einfamilienhäusern und einzelnen Versorgungsleitungen.
+
+### 5. Akustische Ortung
+
+Eine Fachperson kommt ins Gebäude und hört das Leck mit speziellen Mikrofonen ab.
+
+- **Sieht:** die genaue Position eines Lecks, das bereits vermutet wird.
+- **Übersieht:** jedes Leck, das noch niemand bemerkt hat. Es ist ein Besuch, keine Überwachung.
+- **Passt zu:** dem letzten Schritt, bevor eine Wand geöffnet wird.
+
+### 6. Durchflussbasierte Erkennung
+
+Sensoren an Steigleitungen und Versorgungsleitungen messen den Durchfluss rund um die Uhr. Modelle lernen, wie normal für jedes Gebäude aussieht. Ein Leck zeigt sich als Durchfluss, den der Normalverlauf nicht erklärt.
+
+- **Sieht:** versteckte Lecks im gemeinsamen Netz, solange sie noch klein sind, auch um 3 Uhr nachts, wenn jeder Hahn geschlossen ist.
+- **Braucht:** einen Sensor an jeder Steigleitung und Versorgungsleitung, die Sie beobachten wollen.
+- **Passt zu:** ganzen Gebäuden und grossen Portfolios.
+
+## Warum das versteckte Leck entscheidet
+
+Stellen Sie sich eine Verbindung an einer Steigleitung zwischen zwei Stockwerken vor, die zu tropfen beginnt. Das Wasser läuft im Schacht nach unten. Es berührt keinen Punktsensor, weil im Schacht keiner liegt. Es passiert keinen Wohnungszähler, weil es nie eine Wohnung erreicht. Kein Ventil schliesst, weil der Durchfluss viel zu klein ist, um wie ein Rohrbruch auszusehen. Niemand ruft eine Fachperson, weil niemand etwas weiss.
+
+Fünf der sechs Methoden sehen dieses Leck nie. Die durchflussbasierte Erkennung beobachtet das Rohr, aus dem das Wasser austritt. Das ist der Unterschied zwischen einem gefundenen Fleck und einem gefundenen Leck.
+
+## So macht es AquaShield
+
+AquaShield ist durchflussbasierte Leckageerkennung für grosse Portfolios.
+
+- **Anklemmen.** Ultraschall-Durchflusssensoren werden in etwa 30 Sekunden pro Stück aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohrschnitt, und das Wasser bleibt an. Mehr dazu in [Wie funktioniert nicht-invasive Leckageerkennung](/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/).
+- **Lernen.** Unsere eigenen Machine-Learning-Modelle lernen den normalen Durchfluss jedes Gebäudes.
+- **Orten.** Ein digitaler Zwilling der Rohrinstallation macht aus einer Abweichung eine Steigleitung und die zuerst zu prüfenden Stockwerke, am selben Tag statt nach Wochen oder Monaten.
+
+AquaShield ist in 25+ Gebäuden in Europa und den USA live. In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $.
+
+## Drei Fragen vor der Entscheidung
+
+1. **Woher kommen Ihre grossen Schäden?** Wenn die Antwort versteckte Lecks in Steigleitungen und Versorgungsleitungen lautet, kommt eine Methode, die auf Wasser am Boden wartet, zu spät.
+2. **Lässt sie sich in jedem Gebäude ohne Wasserabstellung einbauen?** Eine Methode, die pro Sensor einen Installateur braucht, funktioniert in einem Gebäude und bleibt bei hundert stecken.
+3. **Nennt der Alarm einen Ort?** Ein Team, das eine Steigleitung und ein Stockwerk bekommt, kann am selben Tag handeln. Ein Team, das eine Zahl bekommt, muss erst suchen.
+
+Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), sehen Sie auf der [Seite für Immobilien](/de/immobilien/), wie Portfolios das umsetzen, oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

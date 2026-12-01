@@ -2,7 +2,7 @@
 id: flow-baseline
 slug: was-ist-eine-durchfluss-baseline
 title: Was ist eine Durchfluss-Baseline und wie lernt KI sie für ein Gebäude?
-description: Jede Steigleitung hat einen Rhythmus. Ein Modell pro Messstelle lernt ihn in 10-Minuten-Schritten, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Wie das Lernen funktioniert und warum es auf hydraulische Systeme zugeschnitten ist.
+description: Jede Steigleitung hat einen Rhythmus. Ein Modell pro Messstelle lernt ihn, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Wie das Lernen funktioniert und warum es auf hydraulische Systeme zugeschnitten ist.
 date: 2026-08-13
 updated: 2026-08-13
 author: Marguerite Benoist
@@ -10,10 +10,10 @@ authorId: marguerite-benoist
 segment: product
 segmentLabel: Produkt
 coverAlt: Ein leuchtendes Band des normalen täglichen Wasserdurchflusses, darin eine Live-Messkurve, die in einem hellen Punkt endet.
-answer: Eine Durchfluss-Baseline, auch Normalverlauf genannt, ist das Durchflussmuster, das eine Messstelle zeigt, wenn alles funktioniert: niedrig in der Nacht, eine Spitze am Morgen, ein Wochenrhythmus. AquaShield lernt sie pro Messstelle aus Messwerten alle 10 Minuten. Eine Abweichung ist ein Durchfluss, den die Baseline nicht erklärt, und genau so sieht ein Leck in den Daten aus.
-statValue: 144
-statLabel: Messwerte pro Messstelle und Tag, einer alle 10 Minuten, an jedem AquaShield-Standort.
-statSource: AquaShield
+answer: Eine Durchfluss-Baseline, auch Normalverlauf genannt, ist das Durchflussmuster, das eine Messstelle zeigt, wenn alles funktioniert: niedrig in der Nacht, eine Spitze am Morgen, ein Wochenrhythmus. AquaShield lernt sie pro Messstelle aus Messwerten rund um die Uhr. Eine Abweichung ist ein Durchfluss, den die Baseline nicht erklärt, und genau so sieht ein Leck in den Daten aus.
+statValue: 25+ Gebäude
+statLabel: live mit AquaShield in Europa und den USA.
+statSource: AquaShield-Standorte
 statDate: 2026
 definition: Eine Baseline ist keine einzelne Zahl. Sie ist der erwartete Durchfluss für jede Tageszeit und jeden Wochentag, mit der normalen Streuung darum herum. Durchfluss innerhalb dieser Streuung ist normal. Durchfluss ausserhalb davon, lange genug, ist eine Abweichung.
 faq1q: Warum ein Modell pro Messstelle?
@@ -29,7 +29,7 @@ Stehen Sie um 3 Uhr nachts neben einer Steigleitung in einem Wohnhaus, steht das
 
 ## Wie die Baseline gelernt wird
 
-Jede Messstelle liefert alle 10 Minuten einen Messwert, 144 pro Tag. Aus diesen Messwerten baut ein Modell pro Messstelle den erwarteten Durchfluss für jede Tageszeit und jeden Wochentag auf, zusammen mit der normalen Streuung darum herum. Das dauert die ersten Wochen nach der Installation. In dieser Zeit lernt das System und meldet keine Alarme, denn ein Alarm, bevor der Normalverlauf bekannt ist, wäre eine Vermutung.
+Jede Messstelle liefert rund um die Uhr Messwerte. Aus diesen Messwerten baut ein Modell pro Messstelle den erwarteten Durchfluss für jede Tageszeit und jeden Wochentag auf, zusammen mit der normalen Streuung darum herum. Das dauert die ersten Wochen nach der Installation. In dieser Zeit lernt das System und meldet keine Alarme, denn ein Alarm, bevor der Normalverlauf bekannt ist, wäre eine Vermutung.
 
 Das Modell ist auf seine Messstelle zugeschnitten. Eine Steigleitung für Familienwohnungen und eine Steigleitung für Büros im selben Gebäude haben unterschiedliche Baselines, und ein einziges Modell für das Gebäude würde sie vermischen. Die langsamen, kleinen Abweichungen, auf die es am meisten ankommt, etwa ein nächtlicher Durchfluss, der nicht mehr auf sein übliches Niveau zurückgeht, sind nur vor dem richtigen Rhythmus sichtbar.
 

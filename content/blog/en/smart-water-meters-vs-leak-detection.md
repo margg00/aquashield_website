@@ -10,7 +10,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
 coverAlt: A still water meter dial on the left and a living flow waveform moving out of it to the right.
-answer: A smart meter counts how much water a unit used, for billing. Leak detection watches how water flows through the risers and supply lines, every 10 minutes, and learns what normal looks like. A leak in a riser or a supply line belongs to no unit, so it shows up in no meter.
+answer: A smart meter counts how much water a unit used, for billing. Leak detection watches how water flows through the risers and supply lines, around the clock, and learns what normal looks like. A leak in a riser or a supply line belongs to no unit, so it shows up in no meter.
 statValue: €4.91bn
 statLabel: paid by German insurers for tap-water damage in 2024.
 statSource: GDV
@@ -37,7 +37,7 @@ This is the pattern behind most of the damage that German insurers paid €4.91b
 
 ## What leak detection does differently
 
-AquaShield's sensors clamp onto the riser and the supply lines, in about 30 seconds each, with no pipe cutting. They read flow every 10 minutes. A model per measuring point learns what normal looks like for that riser: the night baseline, the morning peak, the weekly rhythm. A weeping joint changes the night baseline, because water keeps moving when every tap is closed. The model sees the pattern that no meter can.
+AquaShield's sensors clamp onto the riser and the supply lines, in about 30 seconds each, with no pipe cutting. They read flow around the clock. A model per measuring point learns what normal looks like for that riser: the night baseline, the morning peak, the weekly rhythm. A weeping joint changes the night baseline, because water keeps moving when every tap is closed. The model sees the pattern that no meter can.
 
 Then the digital twin places it. Because the twin knows which sensor sees which water, a deviation on the riser with no deviation on the branches points at the riser itself. The alert names the riser and the floors to check.
 
@@ -50,7 +50,7 @@ Nothing about this replaces the meters. Billing stays where it is. What a portfo
 If a portfolio is deciding between adding meters and adding detection, three questions make the difference clear.
 
 1. **Does it read the risers, or the units?** Meters read units. A leak in the shared network sits upstream of every unit.
-2. **What is the reading interval?** Monthly or daily totals cannot show a night baseline. Detection reads every 10 minutes, because the difference between normal and leak is clearest at 3 a.m.
+2. **How often is the flow read?** Monthly or daily totals cannot show a night baseline. Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
 3. **Does it learn?** A meter reports consumption. Detection learns each riser's normal and ranks deviations by severity, so the team gets a place to check rather than a number to interpret.
 
 The answers usually show that the two tools are not competing. One bills, the other watches.

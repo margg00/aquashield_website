@@ -10,7 +10,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilier
 coverAlt: Le cadran immobile d'un compteur d'eau à gauche, et une onde de débit vivante qui en sort vers la droite.
-answer: Un compteur intelligent compte la quantité d'eau consommée par un logement, pour la facturation. La détection de fuites surveille la façon dont l'eau circule dans les colonnes montantes et les conduites d'alimentation, toutes les 10 minutes, et apprend à quoi ressemble le normal. Une fuite dans une colonne montante ou une conduite d'alimentation n'appartient à aucun logement, donc elle n'apparaît dans aucun compteur.
+answer: Un compteur intelligent compte la quantité d'eau consommée par un logement, pour la facturation. La détection de fuites surveille la façon dont l'eau circule dans les colonnes montantes et les conduites d'alimentation, jour et nuit, et apprend à quoi ressemble le normal. Une fuite dans une colonne montante ou une conduite d'alimentation n'appartient à aucun logement, donc elle n'apparaît dans aucun compteur.
 statValue: 4,91 Md €
 statLabel: versés par les assureurs allemands pour des dégâts d'eau du robinet en 2024.
 statSource: GDV
@@ -37,7 +37,7 @@ C'est le schéma derrière la plupart des dégâts pour lesquels les assureurs a
 
 ## Ce que la détection de fuites fait autrement
 
-Les capteurs AquaShield se fixent à pince sur la colonne montante et les conduites d'alimentation, en environ 30 secondes chacun, sans découpe de tuyau. Ils mesurent le débit toutes les 10 minutes. Un modèle par point de mesure apprend à quoi ressemble le normal pour cette colonne montante : le profil normal de nuit, le pic du matin, le rythme de la semaine. Un raccord qui suinte modifie le débit de nuit, parce que l'eau continue de circuler quand tous les robinets sont fermés. Le modèle voit le schéma qu'aucun compteur ne peut voir.
+Les capteurs AquaShield se fixent à pince sur la colonne montante et les conduites d'alimentation, en environ 30 secondes chacun, sans découpe de tuyau. Ils mesurent le débit jour et nuit. Un modèle par point de mesure apprend à quoi ressemble le normal pour cette colonne montante : le profil normal de nuit, le pic du matin, le rythme de la semaine. Un raccord qui suinte modifie le débit de nuit, parce que l'eau continue de circuler quand tous les robinets sont fermés. Le modèle voit le schéma qu'aucun compteur ne peut voir.
 
 Ensuite, le jumeau numérique le place. Comme le jumeau sait quel capteur voit quelle eau, un écart sur la colonne montante sans écart sur les dérivations désigne la colonne montante elle-même. L'alerte nomme la colonne montante et les étages à vérifier.
 
@@ -50,7 +50,7 @@ Rien de tout cela ne remplace les compteurs. La facturation reste où elle est. 
 Si un parc hésite entre ajouter des compteurs et ajouter de la détection, trois questions clarifient la différence.
 
 1. **Mesure-t-il les colonnes montantes ou les logements ?** Les compteurs mesurent les logements. Une fuite dans le réseau commun se trouve en amont de chaque logement.
-2. **Quel est l'intervalle de mesure ?** Des totaux mensuels ou quotidiens ne peuvent pas montrer un profil normal de nuit. La détection mesure toutes les 10 minutes, parce que la différence entre le normal et une fuite est la plus nette à 3 h du matin.
+2. **À quelle fréquence le débit est-il mesuré ?** Des totaux mensuels ou quotidiens ne peuvent pas montrer un profil normal de nuit. La détection mesure jour et nuit, parce que la différence entre le normal et une fuite est la plus nette à 3 h du matin.
 3. **Apprend-il ?** Un compteur indique une consommation. La détection apprend le normal de chaque colonne montante et classe les écarts par gravité, pour que l'équipe reçoive un endroit à vérifier plutôt qu'un chiffre à interpréter.
 
 Les réponses montrent en général que les deux outils ne sont pas en concurrence. L'un facture, l'autre surveille.

@@ -2,7 +2,7 @@
 id: flow-baseline
 slug: profil-normal-de-debit-ia
 title: Qu'est-ce que le profil normal de débit, et comment l'IA l'apprend-elle pour un bâtiment ?
-description: Chaque colonne montante a son rythme. Un modèle par point de mesure l'apprend par pas de 10 minutes, et une fuite est ce que ce rythme n'explique pas. Comment fonctionne l'apprentissage et pourquoi il est propre aux systèmes hydrauliques.
+description: Chaque colonne montante a son rythme. Un modèle par point de mesure l'apprend, et une fuite est ce que ce rythme n'explique pas. Comment fonctionne l'apprentissage et pourquoi il est propre aux systèmes hydrauliques.
 date: 2026-08-13
 updated: 2026-08-13
 author: Marguerite Benoist
@@ -10,10 +10,10 @@ authorId: marguerite-benoist
 segment: product
 segmentLabel: Produit
 coverAlt: Une bande lumineuse qui représente le débit d'eau normal d'une journée, avec une ligne de mesure en direct qui la suit et se termine par un point brillant.
-answer: Le profil normal de débit est le schéma de débit qu'un point de mesure montre quand tout fonctionne : faible la nuit, un pic le matin, un rythme hebdomadaire. AquaShield l'apprend pour chaque point de mesure à partir d'une mesure toutes les 10 minutes. Un écart est un débit que le profil normal n'explique pas, et c'est à cela que ressemble une fuite dans les données.
-statValue: 144
-statLabel: mesures par point de mesure et par jour, une toutes les 10 minutes, sur chaque site AquaShield.
-statSource: AquaShield
+answer: Le profil normal de débit est le schéma de débit qu'un point de mesure montre quand tout fonctionne : faible la nuit, un pic le matin, un rythme hebdomadaire. AquaShield l'apprend pour chaque point de mesure à partir de mesures prises jour et nuit. Un écart est un débit que le profil normal n'explique pas, et c'est à cela que ressemble une fuite dans les données.
+statValue: 25+ bâtiments
+statLabel: en service avec AquaShield en Europe et aux États-Unis.
+statSource: Sites AquaShield
 statDate: 2026
 definition: Un profil normal (ou ligne de base) n'est pas un chiffre unique. C'est le débit attendu pour chaque heure de la journée et chaque jour de la semaine, avec la dispersion normale autour. Un débit dans cette dispersion est normal. Un débit en dehors, assez longtemps, est un écart.
 faq1q: Pourquoi un modèle par point de mesure ?
@@ -29,7 +29,7 @@ Tenez-vous à côté d'une colonne montante résidentielle à 3 h du matin : l'e
 
 ## Comment est-il appris ?
 
-Chaque point de mesure envoie une mesure toutes les 10 minutes, soit 144 par jour. À partir de ces mesures, un modèle par point de mesure construit le débit attendu pour chaque heure de la journée et chaque jour de la semaine, avec la dispersion normale autour. Cela prend les premières semaines après l'installation. Pendant ce temps, le système apprend et n'envoie pas d'alerte, car une alerte avant de connaître le normal serait une supposition.
+Chaque point de mesure envoie ses mesures jour et nuit. À partir de ces mesures, un modèle par point de mesure construit le débit attendu pour chaque heure de la journée et chaque jour de la semaine, avec la dispersion normale autour. Cela prend les premières semaines après l'installation. Pendant ce temps, le système apprend et n'envoie pas d'alerte, car une alerte avant de connaître le normal serait une supposition.
 
 Le modèle est propre à son point de mesure. Une colonne montante qui dessert des logements familiaux et une colonne montante qui dessert des bureaux dans le même bâtiment ont des profils normaux différents, et un modèle unique pour le bâtiment les mélangerait. Les petits écarts lents qui comptent le plus, comme un débit de nuit qui ne redescend plus à son niveau habituel, ne sont visibles que face au bon rythme.
 

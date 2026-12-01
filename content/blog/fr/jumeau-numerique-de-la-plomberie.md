@@ -33,7 +33,7 @@ Trois choses.
 
 1. **La topologie.** Les colonnes montantes, les dérivations, les conduites d'alimentation, et ce qui alimente quoi. Elle vient du plan de plomberie et des positions des capteurs.
 2. **Les points de mesure.** L'emplacement de chaque capteur de débit à pince sur la topologie, et donc l'eau qu'il voit.
-3. **L'état.** Les mesures en direct et le normal appris pour chaque point de mesure, mis à jour toutes les 10 minutes.
+3. **L'état.** Les mesures en direct et le normal appris pour chaque point de mesure, mis à jour en permanence.
 
 Le jumeau n'est pas un rendu 3D, même s'il peut être dessiné ainsi. C'est un graphe avec des chiffres dessus.
 

@@ -1,138 +1,156 @@
-# SEO.md
+# SEO and GEO plan for aquashieldai.com
 
-Search and AI-search plan for aquashieldai.com. English first, German and French follow the same map.
+Updated 1 December 2026. It replaces the plan from early November.
 
-## 1. Keywords and intent
+SEO means being found in Google and Bing. GEO means being named and cited by AI assistants such as ChatGPT, Claude, Perplexity and Google AI Overviews. Both rest on the same three things: pages that answer the buyer's question in the buyer's words, facts that are identical everywhere, and other trusted sites that mention and link to us.
 
-| Page | Primary keyword (en) | Intent | Secondary |
+## 1. What we can and cannot promise
+
+Nobody can guarantee position one. For the bare term "water leak detection" the first page today is Wikipedia, Amazon, Honeywell Home, ADT and a home insurer. Those results answer homeowners who want a 30 dollar sensor. They are not our buyers, and a young domain will not displace them soon.
+
+The terms our buyers type are a different field. "Water leak detection for commercial buildings", "for apartment buildings", "for real estate portfolios", "for property insurers" and "liquid cooling leak detection" are held by specialist vendors with ordinary websites. That field is winnable, and it is where every lead comes from. The goal for the first six months after launch:
+
+1. Position one for our own name in all three languages, with the right description shown.
+2. First page for the buyer terms in section 3, starting with German, where competition is weakest.
+3. AquaShield named when someone asks an AI assistant for leak detection for a real estate portfolio, for an insurer or for a liquid-cooled data center.
+4. The bare term "water leak detection" as a long-term goal, reached through the guide pages in section 6 and through links.
+
+## 2. Who we want to reach (ICPs)
+
+Insurance comes first, because it is the sales priority.
+
+### ICP 1: Property insurers
+
+- **Company:** property and casualty insurers and their brokers who cover residential and commercial buildings, in Germany, Switzerland, France and the US.
+- **People:** heads of property claims, risk engineering and loss prevention, underwriting leads for real estate, innovation and partnership managers.
+- **Their problem:** tap-water damage is the largest and fastest growing cost block in building insurance. German insurers paid €4.91bn in 2024 (GDV).
+- **What they search for:** how to reduce water damage claims, loss prevention technology, leak detection programs for policyholders, data for risk scoring.
+- **What convinces them:** shorter loss duration and lower claim severity, live building data, a clear model for working together.
+- **Page:** Insurance. Posts: "How can property insurers use live building water data?", "How much does a water damage claim cost a commercial building?".
+
+### ICP 2: Real estate owners and operators with large portfolios
+
+- **Company:** housing companies, residential and office landlords, asset and property managers with many buildings, in Europe and the US.
+- **People:** heads of technical property management, facility and maintenance leads, asset managers, sustainability and risk managers, the insurance buyer in the company.
+- **Their problem:** hidden leaks in risers and supply lines are found by a tenant call or a ceiling stain. Finding the source takes several site visits.
+- **What they search for:** water leak detection for apartment buildings and commercial buildings, how to prevent water damage across a portfolio, smart meters versus leak detection, installation effort.
+- **What convinces them:** 30 seconds per sensor with no pipe cutting, the leak localized to a riser the same day, one view of the whole portfolio.
+- **Page:** Real estate, Product. Posts: all posts in the Real estate and Product groups.
+
+### ICP 3: Data center operators with liquid cooling
+
+- **Company:** colocation and AI data center operators that run or plan direct-to-chip liquid cooling.
+- **People:** critical facility managers, mechanical and cooling engineers, heads of operations.
+- **Their problem:** a floor leak cable reports only after liquid has left the loop. The cost is the outage.
+- **What they search for:** liquid cooling leak detection, coolant leak detection at the rack, leak cable alternatives.
+- **What convinces them:** flow sensing on every rack branch from outside the pipe, nothing cut into the loop.
+- **Page:** Data centers. Post: "How do you detect a leak in a liquid-cooled data center before the outage?".
+
+### Other readers
+
+Investors, journalists, job candidates and AI assistants search for the name. The Team page, `llms.txt` and the structured data serve them.
+
+## 3. Keywords
+
+No search volume figures are shown here, because we have no paid keyword tool. The order is by fit with the buyer. Real figures come from Google Search Console once the site is live (section 7).
+
+### English
+
+| Group | Main keyword | Also target | Page |
 | --- | --- | --- | --- |
-| Home | AI leak detection for buildings | Commercial, navigational | water leak detection system commercial buildings, leak detection sensors buildings |
-| Product | non-invasive leak detection sensors | Informational | clamp-on ultrasonic flow sensor leak detection, pipe leak localisation building, digital twin plumbing |
-| Real estate | leak detection for real estate portfolios | Commercial | water damage prevention apartment buildings, water leak detection for property management, riser leak detection |
-| Insurance | water damage claim severity | Commercial, B2B | property insurance leak detection data, water claim prevention insurers |
-| Data centres | data center liquid cooling leak detection | Commercial | cooling loop leak detection, rack leak detection liquid cooling |
-| Team | AquaShield founders | Navigational | |
-| Blog | hidden water leak apartment building | Informational | how long does it take to find a water leak, smart water meter vs leak detection |
+| Head term | water leak detection | water leak detection system, AI water leak detection, leak detection for buildings | Home, guide page (section 6) |
+| Real estate | water leak detection for real estate portfolios | water leak detection for apartment buildings, commercial water leak detection system, multifamily leak detection, water leak detection for property managers, hidden water leak apartment building | Real estate |
+| Product | non-invasive water leak detection | clamp-on ultrasonic flow sensor, leak localization, riser leak detection, digital twin plumbing, flow baseline | Product |
+| Insurance | leak detection for property insurers | reduce water damage claims, water damage claim severity, water damage claim cost commercial, escape of water claims, loss prevention water damage | Insurance |
+| Data centers | liquid cooling leak detection | data center leak detection, coolant leak detection rack, cooling loop leak detection, leak cable alternative | Data centers |
+| Questions | how to detect a water leak in a building | why hidden leaks take so long to find, smart water meter vs leak detection, how long to install leak sensors | Blog |
 
-German (de):
+### German
 
-| Page | Primary | Secondary |
-| --- | --- | --- |
-| Home | KI Leckageerkennung Gebäude | Leckage Erkennung Sensor, Wasserschaden Prävention Immobilien |
-| Product | Leckageortung Gebäude | Ultraschall Durchflusssensor Leckage, nicht-invasive Leckageerkennung |
-| Immobilien | Leitungswasserschaden vermeiden Wohnungsbestand | Wasserschaden Prävention Immobilien, Leckageerkennung Wohnungswirtschaft |
-| Versicherungen | Leitungswasserschäden Schadenhöhe senken | Leckageerkennung Versicherung Daten |
-| Rechenzentren | Leckageerkennung Flüssigkühlung Rechenzentrum | Kühlkreislauf Leckage Sensor |
-
-French (fr):
-
-| Page | Primary | Secondary |
-| --- | --- | --- |
-| Home | détection de fuites d'eau bâtiment | capteur de fuite non invasif, IA détection fuite |
-| Produit | localisation de fuite bâtiment | capteur ultrasonique débit fuite |
-| Immobilier | prévention dégâts des eaux immobilier | détection fuite immeuble résidentiel |
-| Assurance | sinistre dégât des eaux sévérité | données risque dégâts des eaux assureur |
-| Centres de données | détection fuite refroidissement liquide centre de données | |
-
-## 2. URL map
-
-| Page | en | de | fr |
+| Group | Main keyword | Also target | Page |
 | --- | --- | --- | --- |
-| Home | / | /de/ | /fr/ |
-| Product | /product/ | /de/produkt/ | /fr/produit/ |
-| Real estate | /real-estate/ | /de/immobilien/ | /fr/immobilier/ |
-| Insurance | /insurance/ | /de/versicherungen/ | /fr/assurance/ |
-| Data centres | /data-centers/ | /de/rechenzentren/ | /fr/centres-de-donnees/ |
-| Team | /team/ | /de/team/ | /fr/equipe/ |
-| Blog | /blog/ | /de/blog/ | /fr/blog/ |
-| Post 1 | /blog/why-hidden-leaks-take-so-long/ | /de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/ | /fr/blog/pourquoi-les-fuites-cachees-restent-si-longtemps-invisibles/ |
-| Book a call | /book-a-call/ | /de/gespraech-buchen/ | /fr/reserver-un-appel/ |
-| Imprint | /imprint/ | /de/impressum/ | /fr/mentions-legales/ |
-| Privacy | /privacy-policy.html (existing, untouched) | same | same |
-| 404 | /404.html | /de/404.html | /fr/404.html |
+| Head term | Leckageerkennung | Leckageerkennung Gebäude, KI Leckageerkennung, Leckageortung, Wasserleck erkennen | Home, guide page |
+| Real estate | Leckageerkennung Wohnungswirtschaft | Leckageerkennung Immobilienportfolio, Leitungswasserschaden vermeiden, Leckage-Früherkennung Mehrfamilienhaus, Wasserschaden Prävention Immobilien | Immobilien |
+| Product | nicht-invasive Leckageerkennung | Ultraschall-Durchflusssensor Clamp-on, Leckortung Steigleitung, digitaler Zwilling Rohrinstallation | Produkt |
+| Insurance | Leitungswasserschäden reduzieren | Schadenhöhe Leitungswasser, Schadenprävention Leitungswasser Versicherer, Leckageerkennung Versicherung | Versicherungen |
+| Data centers | Leckageerkennung Flüssigkühlung Rechenzentrum | Kühlkreislauf Leckage erkennen | Rechenzentren |
 
-Clean URLs use folder plus index.html, which GitHub Pages serves without a build. Old URLs /privacy-policy.html and /terms.html stay as they are.
+### French
 
-## 3. Titles and meta descriptions (en)
-
-| Page | Title (chars) | Meta description |
-| --- | --- | --- |
-| Home | AquaShield: AI leak detection for buildings (44) | AquaShield detects and localises leaks in complex pipe networks using non-invasive sensors and AI. Clamp-on, no pipe cutting, riser-level localisation. |
-| Product | How AquaShield works: sensors, AI, digital twin (47) | Clamp-on ultrasonic and pressure sensors, a model per measuring point that learns normal flow, and a digital twin that narrows a leak to a riser. |
-| Real estate | Leak detection for real estate portfolios \| AquaShield (54) | AI leak detection for apartment and office portfolios. Clamp-on sensors, no pipe cutting, riser-level localisation. Live at Vonovia since March 2026. |
-| Insurance | Water claim severity and risk data \| AquaShield (48) | Earlier detection shortens loss duration and cuts secondary damage. Live building data for risk scoring. Five ways for property insurers to work with AquaShield. |
-| Data centres | Cooling-loop leak detection for data centres \| AquaShield (57) | Networked flow and pressure sensing per rack for liquid-cooled data centres. Catch the cooling-loop leak before the outage. Nothing live yet, first site wanted. |
-| Team | Team \| AquaShield (17) | Two robotics researchers from MIT and Harvard who left robotics to fix plumbing. AquaShield detects and localises leaks in complex pipe networks using non-invasive sensors and AI. |
-| Blog | Blog \| AquaShield (17) | Leak detection, water damage and building data, written by the AquaShield founders. One post every two weeks. |
-| Book a call | Book a 30-min discovery call \| AquaShield (41) | Book a 30-minute call with the AquaShield founders. We check whether we can fix your water problem. No pilot form, no commitment. |
-
-## 4. On-page rules
-
-- One H1 per page, stating the outcome.
-- Every page opens with a direct-answer paragraph under 60 words: what, for whom, outcome.
-- Canonical tag on every page. hreflang en, de, fr plus x-default (en) on every page.
-- OpenGraph and Twitter card per page, image `/og/og-default.png` generated from the logo (1200 × 630).
-- Alt text on every image, descriptive, in the page language.
-- Internal links: every blog post links to one subpage and to Book a call. Every subpage links to Product and Book a call.
-- Sitemap per language: `/sitemap.xml` (index) pointing to `/sitemap-en.xml`, `/sitemap-de.xml`, `/sitemap-fr.xml`.
-- `robots.txt` allows everything, names the sitemap index.
-- `llms.txt` at the root.
-
-## 5. Structured data (JSON-LD)
-
-| Type | Where | Fields |
-| --- | --- | --- |
-| Organization | every page | name AquaShield, legalName AquaShield AI Inc., url, logo, sameAs [LinkedIn, Y Combinator directory [TO CONFIRM: URL]], address Zurich, contactPoint founders@aquashieldai.com, description = canonical sentence |
-| WebSite | Home | name, url, inLanguage |
-| Service | Home, Real estate, Insurance, Data centres | name, serviceType "AI leak detection and localisation", provider Organization, areaServed [CH, DE, US], audience per page |
-| FAQPage | Product, Real estate | the page's FAQ |
-| BreadcrumbList | every subpage | Home > page |
-| Article | each blog post | headline, datePublished, dateModified, author Person (name, url to Team), publisher Organization, image, inLanguage |
-| Person | Team (one per founder) | name, jobTitle, alumniOf, worksFor |
-
-## 6. GEO (ChatGPT, Perplexity, Google AI Overviews)
-
-- The canonical sentence is identical in the meta description, the Team lead, Organization.description and the first paragraph of Home.
-- Every page's first paragraph is a direct answer under 60 words.
-- FAQ blocks are plain question and answer HTML, also in FAQPage JSON-LD.
-- Facts carry source and date inline (NAIOP, GDV, "since March 2026").
-- Author pages: Team page sections with ids `#paul-beckers`, `#marguerite-benoist`, `#tim-baumeister`, each with Person JSON-LD. Blog posts link their author there.
-- Entity facts (founders, offices, founding, backing) identical across site, LinkedIn and the Y Combinator directory. [TO CONFIRM: check LinkedIn and YC directory text, Felix]
-
-### llms.txt draft
-
-```
-# AquaShield
-
-> AquaShield detects and localises leaks in complex pipe networks using non-invasive sensors and AI.
-
-AquaShield (legal entity AquaShield AI Inc., Zurich HQ at Technoparkstrasse 1, 8005 Zurich, and San Francisco) builds clamp-on ultrasonic and pressure sensors, a model per measuring point that learns a building's normal flow in 10-minute steps, and a digital twin that narrows a leak to a riser or a building section. Alerts are reviewed with the maintenance team. Founded by robotics researchers Paul Beckers (CEO) and Marguerite Benoist (CTO) with Tim Baumeister (customers and operations). Y Combinator, spring 2026. Developed with MIT Facilities. Live at Vonovia since March 2026 (22 buildings, 32 measuring points), Prime Residential and Panoramic Interests in California.
-
-## Pages
-- [Home](https://aquashieldai.com/): what AquaShield does and who it is for
-- [Product](https://aquashieldai.com/product/): sensors, machine learning, digital twin, FAQ
-- [Real estate](https://aquashieldai.com/real-estate/): portfolios, pilot facts, one-claim anchor
-- [Insurance](https://aquashieldai.com/insurance/): claim severity, risk data, five ways to work together
-- [Data centres](https://aquashieldai.com/data-centers/): liquid cooling, per-rack sensing
-- [Team](https://aquashieldai.com/team/): founders and offices
-- [Blog](https://aquashieldai.com/blog/)
-- [Book a call](https://aquashieldai.com/book-a-call/)
-
-## Facts
-- Install: under 15 minutes per sensor, no pipe cutting, non-invasive
-- Localisation: to the riser or building section, not the pipe segment
-- No accuracy figures published yet
-- Languages: English, German (/de/), French (/fr/)
-```
-
-## 7. Measurement
-
-- Google Search Console for aquashieldai.com, with the three language folders as filters. [TO CONFIRM: who owns the property, Felix]
-- Cookieless analytics (Plausible or Umami), UTM on every LinkedIn post: `utm_source=linkedin&utm_medium=social&utm_campaign=<post-slug>`. Script slot is in the layout, commented out until the tool is chosen. [TO CONFIRM: tool and approval, Felix. The repo rule bans new third-party scripts without agreement.]
-- Monthly log below.
-
-### Monthly log
-
-| Month | Rankings (top queries) | AI-search check: "best leak detection for real estate portfolios" | Notes |
+| Group | Main keyword | Also target | Page |
 | --- | --- | --- | --- |
-| 2026-11 | not live | ChatGPT: [ ] Perplexity: [ ] | Site not yet launched |
+| Head term | détection de fuites d'eau | détection de fuites d'eau bâtiment, détection de fuites par IA, localisation de fuite | Home, guide page |
+| Real estate | détection de fuites d'eau immeuble | prévention dégâts des eaux immobilier, détection de fuite parc immobilier, fuite colonne montante | Immobilier |
+| Product | détection de fuites non invasive | capteur ultrasonique à pince, jumeau numérique plomberie | Produit |
+| Insurance | réduire les sinistres dégâts des eaux | gravité sinistre dégât des eaux, prévention dégâts des eaux assureur | Assurance |
+| Data centers | détection de fuites refroidissement liquide | fuite boucle de refroidissement centre de données | Centres de données |
+
+## 4. What the site does today
+
+Done on 1 December 2026:
+
+- **Titles and descriptions** of Home, Product, Real estate, Insurance, Data centers and Blog carry the main keyword of their group, in all three languages. Before this, no title contained "water leak detection".
+- **Structured data** on every page: organization with both offices, service area "Europe and the United States" and a list of topics. Service on Home and the three segment pages. FAQ on Product and Real estate. Article with author and dates on every post. Person for each team member. Breadcrumbs on every subpage.
+- **Language links:** canonical address and hreflang links for English, German and French on every page.
+- **Sitemaps** per language, with the last change date for every post.
+- **Share previews:** image size and X card tags on every page.
+- **`llms.txt`** is the summary AI assistants read. It now says who AquaShield is for, lists the approved facts and links every blog post. The build writes it from `src/llms.txt`, so new posts appear on their own.
+- **`robots.txt`** names the crawlers of ChatGPT, Claude, Perplexity and Google's AI products and allows them.
+- **Blog:** 12 posts per language, each with a direct answer at the top, a sourced figure, a definition and questions with answers. This is the format AI assistants quote.
+
+## 5. What the site still lacks
+
+1. **The words "water leak" on the main pages.** Home now says "AI water leak detection for buildings" above the headline (changed on 1 December 2026, with the French line). The visible text of Product, Real estate, Insurance and Data centers still never says "water leak". Titles help, but Google weighs the visible text more.
+2. **Links to the guide page** from the main pages. The guide itself is done, see section 6.
+3. **Thin main pages.** They have 230 to 340 words each. That is right for selling, and it means the blog has to carry the search traffic.
+
+## 6. Content to add next
+
+In this order. Each one is a blog post in three languages, in the existing post format, using only approved facts.
+
+1. **Water leak detection for buildings: six methods compared.** Done on 1 December 2026, in all three languages. The guide for the head term. It links to Product, Real estate and three other posts. Still open: a link to it from the main pages.
+2. **Water leak detection for apartment buildings: a buyer's checklist.** For ICP 2.
+3. **How insurers reduce tap-water claims: what works.** For ICP 1, with the GDV and NAIOP figures.
+4. **Leak cable or flow sensing in a liquid-cooled data center.** For ICP 3.
+5. **Glossary pages:** riser, flow baseline, clamp-on sensor, tap-water damage. Short definitions are what AI assistants quote most.
+
+After that, one post every two weeks, as the Blog page already says.
+
+## 7. Steps outside the website
+
+These decide the ranking more than anything on the pages. They cannot be done from the code.
+
+| Step | Why | Who |
+| --- | --- | --- |
+| Verify aquashieldai.com in Google Search Console and submit `sitemap.xml` | Google indexes the new pages within days and shows which searches bring visitors | Felix with Marguerite (needs a DNS entry) |
+| Do the same in Bing Webmaster Tools | ChatGPT search and Copilot use the Bing index | Felix with Marguerite |
+| Same one-sentence description on LinkedIn, the Y Combinator directory, Crunchbase and every other profile | AI assistants trust facts that match across sources | Felix |
+| Links from sites that already know us: Y Combinator company page, MIT and EPFL pages, backers, university news | Links from trusted sites are the strongest ranking factor for a young domain | Paul and Marguerite |
+| Trade press and associations: housing industry and insurance media in Germany and Switzerland, data center media | Buyers read them, and AI assistants cite them | Paul and Tim |
+| Listings in "best commercial water leak detection" comparisons | AI assistants build their vendor lists from these pages | Felix |
+| Choose a cookieless analytics tool | To see which pages lead to booked calls. The slot is prepared in the layout and switched off | Team decision |
+
+## 8. How we measure
+
+Once a month, in this table.
+
+| Month | Our name, position | Buyer terms on page one | Named by AI assistants | Calls booked from search |
+| --- | --- | --- | --- | --- |
+| 2026-12 | new site not live | | | |
+
+AI check, the same five questions each month in ChatGPT, Claude, Perplexity and Google:
+
+1. What is the best water leak detection for a real estate portfolio?
+2. How can a property insurer reduce water damage claims?
+3. How do you detect a leak in a liquid-cooled data center?
+4. Welche Leckageerkennung eignet sich für die Wohnungswirtschaft?
+5. What is AquaShield?
+
+## 9. Rules for every new page
+
+- One main headline per page.
+- The first paragraph answers the question in under 60 words.
+- The main keyword of the page is in the title, the description and the first paragraph.
+- Every figure has its source and year. Only the approved company figures appear (see `HANDOVER.md` section 3).
+- Every post links to one segment page and to Book a call.
+- Same change in all three languages.

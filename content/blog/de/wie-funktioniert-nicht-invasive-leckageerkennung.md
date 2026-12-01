@@ -36,7 +36,7 @@ AquaShield nutzt eine Messgrösse, den Durchfluss, und liest sie auf zwei Arten,
 - **Durchfluss pro Steigleitung**, von Clamp-on-Ultraschallsensoren an Steigleitungen und Versorgungsleitungen. Der Durchfluss zeigt, wie viel Wasser fliesst und wann.
 - **Durchfluss im ganzen Netz**, aus dem Vergleich der Messstellen. Der Durchfluss einer Steigleitung muss zu den Abzweigen passen, die sie versorgt. Das Netz als Ganzes zeigt deshalb Veränderungen, die ein einzelner Durchflusssensor nicht unbedingt sieht.
 
-Jeder Sensor liefert alle 10 Minuten einen Messwert, Tag und Nacht, von jeder Messstelle im Portfolio.
+Jeder Sensor liefert Messwerte, Tag und Nacht, von jeder Messstelle im Portfolio.
 
 ## Das Modell lernt zuerst den Normalverlauf
 
@@ -59,7 +59,7 @@ Vier Fragen klären die meisten Installationen im Voraus.
 1. **Wo sind die Steigleitungen zugänglich?** Eine Schachttür, eine Kellerdecke, ein Technikraum. Der Sensor braucht ein gerades Rohrstück von etwa einer Handbreite.
 2. **Aus welchem Material ist das Rohr?** Stahl, Kupfer und Kunststoff funktionieren alle. Das Material wird beim Einrichten des Sensors erfasst, damit der Messwert auf die Wand kalibriert ist, durch die er misst.
 3. **Gibt es einen Plan?** Der Leitungsplan bestimmt die Sensorpositionen und ist die Grundlage für den Zwilling. Fehlt ein Plan, erfüllt ein Rundgang entlang der Steigleitungen denselben Zweck.
-4. **Wo gibt es Strom und Signal?** Die Sensoren melden alle 10 Minuten. Der Monteur prüft die Verbindung im Schacht, bevor die Halterung montiert wird.
+4. **Wo gibt es Strom und Signal?** Die Sensoren melden rund um die Uhr. Der Monteur prüft die Verbindung im Schacht, bevor die Halterung montiert wird.
 
 Keine dieser Fragen braucht einen Installateur, und für keine muss das Wasser abgestellt werden.
 

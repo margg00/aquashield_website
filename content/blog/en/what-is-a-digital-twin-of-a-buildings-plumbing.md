@@ -33,7 +33,7 @@ Three things.
 
 1. **Topology.** Risers, branches, supply lines, and which feeds which. This comes from the plumbing plan and from the sensor positions.
 2. **Measuring points.** Where each clamp-on flow sensor sits on the topology, and so which water it sees.
-3. **State.** The live readings and the learned normal for every measuring point, updated every 10 minutes.
+3. **State.** The live readings and the learned normal for every measuring point, updated around the clock.
 
 The twin is not a 3D rendering, though it can be drawn as one. It is a graph with numbers on it.
 

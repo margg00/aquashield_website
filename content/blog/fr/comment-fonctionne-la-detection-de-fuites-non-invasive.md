@@ -36,7 +36,7 @@ AquaShield utilise une seule mesure, le débit, et la lit de deux façons compl�
 - **Le débit par colonne montante**, mesuré par des capteurs ultrasoniques à pince sur les colonnes montantes et les conduites d'alimentation. Le débit indique combien d'eau circule et quand.
 - **Le débit à l'échelle du réseau**, en comparant les points de mesure. Le débit d'une colonne montante doit correspondre à celui des dérivations qu'elle alimente, donc le réseau dans son ensemble montre des changements qu'un capteur de débit seul ne voit pas toujours.
 
-Chaque capteur envoie une mesure toutes les 10 minutes, de jour comme de nuit, depuis chaque point de mesure du parc.
+Chaque capteur envoie ses mesures de jour comme de nuit, depuis chaque point de mesure du parc.
 
 ## Le modèle apprend d'abord le normal
 
@@ -59,7 +59,7 @@ Quatre questions règlent la plupart des installations à l'avance.
 1. **Où les colonnes montantes sont-elles accessibles ?** Une porte de gaine, un plafond de sous-sol, un local technique. Le capteur a besoin d'une section de tuyau droite d'environ une largeur de main.
 2. **En quoi est le tuyau ?** L'acier, le cuivre et le plastique fonctionnent tous. Le matériau est saisi au paramétrage du capteur, pour que la mesure soit calibrée sur la paroi qu'elle traverse.
 3. **Existe-t-il un plan ?** Le plan de plomberie place les capteurs et sert à construire le jumeau. Sans plan, un seul passage le long des colonnes montantes fait le même travail.
-4. **Où sont l'alimentation électrique et le signal ?** Les capteurs envoient une mesure toutes les 10 minutes. L'installateur vérifie la connectivité dans la gaine avant de poser le collier.
+4. **Où sont l'alimentation électrique et le signal ?** Les capteurs envoient leurs mesures jour et nuit. L'installateur vérifie la connectivité dans la gaine avant de poser le collier.
 
 Aucune de ces vérifications ne demande un plombier, et aucune ne demande de couper l'eau.
 

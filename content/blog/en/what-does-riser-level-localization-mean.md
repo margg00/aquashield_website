@@ -31,7 +31,7 @@ Many systems can tell you that a building is using more water than it should. Th
 
 AquaShield's digital twin knows which sensor sees which water. A sensor at the bottom of a riser sees everything above it. A branch sensor on floor 3 sees that floor only. When the riser shows a deviation and the branch on floor 3 does not, the extra water is on the riser itself or on a floor without its own sensor. When the branch on floor 3 shows it too, the deviation is on or after that branch.
 
-That reasoning runs for every measuring point, every 10 minutes. The result is a riser and a range of floors, ranked by how well each explains the data.
+That reasoning runs for every measuring point, around the clock. The result is a riser and a range of floors, ranked by how well each explains the data.
 
 ## What the alert says
 

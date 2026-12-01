@@ -11,9 +11,9 @@ segment: data-centers
 segmentLabel: Data centers
 coverAlt: A row of server racks in perspective with a glowing coolant line feeding each rack.
 answer: By watching the cooling loop itself instead of the floor under it. Clamp-on ultrasonic flow sensors on the branch to each rack learn the loop's normal and flag a flow that no longer matches its neighbors, before enough liquid has escaped to reach a leak cable.
-statValue: 10 minutes
-statLabel: between readings at every AquaShield measuring point, the same cadence on a riser and on a cooling loop.
-statSource: AquaShield
+statValue: 25+ buildings
+statLabel: live with AquaShield in Europe and the US.
+statSource: AquaShield sites
 statDate: 2026
 definition: A leak cable is a sensing rope laid on the floor that closes a circuit when liquid touches it. It detects liquid that has already left the loop and reached the floor.
 faq1q: Do the sensors touch the coolant?
@@ -31,7 +31,7 @@ For a facility lead, water is not the pain. The outage is.
 
 ## Watching the loop instead
 
-The same physics that finds a weeping joint on a residential riser finds a weeping joint on a cooling branch. Clamp-on ultrasonic sensors read the flow through the pipe wall, on every branch and on supply and return. Each one reports every 10 minutes. Nothing is cut into the loop and nothing touches the coolant.
+The same physics that finds a weeping joint on a residential riser finds a weeping joint on a cooling branch. Clamp-on ultrasonic sensors read the flow through the pipe wall, on every branch and on supply and return. Each one reports around the clock. Nothing is cut into the loop and nothing touches the coolant.
 
 A model per measuring point learns the loop's normal: what flow looks like on each branch at each load, and how the branches add up to the flow in supply and return. A deviation is a pattern that normal does not explain: a branch whose flow no longer matches its neighbors under the same load, a return flow that drifts below the supply with no change in pumping.
 

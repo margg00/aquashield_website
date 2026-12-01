@@ -36,7 +36,7 @@ AquaShield uses one measurement, flow, and reads it in two ways that complement 
 - **Flow per riser**, from clamp-on ultrasonic sensors on risers and supply lines. Flow tells you how much water is moving and when.
 - **Flow across the network**, from comparing measuring points. A riser's flow has to match the branches it feeds, so the network as a whole shows changes that a single flow sensor may not see.
 
-Every sensor reports a reading every 10 minutes, day and night, from every measuring point in the portfolio.
+Every sensor reports day and night, from every measuring point in the portfolio.
 
 ## The model learns normal first
 
@@ -59,7 +59,7 @@ Four questions settle most installs in advance.
 1. **Where are the risers accessible?** A shaft door, a basement ceiling, a plant room. The sensor needs a straight section of pipe about a hand's width long.
 2. **What is the pipe made of?** Steel, copper and plastic all work. The material is entered when the sensor is set up, so the reading is calibrated to the wall it reads through.
 3. **Is there a plan?** The plumbing plan places the sensors and builds the twin. Where a plan is missing, one walk through the risers does the same job.
-4. **Where is power and signal?** The sensors report every 10 minutes. The installer confirms connectivity in the shaft before the bracket goes on.
+4. **Where is power and signal?** The sensors report around the clock. The installer confirms connectivity in the shaft before the bracket goes on.
 
 None of these needs a plumber, and none of them needs the water off.
 

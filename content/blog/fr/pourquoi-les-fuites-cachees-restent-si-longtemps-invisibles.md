@@ -21,7 +21,7 @@ faq1a: Non. Un compteur compte la consommation par logement. Une fuite dans une 
 faq2q: Faut-il ouvrir des murs pour trouver une fuite ?
 faq2a: Souvent, aujourd'hui. Avec une vue en direct par colonne montante, la recherche commence à la bonne colonne montante et aux bons étages, donc moins de murs sont ouverts.
 faq3q: Quelle est la rapidité d'une alerte ?
-faq3a: Le modèle travaille par pas de 10 minutes et les alertes sont vérifiées avec l'équipe de maintenance avant de remonter.
+faq3a: Le modèle travaille jour et nuit et les alertes sont vérifiées avec l'équipe de maintenance avant de remonter.
 ---
 ## Découverte, pas détectée
 

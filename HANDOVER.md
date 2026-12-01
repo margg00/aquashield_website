@@ -82,7 +82,7 @@ node tools/qa/sweep.js <screenshot-folder> 390,768,1024,1440 index.html product/
 node tools/qa/links.js
 node tools/qa/qa.js
 node tools/qa/boxes.js
-node tools/qa/imgcheck.js
+(cd preview && find . -name "*.html" | sed 's|^\./||' | xargs node ../tools/qa/imgcheck.js)
 node tools/qa/pinned.js
 ```
 
@@ -90,6 +90,7 @@ node tools/qa/pinned.js
 - `links.js`: every internal link, image, hreflang and canonical target exists.
 - `qa.js`: accessibility (axe), duplicate ids, clipped text.
 - `boxes.js`: boxes in one row have equal size.
+- `imgcheck.js`: every image and video on the pages it is given loads and is visible. It needs the list of pages and checks nothing without one.
 - `pinned.js`: the home pinned band holds still, plays and releases at three screen sizes.
 
 At the last check all of these passed on all 62 pages. Always look at screenshots at 1440 and 390 pixels wide before telling Felix something is done. Animated sections only play when scrolled into view, so scroll like a visitor before taking a screenshot.
@@ -127,11 +128,7 @@ Run `node build.js` after adding files, then commit.
 
 ### Small leftovers
 
-- Blog posts still say readings arrive every 10 minutes. The team prefers not to reveal intervals.
-- The blog cover for the install-time post shows a quarter-hour stopwatch arc, which no longer matches 30 seconds.
-- The Data centers "Clamp on" step drawing still uses an older sensor style than `src/sensor-kit.js`.
-- `CLAUDE.md` describes the old site (no build step, `felix/<topic>` branches from `main`). Update it in the pull request so it matches this setup.
-- `COPY.md`, `REVIEW.md` and `SEO.md` are from early November and partly outdated. The locale files are the source of truth for copy.
+- `COPY.md` and `REVIEW.md` are from early November and partly outdated. The locale files are the source of truth for copy. `SEO.md` was rewritten on 1 December 2026 (ICPs, keywords, open steps).
 
 ## 7. Limits of the cloud environment
 

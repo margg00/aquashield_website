@@ -19,7 +19,7 @@ definition: Le profil normal de nuit est le débit auquel une colonne montante r
 faq1q: Un locataire ne le remarquerait-il pas plus tôt ?
 faq1a: Seulement quand l'eau atteint une surface qu'il peut voir. Une fuite dans une gaine ou au-dessus d'un plafond peut couler des semaines avant d'en arriver là.
 faq2q: Les inspections régulières détectent-elles les fuites ?
-faq2a: Les inspections voient ce qui est visible le jour même. Une vue en direct voit le débit toutes les 10 minutes, y compris à 3 h du matin, quand la différence entre le normal et une fuite est la plus nette.
+faq2a: Les inspections voient ce qui est visible le jour même. Une vue en direct voit le débit jour et nuit, y compris à 3 h du matin, quand la différence entre le normal et une fuite est la plus nette.
 faq3q: Quel est le premier signe dans les données ?
 faq3a: En général, le profil normal de nuit. Quand les robinets sont fermés et que le débit ne redescend toujours pas à son niveau habituel, l'eau circule là où elle ne devrait pas.
 ---
@@ -37,7 +37,7 @@ Quand une fuite est découverte, elle s'est en général déjà manifestée troi
 
 ## Ce qu'une vue en direct change
 
-Un capteur à pince sur la colonne montante mesure le débit toutes les 10 minutes. Un modèle apprend le normal de cette colonne montante : le profil normal de nuit, le pic du matin, le rythme de la semaine. Le profil de nuit est le révélateur. Quand tous les robinets sont fermés et que le débit ne redescend toujours pas à son niveau habituel, l'eau circule là où elle ne devrait pas. Le modèle le signale, et le jumeau numérique nomme la colonne montante et les étages à vérifier en premier.
+Un capteur à pince sur la colonne montante mesure le débit jour et nuit. Un modèle apprend le normal de cette colonne montante : le profil normal de nuit, le pic du matin, le rythme de la semaine. Le profil de nuit est le révélateur. Quand tous les robinets sont fermés et que le débit ne redescend toujours pas à son niveau habituel, l'eau circule là où elle ne devrait pas. Le modèle le signale, et le jumeau numérique nomme la colonne montante et les étages à vérifier en premier.
 
 AquaShield est en service dans plus de 25 bâtiments en Europe et aux États-Unis, et chacun envoie ses données jour et nuit.
 
@@ -53,6 +53,6 @@ Tant qu'un bâtiment n'a pas de vue en direct, trois habitudes détectent plus q
 2. **Parcourez les gaines, pas les couloirs.** Les fuites commencent là où passent les colonnes montantes. Une porte de gaine toujours fermée est l'endroit où une tache reste le plus longtemps invisible.
 3. **Consignez les taches.** Une tache qui réapparaît après un coup de peinture est une source, pas un incident isolé. Noter où et quand transforme trois plaintes sans lien en une seule colonne montante.
 
-Une vue en direct fait les trois automatiquement, toutes les 10 minutes, sur chaque colonne montante, et c'est tout l'intérêt.
+Une vue en direct fait les trois automatiquement, jour et nuit, sur chaque colonne montante, et c'est tout l'intérêt.
 
 Découvrez à quoi cela ressemble pour un parc sur la [page Immobilier](/fr/immobilier/), ou [réservez un appel de 30 minutes](/fr/reserver-un-appel/?for=real-estate).

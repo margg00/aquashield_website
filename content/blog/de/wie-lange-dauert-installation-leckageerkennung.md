@@ -31,7 +31,7 @@ Etwa 30 Sekunden pro Sensor. Diese Zahl ist der Grund, warum nicht-invasive Übe
 
 **Vormittag.** Die Sensorpositionen sind bereits bekannt, weil der digitale Zwilling anhand des Leitungsplans geplant wurde. Der Monteur geht Steigleitung für Steigleitung vor: Revisionsöffnung auf, falls vorhanden ein kurzes Stück Dämmung öffnen, Sensor anklemmen, anschliessen, wieder schliessen. Die Sensoren an den Hauptversorgungsleitungen kommen im Technikraum dazu.
 
-**Nachmittag.** Die letzten Sensoren gehen online, der Zwilling wird mit dem Befund vor Ort abgeglichen, und jede Messstelle meldet ab jetzt alle 10 Minuten.
+**Nachmittag.** Die letzten Sensoren gehen online, der Zwilling wird mit dem Befund vor Ort abgeglichen, und jede Messstelle meldet ab jetzt rund um die Uhr.
 
 **Die ersten Wochen.** Das Modell lernt den Normalverlauf jeder Messstelle: den nächtlichen Normalverlauf, die Morgenspitze, Werktag gegenüber Wochenende. In dieser Zeit gibt es keine Alarme, denn ein Alarm, bevor der Normalverlauf bekannt ist, wäre eine Vermutung.
 

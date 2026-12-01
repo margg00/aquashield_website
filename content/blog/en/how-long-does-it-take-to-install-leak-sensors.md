@@ -31,7 +31,7 @@ About 30 seconds per sensor. That number is the reason non-invasive monitoring w
 
 **Morning.** The sensor positions are already known, because the digital twin was planned from the plumbing plan. The installer goes riser by riser: open the access panel, open a short section of insulation if there is one, strap the sensor on, connect it, close up. The sensors on the main supply lines go on in the plant room.
 
-**Afternoon.** The last sensors come online, the twin is checked against what was found on site, and every measuring point starts reporting every 10 minutes.
+**Afternoon.** The last sensors come online, the twin is checked against what was found on site, and every measuring point starts reporting around the clock.
 
 **The first weeks.** The model learns normal for each measuring point: the night baseline, the morning peak, weekday against weekend. It does not alert during this time, because an alert before normal is known would be a guess.
 
