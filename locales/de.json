@@ -224,50 +224,68 @@
         },
         {
           "name": "Lernen",
-          "text": "Unsere Modelle lernen den normalen Durchfluss jedes Gebäudes.",
+          "text": "Unsere Modelle lernen den normalen Wasserverbrauch jedes Gebäudes.",
           "alt": "Eine ruhige Welle bewegt sich in einem weichen Band: der normale Rhythmus des Gebäudes."
         },
         {
           "name": "Orten",
           "text": "Aus einer Abweichung werden eine Steigleitung und ein Stockwerk.",
-          "alt": "Ein Gebäudeumriss. Ein Abschnitt einer Steigleitung leuchtet auf und eine Markierung fällt darauf."
+          "alt": "Ein Glasmodell eines Hochhauses mit Steigleitungen und Sensoren. Ein Sensor wird rot, der Abschnitt der Steigleitung darüber leuchtet auf, die Stockwerke daneben werden markiert und eine Markierung fällt darauf."
         }
       ]
     },
     "who": {
       "h2": "Gebaut für die Menschen, die den Anruf bekommen.",
-      "cards": [
-        {
-          "name": "Immobilien",
-          "text": "Lecks geortet, bevor der Mieter anruft.",
-          "link": "Für Immobilien",
-          "key": "real-estate"
-        },
-        {
-          "name": "Versicherungen",
-          "text": "Kürzere Schäden und Live-Risikodaten aus versicherten Gebäuden.",
-          "link": "Für Versicherer",
-          "key": "insurance"
-        },
-        {
-          "name": "Rechenzentren",
-          "text": "Durchflussmessung pro Rack bei Flüssigkeitskühlung.",
-          "link": "Für Rechenzentren",
-          "key": "data-centers"
-        }
-      ]
+      "industries": {
+        "label": "Branchen",
+        "items": [
+          {
+            "name": "Grosse Wohnportfolios",
+            "text": "Jede Steigleitung in jedem Gebäude, überwacht auf einem Bildschirm.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Gewerbeimmobilien",
+            "text": "Büro, Handel und gemischte Nutzung. Lecks gefunden, bevor Mieter und Betrieb sie spüren.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Rechenzentren",
+            "text": "Durchflussmessung pro Rack bei Flüssigkeitskühlung.",
+            "key": "data-centers"
+          }
+        ]
+      },
+      "actors": {
+        "label": "Für wen",
+        "items": [
+          {
+            "name": "Portfolio-Eigentümer und Betreiber",
+            "text": "Lecks geortet, bevor der Mieter anruft.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Versicherer",
+            "text": "Kürzere Schäden und Live-Risikodaten aus versicherten Gebäuden.",
+            "key": "insurance"
+          }
+        ]
+      }
     },
     "portfolio": {
       "h2": "Eine Ansicht für Ihr ganzes Portfolio.",
       "line": "Starten Sie mit einem Standort und nehmen Sie Gebäude nach und nach dazu.",
       "building": "Gebäude 14",
-      "detail": "Steigleitung B · 3. bis 5. OG prüfen",
-      "done": "Früh erkannt",
-      "alt": "Ein Häuserblock mit überwachten Gebäuden. Ein Gebäude meldet ein Leck, eine Alarmkarte nennt Steigleitung B und das 3. bis 5. OG, dann wird die Markierung zu einem Häkchen."
+      "detail": "Steigleitung B · 9. bis 11. OG",
+      "alt": "Ein Portfolio von Hochhäusern als Glasmodelle mit Steigleitungen und Sensoren. Ein Scan läuft darüber und alle Sensoren leuchten blau, Wasser fliesst die Steigleitungen hinauf, dann wird ein Sensor in Gebäude 14 rot und eine Alarmkarte nennt Steigleitung B, 9. bis 11. OG."
     },
     "proof": {
-      "h2": "So sieht ein echter Alarm aus.",
-      "line": "Forschung mit den Facility-Teams von MIT und EPFL."
+      "line": "Forschung mit den Facility-Teams von MIT und EPFL.",
+      "team": {
+        "h2": "Gebaut von Forschenden und Ingenieuren.",
+        "line": "Fachleute für Robotik und maschinelles Lernen von MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco bauen.",
+        "link": "Das Team kennenlernen"
+      }
     },
     "final": {
       "h2": "Das nächste Leck früh erkennen.",
@@ -280,11 +298,11 @@
   },
   "product": {
     "h1": "So funktioniert AquaShield",
-    "lead": "Sensoren werden an Ihre Rohre geklemmt, und unsere Modelle lernen, wie sich Wasser durch jedes Gebäude bewegt. Ändert sich etwas, bekommt Ihr Team eine Steigleitung und ein Stockwerk.",
+    "lead": "Die Sensoren werden aussen an Ihre Rohre geklemmt, und unsere Modelle lernen, wie Wasser durch jedes Gebäude fliesst. Weicht der Verlauf davon ab, erfährt Ihr Team, welche Steigleitung und welches Stockwerk zu prüfen sind.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on-Sensor",
-        "live": "Live-Durchfluss",
+        "live": "Normaler Durchfluss",
         "baseline": "Gelernte Baseline",
         "twin": "Digitaler Zwilling",
         "alert": "Alarm: Strang B",
@@ -295,7 +313,7 @@
     },
     "install": {
       "h2": "Wie läuft eine Installation ab?",
-      "text": "Jeder Sensor wird in etwa 30 Sekunden an ein bestehendes Rohr geklemmt, das Wasser bleibt an. Ihr eigenes Team kann das übernehmen.",
+      "text": "Jeder Sensor lässt sich in jedem Gebäude nachrüsten, ohne das Wasser abzustellen. Ihr eigenes Team kann die Sensoren im ganzen Portfolio einfach montieren.",
       "visualAlt": "Diagramm: Clamp-on-Sensoren an einer Steigleitung und an der Versorgungsleitung, die sie speist.",
       "labels": {
         "riser": "Steigleitung",

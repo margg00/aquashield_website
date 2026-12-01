@@ -316,12 +316,15 @@ function productHeroSvg(t) {
   });
   // alert chip above the building (text width estimated so longer languages fit)
   const cw = Math.max(100, Math.ceil(String(L.alert).length * 7.8) + 34);
-  const cx = Math.min(548 - cw, Math.max(396, 475 - cw / 2)), cy = 70;
+  // the connector continues the red line straight along its final direction until it meets the chip's lower edge
+  const tdx = end[0] - X(0.985), tdy = end[1] - live(0.985);
+  const cy = 62, hitY = cy + 24, hitX = end[0] + tdx * (hitY - end[1]) / tdy;
+  const cx = Math.min(548 - cw, hitX - 12);
   s += `<g class="ph-alert"><rect class="ph-chip" x="${f1(cx)}" y="${cy}" width="${cw}" height="24" rx="12"/><circle class="ph-chip-dot" cx="${f1(cx + 12)}" cy="${cy + 12}" r="3"/></g>`;
   // data path: sensor to chart, through the live line, then to the alert chip
   const c1 = `M${psx + 2.05 * pR} ${n2(pc - pR - 0.4 * pR)} C150 ${n2(pc - pR - 0.4 * pR)} 175 ${f1(live(0))} ${px0} ${f1(live(0))}`;
-  const c2 = `M${f1(end[0])} ${f1(end[1])} C392 ${f1(end[1])} ${f1(cx - 30)} ${cy + 12} ${f1(cx - 10)} ${cy + 12}`;
-  const motion = `${c1} L${ok.slice(1)} L${bad.slice(1)} C392 ${f1(end[1])} ${f1(cx - 30)} ${cy + 12} ${f1(cx - 10)} ${cy + 12}`;
+  const c2 = `M${f1(end[0])} ${f1(end[1])} L${f1(hitX)} ${hitY}`;
+  const motion = `${c1} L${ok.slice(1)} L${bad.slice(1)} L${f1(hitX)} ${hitY}`;
   s += `<path class="ph-data" d="${c1} ${c2}"/>`;
   s += `<circle class="ph-pulse-glow" r="9" style="offset-path: path('${motion}')"/>`;
   s += `<circle class="ph-pulse" r="4" style="offset-path: path('${motion}')"/>`;

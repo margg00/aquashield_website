@@ -224,50 +224,68 @@
         },
         {
           "name": "Apprendre",
-          "text": "Nos modèles apprennent le débit normal de chaque bâtiment.",
+          "text": "Nos modèles apprennent la consommation d'eau normale de chaque bâtiment.",
           "alt": "Une onde calme avance dans une bande douce : le rythme normal du bâtiment."
         },
         {
           "name": "Localiser",
           "text": "Un écart devient une colonne et un étage à examiner.",
-          "alt": "Le contour d'un bâtiment. Un tronçon de colonne s'allume et un repère tombe dessus."
+          "alt": "Une maquette en verre d'une tour avec ses colonnes et ses capteurs. Un capteur passe au rouge, le tronçon de colonne au-dessus s'allume, les étages concernés sont marqués et un repère tombe dessus."
         }
       ]
     },
     "who": {
       "h2": "Conçu pour ceux qui reçoivent l'appel.",
-      "cards": [
-        {
-          "name": "Immobilier",
-          "text": "Les fuites localisées avant l'appel du locataire.",
-          "link": "Pour l'immobilier",
-          "key": "real-estate"
-        },
-        {
-          "name": "Assurance",
-          "text": "Des sinistres plus courts et des données de risque en direct.",
-          "link": "Pour les assureurs",
-          "key": "insurance"
-        },
-        {
-          "name": "Centres de données",
-          "text": "Mesure du débit par rack pour le refroidissement liquide.",
-          "link": "Pour les centres de données",
-          "key": "data-centers"
-        }
-      ]
+      "industries": {
+        "label": "Secteurs",
+        "items": [
+          {
+            "name": "Grands parcs résidentiels",
+            "text": "Chaque colonne de chaque bâtiment, surveillée depuis un seul écran.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Immobilier commercial",
+            "text": "Bureaux, commerces et usages mixtes. Les fuites trouvées avant que locataires et exploitation ne les remarquent.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Centres de données",
+            "text": "Mesure du débit par rack pour le refroidissement liquide.",
+            "key": "data-centers"
+          }
+        ]
+      },
+      "actors": {
+        "label": "Pour qui",
+        "items": [
+          {
+            "name": "Propriétaires et gestionnaires de parcs",
+            "text": "Les fuites localisées avant l'appel du locataire.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Assureurs",
+            "text": "Des sinistres plus courts et des données de risque en direct.",
+            "key": "insurance"
+          }
+        ]
+      }
     },
     "portfolio": {
       "h2": "Une seule vue de tout votre parc.",
       "line": "Commencez par un site et ajoutez des bâtiments au fur et à mesure.",
       "building": "Bâtiment 14",
-      "detail": "Colonne B · vérifier les étages 3 à 5",
-      "done": "Détectée à temps",
-      "alt": "Un îlot de bâtiments surveillés. Un bâtiment signale une fuite, une carte d'alerte indique la colonne B et les étages 3 à 5, puis le signal devient une coche."
+      "detail": "Colonne B · étages 9 à 11",
+      "alt": "Un parc de tours dessinées comme des maquettes en verre avec leurs colonnes et leurs capteurs. Un balayage passe et chaque capteur s'allume en bleu, l'eau monte dans les colonnes, puis un capteur du bâtiment 14 passe au rouge et une carte d'alerte indique la colonne B, étages 9 à 11."
     },
     "proof": {
-      "h2": "À quoi ressemble une vraie alerte.",
-      "line": "Recherche avec les services techniques du MIT et de l'EPFL."
+      "line": "Recherche avec les services techniques du MIT et de l'EPFL.",
+      "team": {
+        "h2": "Construit par des chercheurs et des ingénieurs.",
+        "line": "Des spécialistes de la robotique et du machine learning issus du MIT, de Harvard, de l'EPFL, de la RWTH Aachen et de Tsinghua, qui construisent à Zurich et à San Francisco.",
+        "link": "Découvrir l'équipe"
+      }
     },
     "final": {
       "h2": "Détectez la prochaine fuite à temps.",
@@ -280,11 +298,11 @@
   },
   "product": {
     "h1": "Comment AquaShield fonctionne",
-    "lead": "Les capteurs se fixent sur vos canalisations et nos modèles apprennent comment l'eau circule dans chaque bâtiment. Quand quelque chose change, votre équipe reçoit une colonne et un étage.",
+    "lead": "Les capteurs se fixent sur vos canalisations, et nos modèles apprennent comment l’eau circule dans chaque bâtiment. Dès que ce schéma change, votre équipe sait quelle colonne et quel étage vérifier.",
     "hero": {
       "visual": {
         "sensor": "Capteur clamp-on",
-        "live": "Débit en direct",
+        "live": "Débit normal",
         "baseline": "Référence apprise",
         "twin": "Jumeau numérique",
         "alert": "Alerte : colonne B",
@@ -295,7 +313,7 @@
     },
     "install": {
       "h2": "À quoi ressemble une installation ?",
-      "text": "Chaque capteur se fixe sur une canalisation existante en environ 30 secondes, l'eau reste ouverte. Votre propre équipe peut s'en charger.",
+      "text": "Chaque capteur s’installe a posteriori dans n’importe quel bâtiment, sans couper l’eau. Votre propre équipe peut facilement les poser dans tout le parc.",
       "visualAlt": "Schéma : des capteurs à pince sur une colonne montante et sur la conduite d'alimentation qui la dessert.",
       "labels": {
         "riser": "Colonne montante",

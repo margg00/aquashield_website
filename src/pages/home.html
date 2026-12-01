@@ -126,11 +126,23 @@
         <div class="section-head">
           <h2 id="who-title">{{home.who.h2}}</h2>
         </div>
-        <ul class="sector-links">
-          <li><a class="sector-link" href="{{urls.real-estate}}" data-reveal><h3 class="sector-name">{{home.who.cards.0.name}}</h3><span class="sector-line">{{home.who.cards.0.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
-          <li><a class="sector-link" href="{{urls.insurance}}" data-reveal><h3 class="sector-name">{{home.who.cards.1.name}}</h3><span class="sector-line">{{home.who.cards.1.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
-          <li><a class="sector-link" href="{{urls.data-centers}}" data-reveal><h3 class="sector-name">{{home.who.cards.2.name}}</h3><span class="sector-line">{{home.who.cards.2.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
-        </ul>
+        <div class="sector-groups">
+          <div class="sector-group">
+            <h3 class="sector-label" id="who-ind">{{home.who.industries.label}}</h3>
+            <ul class="sector-links" aria-labelledby="who-ind">
+              <li><a class="sector-link" href="{{urls.real-estate}}" data-reveal><h4 class="sector-name">{{home.who.industries.items.0.name}}</h4><span class="sector-line">{{home.who.industries.items.0.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
+              <li><a class="sector-link" href="{{urls.real-estate}}" data-reveal><h4 class="sector-name">{{home.who.industries.items.1.name}}</h4><span class="sector-line">{{home.who.industries.items.1.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
+              <li><a class="sector-link" href="{{urls.data-centers}}" data-reveal><h4 class="sector-name">{{home.who.industries.items.2.name}}</h4><span class="sector-line">{{home.who.industries.items.2.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
+            </ul>
+          </div>
+          <div class="sector-group">
+            <h3 class="sector-label" id="who-act">{{home.who.actors.label}}</h3>
+            <ul class="sector-links" aria-labelledby="who-act">
+              <li><a class="sector-link" href="{{urls.real-estate}}" data-reveal><h4 class="sector-name">{{home.who.actors.items.0.name}}</h4><span class="sector-line">{{home.who.actors.items.0.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
+              <li><a class="sector-link" href="{{urls.insurance}}" data-reveal><h4 class="sector-name">{{home.who.actors.items.1.name}}</h4><span class="sector-line">{{home.who.actors.items.1.text}}</span><span class="sector-arrow" aria-hidden="true">&rarr;</span></a></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -146,13 +158,17 @@
       </div>
     </section>
 
-    <section class="section section-alt" aria-labelledby="proof-title">
+    <section class="section section-alt" aria-labelledby="built-title">
       <div class="container">
-        <div class="section-head">
-          <h2 id="proof-title">{{home.proof.h2}}</h2>
-        </div>
-        <div class="proof-grid">
-{{> alert-card}}
+        <div class="proof-grid hm-built">
+          <div class="hm-team">
+            <h2 id="built-title">{{home.proof.team.h2}}</h2>
+            <p class="hm-team-line">{{home.proof.team.line}}</p>
+            <ul class="hm-faces">
+{{#each team.people}}              <li>{{#if photo}}<img src="{{base}}assets/img/team/people/{{id}}.webp" alt="{{name}}" width="56" height="56" loading="lazy" decoding="async">{{/if}}{{#unless photo}}<span class="hm-face-initials" role="img" aria-label="{{name}}">{{initials}}</span>{{/unless}}</li>
+{{/each}}            </ul>
+            <p><a class="link-arrow" href="{{urls.team}}">{{home.proof.team.link}}</a></p>
+          </div>
           <div class="customers">
             <p>{{home.proof.line}}</p>
 {{> logo-strip}}

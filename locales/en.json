@@ -224,50 +224,68 @@
         },
         {
           "name": "Learn",
-          "text": "Our models learn each building's normal flow.",
+          "text": "Our models learn each building's normal water usage.",
           "alt": "A calm waveform moves inside a soft band: the building's normal rhythm."
         },
         {
           "name": "Locate",
           "text": "A deviation becomes a riser and a floor to look at.",
-          "alt": "A building outline. One riser segment lights up and a pin drops on it."
+          "alt": "A glass model of a tower with its risers and sensors. One sensor turns red, the riser segment above it lights up, the floors around it are marked and a pin drops on it."
         }
       ]
     },
     "who": {
       "h2": "Built for the people who get the call.",
-      "cards": [
-        {
-          "name": "Real estate",
-          "text": "Leaks located before the tenant calls.",
-          "link": "For real estate",
-          "key": "real-estate"
-        },
-        {
-          "name": "Insurance",
-          "text": "Shorter losses and live risk data from insured buildings.",
-          "link": "For insurers",
-          "key": "insurance"
-        },
-        {
-          "name": "Data centers",
-          "text": "Flow sensing per rack for liquid cooling.",
-          "link": "For data centers",
-          "key": "data-centers"
-        }
-      ]
+      "industries": {
+        "label": "Industries",
+        "items": [
+          {
+            "name": "Large residential portfolios",
+            "text": "Every riser of every building, watched from one screen.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Commercial real estate",
+            "text": "Offices, retail and mixed use. Leaks found before tenants and operations feel them.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Data centers",
+            "text": "Flow sensing per rack for liquid cooling.",
+            "key": "data-centers"
+          }
+        ]
+      },
+      "actors": {
+        "label": "Who it serves",
+        "items": [
+          {
+            "name": "Portfolio owners and operators",
+            "text": "Leaks located before the tenant calls.",
+            "key": "real-estate"
+          },
+          {
+            "name": "Insurers",
+            "text": "Shorter losses and live risk data from insured buildings.",
+            "key": "insurance"
+          }
+        ]
+      }
     },
     "portfolio": {
       "h2": "One view of your whole portfolio.",
       "line": "Start with one site and add buildings as you go.",
       "building": "Building 14",
-      "detail": "Riser B · check floors 3 to 5",
-      "done": "Caught early",
-      "alt": "A city block of monitored buildings. One building flags a leak, an alert card names riser B and floors 3 to 5, then the flag turns into a check mark."
+      "detail": "Riser B · floors 9 to 11",
+      "alt": "A portfolio of towers drawn as glass models with their risers and sensors. A scan passes and every sensor lights up blue, water flows up the risers, then one sensor on Building 14 turns red and an alert card names riser B, floors 9 to 11."
     },
     "proof": {
-      "h2": "What a real alert looks like.",
-      "line": "Research with MIT and EPFL facilities."
+      "line": "Research with MIT and EPFL facilities.",
+      "team": {
+        "h2": "Built by researchers and engineers.",
+        "line": "Robotics and machine learning people from MIT, Harvard, EPFL, RWTH Aachen and Tsinghua, building in Zurich and San Francisco.",
+        "link": "Meet the team"
+      }
     },
     "final": {
       "h2": "Catch the next leak early.",
@@ -280,11 +298,11 @@
   },
   "product": {
     "h1": "How AquaShield works",
-    "lead": "Sensors clamp onto your pipes and our models learn how water moves through each building. When something changes, your team gets a riser and a floor.",
+    "lead": "Sensors clamp onto your pipes, and our models learn how water moves through each building. When that pattern changes, your team gets the riser and the floor to check.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on sensor",
-        "live": "Live flow",
+        "live": "Normal flow",
         "baseline": "Learned baseline",
         "twin": "Digital twin",
         "alert": "Alert: riser B",
@@ -295,7 +313,7 @@
     },
     "install": {
       "h2": "What does an install look like?",
-      "text": "Each sensor clamps onto an existing pipe in about 30 seconds while the water stays on. Your own team can do it.",
+      "text": "Each sensor retrofits to any building without the need to shut off the water. Your own team can easily install them across the portfolio.",
       "visualAlt": "Diagram: clamp-on sensors on a riser and on the supply line that feeds it.",
       "labels": {
         "riser": "Riser",
