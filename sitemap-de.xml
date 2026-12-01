@@ -55,6 +55,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://aquashieldai.com/fr/equipe/"/>
   </url>
   <url>
+    <loc>https://aquashieldai.com/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/water-leak-detection-for-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aquashieldai.com/fr/blog/detection-de-fuites-d-eau-dans-les-batiments/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/water-leak-detection-for-buildings.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://aquashieldai.com/de/blog/leckageerkennung-im-immobilienportfolio-einfuehren/</loc>
     <lastmod>2026-11-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-to-roll-out-leak-detection-across-a-portfolio/"/>

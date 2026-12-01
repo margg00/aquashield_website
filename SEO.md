@@ -108,7 +108,7 @@ Done on 1 December 2026:
 
 In this order. Each one is a blog post in three languages, in the existing post format, using only approved facts.
 
-1. **Water leak detection for buildings: methods compared.** The guide for the head term. Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection, and where each one fits. Every main page links to it.
+1. **Water leak detection for buildings: six methods compared.** Done on 1 December 2026, in all three languages. The guide for the head term. It links to Product, Real estate and three other posts. Still open: a link to it from the main pages.
 2. **Water leak detection for apartment buildings: a buyer's checklist.** For ICP 2.
 3. **How insurers reduce tap-water claims: what works.** For ICP 1, with the GDV and NAIOP figures.
 4. **Leak cable or flow sensing in a liquid-cooled data center.** For ICP 3.

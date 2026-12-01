@@ -36,6 +36,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 
 ## Blog posts
 
+- [Water leak detection for buildings: six methods compared](https://aquashieldai.com/blog/water-leak-detection-for-buildings/): Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection. What each method sees, what it misses, and which one fits a large portfolio.
 - [How do you roll out leak detection across a real estate portfolio?](https://aquashieldai.com/blog/how-to-roll-out-leak-detection-across-a-portfolio/): Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all of them.
 - [How do you detect a leak in a liquid-cooled data center before the outage?](https://aquashieldai.com/blog/liquid-cooling-leak-detection-in-data-centers/): Floor leak cables fire after the water is on the floor. Clamp-on flow sensing per rack sees the deviation in the loop itself. How the same model that watches risers watches a cooling loop.
 - [How can property insurers use live building water data?](https://aquashieldai.com/blog/how-can-insurers-use-building-water-data/): Five ways a carrier can work with leak detection, from subsidized hardware to a claims-response trigger, and what the data can and cannot be used for.

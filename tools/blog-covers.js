@@ -764,6 +764,40 @@ subjects["unnoticed"] = () => {
   };
 };
 
+// Methods compared: six risers side by side, five dim, the sixth lit with one bright point.
+subjects["methods-compared"] = () => {
+  const xs = [0, 1, 2, 3, 4, 5].map((i) => 560 + i * 150);
+  const y1 = 110;
+  const y2 = 790;
+  const w = 34;
+  const lit = xs[5];
+  const py = 430;
+  let body = "";
+  xs.slice(0, 5).forEach((x) => {
+    body += `<rect x="${x - w / 2}" y="${y1}" width="${w}" height="${y2 - y1}" fill="url(#dimPipe)" mask="url(#pipeFadeV)"/>`;
+    body += `<rect x="${x - w / 2 + 7}" y="${y1}" width="3" height="${y2 - y1}" fill="${C.light}" opacity="0.1" mask="url(#pipeFadeV)"/>`;
+    // two faint collars per pipe
+    [300, 620].forEach((y) => { body += `<rect x="${x - w / 2 - 4}" y="${y}" width="${w + 8}" height="10" rx="3" fill="#16242d" stroke="${C.light}" stroke-opacity="0.14"/>`; });
+  });
+  body += `<ellipse cx="${lit}" cy="${py}" rx="120" ry="300" fill="${C.bright}" opacity="0.16" filter="url(#g60)"/>`;
+  body += glow(`<rect x="${lit - w / 2}" y="${y1}" width="${w}" height="${y2 - y1}" fill="url(#litPipe)" mask="url(#pipeFadeV)"/>`, "g24", 0.7);
+  body += `<rect x="${lit - w / 2 + 7}" y="${y1}" width="3" height="${y2 - y1}" fill="#fff" opacity="0.35" mask="url(#pipeFadeV)"/>`;
+  [300, 620].forEach((y) => { body += `<rect x="${lit - w / 2 - 4}" y="${y}" width="${w + 8}" height="10" rx="3" fill="#1d3a48" stroke="${C.light}" stroke-opacity="0.5"/>`; });
+  // the found place: a level line across the lit riser and one bright point
+  body += `<line x1="${lit - 110}" y1="${py}" x2="${lit + 110}" y2="${py}" stroke="${C.bright}" stroke-opacity="0.45"/>`;
+  body += `<circle cx="${lit}" cy="${py}" r="46" fill="${C.bright}" opacity="0.45" filter="url(#g24)"/>`;
+  body += `<circle cx="${lit}" cy="${py}" r="20" fill="none" stroke="${C.bright}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+  body += `<circle cx="${lit}" cy="${py}" r="7" fill="#fff"/>`;
+  return {
+    defs: `
+    <linearGradient id="dimPipe" x1="0" x2="1"><stop offset="0" stop-color="#070d11"/><stop offset="0.35" stop-color="#1a2c37"/><stop offset="1" stop-color="#05090c"/></linearGradient>
+    <linearGradient id="litPipe" x1="0" x2="1"><stop offset="0" stop-color="#0b2a3a"/><stop offset="0.35" stop-color="${C.accent}"/><stop offset="0.6" stop-color="#1b6f9c"/><stop offset="1" stop-color="#082030"/></linearGradient>
+    <linearGradient id="pipeFadeVG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.2" stop-color="#fff"/><stop offset="0.8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="pipeFadeV"><rect width="${W}" height="${H}" fill="url(#pipeFadeVG)"/></mask>`,
+    body
+  };
+};
+
 // Stage settings per id: where the focus sits, tint.
 const STAGE = {
   "hidden-leaks": { fx: 1010, fy: 420, tint2: "#2a1410" },
@@ -777,7 +811,8 @@ const STAGE = {
   "rollout": { fx: 820, fy: 420, gridR: 600 },
   "liquid-cooling": { fx: 1030, fy: 410, grid: false, tint: "#00c8e0" },
   "non-invasive": { fx: 900, fy: 470, gridR: 700 },
-  "unnoticed": { fx: 1040, fy: 520, grid: false }
+  "unnoticed": { fx: 1040, fy: 520, grid: false },
+  "methods-compared": { fx: 1020, fy: 440, gridR: 700 }
 };
 
 function svgFor(id) {
