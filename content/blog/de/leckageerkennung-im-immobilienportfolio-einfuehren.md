@@ -41,7 +41,7 @@ Jede Messstelle bekommt ihr eigenes Modell, und es verbringt die ersten Wochen d
 
 ## Schritt 4: Erkennen
 
-Die Erkennung läuft alle 10 Minuten. Abweichungen werden nach Schweregrad sortiert, und der Zwilling ortet sie bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken. Die Haustechnik bekommt einen Ort, an den sie gehen kann. Jeder Alarm wird mit dem Team geprüft, und das Ergebnis fliesst zurück ins Modell.
+Die Erkennung läuft rund um die Uhr. Abweichungen werden nach Schweregrad sortiert, und der Zwilling ortet sie bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken. Die Haustechnik bekommt einen Ort, an den sie gehen kann. Jeder Alarm wird mit dem Team geprüft, und das Ergebnis fliesst zurück ins Modell.
 
 ## Dann ausrollen
 

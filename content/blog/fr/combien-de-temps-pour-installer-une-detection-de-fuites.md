@@ -31,7 +31,7 @@ Environ 30 secondes par capteur. Ce chiffre est la raison pour laquelle la surve
 
 **Le matin.** Les positions des capteurs sont déjà connues, parce que le jumeau numérique a été planifié à partir du plan de plomberie. L'installateur avance colonne montante par colonne montante : ouvrir la trappe de visite, ouvrir une courte section d'isolation s'il y en a une, fixer le capteur, le connecter, refermer. Les capteurs des conduites d'alimentation principales se posent dans le local technique.
 
-**L'après-midi.** Les derniers capteurs se connectent, le jumeau est comparé à ce qui a été trouvé sur site, et chaque point de mesure commence à envoyer une mesure toutes les 10 minutes.
+**L'après-midi.** Les derniers capteurs se connectent, le jumeau est comparé à ce qui a été trouvé sur site, et chaque point de mesure commence à envoyer ses mesures jour et nuit.
 
 **Les premières semaines.** Le modèle apprend le normal de chaque point de mesure : le profil normal de nuit, le pic du matin, la semaine contre le week-end. Il n'envoie pas d'alerte pendant cette période, car une alerte avant de connaître le normal serait une supposition.
 

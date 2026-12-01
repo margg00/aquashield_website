@@ -21,7 +21,7 @@ faq1a: Nein. Ein Zähler zählt den Verbrauch pro Einheit. Ein Leck in einer Ste
 faq2q: Muss man Wände öffnen, um ein Leck zu finden?
 faq2a: Heute oft. Mit einer Live-Ansicht pro Steigleitung beginnt die Suche an der richtigen Steigleitung und den richtigen Stockwerken, also werden weniger Wände geöffnet.
 faq3q: Wie schnell kommt ein Alarm?
-faq3a: Das Modell arbeitet in 10-Minuten-Schritten, und Alarme werden mit der Haustechnik geprüft, bevor sie eskalieren.
+faq3a: Das Modell arbeitet rund um die Uhr, und Alarme werden mit der Haustechnik geprüft, bevor sie eskalieren.
 ---
 ## Entdeckt, nicht erkannt
 

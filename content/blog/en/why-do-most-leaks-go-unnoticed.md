@@ -19,7 +19,7 @@ definition: A night baseline is the flow a riser settles to when every tap in th
 faq1q: Would a tenant not notice sooner?
 faq1a: Only once the water reaches a surface they can see. A leak in a shaft or above a ceiling can run for weeks before it does.
 faq2q: Do regular inspections catch leaks?
-faq2a: Inspections see what is visible on the day. A live view sees the flow every 10 minutes, including at 3 a.m. when the difference between normal and leak is clearest.
+faq2a: Inspections see what is visible on the day. A live view sees the flow around the clock, including at 3 a.m. when the difference between normal and leak is clearest.
 faq3q: What is the first sign in the data?
 faq3a: Usually the night baseline. When taps are closed and flow still does not return to its usual level, water is moving where it should not.
 ---
@@ -37,7 +37,7 @@ By the time a leak is discovered, it has usually announced itself three times. F
 
 ## What a live view changes
 
-A clamp-on sensor on the riser reads the flow every 10 minutes. A model learns that riser's normal: the night baseline, the morning peak, the weekly rhythm. The night baseline is the tell. When every tap is closed and the flow still does not return to its usual level, water is moving where it should not. The model flags it, and the digital twin names the riser and the floors to check first.
+A clamp-on sensor on the riser reads the flow around the clock. A model learns that riser's normal: the night baseline, the morning peak, the weekly rhythm. The night baseline is the tell. When every tap is closed and the flow still does not return to its usual level, water is moving where it should not. The model flags it, and the digital twin names the riser and the floors to check first.
 
 AquaShield is live in 25+ buildings in Europe and the US, and each of them reports around the clock.
 
@@ -53,6 +53,6 @@ Until a building has a live view, three habits catch more than random inspection
 2. **Walk the shafts, not the corridors.** Leaks start where the risers are. A shaft door that is always closed is where a stain goes unseen longest.
 3. **Log the stains.** A stain that reappears after painting is a source, not a one-off. Logging where and when turns three unrelated complaints into one riser.
 
-A live view does all three automatically, every 10 minutes, on every riser, which is the point.
+A live view does all three automatically, around the clock, on every riser, which is the point.
 
 See what this looks like for a portfolio on the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

@@ -2,11 +2,13 @@
   Drawings for the Data centres page. Styles in src/css/data-centers.css.
 
     dcIcons(t)    small line pictograms (24px) for the comparison cards and the path
-    dcClampSvg(t) step 1: coolant line, clamp-on sensor, ultrasonic V-path
+    dcClampSvg(t) step 1: coolant line with the shared clamp-on sensor (src/sensor-kit.js)
     dcLearnSvg(t) step 2: four branch flows moving in sync inside learned bands
     dcFlagSvg(t)  step 3: the same four flows, branch 3 leaves its band
     bridgeSvg(t)  residential risers and a cooling loop feeding one model
 */
+
+const kit = require("../sensor-kit.js");
 
 function esc(v) {
   return String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -44,42 +46,14 @@ function dcIcons() {
 }
 
 // ---------- Step 1: clamp on ----------
+// The shared sensor (src/sensor-kit.js) on a coolant line: a window in the pipe wall shows the flow.
 function dcClampSvg() {
-  const cy = 176, R = 40, wall = 6, x0 = 0, x1 = 400;
-  const ax = 150, bx = 250, mx = 200;
-  const top = cy - R, bot = cy + R;
-  let s = `<defs><clipPath id="dc-bore"><rect x="${x0}" y="${top + wall}" width="${x1}" height="${2 * (R - wall)}"/></clipPath></defs>`;
-  s += `<rect class="dc-frame-bg" x="0" y="0" width="400" height="300"/>`;
-  // pipe: liquid, walls, shell
-  s += `<rect class="dc-liquid" x="${x0}" y="${top + wall}" width="${x1}" height="${2 * (R - wall)}"/>`;
-  s += `<path class="dc-shell" d="M${x0} ${top} H${x1} M${x0} ${bot} H${x1}"/>`;
-  s += `<path class="dc-wall" d="M${x0} ${top + wall} H${x1} M${x0} ${bot - wall} H${x1}"/>`;
-  s += `<line class="dc-pipe-hl" x1="${x0}" y1="${top + 3}" x2="${x1}" y2="${top + 3}"/>`;
-  // coolant flow: chevrons that drift left to right inside the bore
-  let chev = "";
-  for (let x = -40; x <= 440; x += 40) {
-    chev += `M${x - 5} ${cy - 6} L${x + 3} ${cy} L${x - 5} ${cy + 6} `;
-  }
-  s += `<g clip-path="url(#dc-bore)"><path class="dc-chevron" d="${chev.trim()}"/></g>`;
-  // clamp straps beside each transducer
-  [ax - 34, bx + 26].forEach((x) => { s += `<rect class="dc-strap" x="${x}" y="${top - 5}" width="8" height="${2 * R + 10}" rx="3"/>`; });
-  // ultrasonic V-path: A, reflection off the far wall, B
-  const v = `M${ax} ${top + wall} L${mx} ${bot - wall} L${bx} ${top + wall}`;
-  s += `<path class="dc-beam" d="${v}" pathLength="1"/>`;
-  [7, 13].forEach((r, i) => { s += `<path class="dc-ripple" d="M${mx - r} ${bot - wall - 1} A${r} ${r} 0 0 1 ${mx + r} ${bot - wall - 1}" style="animation-delay:${(0.75 + i * 0.16).toFixed(2)}s"/>`; });
-  s += `<circle class="dc-beam-dot" r="3.5" style="offset-path: path('${v}')"/>`;
-  // transducers on top of the pipe
-  [ax, bx].forEach((x) => {
-    s += `<rect class="dc-tx" x="${x - 18}" y="${top - 24}" width="36" height="24" rx="5"/>`;
-    s += `<line class="dc-tx-face" x1="${x - 11}" y1="${top - 4}" x2="${x + 11}" y2="${top - 4}"/>`;
-  });
-  // electronics box and cables
-  const ex = 160, ey = 34, ew = 80, eh = 38;
-  s += `<path class="dc-cable" d="M${ax} ${top - 24} C${ax} ${ey + eh + 20} ${ex + 16} ${ey + eh + 16} ${ex + 16} ${ey + eh} M${bx} ${top - 24} C${bx} ${ey + eh + 20} ${ex + ew - 16} ${ey + eh + 16} ${ex + ew - 16} ${ey + eh}"/>`;
-  s += `<rect class="dc-box" x="${ex}" y="${ey}" width="${ew}" height="${eh}" rx="8"/>`;
-  s += `<rect class="dc-box-line" x="${ex + 12}" y="${ey + 12}" width="38" height="2" rx="1"/>`;
-  s += `<rect class="dc-box-line" x="${ex + 12}" y="${ey + 21}" width="24" height="2" rx="1"/>`;
-  s += `<circle class="dc-led" cx="${ex + ew - 14}" cy="${ey + 19}" r="3.5"/>`;
+  const cy = 172, R = 40, x0 = -10, x1 = 410, w0 = 62, w1 = 338, sx = 200;
+  let s = `<defs>${kit.defs("dcc", "x", cy, R)}</defs>`;
+  s += kit.pipe("dcc", "x", x0, x1, cy, R, [w0, w1]);
+  s += kit.stream("dcc", "x", [w0, w1], cy, R, 1);
+  s += kit.waves("dcc", "x", sx, cy, R, -1, 3);
+  s += kit.sensor("dcc", "x", sx, cy, R, -1);
   return `<svg class="dc-vis dc-vis-clamp" viewBox="0 0 400 300" aria-hidden="true" focusable="false">${s}</svg>`;
 }
 

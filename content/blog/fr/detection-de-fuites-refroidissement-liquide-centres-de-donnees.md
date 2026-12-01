@@ -11,9 +11,9 @@ segment: data-centers
 segmentLabel: Centres de données
 coverAlt: Une rangée de racks de serveurs en perspective, avec une ligne de refroidissement lumineuse qui alimente chaque rack.
 answer: En surveillant la boucle de refroidissement elle-même plutôt que le sol en dessous. Des capteurs de débit ultrasoniques à pince sur la dérivation de chaque rack apprennent le normal de la boucle et signalent un débit qui ne correspond plus à celui des dérivations voisines, avant que suffisamment de liquide se soit échappé pour atteindre un câble détecteur.
-statValue: 10 minutes
-statLabel: entre deux mesures sur chaque point de mesure AquaShield, la même cadence sur une colonne montante et sur une boucle de refroidissement.
-statSource: AquaShield
+statValue: 25+ bâtiments
+statLabel: en service avec AquaShield en Europe et aux États-Unis.
+statSource: Sites AquaShield
 statDate: 2026
 definition: Un câble détecteur de fuite est un câble posé au sol qui ferme un circuit quand un liquide le touche. Il détecte un liquide qui a déjà quitté la boucle et atteint le sol.
 faq1q: Les capteurs touchent-ils le liquide de refroidissement ?
@@ -31,7 +31,7 @@ Pour un responsable d'exploitation, l'eau n'est pas le problème. La panne, oui.
 
 ## Surveiller la boucle plutôt que le sol
 
-La physique qui trouve un raccord qui suinte sur une colonne montante résidentielle trouve un raccord qui suinte sur une dérivation de refroidissement. Des capteurs ultrasoniques à pince mesurent le débit à travers la paroi du tuyau, sur chaque dérivation ainsi que sur l'aller et le retour. Chacun envoie une mesure toutes les 10 minutes. Rien n'est découpé dans la boucle et rien ne touche le liquide de refroidissement.
+La physique qui trouve un raccord qui suinte sur une colonne montante résidentielle trouve un raccord qui suinte sur une dérivation de refroidissement. Des capteurs ultrasoniques à pince mesurent le débit à travers la paroi du tuyau, sur chaque dérivation ainsi que sur l'aller et le retour. Chacun envoie ses mesures jour et nuit. Rien n'est découpé dans la boucle et rien ne touche le liquide de refroidissement.
 
 Un modèle par point de mesure apprend le normal de la boucle : à quoi ressemble le débit de chaque dérivation à chaque niveau de charge, et comment les dérivations s'additionnent pour donner le débit de l'aller et du retour. Un écart est un schéma que le normal n'explique pas : une dérivation dont le débit ne correspond plus à celui de ses voisines sous la même charge, un débit de retour qui passe sous celui de l'aller sans changement de pompage.
 

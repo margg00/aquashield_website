@@ -2,7 +2,7 @@
 id: flow-baseline
 slug: what-is-a-flow-baseline
 title: What is a flow baseline, and how does AI learn it for a building?
-description: Every riser has a rhythm. A model per measuring point learns it in 10-minute steps, and a leak is what that rhythm does not explain. How the learning works and why it is specific to hydraulic systems.
+description: Every riser has a rhythm. A model per measuring point learns it, and a leak is what that rhythm does not explain. How the learning works and why it is specific to hydraulic systems.
 date: 2026-08-13
 updated: 2026-08-13
 author: Marguerite Benoist
@@ -10,10 +10,10 @@ authorId: marguerite-benoist
 segment: product
 segmentLabel: Product
 coverAlt: A luminous band of normal daily water flow with a live reading line riding inside it, ending in one bright point.
-answer: A flow baseline is the pattern of water flow a measuring point shows when everything is working: low at night, a peak in the morning, a weekly rhythm. AquaShield learns it per measuring point from readings every 10 minutes. A deviation is flow that the baseline does not explain, which is what a leak looks like in the data.
-statValue: 144
-statLabel: readings per measuring point per day, one every 10 minutes, at every AquaShield site.
-statSource: AquaShield
+answer: A flow baseline is the pattern of water flow a measuring point shows when everything is working: low at night, a peak in the morning, a weekly rhythm. AquaShield learns it per measuring point from readings around the clock. A deviation is flow that the baseline does not explain, which is what a leak looks like in the data.
+statValue: 25+ buildings
+statLabel: live with AquaShield in Europe and the US.
+statSource: AquaShield sites
 statDate: 2026
 definition: A baseline is not a single number. It is the expected flow for every time of day and day of week, with the normal spread around it. Flow inside that spread is normal. Flow outside it, for long enough, is a deviation.
 faq1q: Why one model per measuring point?
@@ -29,7 +29,7 @@ Stand next to a residential riser at 3 a.m. and the water is nearly still. At 7 
 
 ## How it is learned
 
-Every measuring point reports a reading every 10 minutes, 144 a day. From those readings, a model per measuring point builds the expected flow for each time of day and day of week, together with the normal spread around it. This takes the first weeks after installation. During that time the system learns and does not alert, because an alert before normal is known would be a guess.
+Every measuring point reports around the clock. From those readings, a model per measuring point builds the expected flow for each time of day and day of week, together with the normal spread around it. This takes the first weeks after installation. During that time the system learns and does not alert, because an alert before normal is known would be a guess.
 
 The model is specific to its measuring point. A riser serving family apartments and a riser serving offices in the same building have different baselines, and a single model for the building would blur them. The slow, small deviations that matter most, a night baseline that no longer returns to its usual level, are only visible against the right rhythm.
 

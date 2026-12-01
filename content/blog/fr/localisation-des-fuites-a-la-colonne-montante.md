@@ -31,7 +31,7 @@ De nombreux systèmes peuvent vous dire qu'un bâtiment consomme plus d'eau qu'i
 
 Le jumeau numérique d'AquaShield sait quel capteur voit quelle eau. Un capteur au pied d'une colonne montante voit tout ce qui se trouve au-dessus. Un capteur de dérivation au 3e étage ne voit que cet étage. Quand la colonne montante montre un écart et que la dérivation du 3e étage n'en montre pas, l'eau en trop se trouve sur la colonne montante elle-même ou à un étage sans capteur propre. Quand la dérivation du 3e étage le montre aussi, l'écart se trouve sur cette dérivation ou en aval.
 
-Ce raisonnement tourne pour chaque point de mesure, toutes les 10 minutes. Le résultat est une colonne montante et une plage d'étages, classées selon la façon dont chacune explique les données.
+Ce raisonnement tourne pour chaque point de mesure, jour et nuit. Le résultat est une colonne montante et une plage d'étages, classées selon la façon dont chacune explique les données.
 
 ## Que dit l'alerte ?
 

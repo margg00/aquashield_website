@@ -33,7 +33,7 @@ Drei Dinge.
 
 1. **Topologie.** Steigleitungen, Abzweige, Versorgungsleitungen und was welches versorgt. Das stammt aus dem Leitungsplan und den Sensorpositionen.
 2. **Messstellen.** Wo jeder Clamp-on-Durchflusssensor in der Topologie sitzt, und damit, welches Wasser er sieht.
-3. **Zustand.** Die Live-Messwerte und der gelernte Normalverlauf jeder Messstelle, aktualisiert alle 10 Minuten.
+3. **Zustand.** Die Live-Messwerte und der gelernte Normalverlauf jeder Messstelle, laufend aktualisiert.
 
 Der Zwilling ist keine 3D-Darstellung, auch wenn er sich als solche zeichnen lässt. Er ist ein Graph mit Zahlen darauf.
 

@@ -41,7 +41,7 @@ Each measuring point gets its own model, and it spends the first weeks learning 
 
 ## Step 4: Detect
 
-Detection runs every 10 minutes. Deviations are ranked by severity and localized by the twin to the riser and the floors to check first. The maintenance team gets a place to go. Every alert is reviewed with the team and the outcome goes back into the model.
+Detection runs around the clock. Deviations are ranked by severity and localized by the twin to the riser and the floors to check first. The maintenance team gets a place to go. Every alert is reviewed with the team and the outcome goes back into the model.
 
 ## Then roll out
 

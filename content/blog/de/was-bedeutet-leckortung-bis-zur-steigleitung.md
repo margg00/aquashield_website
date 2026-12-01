@@ -31,7 +31,7 @@ Viele Systeme können Ihnen sagen, dass ein Gebäude mehr Wasser verbraucht, als
 
 Der digitale Zwilling von AquaShield weiss, welcher Sensor welches Wasser sieht. Ein Sensor am Fuss einer Steigleitung sieht alles darüber. Ein Abzweigsensor im 3. OG sieht nur dieses Stockwerk. Zeigt die Steigleitung eine Abweichung und der Abzweig im 3. OG nicht, liegt das zusätzliche Wasser an der Steigleitung selbst oder auf einem Stockwerk ohne eigenen Sensor. Zeigt auch der Abzweig im 3. OG die Abweichung, liegt sie an diesem Abzweig oder dahinter.
 
-Diese Schlussfolgerung läuft für jede Messstelle, alle 10 Minuten. Das Ergebnis ist eine Steigleitung und ein Bereich von Stockwerken, sortiert danach, wie gut jede Möglichkeit die Daten erklärt.
+Diese Schlussfolgerung läuft für jede Messstelle, rund um die Uhr. Das Ergebnis ist eine Steigleitung und ein Bereich von Stockwerken, sortiert danach, wie gut jede Möglichkeit die Daten erklärt.
 
 ## Was der Alarm sagt
 

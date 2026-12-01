@@ -21,7 +21,7 @@ faq1a: No. A meter counts consumption per unit. A leak in a riser or a supply li
 faq2q: Do you have to open walls to find a leak?
 faq2a: Often, today. With a live view per riser the search starts at the right riser and the right floors, so fewer walls get opened.
 faq3q: How fast is an alert?
-faq3a: The model works in 10-minute steps and alerts are reviewed with the maintenance team before they escalate.
+faq3a: The model watches around the clock and alerts are reviewed with the maintenance team before they escalate.
 ---
 ## Discovered, not detected
 

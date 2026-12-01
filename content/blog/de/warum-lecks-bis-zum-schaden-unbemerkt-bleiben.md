@@ -19,7 +19,7 @@ definition: Der nächtliche Normalverlauf ist der Durchfluss, auf den sich eine 
 faq1q: Würde ein Mieter es nicht früher bemerken?
 faq1a: Erst wenn das Wasser eine Oberfläche erreicht, die er sehen kann. Ein Leck in einem Schacht oder über einer Decke kann wochenlang laufen, bevor das passiert.
 faq2q: Finden regelmässige Inspektionen Lecks?
-faq2a: Inspektionen sehen, was am jeweiligen Tag sichtbar ist. Eine Live-Ansicht sieht den Durchfluss alle 10 Minuten, auch um 3 Uhr nachts, wenn der Unterschied zwischen normal und Leck am deutlichsten ist.
+faq2a: Inspektionen sehen, was am jeweiligen Tag sichtbar ist. Eine Live-Ansicht sieht den Durchfluss rund um die Uhr, auch um 3 Uhr nachts, wenn der Unterschied zwischen normal und Leck am deutlichsten ist.
 faq3q: Was ist das erste Anzeichen in den Daten?
 faq3a: Meist der nächtliche Normalverlauf. Wenn die Hähne geschlossen sind und der Durchfluss trotzdem nicht auf sein übliches Niveau zurückgeht, fliesst Wasser dorthin, wo es nicht hingehört.
 ---
@@ -37,7 +37,7 @@ Bis ein Leck entdeckt wird, hat es sich meist dreimal angekündigt. Zuerst als F
 
 ## Was eine Live-Ansicht ändert
 
-Ein Clamp-on-Sensor an der Steigleitung misst den Durchfluss alle 10 Minuten. Ein Modell lernt den Normalverlauf dieser Steigleitung: den nächtlichen Normalverlauf, die Morgenspitze, den Wochenrhythmus. Der nächtliche Normalverlauf verrät das Leck. Wenn jeder Hahn geschlossen ist und der Durchfluss trotzdem nicht auf sein übliches Niveau zurückgeht, fliesst Wasser dorthin, wo es nicht hingehört. Das Modell markiert es, und der digitale Zwilling nennt die Steigleitung und die zuerst zu prüfenden Stockwerke.
+Ein Clamp-on-Sensor an der Steigleitung misst den Durchfluss rund um die Uhr. Ein Modell lernt den Normalverlauf dieser Steigleitung: den nächtlichen Normalverlauf, die Morgenspitze, den Wochenrhythmus. Der nächtliche Normalverlauf verrät das Leck. Wenn jeder Hahn geschlossen ist und der Durchfluss trotzdem nicht auf sein übliches Niveau zurückgeht, fliesst Wasser dorthin, wo es nicht hingehört. Das Modell markiert es, und der digitale Zwilling nennt die Steigleitung und die zuerst zu prüfenden Stockwerke.
 
 AquaShield ist in über 25 Gebäuden in Europa und den USA live, und jedes davon meldet rund um die Uhr Daten.
 
@@ -53,6 +53,6 @@ Solange ein Gebäude keine Live-Ansicht hat, finden drei Gewohnheiten mehr als z
 2. **Gehen Sie die Schächte ab, nicht die Flure.** Lecks beginnen dort, wo die Steigleitungen sind. Hinter einer Schachttür, die immer geschlossen ist, bleibt ein Fleck am längsten unbemerkt.
 3. **Dokumentieren Sie die Flecken.** Ein Fleck, der nach dem Streichen wiederkommt, ist eine Quelle, kein Einzelfall. Wer festhält, wo und wann, macht aus drei scheinbar unabhängigen Beschwerden eine Steigleitung.
 
-Eine Live-Ansicht erledigt alle drei automatisch, alle 10 Minuten, an jeder Steigleitung. Genau darum geht es.
+Eine Live-Ansicht erledigt alle drei automatisch, rund um die Uhr, an jeder Steigleitung. Genau darum geht es.
 
 Wie das für ein Portfolio aussieht, sehen Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

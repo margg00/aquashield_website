@@ -10,7 +10,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Links das stillstehende Zifferblatt eines Wasserzählers, rechts eine lebendige Durchflusskurve, die daraus hervorgeht.
-answer: Ein intelligenter Zähler zählt, wie viel Wasser eine Einheit verbraucht hat, für die Abrechnung. Leckageerkennung beobachtet, wie Wasser durch die Steigleitungen und Versorgungsleitungen fliesst, alle 10 Minuten, und lernt, wie normal aussieht. Ein Leck in einer Steigleitung oder einer Versorgungsleitung gehört zu keiner Einheit, also zeigt es sich in keinem Zähler.
+answer: Ein intelligenter Zähler zählt, wie viel Wasser eine Einheit verbraucht hat, für die Abrechnung. Leckageerkennung beobachtet, wie Wasser durch die Steigleitungen und Versorgungsleitungen fliesst, rund um die Uhr, und lernt, wie normal aussieht. Ein Leck in einer Steigleitung oder einer Versorgungsleitung gehört zu keiner Einheit, also zeigt es sich in keinem Zähler.
 statValue: 4,91 Mrd. €
 statLabel: zahlten deutsche Versicherer 2024 für Leitungswasserschäden.
 statSource: GDV
@@ -37,7 +37,7 @@ Dieses Muster steht hinter dem Grossteil der Schäden, für die deutsche Versich
 
 ## Was Leckageerkennung anders macht
 
-Die Sensoren von AquaShield werden an die Steigleitung und die Versorgungsleitungen geklemmt, in etwa 30 Sekunden pro Stück, ohne Rohrschnitt. Sie messen den Durchfluss alle 10 Minuten. Ein Modell pro Messstelle lernt, wie normal für diese Steigleitung aussieht: den nächtlichen Normalverlauf, die Morgenspitze, den Wochenrhythmus. Eine undichte Verbindung verändert den nächtlichen Durchfluss, weil Wasser weiterfliesst, wenn jeder Hahn geschlossen ist. Das Modell sieht das Muster, das kein Zähler sehen kann.
+Die Sensoren von AquaShield werden an die Steigleitung und die Versorgungsleitungen geklemmt, in etwa 30 Sekunden pro Stück, ohne Rohrschnitt. Sie messen den Durchfluss rund um die Uhr. Ein Modell pro Messstelle lernt, wie normal für diese Steigleitung aussieht: den nächtlichen Normalverlauf, die Morgenspitze, den Wochenrhythmus. Eine undichte Verbindung verändert den nächtlichen Durchfluss, weil Wasser weiterfliesst, wenn jeder Hahn geschlossen ist. Das Modell sieht das Muster, das kein Zähler sehen kann.
 
 Dann verortet der digitale Zwilling die Abweichung. Weil der Zwilling weiss, welcher Sensor welches Wasser sieht, zeigt eine Abweichung an der Steigleitung ohne Abweichung an den Abzweigen auf die Steigleitung selbst. Der Alarm nennt die Steigleitung und die zu prüfenden Stockwerke.
 
@@ -50,7 +50,7 @@ Nichts davon ersetzt die Zähler. Die Abrechnung bleibt, wo sie ist. Was ein Por
 Wenn ein Portfolio zwischen mehr Zählern und Leckageerkennung entscheidet, machen drei Fragen den Unterschied klar.
 
 1. **Wird an den Steigleitungen gemessen oder an den Einheiten?** Zähler messen Einheiten. Ein Leck im gemeinsamen Netz liegt vor jeder Einheit.
-2. **Wie oft wird gemessen?** Monatliche oder tägliche Summen können keinen nächtlichen Normalverlauf zeigen. Leckageerkennung misst alle 10 Minuten, denn der Unterschied zwischen normal und Leck ist um 3 Uhr nachts am deutlichsten.
+2. **Wie oft wird gemessen?** Monatliche oder tägliche Summen können keinen nächtlichen Normalverlauf zeigen. Leckageerkennung misst rund um die Uhr, denn der Unterschied zwischen normal und Leck ist um 3 Uhr nachts am deutlichsten.
 3. **Lernt das System?** Ein Zähler meldet Verbrauch. Leckageerkennung lernt den Normalverlauf jeder Steigleitung und sortiert Abweichungen nach Schweregrad, damit das Team einen Ort zum Prüfen bekommt statt einer Zahl zum Deuten.
 
 Die Antworten zeigen meist, dass die beiden Werkzeuge nicht konkurrieren. Das eine rechnet ab, das andere beobachtet.

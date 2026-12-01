@@ -11,9 +11,9 @@ segment: data-centers
 segmentLabel: Rechenzentren
 coverAlt: Eine Reihe von Server-Racks in Perspektive, eine leuchtende Kühlmittelleitung versorgt jedes Rack.
 answer: Indem Sie den Kühlkreislauf selbst überwachen statt des Bodens darunter. Clamp-on-Ultraschall-Durchflusssensoren am Abzweig zu jedem Rack lernen den Normalverlauf des Kreislaufs und melden einen Durchfluss, der nicht mehr zu seinen Nachbarn passt, bevor genug Flüssigkeit ausgetreten ist, um ein Leckagekabel zu erreichen.
-statValue: 10 Minuten
-statLabel: zwischen zwei Messwerten an jeder AquaShield-Messstelle, derselbe Takt an einer Steigleitung und an einem Kühlkreislauf.
-statSource: AquaShield
+statValue: 25+ Gebäude
+statLabel: live mit AquaShield in Europa und den USA.
+statSource: AquaShield-Standorte
 statDate: 2026
 definition: Ein Leckagekabel ist ein Sensorkabel am Boden, das einen Stromkreis schliesst, sobald Flüssigkeit es berührt. Es erkennt Flüssigkeit, die den Kreislauf bereits verlassen und den Boden erreicht hat.
 faq1q: Berühren die Sensoren das Kühlmittel?
@@ -31,7 +31,7 @@ Für Facility-Verantwortliche ist nicht das Wasser das Problem. Sondern der Ausf
 
 ## Den Kreislauf überwachen statt des Bodens
 
-Dieselbe Physik, die eine undichte Verbindung an einer Steigleitung im Wohnhaus findet, findet eine undichte Verbindung an einem Kühlabzweig. Clamp-on-Ultraschallsensoren messen den Durchfluss durch die Rohrwand, an jedem Abzweig sowie an Vorlauf und Rücklauf. Jeder meldet alle 10 Minuten. Nichts wird in den Kreislauf geschnitten, und nichts berührt das Kühlmittel.
+Dieselbe Physik, die eine undichte Verbindung an einer Steigleitung im Wohnhaus findet, findet eine undichte Verbindung an einem Kühlabzweig. Clamp-on-Ultraschallsensoren messen den Durchfluss durch die Rohrwand, an jedem Abzweig sowie an Vorlauf und Rücklauf. Jeder meldet rund um die Uhr. Nichts wird in den Kreislauf geschnitten, und nichts berührt das Kühlmittel.
 
 Ein Modell pro Messstelle lernt den Normalverlauf des Kreislaufs: wie der Durchfluss an jedem Abzweig bei jeder Last aussieht und wie sich die Abzweige zum Durchfluss in Vorlauf und Rücklauf summieren. Eine Abweichung ist ein Muster, das der Normalverlauf nicht erklärt: ein Abzweig, dessen Durchfluss bei gleicher Last nicht mehr zu seinen Nachbarn passt, ein Rücklauf, der ohne Änderung der Pumpenleistung unter den Vorlauf absinkt.
 
