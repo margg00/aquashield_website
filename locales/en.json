@@ -207,9 +207,9 @@
           "confirm": false
         },
         {
-          "value": "€4.91bn",
-          "label": "German tap-water claims in 2024",
-          "source": "GDV, German Insurance Association, 2024",
+          "value": "+55%",
+          "label": "Rise in insurance cost per US apartment, 2021 to 2024",
+          "source": "NAA, National Apartment Association, 2021 to 2024",
           "confirm": false
         }
       ],
@@ -399,9 +399,9 @@
           "source": "NAIOP, US commercial real estate association"
         },
         {
-          "value": "€4.91bn",
-          "label": "German tap-water damage in 2024",
-          "source": "GDV, German Insurance Association, 2024"
+          "value": "+55%",
+          "label": "Rise in insurance cost per US apartment, 2021 to 2024",
+          "source": "NAA, National Apartment Association, 2021 to 2024"
         }
       ],
       "line": "AquaShield is priced per building, at a fraction of one claim.",

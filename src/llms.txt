@@ -20,7 +20,8 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - Time to localize a leak: same day, instead of weeks or months
 - Localization: to the riser and the floors to check first
 - Cost per leak event: $89k down to $2k, in AquaShield's simulations
-- Market context: the average US commercial water damage claim is $89k (NAIOP). German insurers paid €4.91bn for tap-water damage in 2024 (GDV).
+- Market context, US: the average commercial water damage claim is $89k (NAIOP). Insurance cost per apartment rose 55% from 2021 to 2024 (NAA).
+- Market context, Germany: insurers paid €5.18bn for tap-water damage in residential buildings in 2025, at €4,669 per claim on average (GDV).
 - Contact: founders@aquashieldai.com
 
 ## Pages
@@ -42,4 +43,3 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 
 - English: https://aquashieldai.com/
 - German: https://aquashieldai.com/de/
-- French: https://aquashieldai.com/fr/
