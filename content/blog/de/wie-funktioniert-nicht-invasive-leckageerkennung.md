@@ -3,6 +3,8 @@ id: non-invasive
 slug: wie-funktioniert-nicht-invasive-leckageerkennung
 title: Wie funktioniert nicht-invasive Leckageerkennung in einem Gebäude?
 description: Clamp-on-Ultraschallsensoren messen den Durchfluss durch die Rohrwand, ein Modell lernt den Normalverlauf, und ein digitaler Zwilling verortet die Abweichung. Kein Rohrschnitt.
+metaTitle: Wie funktioniert nicht-invasive Leckageerkennung?
+metaDescription: Clamp-on-Ultraschallsensoren messen den Durchfluss durch die Rohrwand, ein Modell lernt den Normalverlauf, ein digitaler Zwilling ortet die Abweichung.
 date: 2026-07-02
 updated: 2026-07-02
 author: Marguerite Benoist

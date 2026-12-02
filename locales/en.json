@@ -177,8 +177,8 @@
       "description": "Leak detection for liquid-cooled data centers. Clamp-on flow sensing on every rack branch catches the cooling-loop leak before the outage."
     },
     "team": {
-      "title": "Team | AquaShield",
-      "description": "Meet the AquaShield team: robotics researchers and engineers from MIT, Harvard, EPFL, RWTH Aachen and Tsinghua, building AI leak detection in Zurich and San Francisco. Join us."
+      "title": "Team: researchers and engineers | AquaShield",
+      "description": "Meet the AquaShield team: robotics researchers and engineers building AI leak detection in Zurich and San Francisco. Join us."
     },
     "blog": {
       "title": "Water leak detection blog | AquaShield",
@@ -190,7 +190,7 @@
     },
     "imprint": {
       "title": "Imprint | AquaShield",
-      "description": "Legal information for AquaShield AI Inc. and AquaShield AG."
+      "description": "Legal information for AquaShield AI Inc. and AquaShield AG, with company addresses and contact details."
     }
   },
   "home": {

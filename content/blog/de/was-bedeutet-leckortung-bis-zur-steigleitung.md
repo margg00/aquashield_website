@@ -3,6 +3,7 @@ id: riser-level
 slug: was-bedeutet-leckortung-bis-zur-steigleitung
 title: Was bedeutet Leckortung bis zur Steigleitung?
 description: Die Erkennung sagt, dass etwas nicht stimmt. Die Ortung sagt, wo. Wie AquaShield eine Abweichung auf die Steigleitung und die zuerst zu prüfenden Stockwerke eingrenzt.
+metaDescription: Die Erkennung sagt, dass etwas nicht stimmt. Die Ortung sagt, wo. Wie AquaShield eine Abweichung auf Steigleitung und Stockwerke eingrenzt.
 date: 2026-10-08
 updated: 2026-10-08
 author: Marguerite Benoist

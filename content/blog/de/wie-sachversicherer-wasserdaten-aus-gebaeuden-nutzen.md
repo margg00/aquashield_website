@@ -3,6 +3,8 @@ id: insurer-data
 slug: wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen
 title: Wie können Sachversicherer Live-Wasserdaten aus Gebäuden nutzen?
 description: Fünf Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion, und wofür die Daten genutzt werden können und wofür nicht.
+metaTitle: Wie Sachversicherer Live-Wasserdaten aus Gebäuden nutzen
+metaDescription: Fünf Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, und wofür die Daten genutzt werden können und wofür nicht.
 date: 2026-10-22
 updated: 2026-10-22
 author: Paul Beckers

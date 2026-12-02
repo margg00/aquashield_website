@@ -3,6 +3,8 @@ id: flow-baseline
 slug: was-ist-eine-durchfluss-baseline
 title: Was ist eine Durchfluss-Baseline und wie lernt KI sie für ein Gebäude?
 description: Jede Steigleitung hat einen Rhythmus. Ein Modell pro Messstelle lernt ihn, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Wie das Lernen funktioniert und warum es auf hydraulische Systeme zugeschnitten ist.
+metaTitle: Was ist eine Durchfluss-Baseline und wie lernt KI sie?
+metaDescription: Jede Steigleitung hat einen Rhythmus. Ein Modell lernt ihn, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Wie das Lernen funktioniert.
 date: 2026-08-13
 updated: 2026-08-13
 author: Marguerite Benoist

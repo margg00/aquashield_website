@@ -3,6 +3,8 @@ id: meters-vs-detection
 slug: intelligenter-wasserzaehler-oder-leckageerkennung
 title: Intelligenter Wasserzähler oder Leckageerkennung: Was ist der Unterschied?
 description: Zähler zählen den Verbrauch pro Einheit. Leckageerkennung beobachtet den Durchfluss an der Steigleitung und lernt den Normalverlauf. Warum sich ein Leck vor jedem Zähler im Gebäude verstecken kann.
+metaTitle: Intelligenter Wasserzähler oder Leckageerkennung?
+metaDescription: Zähler zählen den Verbrauch pro Einheit. Leckageerkennung beobachtet den Durchfluss an der Steigleitung. Warum sich ein Leck vor jedem Zähler verstecken kann.
 date: 2026-07-16
 updated: 2026-07-16
 author: Tim Baumeister

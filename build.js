@@ -592,7 +592,7 @@ function build() {
         if (match) { altSlugs[l] = `${ROUTES.blog[l]}/${match.slug}`; altLangs.push(l); }
       });
       const postView = base.posts.find((p) => p.slug === post.slug);
-      renderPage("blog", "blog-post", { post: postView, title: post.title, description: post.description, altSlugs, altLangs, isPost: true, faq: [] }, { faq: post.faq, article: { ...post, authorUrl: SITE_URL + urlFor("team", lang) + "#" + post.authorId } }, altSlugs[lang]);
+      renderPage("blog", "blog-post", { post: postView, title: post.metaTitle || post.title, description: post.metaDescription || post.description, altSlugs, altLangs, isPost: true, faq: [] }, { faq: post.faq, article: { ...post, authorUrl: SITE_URL + urlFor("team", lang) + "#" + post.authorId } }, altSlugs[lang]);
     });
   });
 

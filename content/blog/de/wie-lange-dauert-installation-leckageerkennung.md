@@ -3,6 +3,8 @@ id: install-time
 slug: wie-lange-dauert-installation-leckageerkennung
 title: Wie lange dauert die Installation einer Leckageerkennung im Gebäude?
 description: Etwa 30 Sekunden pro Sensor, kein Rohrschnitt, das Wasser bleibt an. Ein Tag pro Gebäude, der digitale Zwilling am selben Tag und ein Modell, das in den ersten Wochen den Normalverlauf lernt.
+metaTitle: Wie lange dauert die Installation der Leckageerkennung?
+metaDescription: Etwa 30 Sekunden pro Sensor, kein Rohrschnitt, das Wasser bleibt an. Ein Gebäude dauert einen Tag, und das Modell lernt in den ersten Wochen.
 date: 2026-08-27
 updated: 2026-08-27
 author: Tim Baumeister

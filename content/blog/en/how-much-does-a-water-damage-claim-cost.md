@@ -3,6 +3,7 @@ id: claim-cost
 slug: how-much-does-a-water-damage-claim-cost
 title: How much does a water damage claim cost a commercial building?
 description: The average US commercial water claim is about $89k. What drives the number, why time is the lever, and what that means for monitoring.
+metaTitle: How much does a commercial water damage claim cost?
 date: 2026-07-30
 updated: 2026-07-30
 author: Paul Beckers

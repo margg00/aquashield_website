@@ -33,6 +33,7 @@ Open `data/sites.json`. Each site has `buildings`, `points` (measuring points) a
 
 1. Copy an existing file in `content/blog/en/` and rename it. The file name becomes the URL.
 2. Fill the front matter at the top: `id` (same across languages for the same post), `slug`, `title`, `description`, `date`, `author`, `authorId` (one of `paul-beckers`, `marguerite-benoist`, `tim-baumeister`), `segment` and `segmentLabel`, `answer` (the direct answer, under 60 words), the sourced statistic (`statValue`, `statLabel`, `statSource`, `statDate`), `definition`, and up to five FAQ pairs (`faq1q`, `faq1a`, ...).
+   Optional: `metaTitle` (at most 60 characters) and `metaDescription` (70 to 160 characters) are shown in search results and link previews when the headline or the description is too long. The page itself keeps showing `title` and `description`.
 3. Write the body in Markdown: `##` headings, paragraphs, lists, links.
 4. For German, add the same post under `content/blog/de/` with the same `id`.
 5. Run `node build.js`.

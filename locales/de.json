@@ -170,15 +170,15 @@
     },
     "insurance": {
       "title": "Leitungswasserschäden: Schadenhöhe senken | AquaShield",
-      "description": "Frühere Leckageerkennung verkürzt die Schadendauer und senkt die Schadenhöhe bei Leitungswasserschäden. Live-Gebäudedaten für das Risikoscoring der Sachversicherer."
+      "description": "Frühere Leckageerkennung verkürzt die Schadendauer und senkt die Schadenhöhe bei Leitungswasserschäden. Live-Gebäudedaten für Sachversicherer."
     },
     "data-centers": {
-      "title": "Leckageerkennung für Flüssigkühlung im Rechenzentrum | AquaShield",
+      "title": "Leckageerkennung für Flüssigkühlung | AquaShield",
       "description": "Leckageerkennung für flüssigkeitsgekühlte Rechenzentren. Durchflussmessung an jedem Rack-Abzweig erkennt das Leck im Kühlkreislauf vor dem Ausfall."
     },
     "team": {
-      "title": "Team | AquaShield",
-      "description": "Lernen Sie das AquaShield-Team kennen: Robotikforscher und Ingenieure von MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco KI-Leckageerkennung entwickeln. Werden Sie Teil des Teams."
+      "title": "Team: Forschende und Ingenieure | AquaShield",
+      "description": "Lernen Sie das AquaShield-Team kennen: Robotikforscher und Ingenieure, die in Zürich und San Francisco KI-Leckageerkennung entwickeln."
     },
     "blog": {
       "title": "Blog zur Leckageerkennung | AquaShield",
@@ -190,7 +190,7 @@
     },
     "imprint": {
       "title": "Impressum | AquaShield",
-      "description": "Rechtliche Angaben zu AquaShield AI Inc. und AquaShield AG."
+      "description": "Rechtliche Angaben zu AquaShield AI Inc. und AquaShield AG, mit Firmenadressen und Kontaktdaten."
     }
   },
   "home": {

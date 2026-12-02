@@ -3,6 +3,8 @@ id: digital-twin
 slug: was-ist-ein-digitaler-zwilling-der-rohrinstallation
 title: Was ist ein digitaler Zwilling der Rohrinstallation eines Gebäudes?
 description: Ein Modell der Steigleitungen, Abzweige und Sensoren, das aus einer Durchflussabweichung einen Ort macht, den man zuerst prüft. Was er enthält, wie er gebaut wird und wofür er da ist.
+metaTitle: Was ist ein digitaler Zwilling der Rohrinstallation?
+metaDescription: Ein Modell der Steigleitungen, Abzweige und Sensoren, das aus einer Durchflussabweichung einen Ort zum Prüfen macht. Was er enthält und wofür er da ist.
 date: 2026-09-10
 updated: 2026-09-10
 author: Marguerite Benoist
