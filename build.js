@@ -7,7 +7,7 @@
          src/pages/*.html      (one template per page)
          src/partials/*.html   (shared pieces)
          content/blog/<lang>/*.md (blog posts)
-  Writes the static pages into the repo root (en), /de/ and /fr/.
+  Writes the static pages into the repo root (en) and /de/.
 
   Template syntax
     {{path.to.string}}            escaped text
@@ -390,7 +390,7 @@ function initials(name) {
 function formatDate(iso, lang) {
   if (!iso) return "";
   const d = new Date(iso + "T00:00:00Z");
-  return new Intl.DateTimeFormat(lang === "de" ? "de-DE" : lang === "fr" ? "fr-CH" : "en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d);
+  return new Intl.DateTimeFormat(lang === "de" ? "de-DE" : "en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(d);
 }
 
 const written = [];
@@ -420,12 +420,9 @@ function attachCovers(posts) {
   }));
 }
 
-// French puts a space before ? ! : ; Make it a narrow no-break space in visible
-// titles so the mark never wraps onto a line of its own. A hyphen inside a word
-// ("met-elle", "Clamp-on") becomes a no-break hyphen so titles wrap whole words.
-function displayTitle(title, lang) {
-  title = title.replace(/(\p{L})-(?=\p{L})/gu, "$1\u2011");
-  return lang === "fr" ? title.replace(/ ([?!:;»])/g, " $1").replace(/« /g, "« ") : title;
+// A hyphen inside a word ("Clamp-on") becomes a no-break hyphen so titles wrap whole words.
+function displayTitle(title) {
+  return title.replace(/(\p{L})-(?=\p{L})/gu, "$1\u2011");
 }
 
 function readingMinutes(words) {
