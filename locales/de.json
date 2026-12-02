@@ -354,8 +354,8 @@
     ],
     "twinModel": {
       "h2": "Der digitale Zwilling, in 3D",
-      "caption": "Steigleitungen, Abzweige und Sensoren eines Gebäudes, so wie unser Modell sie sieht. Ein Klick auf einen Sensor zeigt seinen Durchfluss.",
-      "alt": "3D-Modell eines zehnstöckigen Gebäudes mit vier Steigleitungen, Abzweigen auf jedem Stockwerk und Clamp-on-Sensoren an den Steigleitungen."
+      "caption": "Steigleitungen, Abzweige und Sensoren eines Gebäudes, so wie unser Modell sie sieht.",
+      "alt": "3D-Zeichnung eines gläsernen Hochhauses mit seinen Steigleitungen, den Abzweigen auf jedem Stockwerk und Clamp-on-Sensoren an den Steigleitungen. Ein Abschnitt einer Steigleitung und die Stockwerke darum sind rot markiert."
     }
   },
   "realEstate": {

@@ -354,8 +354,8 @@
     ],
     "twinModel": {
       "h2": "The digital twin, in 3D",
-      "caption": "Risers, branches and sensors of a building, as our model sees them. Click a sensor and you see its flow.",
-      "alt": "3D model of a ten-floor building with four risers, branches on every floor and clamp-on sensors on the risers."
+      "caption": "Risers, branches and sensors of a building, as our model sees them.",
+      "alt": "3D drawing of a glass tower with its risers, the branches on every floor and clamp-on sensors on the risers. One riser segment and the floors around it are marked red."
     }
   },
   "realEstate": {
