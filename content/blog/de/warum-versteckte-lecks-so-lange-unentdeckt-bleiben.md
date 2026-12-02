@@ -11,10 +11,10 @@ segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Schnitt durch eine Wand mit verdeckter Steigleitung, an einer Verbindung leuchtet eine undichte Stelle warm auf, Tropfen laufen im Hohlraum nach unten.
 answer: Weil niemand das Wasser beobachtet. Ein verstecktes Leck wird entdeckt, wenn ein Mieter anruft, eine Decke einen Fleck bekommt oder Wasser den Kellerboden erreicht. Bis dahin läuft es seit Tagen oder Wochen. Es zu finden kann bis zu fünf Vor-Ort-Termine kosten.
-statValue: 4,91 Mrd. €
-statLabel: zahlten deutsche Versicherer 2024 für Leitungswasserschäden.
+statValue: 5,18 Mrd. €
+statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
-statDate: 2024
+statDate: 2025
 definition: Die Ortung eines Lecks ist der Schritt nach der Erkennung. Sie grenzt die Quelle einer Durchflussabweichung auf eine Steigleitung oder einen Gebäudeabschnitt ein, damit die Haustechnik weiss, wo sie zuerst suchen muss.
 faq1q: Reicht ein intelligenter Wasserzähler?
 faq1a: Nein. Ein Zähler zählt den Verbrauch pro Einheit. Ein Leck in einer Steigleitung oder einer Zuleitung zeigt sich in keinem einzelnen Zähler, oder nur als kleiner Anstieg, der wie normaler Verbrauch aussieht.

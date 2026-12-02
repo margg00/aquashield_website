@@ -1,8 +1,8 @@
 ---
 id: claim-cost
-slug: was-kostet-ein-wasserschaden-gewerbeimmobilie
-title: Was kostet ein Wasserschaden in einer Gewerbeimmobilie?
-description: Ein gewerblicher Wasserschaden kostet in den USA im Durchschnitt rund 89.000 $. Was die Summe treibt, warum Zeit der Hebel ist und was das für die Überwachung bedeutet.
+slug: was-kostet-ein-leitungswasserschaden
+title: Was kostet ein Leitungswasserschaden in einem Wohngebäude?
+description: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Was die Summe treibt, warum Zeit der Hebel ist und was das für die Überwachung bedeutet.
 date: 2026-07-30
 updated: 2026-07-30
 author: Paul Beckers
@@ -10,14 +10,14 @@ authorId: paul-beckers
 segment: insurance
 segmentLabel: Versicherungen
 coverAlt: Eine Kostenkurve, die über einem schwachen Grundriss steil von Blau zu warmem Rot ansteigt.
-answer: Ein gewerblicher Wasserschaden kostet in den USA laut NAIOP im Durchschnitt rund 89.000 $. Die Summe hängt weniger vom Wasser ab als von der Zeit, die es läuft. Jeder zusätzliche Tag bringt Unterböden, Trockenbau, Nachbareinheiten und Betriebsunterbrechung auf die Rechnung.
-statValue: 89.000 $
-statLabel: kostet ein gewerblicher Wasserschaden in den USA im Durchschnitt.
-statSource: NAIOP
-statDate: 2024
+answer: Ein Leitungswasserschaden in einem Wohngebäude kostet in Deutschland laut GDV im Durchschnitt 4.669 € (2025). Die Summe hängt weniger vom Wasser ab als von der Zeit, die es läuft. Jeder zusätzliche Tag bringt Unterböden, Trockenbau, Nachbareinheiten und Betriebsunterbrechung auf die Rechnung.
+statValue: 4.669 €
+statLabel: kostet ein Leitungswasserschaden in Deutschland im Durchschnitt.
+statSource: GDV
+statDate: 2025
 definition: Die Schadendauer ist die Zeit zwischen dem Beginn eines Lecks und dem Moment, in dem es gestoppt wird. Bei Wasserschäden ist die Schadendauer der grösste einzelne Treiber der Schadenhöhe, weil sich der Schaden aufbaut, solange das Wasser läuft.
-faq1q: Gilt der Durchschnitt auch für Wohngebäude?
-faq1a: Die NAIOP-Zahl gilt für Gewerbeimmobilien. Schäden in Mehrfamilienhäusern folgen derselben Mechanik: ein verstecktes Leck, eine lange Schadendauer, Folgeschäden über mehrere Einheiten.
+faq1q: Gilt der Durchschnitt auch für Gewerbeimmobilien?
+faq1a: Die GDV-Zahl gilt für die Wohngebäudeversicherung. Schäden in Gewerbeimmobilien folgen derselben Mechanik: ein verstecktes Leck, eine lange Schadendauer, Folgeschäden über mehrere Einheiten.
 faq2q: Was ist ein Selbstbehalt pro Schadenfall?
 faq2a: Der Teil jedes Schadens, den der Eigentümer zahlt, bevor der Versicherer etwas zahlt. Für ein Portfolio ist ein Leck unter dem Selbstbehalt trotzdem ein voller Kostenpunkt für den Eigentümer.
 faq3q: Wie verändert Überwachung die Summe?
@@ -25,7 +25,7 @@ faq3a: Überwachung verkürzt die Schadendauer. Ein Leck, das in Tagen statt Woc
 ---
 ## Die Zahl
 
-NAIOP beziffert den durchschnittlichen gewerblichen Wasserschaden in den USA auf rund 89.000 $. Das ist ein Schadenfall, ein Gebäude, ein Ereignis. In einem Portfolio lautet die Frage nicht, ob ein Schaden eintritt, sondern wie viele, und wie gross jeder wird, bevor er gestoppt ist.
+Der GDV beziffert den durchschnittlichen Leitungswasserschaden in der Wohngebäudeversicherung für 2025 auf 4.669 €, 7,5 % mehr als im Vorjahr. Bei rund 1,07 Mio. Schäden zahlten die Versicherer insgesamt 5,18 Mrd. €. In einem Portfolio lautet die Frage nicht, ob ein Schaden eintritt, sondern wie viele, und wie gross jeder wird, bevor er gestoppt ist.
 
 ## Wofür das Geld ausgegeben wird
 

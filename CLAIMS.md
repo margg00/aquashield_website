@@ -9,7 +9,7 @@
 | "4.669 €" average tap-water claim in Germany 2025 | German Home problem band, German Real estate, German guide post | GDV chart 74a, Schadendurchschnitt 2025. Replaces the US $89k on the German site. |
 | "$89k" average US commercial water claim (NAIOP) | English site only | Unchanged. Open: the KPI file of 25 Nov says this figure could only be read in secondary articles. Confirm the NAIOP source before the site goes live. |
 
-Still mixed: the proof strip figure "$89k to $2k, in our simulations" is a US dollar simulation and also appears on the German site. Several blog posts still quote the other region's figure.
+Still mixed: the figure "$89k to $2k, in our simulations" is a US dollar simulation and also appears on the German site (proof strip and guide post). Blog posts are regional since 2 Dec 2026: English posts quote NAIOP, German posts quote GDV 2025. The German claim-cost post was rebuilt around the GDV average and renamed to `was-kostet-ein-leitungswasserschaden`.
 
 **5 Nov, evening (Felix):** no customer or pilot names on the site at all, not even in the draft. Real estate and data-centre pages describe sites anonymously (country, building type, numbers). Logos shown: Y Combinator, OpenAI, NVIDIA Inception (Felix: Inception programme closed on 5 Nov), MIT, Harvard, EPFL, RWTH Aachen, Tsinghua. The customer tables below stay as the internal record only.
 
