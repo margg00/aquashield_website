@@ -180,7 +180,7 @@
 .r3-band { fill: rgb(var(--anomaly-rgb) / 0.12); stroke: rgb(var(--anomaly-rgb) / 0.55); stroke-width: 0.8; stroke-linejoin: round; }
 .r3-halo { fill: rgb(239 68 68 / 0.35); opacity: 0.6; transform-box: fill-box; transform-origin: center; }
 .r3-halo-2 { opacity: 0; }
-.r3-hot-body { fill: #ef4444; stroke: #3a0d0d; stroke-width: 0.6; }
+.r3-hot-body { fill: #ef4444; stroke: rgb(8 17 29 / 0.7); stroke-width: 0.6; }
 .r3-hot-led { fill: #ffd6cc; }
 
 /* 3 locate */

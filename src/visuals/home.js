@@ -141,12 +141,12 @@ function homeLocateSvg(t) {
   for (let l = 9; l <= 11; l++) band += `M${m.ring(m.planAt(l), baseY(l)).map((p) => D.pt(p)).map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z`;
   const a = D.pt(lo.axis), b = D.pt(hi.axis);
   const segD = `M${n1(a[0])} ${n1(a[1])}L${n1(b[0])} ${n1(b[1])}`;
-  const body = hull([lo.body[0], lo.body[1], [lo.body[0][0], lo.body[1][1], lo.body[0][2]], [lo.body[1][0], lo.body[0][1], lo.body[1][2]], [lo.body[0][0], lo.body[0][1], lo.body[1][2]], [lo.body[1][0], lo.body[1][1], lo.body[0][2]], [lo.body[0][0], lo.body[1][1], lo.body[1][2]], [lo.body[1][0], lo.body[0][1], lo.body[0][2]]].map(D.pt));
-  const c = D.pt(lo.c), led = D.pt(lo.led), hr = 0.32 * sc * k;
+  const hr = 0.32 * sc * k, dr = Math.max(2.4, w.cold * 1.7);
   s += `<path class="r3-band" d="${band}"/>`;
   s += `<path class="r3-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.6)}" d="${segD}"/><path class="r3-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
-  s += `<g class="hm-lc-hot"><circle class="r3-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="r3-halo r3-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>` +
-    `<path class="r3-hot-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="r3-hot-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
+  const dotAt = (p, r, cls) => `<circle class="${cls}" cx="${n1(p[0])}" cy="${n1(p[1])}" r="${n1(r)}"/>`;
+  s += `<g class="hm-lc-hot">${dotAt(a, hr, "r3-halo")}${dotAt(a, hr, "r3-halo r3-halo-2")}` +
+    `${dotAt(a, dr, "r3-hot-body")}${dotAt(b, dr, "r3-hot-body")}${dotAt(a, dr * 0.38, "r3-hot-led")}${dotAt(b, dr * 0.38, "r3-hot-led")}</g>`;
   return svgOpen("hm-locate r3", "0 0 400 300", t.home.how.steps[2].alt) + s + `</svg>`;
 }
 
