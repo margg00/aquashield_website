@@ -803,6 +803,7 @@
       "size": "Grösse des Portfolios oder Bestands",
       "type": "Gebäudetyp",
       "country": "Land",
+      "message": "Nachricht",
       "send": "Senden",
       "sending": "Wird gesendet",
       "success": "Danke. Wir antworten innerhalb von zwei Werktagen.",

@@ -803,6 +803,7 @@
       "size": "Portfolio or book size",
       "type": "Building type",
       "country": "Country",
+      "message": "Message",
       "send": "Send",
       "sending": "Sending",
       "success": "Thanks. We reply within two working days.",
