@@ -11,9 +11,9 @@ segment: real-estate
 segmentLabel: Real estate
 coverAlt: A still water meter dial on the left and a living flow waveform moving out of it to the right.
 answer: A smart meter counts how much water a unit used, for billing. Leak detection watches how water flows through the risers and supply lines, around the clock, and learns what normal looks like. A leak in a riser or a supply line belongs to no unit, so it shows up in no meter.
-statValue: €4.91bn
-statLabel: paid by German insurers for tap-water damage in 2024.
-statSource: GDV
+statValue: $89k
+statLabel: average US commercial water damage claim.
+statSource: NAIOP
 statDate: 2024
 definition: A measuring point is a position on the plumbing where a clamp-on ultrasonic sensor reads flow. Unlike a meter, it sits on the shared network, upstream of the units, where hidden leaks live.
 faq1q: We already have smart meters. Do we still need this?
@@ -33,7 +33,7 @@ The confusion is understandable. Both involve water, sensors and a dashboard. Bu
 
 Picture a riser feeding ten apartments. A joint on the riser between floors 3 and 4 starts weeping. The water runs down inside the shaft. It passes no meter, because it never reaches an apartment. The building's main meter sees a small increase, but the main meter sees everything, and everything swings by far more from day to day than a weeping joint adds. The leak is inside the noise.
 
-This is the pattern behind most of the damage that German insurers paid €4.91bn for in 2024: not a burst pipe that floods an apartment in an hour, but a slow leak that ran for weeks before anyone saw a stain.
+This is the pattern that makes water claims expensive, at an average of $89k per US commercial claim: not a burst pipe that floods an apartment in an hour, but a slow leak that ran for weeks before anyone saw a stain.
 
 ## What leak detection does differently
 

@@ -196,9 +196,9 @@
       "h2": "Wasser ist das eine Gebäudesystem, <br>das Sie nicht sehen können.",
       "stats": [
         {
-          "value": "89.000 $",
-          "label": "Durchschnittlicher gewerblicher Wasserschaden in den USA",
-          "source": "NAIOP, US-Verband für Gewerbeimmobilien",
+          "value": "4.669 €",
+          "label": "Durchschnittlicher Leitungswasserschaden in Deutschland 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
           "confirm": false
         },
         {
@@ -207,9 +207,9 @@
           "confirm": false
         },
         {
-          "value": "4,91 Mrd. €",
-          "label": "Leitungswasserschäden in Deutschland 2024",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2024",
+          "value": "5,18 Mrd. €",
+          "label": "Leitungswasserschäden in Deutschland 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
           "confirm": false
         }
       ],
@@ -394,14 +394,14 @@
       "h2": "Ein Schadenfall bezahlt die Überwachung.",
       "items": [
         {
-          "value": "89.000 $",
-          "label": "Durchschnittlicher gewerblicher Wasserschaden in den USA",
-          "source": "NAIOP, US-Verband für Gewerbeimmobilien"
+          "value": "4.669 €",
+          "label": "Durchschnittlicher Leitungswasserschaden in Deutschland 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025"
         },
         {
-          "value": "4,91 Mrd. €",
-          "label": "Leitungswasserschäden in Deutschland 2024",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2024"
+          "value": "5,18 Mrd. €",
+          "label": "Leitungswasserschäden in Deutschland 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025"
         }
       ],
       "line": "AquaShield wird pro Gebäude bepreist, zu einem Bruchteil eines einzigen Schadens.",
@@ -628,8 +628,8 @@
       "chapters": [
         {
           "place": "Cambridge, Massachusetts",
-          "title": "Der Hackathon",
-          "text": "Paul und Marguerite lernen sich an einem MIT-Hackathon kennen und gewinnen ihn mit AquaShield. In der Woche danach klemmen sie in einem Campusgebäude die ersten Sensoren an Rohre.",
+          "title": "Start am MIT",
+          "text": "AquaShield beginnt am MIT, aus der Robotikforschung und der Arbeit mit MIT Facilities. Paul und Marguerite klemmen in einem Campusgebäude die ersten Sensoren an Rohre.",
           "alt": "Paul Beckers und Marguerite Benoist vor dem Great Dome am MIT."
         },
         {

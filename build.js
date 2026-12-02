@@ -24,21 +24,21 @@ const ROOT = __dirname;
 const PREVIEW = process.argv.includes("--preview");
 const OUT = PREVIEW ? path.join(ROOT, "preview") : ROOT;
 const SITE_URL = "https://aquashieldai.com";
-const LANGS = ["en", "de", "fr"];
+const LANGS = ["en", "de"];
 const DEFAULT_LANG = "en";
 
 // Route table: page key -> slug per language. Empty string = language root.
 const ROUTES = {
-  home: { en: "", de: "", fr: "" },
-  product: { en: "product", de: "produkt", fr: "produit" },
-  "real-estate": { en: "real-estate", de: "immobilien", fr: "immobilier" },
-  insurance: { en: "insurance", de: "versicherungen", fr: "assurance" },
-  "data-centers": { en: "data-centers", de: "rechenzentren", fr: "centres-de-donnees" },
-  team: { en: "team", de: "team", fr: "equipe" },
-  blog: { en: "blog", de: "blog", fr: "blog" },
-  "book-a-call": { en: "book-a-call", de: "gespraech-buchen", fr: "reserver-un-appel" },
-  imprint: { en: "imprint", de: "impressum", fr: "mentions-legales" },
-  "404": { en: "404", de: "404", fr: "404" }
+  home: { en: "", de: "" },
+  product: { en: "product", de: "produkt" },
+  "real-estate": { en: "real-estate", de: "immobilien" },
+  insurance: { en: "insurance", de: "versicherungen" },
+  "data-centers": { en: "data-centers", de: "rechenzentren" },
+  team: { en: "team", de: "team" },
+  blog: { en: "blog", de: "blog" },
+  "book-a-call": { en: "book-a-call", de: "gespraech-buchen" },
+  imprint: { en: "imprint", de: "impressum" },
+  "404": { en: "404", de: "404" }
 };
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");

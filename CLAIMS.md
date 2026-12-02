@@ -1,5 +1,16 @@
 # CLAIMS.md
 
+**2 Dec 2026 (Felix):** market figures are now regional, taken from the public KPI files of 25 Nov 2026. The French site is removed.
+
+| Claim | Where | Basis |
+| --- | --- | --- |
+| "+55%" rise in insurance cost per US apartment, 2021 to 2024 | English Home problem band, English Real estate | NAA national same store sample, 502 to 777 USD per unit per year (NAA Premium Pulse, 18 Mar 2026). Replaces the German €4.91bn on the English site. |
+| "5,18 Mrd. €" tap-water claims in Germany 2025 | German Home problem band, German Real estate, German guide post | GDV chart 74a, residential building insurance, 2025. Replaces 4,91 Mrd. € (2024) on the German site. |
+| "4.669 €" average tap-water claim in Germany 2025 | German Home problem band, German Real estate, German guide post | GDV chart 74a, Schadendurchschnitt 2025. Replaces the US $89k on the German site. |
+| "$89k" average US commercial water claim (NAIOP) | English site only | Unchanged. Open: the KPI file of 25 Nov says this figure could only be read in secondary articles. Confirm the NAIOP source before the site goes live. |
+
+Still mixed: the figure "$89k to $2k, in our simulations" is a US dollar simulation and also appears on the German site (proof strip and guide post). Blog posts are regional since 2 Dec 2026: English posts quote NAIOP, German posts quote GDV 2025. The German claim-cost post was rebuilt around the GDV average and renamed to `was-kostet-ein-leitungswasserschaden`.
+
 **5 Nov, evening (Felix):** no customer or pilot names on the site at all, not even in the draft. Real estate and data-centre pages describe sites anonymously (country, building type, numbers). Logos shown: Y Combinator, OpenAI, NVIDIA Inception (Felix: Inception programme closed on 5 Nov), MIT, Harvard, EPFL, RWTH Aachen, Tsinghua. The customer tables below stay as the internal record only.
 
 **6 Nov (Felix):** the "What we do not promise yet" block and the "no accuracy figures yet" sentences are off the site. The site still states no accuracy, lead-time or savings figures, it just does not announce their absence.

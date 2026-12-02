@@ -11,9 +11,9 @@ segment: real-estate
 segmentLabel: Real estate
 coverAlt: Cutaway of a wall with a concealed water riser, a faint warm glow where one joint is weeping and drops running down inside the cavity.
 answer: Because nobody is watching the water. A hidden leak is discovered when a tenant calls, a ceiling stains or water reaches a basement floor. By then it has run for days or weeks. Finding it can take up to five site visits.
-statValue: €4.91bn
-statLabel: paid by German insurers for tap-water damage in 2024.
-statSource: GDV
+statValue: $89k
+statLabel: average US commercial water damage claim.
+statSource: NAIOP
 statDate: 2024
 definition: Leak localization is the step after detection. It narrows the source of a flow deviation to a riser or a building section, so the maintenance team knows where to look first.
 faq1q: Is a smart water meter enough?

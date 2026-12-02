@@ -11,10 +11,10 @@ segment: product
 segmentLabel: Produkt
 coverAlt: Sechs senkrechte Rohre nebeneinander im Dunkeln, fünf davon matt und das sechste erleuchtet mit einem hellen Punkt auf halber Höhe.
 answer: Leckageerkennung ist jedes System, das bemerkt, wenn Wasser aus den Leitungen eines Gebäudes austritt. Sechs Methoden sind im Einsatz: Punktsensoren, Leckagekabel, intelligente Zähler, automatische Absperrventile, akustische Ortung und durchflussbasierte Erkennung. Für ein grosses Portfolio findet die durchflussbasierte Erkennung an Steigleitungen und Versorgungsleitungen die versteckten Lecks und nennt den Ort zum Prüfen.
-statValue: 89.000 $
-statLabel: kostet ein gewerblicher Wasserschaden in den USA im Durchschnitt.
-statSource: NAIOP
-statDate: 2024
+statValue: 4.669 €
+statLabel: kostet ein Leitungswasserschaden in Deutschland im Durchschnitt.
+statSource: GDV
+statDate: 2025
 definition: Leckageerkennung heisst zu bemerken, dass Wasser ein Rohrnetz dort verlässt, wo es nicht hingehört. Ein System erkennt entweder das Wasser, nachdem es ausgetreten ist, oder die Veränderung des Durchflusses im Rohr, während es austritt.
 faq1q: Welche Leckageerkennung ist die beste für ein Gewerbe- oder Wohngebäude?
 faq1a: Das hängt davon ab, wo das Risiko liegt. Für einen einzelnen Raum genügt ein Punktsensor. In einem ganzen Gebäude oder einem Portfolio entstehen die grossen Schäden durch versteckte Lecks in Steigleitungen und Versorgungsleitungen, und die durchflussbasierte Erkennung ist die Methode, die diese beobachtet.
@@ -29,7 +29,7 @@ faq4a: Sie erkennen Verschwendung innerhalb einer Einheit, zum Beispiel eine lau
 
 Ein System zur Leckageerkennung hat drei Aufgaben. Es muss das Leck bemerken. Es muss sagen, wo das Leck ist. Und es muss beides in jedem Ihrer Gebäude leisten, ohne Installateur und Wasserabstellung in jedem einzelnen.
 
-Ein gewerblicher Wasserschaden kostet in den USA im Durchschnitt 89.000 $. Der grösste Teil dieser Kosten ist Zeit. Ein geplatztes Rohr ist laut und wird schnell repariert. Teuer ist das langsame Leck in der Wand, das wochenlang läuft, bevor jemand einen Fleck sieht.
+Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Der grösste Teil dieser Kosten ist Zeit. Ein geplatztes Rohr ist laut und wird schnell repariert. Teuer ist das langsame Leck in der Wand, das wochenlang läuft, bevor jemand einen Fleck sieht.
 
 Die nützliche Frage lautet deshalb nicht, welcher Sensor der beste ist. Sie lautet, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll.
 

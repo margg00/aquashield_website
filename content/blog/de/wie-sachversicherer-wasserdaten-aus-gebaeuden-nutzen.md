@@ -11,10 +11,10 @@ segment: insurance
 segmentLabel: Versicherungen
 coverAlt: Umriss eines Schilds aus einzelnen Datenpunkten, im Inneren ein weiches Feld aus Daten.
 answer: Live-Wasserdaten aus überwachten Gebäuden geben einem Versicherer zwei Dinge, die er heute nicht hat: eine kürzere Schadendauer bei den Schäden, die eintreten, und ein Risikosignal pro Gebäude für Underwriting und Vertragserneuerung. AquaShield arbeitet mit Versicherern in fünf Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion.
-statValue: 89.000 $
-statLabel: kostet ein gewerblicher Wasserschaden in den USA im Durchschnitt.
-statSource: NAIOP
-statDate: 2024
+statValue: 5,18 Mrd. €
+statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
+statSource: GDV
+statDate: 2025
 definition: Ein Risikosignal ist ein Messwert, der mit der Wahrscheinlichkeit oder der Schwere eines Schadens zusammenhängt. Bei Wasserschäden sind die Live-Durchflussabweichungen eines Gebäudes und ihre Dauer ein solches Signal, heute verfügbar nur für überwachte Gebäude.
 faq1q: Kann der Versicherer Mieterdaten sehen?
 faq1a: Nein. Teilen lassen sich, mit Zustimmung des Eigentümers, nur aggregierte Daten: Durchflussabweichungen pro Gebäude, Anzahl und Dauer der Alarme, Datenabdeckung. Daten auf Ebene der Einheiten und Mieterdaten bleiben beim Eigentümer.

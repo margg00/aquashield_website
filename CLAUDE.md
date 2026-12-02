@@ -1,6 +1,6 @@
 # AquaShield website: rules for Claude
 
-Static site in English, German and French, served by GitHub Pages at aquashieldai.com.
+Static site in English and German, served by GitHub Pages at aquashieldai.com.
 Anything merged to `main` goes live within about a minute. The person you are working with
 is Felix, who is not technical: plain words, no jargon, one next step at a time.
 Read `HANDOVER.md` first (content rules, open items), then `EDITING_GUIDE.md` (where each
@@ -10,13 +10,13 @@ thing lives).
 Plain HTML, CSS and JavaScript with a small build script. No framework, no runtime
 dependencies. Never edit the generated pages by hand.
 - Sources: `src/` (templates, partials, drawings, page styles), `locales/*.json` (all copy,
-  three languages), `content/blog/` (posts), `theme.css`, `styles.css`, `script.js`.
-- `node build.js` writes the real pages into the repo root (`index.html`, `product/`, `de/`,
-  `fr/` and so on). These generated pages are committed, because GitHub Pages serves them as
+  two languages), `content/blog/` (posts), `theme.css`, `styles.css`, `script.js`.
+- `node build.js` writes the real pages into the repo root (`index.html`, `product/`, `de/`
+  and so on). These generated pages are committed, because GitHub Pages serves them as
   they are. Change the source, run the build, commit sources and generated pages together.
 - `node build.js --preview` writes a copy with relative links into `preview/` (not in git),
   for testing and screenshots.
-- Change copy in all three locale files, or the languages drift apart.
+- Change copy in both locale files, or the languages drift apart.
 
 ## Workflow (every time, in order)
 1. `git fetch origin`. Until the rebuild is merged, work on `site/rebuild-2026-11-05`.

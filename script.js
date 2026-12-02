@@ -27,7 +27,7 @@
     var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
     var want = String(prefs[0] || "").slice(0, 2).toLowerCase();
     saveLang(pageLang);
-    if (fromSite || pageLang !== "en" || (want !== "de" && want !== "fr")) return null;
+    if (fromSite || pageLang !== "en" || want !== "de") return null;
     var alt = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
     var own = document.querySelector('link[rel="alternate"][hreflang="en"]');
     if (!alt || !own) return null;

@@ -10,19 +10,19 @@ If you only want to change words, you never leave the `locales/` folder.
 
 ## Change words on any page
 
-1. Open `locales/en.json` (English), `locales/de.json` (German) or `locales/fr.json` (French).
+1. Open `locales/en.json` (English) or `locales/de.json` (German).
 2. Find the text. The file is grouped by page: `home`, `product`, `realEstate`, `insurance`, `dataCenters`, `team`, `blog`, `book`, `imprint`. Shared text is under `nav`, `cta`, `footer`, `counter`, `alert`, `building` (the labels inside the hero animation) and `logos`.
 3. Change the text between the quotes. Keep the quotes. Keep the key on the left unchanged.
 4. Run `node build.js`. Open the page. Commit.
 
-Change the same text in all three files, or the languages drift apart.
+Change the same text in both files, or the languages drift apart.
 
 Marking something as unconfirmed: write `[TO CONFIRM: what and who]` inside the text. It shows as an amber chip on the page until you remove it.
 
 Prompt for AI:
 
 ```text
-Change the wording on the AquaShield website. The text lives in locales/en.json, de.json and fr.json. Change [describe the text] to [new text] in all three languages, run node build.js, and show me the result at 390px and 1440px.
+Change the wording on the AquaShield website. The text lives in locales/en.json and de.json. Change [describe the text] to [new text] in both languages, run node build.js, and show me the result at 390px and 1440px.
 ```
 
 ## Change the live counter
@@ -34,7 +34,7 @@ Open `data/sites.json`. Each site has `buildings`, `points` (measuring points) a
 1. Copy an existing file in `content/blog/en/` and rename it. The file name becomes the URL.
 2. Fill the front matter at the top: `id` (same across languages for the same post), `slug`, `title`, `description`, `date`, `author`, `authorId` (one of `paul-beckers`, `marguerite-benoist`, `tim-baumeister`), `segment` and `segmentLabel`, `answer` (the direct answer, under 60 words), the sourced statistic (`statValue`, `statLabel`, `statSource`, `statDate`), `definition`, and up to five FAQ pairs (`faq1q`, `faq1a`, ...).
 3. Write the body in Markdown: `##` headings, paragraphs, lists, links.
-4. For German and French, add the same post under `content/blog/de/` and `content/blog/fr/` with the same `id`.
+4. For German, add the same post under `content/blog/de/` with the same `id`.
 5. Run `node build.js`.
 
 ## Change a picture
@@ -70,7 +70,7 @@ Save the video as `assets/video/launch.mp4` and a still frame as `assets/video/l
 
 ## Add photos from the lab and the field
 
-Save each photo as a WebP in `assets/img/field/`, named with a number and a short caption, for example `01-test-bench.webp` or `02-riser-in-basement.webp` (about 1200px wide, under 200 KB), then run the build. They appear in that number order in a section "From the lab and the field" on the Team page, above the people cards, and the caption is made from the file name ("Riser in basement"). The caption is the same in all three languages. With no photos in the folder the section is not on the page.
+Save each photo as a WebP in `assets/img/field/`, named with a number and a short caption, for example `01-test-bench.webp` or `02-riser-in-basement.webp` (about 1200px wide, under 200 KB), then run the build. They appear in that number order in a section "From the lab and the field" on the Team page, above the people cards, and the caption is made from the file name ("Riser in basement"). The caption is the same in both languages. With no photos in the folder the section is not on the page.
 
 ## Search engines and AI assistants
 

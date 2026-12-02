@@ -10,7 +10,7 @@ Nobody can guarantee position one. For the bare term "water leak detection" the 
 
 The terms our buyers type are a different field. "Water leak detection for commercial buildings", "for apartment buildings", "for real estate portfolios", "for property insurers" and "liquid cooling leak detection" are held by specialist vendors with ordinary websites. That field is winnable, and it is where every lead comes from. The goal for the first six months after launch:
 
-1. Position one for our own name in all three languages, with the right description shown.
+1. Position one for our own name in both languages, with the right description shown.
 2. First page for the buyer terms in section 3, starting with German, where competition is weakest.
 3. AquaShield named when someone asks an AI assistant for leak detection for a real estate portfolio, for an insurer or for a liquid-cooled data center.
 4. The bare term "water leak detection" as a long-term goal, reached through the guide pages in section 6 and through links.
@@ -21,7 +21,7 @@ Insurance comes first, because it is the sales priority.
 
 ### ICP 1: Property insurers
 
-- **Company:** property and casualty insurers and their brokers who cover residential and commercial buildings, in Germany, Switzerland, France and the US.
+- **Company:** property and casualty insurers and their brokers who cover residential and commercial buildings, in Germany, Switzerland and the US.
 - **People:** heads of property claims, risk engineering and loss prevention, underwriting leads for real estate, innovation and partnership managers.
 - **Their problem:** tap-water damage is the largest and fastest growing cost block in building insurance. German insurers paid €4.91bn in 2024 (GDV).
 - **What they search for:** how to reduce water damage claims, loss prevention technology, leak detection programs for policyholders, data for risk scoring.
@@ -75,40 +75,30 @@ No search volume figures are shown here, because we have no paid keyword tool. T
 | Insurance | Leitungswasserschäden reduzieren | Schadenhöhe Leitungswasser, Schadenprävention Leitungswasser Versicherer, Leckageerkennung Versicherung | Versicherungen |
 | Data centers | Leckageerkennung Flüssigkühlung Rechenzentrum | Kühlkreislauf Leckage erkennen | Rechenzentren |
 
-### French
-
-| Group | Main keyword | Also target | Page |
-| --- | --- | --- | --- |
-| Head term | détection de fuites d'eau | détection de fuites d'eau bâtiment, détection de fuites par IA, localisation de fuite | Home, guide page |
-| Real estate | détection de fuites d'eau immeuble | prévention dégâts des eaux immobilier, détection de fuite parc immobilier, fuite colonne montante | Immobilier |
-| Product | détection de fuites non invasive | capteur ultrasonique à pince, jumeau numérique plomberie | Produit |
-| Insurance | réduire les sinistres dégâts des eaux | gravité sinistre dégât des eaux, prévention dégâts des eaux assureur | Assurance |
-| Data centers | détection de fuites refroidissement liquide | fuite boucle de refroidissement centre de données | Centres de données |
-
 ## 4. What the site does today
 
 Done on 1 December 2026:
 
-- **Titles and descriptions** of Home, Product, Real estate, Insurance, Data centers and Blog carry the main keyword of their group, in all three languages. Before this, no title contained "water leak detection".
+- **Titles and descriptions** of Home, Product, Real estate, Insurance, Data centers and Blog carry the main keyword of their group, in both languages. Before this, no title contained "water leak detection".
 - **Structured data** on every page: organization with both offices, service area "Europe and the United States" and a list of topics. Service on Home and the three segment pages. FAQ on Product and Real estate. Article with author and dates on every post. Person for each team member. Breadcrumbs on every subpage.
-- **Language links:** canonical address and hreflang links for English, German and French on every page.
+- **Language links:** canonical address and hreflang links for English and German on every page.
 - **Sitemaps** per language, with the last change date for every post.
 - **Share previews:** image size and X card tags on every page.
 - **`llms.txt`** is the summary AI assistants read. It now says who AquaShield is for, lists the approved facts and links every blog post. The build writes it from `src/llms.txt`, so new posts appear on their own.
 - **`robots.txt`** names the crawlers of ChatGPT, Claude, Perplexity and Google's AI products and allows them.
-- **Blog:** 12 posts per language, each with a direct answer at the top, a sourced figure, a definition and questions with answers. This is the format AI assistants quote.
+- **Blog:** 13 posts per language, each with a direct answer at the top, a sourced figure, a definition and questions with answers. This is the format AI assistants quote.
 
 ## 5. What the site still lacks
 
-1. **The words "water leak" on the main pages.** Home now says "AI water leak detection for buildings" above the headline (changed on 1 December 2026, with the French line). The visible text of Product, Real estate, Insurance and Data centers still never says "water leak". Titles help, but Google weighs the visible text more.
+1. **The words "water leak" on the main pages.** Home now says "AI water leak detection for buildings" above the headline (changed on 1 December 2026). The visible text of Product, Real estate, Insurance and Data centers still never says "water leak". Titles help, but Google weighs the visible text more.
 2. **Links to the guide page** from the main pages. The guide itself is done, see section 6.
 3. **Thin main pages.** They have 230 to 340 words each. That is right for selling, and it means the blog has to carry the search traffic.
 
 ## 6. Content to add next
 
-In this order. Each one is a blog post in three languages, in the existing post format, using only approved facts.
+In this order. Each one is a blog post in both languages, in the existing post format, using only approved facts.
 
-1. **Water leak detection for buildings: six methods compared.** Done on 1 December 2026, in all three languages. The guide for the head term. It links to Product, Real estate and three other posts. Still open: a link to it from the main pages.
+1. **Water leak detection for buildings: six methods compared.** Done on 1 December 2026. The guide for the head term. It links to Product, Real estate and three other posts. Still open: a link to it from the main pages.
 2. **Water leak detection for apartment buildings: a buyer's checklist.** For ICP 2.
 3. **How insurers reduce tap-water claims: what works.** For ICP 1, with the GDV and NAIOP figures.
 4. **Leak cable or flow sensing in a liquid-cooled data center.** For ICP 3.
@@ -153,4 +143,4 @@ AI check, the same five questions each month in ChatGPT, Claude, Perplexity and 
 - The main keyword of the page is in the title, the description and the first paragraph.
 - Every figure has its source and year. Only the approved company figures appear (see `HANDOVER.md` section 3).
 - Every post links to one segment page and to Book a call.
-- Same change in all three languages.
+- Same change in both languages.

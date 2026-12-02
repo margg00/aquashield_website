@@ -11,10 +11,10 @@ segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Links das stillstehende Zifferblatt eines Wasserzählers, rechts eine lebendige Durchflusskurve, die daraus hervorgeht.
 answer: Ein intelligenter Zähler zählt, wie viel Wasser eine Einheit verbraucht hat, für die Abrechnung. Leckageerkennung beobachtet, wie Wasser durch die Steigleitungen und Versorgungsleitungen fliesst, rund um die Uhr, und lernt, wie normal aussieht. Ein Leck in einer Steigleitung oder einer Versorgungsleitung gehört zu keiner Einheit, also zeigt es sich in keinem Zähler.
-statValue: 4,91 Mrd. €
-statLabel: zahlten deutsche Versicherer 2024 für Leitungswasserschäden.
+statValue: 5,18 Mrd. €
+statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
-statDate: 2024
+statDate: 2025
 definition: Eine Messstelle ist eine Position an der Rohrinstallation, an der ein Clamp-on-Ultraschallsensor den Durchfluss misst. Anders als ein Zähler sitzt sie am gemeinsamen Netz, vor den Einheiten, dort, wo versteckte Lecks entstehen.
 faq1q: Wir haben schon intelligente Zähler. Brauchen wir das trotzdem?
 faq1a: Zähler beantworten, wer wie viel verbraucht hat. Leckageerkennung beantwortet, ob Wasser dorthin fliesst, wo es nicht hingehört. Sie erfüllen verschiedene Aufgaben, und ein verstecktes Leck im gemeinsamen Netz ist für Zähler unsichtbar.
@@ -33,7 +33,7 @@ Die Verwechslung ist verständlich. Bei beiden geht es um Wasser, Sensoren und e
 
 Stellen Sie sich eine Steigleitung vor, die zehn Wohnungen versorgt. Eine Verbindung an der Steigleitung zwischen dem 3. und dem 4. OG beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es passiert keinen Zähler, weil es nie eine Wohnung erreicht. Der Hauptzähler des Gebäudes sieht einen kleinen Anstieg, aber der Hauptzähler sieht alles, und alles schwankt von Tag zu Tag weit stärker, als eine undichte Verbindung hinzufügt. Das Leck steckt im Rauschen.
 
-Dieses Muster steht hinter dem Grossteil der Schäden, für die deutsche Versicherer im Jahr 2024 insgesamt 4,91 Mrd. € zahlten: kein geplatztes Rohr, das eine Wohnung in einer Stunde flutet, sondern ein langsames Leck, das wochenlang lief, bevor jemand einen Fleck sah.
+Dieses Muster steht hinter dem Grossteil der Schäden, für die deutsche Versicherer im Jahr 2025 insgesamt 5,18 Mrd. € zahlten: kein geplatztes Rohr, das eine Wohnung in einer Stunde flutet, sondern ein langsames Leck, das wochenlang lief, bevor jemand einen Fleck sah.
 
 ## Was Leckageerkennung anders macht
 

@@ -6,7 +6,7 @@ Static marketing site for AquaShield, served by GitHub Pages at aquashieldai.com
 
 - Plain HTML, CSS and JavaScript on the live site. No framework, no runtime dependencies.
 - One build script, `build.js`, run with Node (no packages to install). It turns the templates and the three locale files into the static pages. The generated pages are committed, so GitHub Pages needs no build step.
-- Three languages: English at `/`, German at `/de/`, French at `/fr/`.
+- Two languages: English at `/`, German at `/de/`.
 
 ## Build
 
@@ -14,7 +14,7 @@ Static marketing site for AquaShield, served by GitHub Pages at aquashieldai.com
 node build.js
 ```
 
-Writes the pages into the repo root, `de/` and `fr/`, plus the sitemaps. Run it after every change to a locale file, a template or a blog post, and commit the output together with the source.
+Writes the pages into the repo root and `de/`, plus the sitemaps. Run it after every change to a locale file, a template or a blog post, and commit the output together with the source.
 
 ```bash
 node build.js --preview
@@ -26,7 +26,7 @@ Writes the same pages into `preview/` (ignored by git) with relative links, so t
 
 | Path | What it is |
 | --- | --- |
-| `locales/en.json`, `de.json`, `fr.json` | Every string on the site, including the labels inside the hero animation and the counter. Change words here. |
+| `locales/en.json`, `de.json` | Every string on the site, including the labels inside the hero animation and the counter. Change words here. |
 | `data/sites.json` | Inputs for the live counter: site, buildings, measuring points, go-live date, leaks found. Never typed numbers. |
 | `content/blog/<lang>/*.md` | Blog posts, Markdown with front matter. |
 | `src/layout.html` | The page shell: head, header, footer. |
@@ -38,7 +38,7 @@ Writes the same pages into `preview/` (ignored by git) with relative links, so t
 | `assets/img`, `assets/video` | Web-sized images and video. |
 | `logos/` | Backer and research logos. |
 | `animations/` | Three.js scenes from the previous site, kept for click-to-load use. Not loaded by default. |
-| `index.html`, `product/`, `real-estate/`, ... `de/`, `fr/` | Generated output. Do not edit by hand, edit the source and rebuild. |
+| `index.html`, `product/`, `real-estate/`, ... `de/` | Generated output. Do not edit by hand, edit the source and rebuild. |
 | `privacy-policy.html`, `terms.html` | Legal pages, untouched by the build. |
 | `CLAIMS.md`, `COPY.md`, `SEO.md`, `REVIEW.md` | The rebuild's working documents: claim status, copy, search plan, review log. |
 
