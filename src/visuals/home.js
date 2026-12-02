@@ -5,14 +5,15 @@
     homeClampSvg(t)      a sensor snaps onto a pipe and sends waves along it
     homeLearnSvg(t)      the building's normal rhythm: a calm waveform in a soft band
     homeLocateSvg(t)     a building outline, one riser segment lights up, a pin drops
-    portfolioStageSvg(t) a block of monitored buildings, one flags, an alert card,
-                         then a check mark (wide composition plus a phone one)
+    portfolioStageSvg(t) the hero's city block, dim at first: one building lights up, then
+                         the rest in waves, at the end one riser flags and an alert card
+                         names it (wide composition plus a phone one)
 
   Each plays once when its frame gets is-playing (script.js), then idles.
   Under reduced motion the finished state shows.
 */
 
-const { n1, V, baseY, RITHVIK, camera, hull, scene3, tower, draw3d, modelLayers } = require("../model3d.js");
+const { n1, baseY, RITHVIK, camera, hull, scene3, tower, draw3d, modelLayers } = require("../model3d.js");
 
 const COS = Math.cos(Math.PI / 6);
 const ER = 1.2247, EB = 0.7071;
@@ -149,104 +150,102 @@ function homeLocateSvg(t) {
   return svgOpen("hm-locate r3", "0 0 400 300", t.home.how.steps[2].alt) + s + `</svg>`;
 }
 
-// ---------- 4. Portfolio stage: several towers in the same style, one raises an alert ----------
-// Plans are [x, z] in Rithvik's units. Each tower differs in plan, setback and height.
-const TOWERS = {
-  tee: { floors: 10, hdrZ: -1.5, core: [0, -1.5, 1.4, 1.6],
-    plan: [[-11, -4.5], [11, -4.5], [11, 1], [3, 1], [3, 6], [-3, 6], [-3, 1], [-11, 1]],
-    risers: [{ id: "a", x: -7, z: -2.6, top: 9, dir: 1 }, { id: "b", x: 7, z: -2.6, top: 9, dir: -1 }, { id: "c", x: 0, z: 3.2, top: 9, dir: 1, bz: 1.2 }] },
-  rithvik: RITHVIK,
-  slim: { floors: 22, setback: 19, hdrZ: -1, core: [0, 0, 1.4, 1.6],
-    plan: [[-5.5, -5.5], [5.5, -5.5], [5.5, 5.5], [-5.5, 5.5]],
-    upper: [[-5.5, -5.5], [2.5, -5.5], [2.5, 2.5], [-5.5, 2.5]],
-    risers: [{ id: "a", x: -2.6, z: -3.2, top: 21, dir: 1 }, { id: "b", x: 3.2, z: 3, top: 18, dir: -1 }] },
-  flag: { floors: 16, setback: 13, hdrZ: -0.5, core: [1.5, -1.2, 1.4, 1.8],
-    plan: [[-8, -5.5], [8, -5.5], [8, 1.5], [-2, 1.5], [-2, 6.5], [-8, 6.5]],
-    upper: [[-8, -5.5], [4.5, -5.5], [4.5, 1.5], [-2, 1.5], [-2, 6.5], [-8, 6.5]],
-    risers: [{ id: "a", x: -5, z: -3.2, top: 15, dir: 1 }, { id: "c", x: 2, z: -3.2, top: 15, dir: -1 }, { id: "d", x: 6.3, z: -3.2, top: 12, dir: -1 }, { id: "b", x: -4.6, z: 4.4, top: 15, dir: 1, bz: 1.1 }] },
-  low: { floors: 6, hdrZ: -1, core: [0, -1, 1.4, 1.6],
-    plan: [[-9, -4.5], [9, -4.5], [9, 4.5], [-9, 4.5]],
-    risers: [{ id: "a", x: -5.5, z: -2.4, top: 6, dir: 1 }, { id: "b", x: 0.5, z: -2.4, top: 6, dir: -1 }, { id: "c", x: 6, z: -2.4, top: 6, dir: -1 }] },
-  mid: { floors: 14, setback: 11, hdrZ: 0, core: [0, 0.5, 1.4, 1.6],
-    plan: [[-7, -6], [1, -6], [1, -1], [8, -1], [8, 5.5], [-7, 5.5]],
-    upper: [[-7, -6], [1, -6], [1, -1], [4, -1], [4, 5.5], [-7, 5.5]],
-    risers: [{ id: "a", x: -4.5, z: -3.6, top: 13, dir: 1 }, { id: "b", x: 5.5, z: 1.2, top: 10, dir: -1 }, { id: "c", x: -4.5, z: 3, top: 13, dir: 1, bz: 1.1 }] }
+// ---------- 4. Portfolio stage: the hero's city block (act 3), watched one building after another ----------
+// Same projection, grid pitch, box colours and roof nodes as the block in src/hero.js, drawn in its world units
+// inside one scaled group, so the line weights match too. Each cell is [u, d, width, depth, floors, wave]:
+// u is the screen column and d the depth row of the hero's grid (i = (u + d) / 2, j = (d - u) / 2). Wave 0 is
+// the first building to light up, the cell with a seventh entry is the one that flags at the end.
+const BLOCK = {
+  desk: [
+    [-3, -1, 150, 120, 6, 3], [-1, -1, 160, 120, 12, 2, 1], [1, -1, 150, 110, 4, 2], [3, -1, 140, 120, 7, 3],
+    [-4, 0, 150, 110, 4, 3], [-2, 0, 150, 130, 7, 2], [0, 0, 170, 130, 5, 1], [2, 0, 160, 120, 6, 1], [4, 0, 140, 120, 3, 3],
+    [-3, 1, 160, 120, 3, 3], [-1, 1, 150, 120, 4, 1], [1, 1, 160, 110, 5, 0], [3, 1, 140, 120, 3, 2]
+  ],
+  phone: [
+    [-1, -1, 150, 120, 4, 2], [1, -1, 140, 120, 5, 2],
+    [0, 0, 160, 120, 12, 1, 1],
+    [-1, 1, 150, 110, 3, 1], [1, 1, 160, 120, 5, 0]
+  ]
 };
+const WAVE = [0.5, 1.7, 2.5, 3.3]; // seconds, see the timeline in src/css/home.css
 
 function stage(t, layout) {
   const T = t.home.portfolio;
   const phone = layout === "phone";
-  const VBW = phone ? 400 : 1120, VBH = phone ? 372 : 440;
-  const order = phone ? ["rithvik", "flag", "low"] : ["tee", "rithvik", "slim", "flag", "low", "mid"];
-  // one camera for the whole row, Rithvik's direction raised to look a little down on the roofs
-  const dir = V.unit([29.4, 21, 60.5]), right = V.unit(V.cross(V.unit([-29.4, 0, -60.5]), [0, 1, 0]));
-  const target = [0, 14, 0];
-  const P = camera([target[0] + dir[0] * 260, target[1] + dir[1] * 260, target[2] + dir[2] * 260], target, 16);
-  const S = scene3(P);
-  const sc = phone ? 2.8 : 2.6;
-  const towers = order.map((key, i) => {
-    const along = (phone ? [0, 25, 52][i] - 26 : [0, 25.5, 51, 76.5, 104, 137][i] - 68.5), jitter = [0, 3, -2, 2, -1.5, 1][i] * (phone ? 0.5 : 1);
-    S.tag = i;
-    const m = tower(S, TOWERS[key], [right[0] * along + dir[0] * jitter, right[2] * along + dir[2] * jitter], sc);
-    return { key, m, i };
+  const S = 250, FH = 32, VBW = phone ? 400 : 1120, PAD = phone ? 14 : 24;
+  const P = proj(0, 0);
+  const r = Math.round;
+  const q = (x, y, z) => { const p = P(x, y, z); return `${r(p[0])} ${r(p[1])}`; };
+  const line = (...pts) => `M${pts.map((p) => q(...p)).join("L")}`;
+  const cells = BLOCK[layout].map(([u, d, w, dp, n, wave, flag], idx) => {
+    const cx = ((u + d) / 2) * S, cz = ((d - u) / 2) * S;
+    const nr = w >= 160 ? 3 : 2;
+    return { idx, wave, flag, n, h: n * FH, x0: cx - w / 2, x1: cx + w / 2, z0: cz - dp / 2, z1: cz + dp / 2, cx, cz,
+      risers: Array.from({ length: nr }, (_, i) => cx - w / 2 + (w * (i + 1)) / (nr + 1)) };
   });
-  const box = phone ? [14, 14, 372, 236] : [24, 22, 1072, 396];
-  const D = draw3d(S, box, { ay: 1 });
-  const k = D.ppu;
-  const w = { line: phone ? 0.6 : 0.7, top: 1.2, col: Math.max(1, 0.22 * k), cold: Math.max(1.4, 0.23 * k * 1.6), hot: Math.max(1, 0.19 * k * 1.4), ret: Math.max(0.9, 0.15 * k * 1.4), branch: Math.max(0.6, 0.12 * k * 1.2), collar: 0.7, edge: 0.5 };
-  const Ls = modelLayers(D, w, false);
-  let s = `<defs><linearGradient id="pfs-scan-${layout}" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3fbded" stop-opacity="0"/><stop offset="0.7" stop-color="#3fbded" stop-opacity="0.16"/><stop offset="0.96" stop-color="#9fe3ff" stop-opacity="0.5"/><stop offset="1" stop-color="#3fbded" stop-opacity="0"/></linearGradient></defs>`;
-  s += Ls.base + Ls.body;
-  // water flowing up the cold risers: one dashed path over all of them
-  let flow = "";
-  towers.forEach(({ m }) => Object.values(m.cold).forEach(([p0, p1]) => { const a = D.pt(p0), b = D.pt([p1[0], Math.min(p1[1], m.H), p1[2]]); flow += `M${n1(a[0])} ${n1(a[1])}L${n1(b[0])} ${n1(b[1])}`; }));
-  s += `<path class="pfs-flow" stroke-width="${n2(w.cold)}" d="${flow}"/>`;
-  // sensor LEDs, one path per tower, lit when the scan passes it
-  const scanFrom = -140, scanTo = VBW + 20, scanDelay = 0.3, scanDur = phone ? 1.6 : 2.2;
-  towers.forEach(({ i }) => {
-    const xs = S.prims.filter((p) => p.tag === i && p.m === "led").map((p) => D.T(p.q[0])[0]);
-    const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
-    const at = scanDelay + ((cx - scanFrom - 120) / (scanTo - scanFrom)) * scanDur;
-    s += `<path class="r3-led pfs-leds" style="--d:${n2(Math.max(0.2, at))}s" d="${D.d("led", i, 1.1)}"/>`;
-  });
-  s += Ls.front;
-
-  // the alert: Building 14, riser B, the sensor at level 8 and the riser up to level 11, floors 9 to 11
-  const fl = towers.find((x) => x.key === "flag").m;
-  const lo = fl.sensors.find((q) => q.r === "b" && q.l === 8), hi = fl.sensors.find((q) => q.r === "b" && q.l === 11);
-  let band = "";
-  for (let l = 9; l <= 11; l++) band += `M${fl.ring(fl.planAt(l), baseY(l)).map((p) => D.pt(p)).map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z`;
-  const a = D.pt(lo.axis), b = D.pt(hi.axis), c = D.pt(lo.c), led = D.pt(lo.led);
-  const segD = `M${n1(a[0])} ${n1(a[1])}L${n1(b[0])} ${n1(b[1])}`;
-  const corners = [];
-  [0, 1].forEach((i) => [0, 1].forEach((j) => [0, 1].forEach((kk) => corners.push(D.pt([lo.body[i][0], lo.body[j][1], lo.body[kk][2]])))));
-  const body = hull(corners.map((q) => [q[0], q[1]]));
-  s += `<g class="pfs-alert"><path class="r3-band" d="${band}"/>`;
-  s += `<path class="r3-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.4)}" d="${segD}"/><path class="r3-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
-  const hr = Math.max(8, 0.32 * sc * k);
-  s += `<circle class="r3-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="r3-halo r3-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>`;
-  s += `<path class="r3-hot-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="r3-hot-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
-
-  // the scan line
-  s += `<rect class="pfs-scan" x="${scanFrom}" y="0" width="140" height="${VBH}" fill="url(#pfs-scan-${layout})" style="--scan:${scanDur}s;--dx:${scanTo - scanFrom}px"/>`;
-
-  // alert card, beside the building
+  // fit: the block fills the width, the height follows (plus a strip for the card on phones)
+  const ext = cells.map((c) => [P(c.x0, 0, c.z1)[0], P(c.x1, 0, c.z0)[0], P(c.x0, c.h, c.z0)[1], P(c.x1, 0, c.z1)[1]]);
+  const X0 = Math.min(...ext.map((e) => e[0])), X1 = Math.max(...ext.map((e) => e[1]));
+  const Y0 = Math.min(...ext.map((e) => e[2])), Y1 = Math.max(...ext.map((e) => e[3]));
+  const k = r(((VBW - 2 * PAD) / (X1 - X0)) * 1000) / 1000;
   const fs = phone ? 17 : 15;
-  const longest = Math.max(T.building.length, T.detail.length);
-  const cw = Math.round(longest * fs * 0.54 + 58), ch = phone ? 78 : 70;
-  const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const cw = r(Math.max(T.building.length, T.detail.length) * fs * 0.54 + 58), ch = phone ? 78 : 70;
+  const top = phone ? PAD + ch + 14 : PAD;
+  const tx = r(PAD - X0 * k), ty = r(top - Y0 * k), VBH = r(top + (Y1 - Y0) * k + PAD);
+  const scr = (x, y, z) => { const p = P(x, y, z); return [tx + p[0] * k, ty + p[1] * k]; };
+
+  // streets: the grid lines between the cells, running out of the frame
+  let streets = "";
+  const far = 5 * S;
+  for (let c = -4.5; c <= 4.5; c++) streets += line([c * S, 0, -far], [c * S, 0, far]) + line([-far, 0, c * S], [far, 0, c * S]);
+  let w = `<path class="hx-street" d="${streets}"/>`;
+
+  let alertAt = null;
+  cells.forEach((c) => {
+    const { x0, x1, z0, z1, h } = c;
+    const face = (pts) => line(...pts) + "Z";
+    // dim shell: the hero's neighbour box
+    w += `<path class="hx-nb-l" d="${face([[x0, 0, z1], [x1, 0, z1], [x1, h, z1], [x0, h, z1]])}"/>` +
+      `<path class="hx-nb-r" d="${face([[x1, 0, z0], [x1, 0, z1], [x1, h, z1], [x1, h, z0]])}"/>` +
+      `<path class="hx-nb-roof" d="${face([[x0, h, z0], [x1, h, z0], [x1, h, z1], [x0, h, z1]])}"/>`;
+    let fl = "", back = line([x0, 0, z0], [x0, h, z0]);
+    for (let f = 1; f < c.n; f++) { fl += line([x0, f * FH, z1], [x1, f * FH, z1], [x1, f * FH, z0]); back += line([x0, f * FH, z1], [x0, f * FH, z0], [x1, f * FH, z0]); }
+    w += `<path class="hx-nb-floor" d="${fl}"/>`;
+    // watched: glass tint and bright edges, the far slab edges, the risers on their main, the sensors (the riser
+    // path again, dashed into dots in home.css, which knows the floor height), the roof node
+    const risers = c.risers.map((x) => line([x, 0, c.cz], [x, h, c.cz])).join("");
+    const main = line([x0, 0, c.cz], [c.risers[c.risers.length - 1], 0, c.cz]);
+    const node = P(c.cx, h, c.cz), el = (cls, rad) => `<ellipse class="${cls}" cx="${r(node[0])}" cy="${r(node[1])}" rx="${n1(ER * rad)}" ry="${n1(EB * rad)}"/>`;
+    w += `<g class="pfc-on" style="--d:${n2(WAVE[c.wave] + (c.idx % 4) * 0.11)}s">` +
+      `<path class="pfc-glass" d="${face([[x0, h, z0], [x1, h, z0], [x1, 0, z0], [x1, 0, z1], [x0, 0, z1], [x0, h, z1]])}${line([x1, h, z1], [x0, h, z1])}${line([x1, h, z1], [x1, h, z0])}${line([x1, h, z1], [x1, 0, z1])}"/>` +
+      `<path class="pfc-in" d="${back}"/><path class="pfc-riser" d="${main}${risers}"/><path class="pfc-sens" d="${risers}"/>` +
+      el("hx-node-ring", 12) + el("hx-node", 8) + `</g>`;
+    if (c.flag) {
+      // the alert: riser B between its sensors at floors 8 and 11, floors 9 to 11 marked, the roof node red
+      const x = c.risers[1], ya = 7.5 * FH, yb = 10.5 * FH, y0 = 8 * FH, y1 = 11 * FH;
+      const seg = line([x, ya, c.cz], [x, yb, c.cz]), lo = P(x, ya, c.cz), hi = P(x, yb, c.cz);
+      const dot = (cls, at, rad) => `<circle class="${cls}" cx="${r(at[0])}" cy="${r(at[1])}" r="${rad}"/>`;
+      w += `<g class="pfs-alert"><path class="r3-band" d="${face([[x0, y1, z0], [x1, y1, z0], [x1, y0, z0], [x1, y0, z1], [x0, y0, z1], [x0, y1, z1]])}"/>` +
+        `<path class="r3-seg-glow" pathLength="1" d="${seg}"/><path class="r3-seg" pathLength="1" d="${seg}"/>` +
+        dot("r3-halo", lo, 15) + dot("r3-halo r3-halo-2", lo, 15) + dot("hx-dot", lo, 7) + dot("hx-dot", hi, 7) + el("hx-dot", 8) + `</g>`;
+      alertAt = { mid: scr(x, (ya + yb) / 2, c.cz), right: scr(x1, 0, z0)[0] };
+    }
+  });
+  let s = `<g transform="translate(${tx} ${ty}) scale(${k})">${w}</g>`;
+
+  // alert card: beside the building on wide screens, in its own strip above the block on phones
+  const mid = alertAt.mid.map(r);
   let cx, cy, leader;
   if (phone) {
-    cx = Math.round((VBW - cw) / 2); cy = VBH - ch - 16;
-    leader = `M${n1(mid[0])} ${n1(mid[1])}V${n1(cy)}`;
+    cx = r((VBW - cw) / 2); cy = PAD;
+    leader = `M${mid[0]} ${mid[1]}V${cy + ch}`;
   } else {
-    const fr = Math.max(...S.prims.filter((p) => p.tag === 3).map((p) => p.q.map((q) => D.T(q)[0])).flat());
-    cx = Math.round(fr + 18); cy = Math.round(mid[1] - ch / 2);
-    leader = `M${n1(mid[0] + 6)} ${n1(mid[1])}H${cx}`;
+    cx = r(alertAt.right + 22); cy = r(mid[1] - ch / 2);
+    leader = `M${mid[0]} ${mid[1]}H${cx}`;
   }
-  s += `<g class="pfs-card"><path class="pfs-leader" d="${leader}"/><circle class="pfs-leader-dot" cx="${n1(mid[0])}" cy="${n1(mid[1])}" r="3"/>`;
-  s += `<rect class="pfs-card-bg" x="${cx}" y="${cy}" width="${cw}" height="${ch}" rx="12"/>`;
-  s += `<circle class="pfs-card-dot" cx="${cx + 22}" cy="${cy + ch / 2 - 11}" r="5"/><text class="pfs-card-title" x="${cx + 36}" y="${cy + ch / 2 - 5}" style="font-size:${fs + 1}px">${esc(T.building)}</text><text class="pfs-card-text" x="${cx + 36}" y="${cy + ch / 2 + 18}" style="font-size:${fs}px">${esc(T.detail)}</text></g>`;
+  s += `<g class="pfs-card"><path class="pfs-leader" d="${leader}"/><circle class="pfs-leader-dot" cx="${mid[0]}" cy="${mid[1]}" r="3"/>` +
+    `<rect class="pfs-card-bg" x="${cx}" y="${cy}" width="${cw}" height="${ch}" rx="12"/>` +
+    `<circle class="pfs-card-dot" cx="${cx + 22}" cy="${cy + ch / 2 - 11}" r="5"/><text class="pfs-card-title" x="${cx + 36}" y="${cy + ch / 2 - 5}" style="font-size:${fs + 1}px">${esc(T.building)}</text><text class="pfs-card-text" x="${cx + 36}" y="${cy + ch / 2 + 18}" style="font-size:${fs}px">${esc(T.detail)}</text></g>`;
   return `<svg class="pf-svg pf-${layout}" viewBox="0 0 ${VBW} ${VBH}" role="img" aria-label="${esc(T.alt)}" focusable="false">${s}</svg>`;
 }
 
