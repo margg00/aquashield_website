@@ -283,6 +283,7 @@
     [".hm-play", ""],
     [".pf-stage", ""],
     [".vis-ml", ""],
+    [".twin-model-figure", ""],
     [".anchor-stat", ".anchor-bar"],
     [".ins-timeline", "svg"],
     [".ins-book-visual", ".media"],

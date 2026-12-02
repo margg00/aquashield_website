@@ -1,0 +1,27 @@
+/* =========================================================
+   Product page: the digital twin drawing (src/visuals/product.js).
+   The tower's colours are the shared .r3-* rules in home.css. Each part carries its own
+   delay (--d) and duration (--t), set in product.js. The reveal plays once and holds.
+   ========================================================= */
+.tw-svg { display: block; width: 100%; height: auto; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 28px; background: radial-gradient(75% 70% at 50% 45%, #0f1c2b 0%, #0a1420 60%, #08111d 100%); }
+.tw-grid { fill: none; stroke: #56758b; stroke-opacity: 0.18; stroke-width: 0.7; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tw-d { stroke-dasharray: 1; }
+  body.has-reveal .twin-model-figure:not(.is-playing) .tw-f,
+  body.has-reveal .twin-model-figure:not(.is-playing) .tw-fl { opacity: 0; }
+  body.has-reveal .twin-model-figure:not(.is-playing) .tw-d,
+  body.has-reveal .twin-model-figure:not(.is-playing) .r3-seg,
+  body.has-reveal .twin-model-figure:not(.is-playing) .r3-seg-glow { stroke-dashoffset: 1; }
+
+  .twin-model-figure.is-playing .tw-f { animation: tw-fade var(--t, 0.5s) ease-out var(--d, 0s) both; }
+  .twin-model-figure.is-playing .tw-fl { animation: tw-drop 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s) both; }
+  .twin-model-figure.is-playing .tw-d { animation: tw-draw var(--t, 1s) linear var(--d, 0s) both; }
+  .twin-model-figure.is-playing .tw-seg path { animation: tw-draw 1s cubic-bezier(0.4, 0, 0.2, 1) var(--d, 0s) both; }
+  .twin-model-figure.is-playing .r3-halo { animation: tw-halo 1.8s ease-out var(--d, 0s) infinite both; }
+  .twin-model-figure.is-playing .r3-halo-2 { animation-delay: calc(var(--d, 0s) + 0.9s); }
+}
+@keyframes tw-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tw-drop { from { opacity: 0; transform: translateY(-7px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes tw-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes tw-halo { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: scale(2.3); } }

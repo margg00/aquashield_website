@@ -1484,7 +1484,6 @@ body.has-reveal .pin-on .problem-band [data-reveal] { opacity: 1; transform: non
 .twin-model-copy h2 { max-width: 16ch; }
 .twin-model-copy p { margin-top: 16px; max-width: 44ch; color: var(--text-secondary); font-size: var(--fs-lead); line-height: 1.55; }
 .twin-model-figure { margin: 0; justify-self: center; width: 100%; max-width: 440px; }
-.twin-model-figure img { display: block; width: 100%; height: auto; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 28px; background: #000; }
 @media (min-width: 900px) { .twin-model-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 64px; } }
 
 /* ---------- Real estate: the live line under the sample alert, the four steps as a timeline ---------- */
