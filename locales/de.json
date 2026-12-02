@@ -9,7 +9,15 @@
   "service": {
     "name": "AquaShield Leckageerkennung und Ortung",
     "type": "KI-Leckageerkennung und Ortung für Gebäude",
-    "topics": ["Leckageerkennung", "Leckageortung", "nicht-invasive Leckageerkennung", "Clamp-on-Ultraschall-Durchflusssensoren", "Leitungswasserschäden", "digitaler Zwilling der Rohrinstallation", "Leckageerkennung für Flüssigkühlung"]
+    "topics": [
+      "Leckageerkennung",
+      "Leckageortung",
+      "nicht-invasive Leckageerkennung",
+      "Clamp-on-Ultraschall-Durchflusssensoren",
+      "Leitungswasserschäden",
+      "digitaler Zwilling der Rohrinstallation",
+      "Leckageerkennung für Flüssigkühlung"
+    ]
   },
   "nav": {
     "home": "Start",
@@ -104,7 +112,7 @@
       {
         "from": "89.000 $",
         "to": "2.000 $",
-        "label": "Kosten pro Leckereignis",
+        "label": "Durchschnittliche Kosten pro Leckereignis",
         "line": "in unseren Simulationen"
       }
     ]
@@ -193,7 +201,7 @@
     },
     "problem": {
       "eyebrow": "Das Problem",
-      "h2": "Wasser ist das eine Gebäudesystem, <br>das Sie nicht sehen können.",
+      "h2": "Wasser ist das einzige Gebäudesystem, <br>das Sie nicht sehen können.",
       "stats": [
         {
           "value": "4.669 €",
@@ -213,7 +221,7 @@
           "confirm": false
         }
       ],
-      "line": "Belegung, Energie und HLK haben Dashboards. Wasser wartet auf den Anruf eines Mieters, einen Fleck an der Decke oder eine Pfütze auf dem Boden."
+      "line": "Strom, Gas und HLK haben Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke."
     },
     "how": {
       "h2": "Vom Rohr zum Alarm in drei Schritten.",
@@ -237,41 +245,23 @@
     },
     "who": {
       "h2": "Gebaut für die Menschen, die den Anruf bekommen.",
-      "industries": {
-        "label": "Branchen",
-        "items": [
-          {
-            "name": "Grosse Wohnportfolios",
-            "text": "Jede Steigleitung in jedem Gebäude, überwacht auf einem Bildschirm.",
-            "key": "real-estate"
-          },
-          {
-            "name": "Gewerbeimmobilien",
-            "text": "Büro, Handel und gemischte Nutzung. Lecks gefunden, bevor Mieter und Betrieb sie spüren.",
-            "key": "real-estate"
-          },
-          {
-            "name": "Rechenzentren",
-            "text": "Durchflussmessung pro Rack bei Flüssigkeitskühlung.",
-            "key": "data-centers"
-          }
-        ]
-      },
-      "actors": {
-        "label": "Für wen",
-        "items": [
-          {
-            "name": "Portfolio-Eigentümer und Betreiber",
-            "text": "Lecks geortet, bevor der Mieter anruft.",
-            "key": "real-estate"
-          },
-          {
-            "name": "Versicherer",
-            "text": "Kürzere Schäden und Live-Risikodaten aus versicherten Gebäuden.",
-            "key": "insurance"
-          }
-        ]
-      }
+      "items": [
+        {
+          "name": "Immobilienportfolios",
+          "text": "Jede Steigleitung in jedem Gebäude, überwacht auf einem Bildschirm.",
+          "key": "real-estate"
+        },
+        {
+          "name": "Versicherer",
+          "text": "Kürzere Schäden und Live-Risikodaten aus versicherten Gebäuden.",
+          "key": "insurance"
+        },
+        {
+          "name": "Rechenzentren",
+          "text": "Durchflussmessung pro Rack bei Flüssigkeitskühlung.",
+          "key": "data-centers"
+        }
+      ]
     },
     "portfolio": {
       "h2": "Eine Ansicht für Ihr ganzes Portfolio.",
@@ -299,7 +289,7 @@
   },
   "product": {
     "h1": "So funktioniert AquaShield",
-    "lead": "Die Sensoren werden aussen an Ihre Rohre geklemmt, und unsere Modelle lernen, wie Wasser durch jedes Gebäude fliesst. Weicht der Verlauf davon ab, erfährt Ihr Team, welche Steigleitung und welches Stockwerk zu prüfen sind.",
+    "lead": "Die Sensoren werden aussen an Ihre Rohre geklemmt, und unsere Modelle lernen, wie Wasser durch jedes Gebäude fliesst. Erkennen wir ein Leck, erhält Ihr Team einen klaren Ort für die Reparatur.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on-Sensor",
@@ -309,17 +299,22 @@
         "alert": "Alarm: Strang B",
         "legendOk": "Normaler Durchfluss",
         "legendAlert": "Abweichung",
-        "alt": "Diagramm: Ein Clamp-on-Sensor an einem Rohr sendet Messwerte in ein Live-Durchflussdiagramm mit gelernter Baseline, eine Abweichung wird im digitalen Zwilling des Gebäudes verortet und als Alarm gemeldet."
+        "alt": "Diagramm: Ein Clamp-on-Sensor an einem Rohr sendet Messwerte in ein Live-Durchflussdiagramm mit gelernter Baseline, eine Abweichung wird im digitalen Zwilling des Gebäudes verortet und als Alarm gemeldet.",
+        "steps": [
+          "Montieren",
+          "Erkennen",
+          "Orten"
+        ]
       }
     },
     "install": {
       "h2": "Wie läuft eine Installation ab?",
       "text": "Jeder Sensor lässt sich in jedem Gebäude nachrüsten, ohne das Wasser abzustellen. Ihr eigenes Team kann die Sensoren im ganzen Portfolio einfach montieren.",
-      "visualAlt": "Diagramm: Clamp-on-Sensoren an einer Steigleitung und an der Versorgungsleitung, die sie speist.",
+      "visualAlt": "Diagramm: Clamp-on-Sensoren an einer Steigleitung und an einem Abzweig.",
       "labels": {
         "riser": "Steigleitung",
         "ultrasonic": "Clamp-on-Sensor",
-        "supply": "Versorgungsleitung"
+        "supply": "Abzweig"
       }
     },
     "data": {
@@ -330,23 +325,9 @@
         "actual": "Live-Durchfluss"
       }
     },
-    "precision": {
-      "h2": "Wie genau ist die Ortung?",
-      "text": "Bis zur Steigleitung oder zum Gebäudeabschnitt, damit die Suche auf den richtigen Stockwerken beginnt."
-    },
     "ml": {
       "h2": "Messstellen",
       "visualAlt": "Messstellen, jede mit ihrem gelernten Normalverlauf und dem Live-Durchfluss. Eine Steigleitung weicht ab und wird markiert."
-    },
-    "sensors": {
-      "h2": "Der Sensor",
-      "intro": "Er misst den Durchfluss durch die Rohrwand, das Rohr wird nie geöffnet.",
-      "visual": {
-        "sensor": "Clamp-on-Sensor",
-        "signal": "Signal durch die Rohrwand",
-        "flow": "Durchfluss",
-        "alt": "Ein Clamp-on-Sensor aussen an einem Rohr. Sein Signal durchquert das Wasser, das darin fliesst."
-      }
     },
     "twin": {
       "h2": "Der digitale Zwilling",
@@ -387,8 +368,8 @@
       "legendAlert": "Alarm"
     },
     "story": {
-      "h2": "Die meisten Lecks findet ein Mieter.",
-      "text": "Meist durch einen Anruf oder eine fleckige Decke, Tage oder Wochen nach Beginn. AquaShield überwacht jede Steigleitung und schickt Ihrem Team einen Alarm wie diesen."
+      "h2": "Die meisten Lecks findet ein Mieter oder eine stark gestiegene Wasserrechnung.",
+      "text": "Meist Tage oder Wochen nach Beginn. AquaShield überwacht jede Steigleitung und schickt Ihrem Team einen Alarm wie diesen."
     },
     "anchor": {
       "h2": "Ein Schadenfall bezahlt die Überwachung.",

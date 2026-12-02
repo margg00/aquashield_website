@@ -282,6 +282,7 @@
     [".dc-path", ""],
     [".hm-play", ""],
     [".pf-stage", ""],
+    [".vis-ml", ""],
     [".anchor-stat", ".anchor-bar"],
     [".ins-timeline", "svg"],
     [".ins-book-visual", ".media"],

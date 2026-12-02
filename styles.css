@@ -1154,10 +1154,14 @@ body.nav-open { overflow: hidden; }
   .vi-unit-led { animation: vi-led 3.1s ease-in-out infinite; }
   .vi-ring { animation: hb-ring 3.2s ease-out infinite; }
   .vi-pulse { animation: hb-pulse 2.4s ease-out infinite; }
-  .vi-tile-live { animation: vi-draw 6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
-  .vi-tile-bad .vi-tile-dot { animation: live-dot 1.6s ease-in-out infinite; }
+  /* data tiles: all six lines draw together, once, and hold */
+  body.has-reveal .vis-ml:not(.is-playing) .vi-tile-live { stroke-dashoffset: 1; }
+  body.has-reveal .vis-ml:not(.is-playing) .chart-flag { opacity: 0; }
+  .vis-ml.is-playing .vi-tile-live { animation: vi-draw-once 1.8s cubic-bezier(0.3, 0, 0.2, 1) both; }
+  .vis-ml.is-playing .chart-flag { animation: vi-fade 0.4s ease-out 1.7s both; }
 }
-@keyframes vi-draw { 0% { stroke-dashoffset: 1; } 45%, 92% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
+@keyframes vi-draw-once { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes vi-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes vi-beam { 0% { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
 @keyframes vi-wave { 0% { transform: scale(0.4); opacity: 0.9; } 100% { transform: scale(2.4); opacity: 0; } }
 @keyframes vi-led { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
@@ -1204,9 +1208,10 @@ body.nav-open { overflow: hidden; }
 :lang(de) .problem-value, :lang(fr) .problem-value { font-size: clamp(2rem, 1rem + 2vw, 2.8rem); }
 .problem-label { margin-top: 10px; color: var(--text-secondary); font-size: 1.02rem; }
 .problem-tile .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.78rem; }
-.problem-line { max-width: none; font-size: clamp(1.4rem, 0.9rem + 2vw, 2.45rem); }
-:lang(de) .problem-line { font-size: clamp(1.4rem, 0.6rem + 1.45vw, 1.9rem); }
-:lang(fr) .problem-line { font-size: clamp(1.4rem, 0.7rem + 1.55vw, 2.08rem); }
+.problem-line { max-width: none; font-size: clamp(1.4rem, 0.7rem + 1.7vw, 2.1rem); }
+:lang(de) .problem-line { font-size: clamp(1.3rem, 0.55rem + 1.3vw, 1.7rem); }
+/* the German heading is longer: give it room so it stays on two lines and the pinned band still fits a 720px screen */
+:lang(de) .problem-band .section-head, :lang(de) .problem-band h2 { max-width: 900px; }
 .pb-line { fill: none; stroke: var(--anomaly); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
 .pb-area { fill: rgb(var(--anomaly-rgb) / 0.12); }
 .pb-dot { fill: var(--anomaly); }
@@ -1398,7 +1403,9 @@ body.has-reveal .pin-on .problem-band [data-reveal] { opacity: 1; transform: non
 .ph-pulse-glow { fill: rgb(var(--accent-rgb) / 0.25); offset-distance: 100%; offset-rotate: 0deg; }
 .vis-product-hero .vi-text, .vis-product-hero .vi-text-muted { font-size: 13.5px; }
 .vis-product-hero .ph-chip-text { font-size: 13.5px; }
-@media (max-width: 639px) { .vis-product-hero .vi-labels, .vis-product-hero .ph-alert { display: none; } }
+.ph-step { fill: #fff; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+.ph-step-num { fill: var(--accent); font-size: 0.82em; font-weight: 700; letter-spacing: 0.06em; }
+@media (max-width: 639px) { .vis-product-hero .vi-labels, .vis-product-hero .ph-alert { display: none; } .ph-step { font-size: 20px; } }
 @media (prefers-reduced-motion: no-preference) {
   .ph-pulse, .ph-pulse-glow { animation: ph-travel 6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
   .ph-arc { animation: ph-arc 6s ease-out infinite; }
@@ -1427,7 +1434,6 @@ body.has-reveal .pin-on .problem-band [data-reveal] { opacity: 1; transform: non
 .ss-tx-face { stroke: var(--accent-bright); stroke-width: 2; stroke-linecap: round; }
 .ss-text-path { fill: #bfe9ff; font-weight: 700; }
 .ss-dt { fill: var(--accent-bright); font-weight: 700; }
-@media (max-width: 639px) { .vis-sensor .vi-labels { display: none; } }
 @media (prefers-reduced-motion: no-preference) {
   .ss-pulse { animation: vi-beam 2.4s linear infinite; }
   .ss-ripple { animation: ss-ripple 2.4s ease-out infinite; }
@@ -1472,11 +1478,8 @@ body.has-reveal .pin-on .problem-band [data-reveal] { opacity: 1; transform: non
 }
 .sk-label { fill: rgba(255, 255, 255, 0.78); font: 500 16px Inter, system-ui, sans-serif; }
 .sk-label-strong { fill: #fff; font-weight: 700; }
-.media-sensor { aspect-ratio: 640 / 330; }
 
 /* ---------- Product: the sensor close-up and the real twin model ---------- */
-.sensor-head { max-width: 640px; margin-inline: auto; text-align: center; }
-.sensor-section .media-sensor { max-width: 960px; margin-inline: auto; }
 .twin-model-grid { display: grid; gap: 32px; align-items: center; }
 .twin-model-copy h2 { max-width: 16ch; }
 .twin-model-copy p { margin-top: 16px; max-width: 44ch; color: var(--text-secondary); font-size: var(--fs-lead); line-height: 1.55; }

@@ -12,7 +12,7 @@
   Under reduced motion the finished state shows.
 */
 
-const { n1, V, baseY, RITHVIK, camera, hull, scene3, tower, draw3d, modelLayers, pinPath } = require("../model3d.js");
+const { n1, V, baseY, RITHVIK, camera, hull, scene3, tower, draw3d, modelLayers } = require("../model3d.js");
 
 const COS = Math.cos(Math.PI / 6);
 const ER = 1.2247, EB = 0.7071;
@@ -146,8 +146,6 @@ function homeLocateSvg(t) {
   s += `<path class="r3-seg-glow" pathLength="1" stroke-width="${n2(w.cold * 3.6)}" d="${segD}"/><path class="r3-seg" pathLength="1" stroke-width="${n2(w.cold * 1.5)}" d="${segD}"/>`;
   s += `<g class="hm-lc-hot"><circle class="r3-halo" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/><circle class="r3-halo r3-halo-2" cx="${n1(c[0])}" cy="${n1(c[1])}" r="${n1(hr)}"/>` +
     `<path class="r3-hot-body" d="M${body.map((q) => `${n1(q[0])} ${n1(q[1])}`).join("L")}Z"/><circle class="r3-hot-led" cx="${n1(led[0])}" cy="${n1(led[1])}" r="1.6"/></g>`;
-  const mid = [a[0] + (b[0] - a[0]) * 0.85, a[1] + (b[1] - a[1]) * 0.85]; // high on the segment, so the pin leaves it in view
-  s += `<g class="hm-pin"><path class="hm-pin-body" d="${pinPath(mid, 30)}"/><circle class="hm-pin-hole" cx="${n1(mid[0])}" cy="${n1(mid[1] - 30 + 10.8)}" r="3.8"/></g>`;
   return svgOpen("hm-locate r3", "0 0 400 300", t.home.how.steps[2].alt) + s + `</svg>`;
 }
 

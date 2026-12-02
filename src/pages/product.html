@@ -34,48 +34,7 @@
       </div>
     </section>
 
-    <section class="section sensor-section" aria-labelledby="sensors-title">
-      <div class="container">
-        <div class="section-head sensor-head">
-          <h2 id="sensors-title">{{product.sensors.h2}}</h2>
-          <p>{{product.sensors.intro}}</p>
-        </div>
-        <div class="media media-vis media-sensor">
-          {{{sensorSvg}}}
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" aria-labelledby="precision-title">
-      <div class="container split">
-        <div>
-          <div class="section-head">
-            <h2 id="precision-title">{{product.precision.h2}}</h2>
-            <p>{{product.precision.text}}</p>
-          </div>
-        </div>
-        <div>
-          <div class="media media-vis media-twin">
-            {{{twinSvg}}}
-          </div>
-          <p class="media-caption">{{product.twin.text}}</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section twin-model" aria-labelledby="twin-model-title">
-      <div class="container twin-model-grid">
-        <div class="twin-model-copy">
-          <h2 id="twin-model-title">{{product.twinModel.h2}}</h2>
-          <p>{{product.twinModel.caption}}</p>
-        </div>
-        <figure class="twin-model-figure" data-reveal>
-          <img src="{{base}}assets/img/product/twin-model.webp" srcset="{{base}}assets/img/product/twin-model-700.webp 560w, {{base}}assets/img/product/twin-model.webp 900w" sizes="(min-width: 900px) 440px, calc(100vw - 32px)" width="900" height="1210" alt="{{product.twinModel.alt}}" loading="lazy" decoding="async">
-        </figure>
-      </div>
-    </section>
-
-    <section class="section section-alt" aria-labelledby="data-title">
+    <section class="section" aria-labelledby="data-title">
       <div class="container split split-reverse">
         <div>
           <div class="section-head">
@@ -88,6 +47,18 @@
             {{{mlSvg}}}
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-alt twin-model" aria-labelledby="twin-model-title">
+      <div class="container twin-model-grid">
+        <div class="twin-model-copy">
+          <h2 id="twin-model-title">{{product.twinModel.h2}}</h2>
+          <p>{{product.twinModel.caption}}</p>
+        </div>
+        <figure class="twin-model-figure" data-reveal>
+          <img src="{{base}}assets/img/product/twin-model.webp" srcset="{{base}}assets/img/product/twin-model-700.webp 560w, {{base}}assets/img/product/twin-model.webp 900w" sizes="(min-width: 900px) 440px, calc(100vw - 32px)" width="900" height="1210" alt="{{product.twinModel.alt}}" loading="lazy" decoding="async">
+        </figure>
       </div>
     </section>
 

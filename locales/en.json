@@ -9,7 +9,15 @@
   "service": {
     "name": "AquaShield leak detection and localization",
     "type": "AI leak detection and localization for buildings",
-    "topics": ["water leak detection", "leak localization", "non-invasive leak detection", "clamp-on ultrasonic flow sensors", "water damage in buildings", "digital twin of building plumbing", "liquid cooling leak detection"]
+    "topics": [
+      "water leak detection",
+      "leak localization",
+      "non-invasive leak detection",
+      "clamp-on ultrasonic flow sensors",
+      "water damage in buildings",
+      "digital twin of building plumbing",
+      "liquid cooling leak detection"
+    ]
   },
   "nav": {
     "home": "Home",
@@ -104,7 +112,7 @@
       {
         "from": "$89k",
         "to": "$2k",
-        "label": "Cost per leak event",
+        "label": "Average cost per leak event",
         "line": "in our simulations"
       }
     ]
@@ -193,7 +201,7 @@
     },
     "problem": {
       "eyebrow": "The problem",
-      "h2": "Water is the one building system <br>you cannot see.",
+      "h2": "Water is the only building system <br>you cannot see.",
       "stats": [
         {
           "value": "$89k",
@@ -213,7 +221,7 @@
           "confirm": false
         }
       ],
-      "line": "Occupancy, energy and HVAC have dashboards. Water waits for a tenant call, a ceiling stain or a puddle on the floor."
+      "line": "Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry tenant call or a ceiling stain."
     },
     "how": {
       "h2": "From pipe to alert in three steps.",
@@ -237,41 +245,23 @@
     },
     "who": {
       "h2": "Built for the people who get the call.",
-      "industries": {
-        "label": "Industries",
-        "items": [
-          {
-            "name": "Large residential portfolios",
-            "text": "Every riser of every building, watched from one screen.",
-            "key": "real-estate"
-          },
-          {
-            "name": "Commercial real estate",
-            "text": "Offices, retail and mixed use. Leaks found before tenants and operations feel them.",
-            "key": "real-estate"
-          },
-          {
-            "name": "Data centers",
-            "text": "Flow sensing per rack for liquid cooling.",
-            "key": "data-centers"
-          }
-        ]
-      },
-      "actors": {
-        "label": "Who it serves",
-        "items": [
-          {
-            "name": "Portfolio owners and operators",
-            "text": "Leaks located before the tenant calls.",
-            "key": "real-estate"
-          },
-          {
-            "name": "Insurers",
-            "text": "Shorter losses and live risk data from insured buildings.",
-            "key": "insurance"
-          }
-        ]
-      }
+      "items": [
+        {
+          "name": "Real estate portfolios",
+          "text": "Every riser of every building, watched from one screen.",
+          "key": "real-estate"
+        },
+        {
+          "name": "Insurers",
+          "text": "Shorter losses and live risk data from insured buildings.",
+          "key": "insurance"
+        },
+        {
+          "name": "Data centers",
+          "text": "Flow sensing per rack for liquid cooling.",
+          "key": "data-centers"
+        }
+      ]
     },
     "portfolio": {
       "h2": "One view of your whole portfolio.",
@@ -299,7 +289,7 @@
   },
   "product": {
     "h1": "How AquaShield works",
-    "lead": "Sensors clamp onto your pipes, and our models learn how water moves through each building. When that pattern changes, your team gets the riser and the floor to check.",
+    "lead": "Sensors clamp onto your pipes, and our models learn how water moves through each building. When we detect a leak, your team receives a clear location for the repair.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on sensor",
@@ -309,17 +299,22 @@
         "alert": "Alert: riser B",
         "legendOk": "Normal flow",
         "legendAlert": "Deviation",
-        "alt": "Diagram: a clamp-on sensor on a pipe sends readings into a live-flow chart with its learned baseline, a deviation is placed on the building's digital twin and raised as an alert."
+        "alt": "Diagram: a clamp-on sensor on a pipe sends readings into a live-flow chart with its learned baseline, a deviation is placed on the building's digital twin and raised as an alert.",
+        "steps": [
+          "Install",
+          "Detect",
+          "Localize"
+        ]
       }
     },
     "install": {
       "h2": "What does an install look like?",
       "text": "Each sensor retrofits to any building without the need to shut off the water. Your own team can easily install them across the portfolio.",
-      "visualAlt": "Diagram: clamp-on sensors on a riser and on the supply line that feeds it.",
+      "visualAlt": "Diagram: clamp-on sensors on a riser and on a branch.",
       "labels": {
         "riser": "Riser",
         "ultrasonic": "Clamp-on sensor",
-        "supply": "Supply line"
+        "supply": "Branch"
       }
     },
     "data": {
@@ -330,23 +325,9 @@
         "actual": "Live flow"
       }
     },
-    "precision": {
-      "h2": "How precise is the localization?",
-      "text": "To the riser or the building section, so the search starts on the right floors."
-    },
     "ml": {
       "h2": "Measuring points",
       "visualAlt": "Measuring points, each with its learned baseline band and live flow. One riser departs from its baseline and is flagged."
-    },
-    "sensors": {
-      "h2": "The sensor",
-      "intro": "It reads the flow through the pipe wall, so the pipe is never opened.",
-      "visual": {
-        "sensor": "Clamp-on sensor",
-        "signal": "Signal through the pipe wall",
-        "flow": "Flow",
-        "alt": "A clamp-on sensor on the outside of a pipe. Its signal crosses the water flowing inside."
-      }
     },
     "twin": {
       "h2": "The digital twin",
@@ -387,8 +368,8 @@
       "legendAlert": "Alert"
     },
     "story": {
-      "h2": "Most leaks are found by a tenant.",
-      "text": "Usually through a call or a stained ceiling, days or weeks after the leak started. AquaShield watches every riser and sends your team an alert like this one."
+      "h2": "Most leaks are found by a tenant or a strong increase in the water bill.",
+      "text": "Usually days or weeks after the leak started. AquaShield watches every riser and sends your team an alert like this one."
     },
     "anchor": {
       "h2": "One claim pays for the monitoring.",

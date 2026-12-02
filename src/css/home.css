@@ -185,15 +185,12 @@
 
 /* 3 locate */
 .hm-vis.hm-vis-3d { background: radial-gradient(75% 70% at 50% 45%, #0f1c2b 0%, #0a1420 60%, #08111d 100%); }
-.hm-pin-body { fill: var(--anomaly); stroke: #08111d; stroke-width: 1.5; }
-.hm-pin-hole { fill: #08111d; }
 
 @media (prefers-reduced-motion: no-preference) {
   body.has-reveal .hm-play:not(.is-playing) .hm-sensor,
   body.has-reveal .hm-play:not(.is-playing) .hm-learn-in,
   body.has-reveal .hm-play:not(.is-playing) .hm-lc-hot,
-  body.has-reveal .hm-play:not(.is-playing) .r3-band,
-  body.has-reveal .hm-play:not(.is-playing) .hm-pin { opacity: 0; }
+  body.has-reveal .hm-play:not(.is-playing) .r3-band { opacity: 0; }
   body.has-reveal .hm-play:not(.is-playing) .hm-live,
   body.has-reveal .hm-play:not(.is-playing) .r3-seg,
   body.has-reveal .hm-play:not(.is-playing) .r3-seg-glow { stroke-dashoffset: 1; }
@@ -212,14 +209,12 @@
   .hm-play.is-playing .r3-halo-2 { animation-delay: 2.2s; }
   .hm-play.is-playing .r3-seg, .hm-play.is-playing .r3-seg-glow { animation: hm-draw-up 1s cubic-bezier(0.4, 0, 0.2, 1) 1.7s both; }
   .hm-play.is-playing .r3-band { animation: hm-fade 0.6s ease-out 2.4s both; }
-  .hm-play.is-playing .hm-pin { animation: hm-pin 0.8s cubic-bezier(0.3, 1.4, 0.5, 1) 2.8s both; }
 }
 @keyframes hm-drop { from { opacity: 0; transform: translateY(-44px); } 60% { opacity: 1; } to { opacity: 1; transform: translateY(0); } }
 @keyframes hm-led { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
 @keyframes hm-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes hm-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes hm-drift { from { transform: translateX(0); } to { transform: translateX(-170px); } }
-@keyframes hm-pin { from { opacity: 0; transform: translateY(-60px); } 40% { opacity: 1; } to { opacity: 1; transform: translateY(0); } }
 @keyframes hm-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
 @keyframes hm-halo { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: scale(2.3); } }
 @keyframes hm-draw-up { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
@@ -284,20 +279,7 @@
 .sector-link:hover .sector-arrow { transform: translateX(6px); }
 @media (min-width: 900px) { .sector-link { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) auto; padding: 34px 0; } .sector-line { grid-column: 2; grid-row: 1; } .sector-arrow { grid-column: 3; grid-row: 1; } }
 
-/* Two labelled groups: industries, then who it serves. Stacked, or side by side (3 to 2) with .is-split. */
-.sector-label { margin: 0 0 4px; color: var(--text-muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
 .sector-groups .sector-name { margin: 0; }
-.sector-group + .sector-group { margin-top: clamp(40px, 5vw, 64px); }
-.sector-label + .sector-links { margin-top: 14px; }
-@media (min-width: 1100px) {
-  .sector-groups.is-split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 56px; }
-  .sector-groups.is-split .sector-groups .sector-name { margin: 0; }
-.sector-group + .sector-group { margin-top: 0; }
-  .sector-groups.is-split .sector-link { grid-template-columns: minmax(0, 1fr) auto; }
-  .sector-groups.is-split .sector-line { grid-column: 1; grid-row: 2; }
-  .sector-groups.is-split .sector-arrow { grid-column: 2; grid-row: 1 / span 2; }
-  .sector-groups.is-split .sector-name { font-size: clamp(1.6rem, 0.9rem + 1.2vw, 2.2rem); }
-}
 
 /* ---------- Built by researchers: the team beside the backers and universities ---------- */
 .hm-built { align-items: start; }

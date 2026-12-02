@@ -6,7 +6,6 @@
     rackSvg(t)     liquid-cooled rack row with a cooling loop and per-rack sensing
     portfolioSvg(t) row of six isometric buildings, one riser deviation and an alert
     productHeroSvg(t) signal chain: clamp-on sensor, learned baseline chart, building twin alert
-    sensorSvg(t)   wireframe close-up of a clamp-on ultrasonic flow sensor and its V-path
 */
 
 const kit = require("./sensor-kit.js");
@@ -131,7 +130,7 @@ function mlSvg(t) {
     s += `<circle class="vi-tile-dot" cx="${f1(x0 + tw - 18)}" cy="${y0 + 16}" r="3.5"/>`;
     s += `<path class="chart-band" d="${top[0]} ${bot[0]} Z"/>`;
     s += `<path class="chart-base" d="${poly(pts)}"/>`;
-    s += `<path class="vi-tile-live${bad ? " chart-live-anomaly" : ""}" d="${poly(live)}" pathLength="1" style="animation-delay:${(-i * 0.9).toFixed(1)}s"/>`;
+    s += `<path class="vi-tile-live${bad ? " chart-live-anomaly" : ""}" d="${poly(live)}" pathLength="1"/>`;
     if (bad) s += `<circle class="chart-flag" cx="${f1(X(1))}" cy="${f1(Y(live[live.length - 1][1]))}" r="4"/>`;
     s += `</g>`;
   });
@@ -328,39 +327,18 @@ function productHeroSvg(t) {
   s += `<path class="ph-data" d="${c1} ${c2}"/>`;
   s += `<circle class="ph-pulse-glow" r="9" style="offset-path: path('${motion}')"/>`;
   s += `<circle class="ph-pulse" r="4" style="offset-path: path('${motion}')"/>`;
+  // the process as numbered steps under the three parts (kept on phones, in a larger size)
+  [[psx, 0], [290, 1], [476, 2]].forEach(([x, i]) => {
+    s += `<text class="ph-step" x="${x}" y="346" text-anchor="middle"><tspan class="ph-step-num">0${i + 1}</tspan> ${esc(L.steps[i])}</text>`;
+  });
   // labels (hidden on phones)
   s += `<g class="vi-labels">`;
-  s += `<text class="vi-text vi-text-muted" x="${psx}" y="${pc + pR + 30}" text-anchor="middle">${esc(L.sensor)}</text>`;
   s += `<line class="ph-key-live" x1="214" y1="113" x2="230" y2="113"/><text class="vi-text" x="236" y="117">${esc(L.live)}</text>`;
   s += `<rect class="ph-key-band" x="214" y="126" width="16" height="9" rx="2"/><text class="vi-text vi-text-muted" x="236" y="134">${esc(L.baseline)}</text>`;
-  s += `<text class="vi-text vi-text-muted" x="476" y="${bb + 26}" text-anchor="middle">${esc(L.twin)}</text>`;
   s += `<text class="vi-text vi-text-bad ph-chip-text" x="${f1(cx + 22)}" y="${cy + 16}">${esc(L.alert)}</text>`;
   s += `</g>`;
   return `<svg class="vis vis-product-hero" viewBox="0 0 560 380" role="img" aria-label="${esc(L.alt)}" focusable="false">${s}</svg>`;
 }
 
 
-function sensorSvg(t) {
-  const L = t.product.sensors.visual;
-  // the shared sensor close up: clamped on top of a pipe, a window in the wall shows the water flowing,
-  // wave arcs cross the flow from the wall under the sensor. Three plain labels.
-  const cy = 214, R = 64, x0 = 24, x1 = 616, w0 = 150, w1 = 490, sx = 320;
-  let s = `<defs>${kit.defs("ss", "x", cy, R)}</defs>`;
-  s += kit.pipe("ss", "x", x0, x1, cy, R, [w0, w1]);
-  s += kit.stream("ss", "x", [w0, w1], cy, R, 1);
-  s += kit.waves("ss", "x", sx, cy, R, -1, 3);
-  s += kit.sensor("ss", "x", sx, cy, R, -1);
-  const top = cy - R - 1.3 - 0.76 * R;
-  const ay = cy + R + 34;
-  s += `<g class="vi-labels">`;
-  s += `<text class="sk-label sk-label-strong" x="${sx}" y="${n2(top - 26)}" text-anchor="middle">${esc(L.sensor)}</text>`;
-  s += `<path class="vi-leader" d="M${sx} ${n2(top - 18)}V${n2(top - 4)}"/>`;
-  s += `<path class="vi-leader" d="M${sx} ${ay - 8}V${cy + 18}"/><circle class="vi-leader-end" cx="${sx}" cy="${cy + 18}" r="3"/>`;
-  s += `<text class="sk-label" x="${sx}" y="${ay + 14}" text-anchor="middle">${esc(L.signal)}</text>`;
-  s += `<path class="sk-flow-arrow" d="M${x1 - 120} ${ay}H${x1 - 30}M${x1 - 40} ${ay - 7}L${x1 - 30} ${ay}L${x1 - 40} ${ay + 7}"/>`;
-  s += `<text class="sk-label" x="${x1 - 30}" y="${ay + 30}" text-anchor="end">${esc(L.flow)}</text>`;
-  s += `</g>`;
-  return `<svg class="vis vis-sensor" viewBox="0 30 640 330" role="img" aria-label="${esc(L.alt)}" focusable="false">${s}</svg>`;
-}
-
-module.exports = { installSvg, rackSvg, mlSvg, severitySvg, portfolioSvg, productHeroSvg, sensorSvg };
+module.exports = { installSvg, rackSvg, mlSvg, severitySvg, portfolioSvg, productHeroSvg };
