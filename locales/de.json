@@ -320,7 +320,7 @@
     },
     "data": {
       "h2": "Welche Daten bekomme ich?",
-      "text": "Ein Dashboard mit dem Live-Durchfluss jeder Messstelle. Unsere Modelle lernen den normalen Durchfluss jedes Gebäudes und melden, was er nicht erklärt. Jeder Alarm nennt Gebäude und Steigleitung.",
+      "text": "Ein Dashboard mit dem Live-Durchfluss jeder Messstelle. Unsere Modelle melden, was der normale Durchfluss eines Gebäudes nicht erklärt, und machen daraus klare Schritte für Ihr Team. Jeder Alarm nennt Gebäude und Steigleitung und fliesst in jedes technische Tool, das Sie bereits nutzen.",
       "chart": {
         "baseline": "Gelernte Baseline",
         "actual": "Live-Durchfluss"

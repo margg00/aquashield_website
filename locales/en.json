@@ -320,7 +320,7 @@
     },
     "data": {
       "h2": "What data do I get?",
-      "text": "One dashboard with live flow for every measuring point. Our models learn each building's normal flow and flag what it does not explain. Each alert names the building and the riser.",
+      "text": "One dashboard with live flow for every measuring point. Our models flag what each building's normal flow does not explain and turn it into clear steps your team can act on. Each alert names the building and the riser, and goes into any technical tool you already use.",
       "chart": {
         "baseline": "Learned baseline",
         "actual": "Live flow"
