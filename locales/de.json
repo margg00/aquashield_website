@@ -95,8 +95,8 @@
     "to": "auf",
     "items": [
       {
-        "value": "25+",
-        "label": "Gebäude live",
+        "value": "100+",
+        "label": "Installierte Sensoren",
         "line": "in Europa und den USA",
         "count": true
       },

@@ -64,6 +64,7 @@ These come from Felix, the team review on 13 November 2026, and the company inst
 - **Do not reveal how the sensor works inside.** No transducer diagrams, measurement intervals or model counts on the main pages.
 - **Currency with symbols:** `$89k`, `€4.91bn` in English, `4.669 €`, `5,18 Mrd. €` in German.
 - **Only these company numbers may appear** (see `CLAIMS.md` for the basis of each):
+  - 100+ sensors installed, in Europe and the US (Felix, 3 December 2026, home proof strip)
   - 25+ buildings live
   - 30 seconds per sensor
   - Same day to localize a leak, instead of weeks or months
