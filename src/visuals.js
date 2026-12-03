@@ -266,6 +266,10 @@ function portfolioSvg(t) {
 }
 
 
+// width of the alert chip label: bold 13.5px Inter, measured per character in the browser (unknown characters count as 8.5)
+const CHIP_W = {"0":9.1,"1":5.82,"2":8.5,"3":8.71,"4":9.13,"5":8.4,"6":8.77,"7":7.85,"8":8.79,"9":8.77," ":3.2,"!":4.56,"\"":7.45,"#":8.76,"&":9.07,"'":4.57,"(":5.09,")":5.09,"+":9.16,",":4.51,"-":6.31,".":4.51,"/":5.24,":":4.51,";":4.63,"?":7.55,"A":10.08,"B":8.93,"C":9.99,"D":9.75,"E":8.2,"F":7.92,"G":10.13,"H":10.09,"I":3.79,"J":7.89,"K":9.71,"L":7.63,"M":12.58,"N":10.29,"O":10.4,"P":8.75,"Q":10.49,"R":8.87,"S":8.84,"T":9.01,"U":9.88,"V":10.08,"W":14.01,"X":9.97,"Y":9.87,"Z":8.96,"a":7.84,"b":8.51,"c":7.94,"d":8.51,"e":8.04,"f":5.37,"g":8.53,"h":8.4,"i":3.66,"j":3.66,"k":7.83,"l":3.66,"m":12.32,"n":8.4,"o":8.28,"p":8.51,"q":8.51,"r":5.5,"s":7.56,"t":4.94,"u":8.4,"v":8.09,"w":11.48,"x":7.83,"y":8.13,"z":7.73,"Ä":10.08,"Ö":10.4,"Ü":9.88,"ä":7.84,"ö":8.28,"ü":8.4,"ß":8.87,"é":8.04,"è":8.04,"à":7.84,"ç":7.94,"â":7.84,"ê":8.04,"î":3.66,"ô":8.28,"û":8.4,"ë":8.04,"ï":3.66,"É":8.2,"’":4.19,"·":4.51};
+const chipTextWidth = (str) => [...String(str)].reduce((sum, ch) => sum + (CHIP_W[ch] ?? 8.5), 0);
+
 function productHeroSvg(t) {
   const L = t.product.hero.visual;
   const f1 = (n) => n.toFixed(1);
@@ -314,7 +318,8 @@ function productHeroSvg(t) {
     s += `<g class="ph-twin r3">${Ls.base}${Ls.back}${Ls.body}<path class="r3-led" d="${D.d("led", null, 1.1)}"/>${A.band}${A.seg}${A.sensors}</g>`;
   }
   // alert chip above the building (text width estimated so longer languages fit)
-  const cw = Math.max(100, Math.ceil(String(L.alert).length * 7.8) + 34);
+  // the chip hugs its label: 22 px to the text start (dot inside), then the text, then 12 px
+  const cw = Math.ceil(22 + chipTextWidth(L.alert) + 12);
   // the connector continues the red line straight along its final direction until it meets the chip's lower edge
   const tdx = end[0] - X(0.985), tdy = end[1] - live(0.985);
   const cy = 62, hitY = cy + 24, hitX = end[0] + tdx * (hitY - end[1]) / tdy;
