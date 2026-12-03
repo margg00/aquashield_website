@@ -34,7 +34,7 @@ The second value is newer. Today, water risk is underwritten from the building's
 1. **Insurer-subsidized hardware.** The carrier funds sensors in the insured portfolio. The owner gets monitoring, the carrier gets shorter loss duration across the book.
 2. **Bundled rider.** Monitoring is sold with the policy as a rider.
 3. **Risk data.** Aggregated deviation data feeds risk scoring and renewal.
-4. **Claims response.** An alert triggers the claims process before the tenant calls, so the adjuster and the plumber are moving while the loss duration is still short.
+4. **Claims response.** An alert triggers the claims process, so the adjuster and the plumber are moving while the loss duration is still short.
 
 Which one fits depends on the book, the portfolio and the market. Most conversations start with two of the four and settle on one.
 

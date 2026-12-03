@@ -245,7 +245,7 @@
       ]
     },
     "who": {
-      "h2": "Built for the people who get the call.",
+      "h2": "Who AquaShield is for.",
       "items": [
         {
           "name": "Real estate portfolios",
@@ -361,7 +361,7 @@
   },
   "realEstate": {
     "eyebrow": "Real estate",
-    "h1": "Find the leak before your tenant does.",
+    "h1": "Find the leak before the damage happens.",
     "lead": "For portfolio teams with in-house maintenance, from a few hundred units to hundreds of thousands.",
     "visual": {
       "alt": "Six buildings of a portfolio, each watched by a riser sensor. One building shows a deviation on riser B and an alert names the floors to look at.",
@@ -479,7 +479,7 @@
         },
         {
           "name": "Claims response",
-          "text": "An alert triggers the claims process before the tenant calls."
+          "text": "An alert triggers the claims process while the loss is still small."
         }
       ]
     },

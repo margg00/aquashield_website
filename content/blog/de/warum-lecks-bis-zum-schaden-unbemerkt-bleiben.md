@@ -45,7 +45,7 @@ AquaShield ist in über 25 Gebäuden in Europa und den USA live, und jedes davon
 
 ## Der Unterschied in der Praxis
 
-Ohne Live-Ansicht wird das Leck entdeckt. Mit Live-Ansicht wird es am Muster erkannt, in der Nacht, bevor ein Mieter etwas sieht. Die Haustechnik bekommt eine Steigleitung und ein Stockwerk statt eines Flecks, und die Suche beginnt am richtigen Ort.
+Ohne Live-Ansicht wird das Leck entdeckt. Mit Live-Ansicht wird es am Muster erkannt, in der Nacht, bevor etwas zu sehen ist. Die Haustechnik bekommt eine Steigleitung und ein Stockwerk statt eines Flecks, und die Suche beginnt am richtigen Ort.
 
 ## Wo Sie suchen sollten, wenn Sie von Hand suchen
 

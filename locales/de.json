@@ -245,7 +245,7 @@
       ]
     },
     "who": {
-      "h2": "Gebaut für die Menschen, die den Anruf bekommen.",
+      "h2": "Für wen AquaShield gebaut ist.",
       "items": [
         {
           "name": "Immobilienportfolios",
@@ -361,7 +361,7 @@
   },
   "realEstate": {
     "eyebrow": "Immobilien",
-    "h1": "Das Leck finden, bevor Ihr Mieter es findet.",
+    "h1": "Das Leck finden, bevor der Schaden entsteht.",
     "lead": "Für Portfolio-Teams mit eigener Haustechnik, von einigen hundert bis zu Hunderttausenden Einheiten.",
     "visual": {
       "alt": "Sechs Gebäude eines Portfolios, jedes über einen Steigleitungssensor überwacht. Ein Gebäude zeigt eine Abweichung an Steigleitung B, ein Alarm nennt die zuerst zu prüfenden Stockwerke.",
@@ -479,7 +479,7 @@
         },
         {
           "name": "Schadenreaktion",
-          "text": "Ein Alarm startet den Schadenprozess, bevor der Mieter anruft."
+          "text": "Ein Alarm startet den Schadenprozess, solange der Schaden noch klein ist."
         }
       ]
     },

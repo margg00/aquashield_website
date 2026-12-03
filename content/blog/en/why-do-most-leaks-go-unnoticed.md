@@ -43,7 +43,7 @@ AquaShield is live in 25+ buildings in Europe and the US, and each of them repor
 
 ## The difference in practice
 
-Without a live view, the leak is discovered. With one, it is detected by the pattern, at night, before a tenant sees anything. The team gets a riser and a floor instead of a stain, and the search starts in the right place.
+Without a live view, the leak is discovered. With one, it is detected by the pattern, at night, before anything is visible. The team gets a riser and a floor instead of a stain, and the search starts in the right place.
 
 ## Where to look if you are looking by hand
 

@@ -36,7 +36,7 @@ Der zweite Wert ist neuer. Heute wird das Wasserrisiko nach Baujahr, Bauweise un
 1. **Vom Versicherer finanzierte Hardware.** Der Versicherer finanziert die Sensoren im versicherten Portfolio. Der Eigentümer bekommt die Überwachung, der Versicherer eine kürzere Schadendauer im ganzen Bestand.
 2. **Gebündelter Zusatzbaustein.** Die Überwachung wird als Zusatzbaustein mit der Police verkauft.
 3. **Risikodaten.** Aggregierte Abweichungsdaten fliessen in Risikoscoring und Vertragserneuerung ein.
-4. **Schadenreaktion.** Ein Alarm startet den Schadenprozess, bevor der Mieter anruft. Schadenregulierer und Installateur sind unterwegs, solange die Schadendauer noch kurz ist.
+4. **Schadenreaktion.** Ein Alarm startet den Schadenprozess. Schadenregulierer und Installateur sind unterwegs, solange die Schadendauer noch kurz ist.
 
 Welches Modell passt, hängt vom Bestand, vom Portfolio und vom Markt ab. Die meisten Gespräche beginnen mit zwei der vier und enden bei einem.
 
