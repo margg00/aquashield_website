@@ -25,7 +25,7 @@ faq3a: Yes. A renovation, a new branch or a moved sensor is updated in the twin,
 ---
 ## Why a model of the pipes
 
-A sensor sees the water that passes it. A riser sensor on floor 0 sees the water for every floor above. A branch sensor sees one floor. When the riser sensor reports more flow than normal and the branch sensor on floor 3 does not, the extra water is going somewhere else on the riser. That reasoning needs a map of who sees what. The digital twin is that map.
+A sensor sees the water that passes it. A riser sensor on floor 0 sees the water for every floor above. A branch sensor sees one floor. When the riser sensor reports more flow than normal and the branch sensor on floor 3 does not, the extra water is going somewhere else on the riser. That reasoning needs a map of who sees what, and the digital twin is that map.
 
 ## What the twin contains
 
@@ -55,8 +55,8 @@ Three words come up together and are easy to mix.
 - The **twin** is per building. It knows the shape: which riser feeds which floors, which sensor sees which water. It takes the model's deviations and places them.
 - The **dashboard** is what the team sees: every measuring point against its baseline, the alert list ranked by severity, and for each alert the riser and floors from the twin.
 
-The model finds, the twin places, the dashboard tells. A portfolio has one twin per building, one model per measuring point and one dashboard.
+A portfolio has one twin per building, one model per measuring point and one dashboard.
 
 ## Where this goes next
 
-The same twin that models a residential riser models a cooling loop in a data center: supply, return, branches per rack, sensors per branch. The topology is different, the method is the same. See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).
+The same twin that models a residential riser models a cooling loop in a data center: supply, return, branches per rack, sensors per branch. The method is the same, applied to a different topology. See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).

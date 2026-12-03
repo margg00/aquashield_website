@@ -25,7 +25,7 @@ faq3a: The building, the riser, how far the flow is from normal and for how long
 ---
 ## Detection is not localization
 
-Many systems can tell you that a building is using more water than it should. That is detection, and on its own it starts a search of the whole building. Localization is the part that makes the alert useful: it tells the team where to go.
+Many systems can tell you that a building is using more water than it should. That is detection, and on its own it starts a search of the whole building. Localization is the part that makes the alert useful, because it tells the team where to go.
 
 ## How the twin reasons
 
@@ -54,7 +54,5 @@ Without localization, an alert that says "the building is using too much water" 
 1. The alert names riser B and floors 3 to 5. The team opens the shaft access on floor 3, not the ceiling under the first stain.
 2. The check-first line names the shut-off valve on floor 3. If the joint is found, the riser section is isolated in minutes and the apartments above are on reduced service for an afternoon instead of a week.
 3. The outcome goes back into the system. If the source was on floor 4, the model learns what a floor-4 deviation looks like on that riser.
-
-The repair is the same as it ever was. The search is what shrinks.
 
 See [how AquaShield works](/product/), or [book a 30-minute call](/book-a-call/).

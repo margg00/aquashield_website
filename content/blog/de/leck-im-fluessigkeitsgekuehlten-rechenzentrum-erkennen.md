@@ -29,7 +29,7 @@ faq3a: Die Sensoren und das Modell überwachen heute Steigleitungen in Wohngebä
 
 Flüssigkeitskühlung führt Wasser oder Kühlmittel in einem Kreislauf zu jedem Rack. Der übliche Weg, ein Leck zu erkennen, ist ein Kabel am Boden, das auf Feuchtigkeit reagiert. Es funktioniert, in dem Sinne, dass es anschlägt. Aber es schlägt an, nachdem die Flüssigkeit den Kreislauf verlassen hat, am Rack heruntergelaufen ist und den Boden erreicht hat. Bis dahin hat ein Rack seine Kühlung verloren, und die Uhr bis zum Ausfall läuft.
 
-Für Facility-Verantwortliche ist nicht das Wasser das Problem. Sondern der Ausfall.
+Für Facility-Verantwortliche wiegt der Ausfall schwerer als das Wasser.
 
 ## Den Kreislauf überwachen statt des Bodens
 
@@ -54,6 +54,6 @@ Ein erster Standort ist bewusst klein.
 3. **Lernen.** Die Modelle lernen den Normalverlauf des Kreislaufs unter den Lasten, die die Reihe tatsächlich sieht. Das dauert die ersten Wochen.
 4. **Erkennen.** Das Facility-Team sieht die ersten Alarme an seinen eigenen Racks, mit dem benannten Abzweig, und entscheidet von dort aus.
 
-Die Frage, die ein erster Standort beantwortet, ist nicht, ob die Physik funktioniert. Das tut sie heute an Steigleitungen in Wohngebäuden. Die Frage ist, was die Alarme dieser Anlage wert sind, und die Antwort kommt von den eigenen Racks.
+Die Physik funktioniert heute an Steigleitungen in Wohngebäuden. Ein erster Standort beantwortet die Frage, was die Alarme dieser Anlage wert sind, und die Antwort kommt von den eigenen Racks.
 
-Der Einstieg ist ein Kühlkreislauf und eine Rack-Reihe. Die Sensoren werden angeklemmt, der Zwilling bildet den Kreislauf ab, das Modell lernt seinen Normalverlauf, und das Facility-Team sieht die ersten Alarme an seinen eigenen Racks. Mehr auf der [Seite für Rechenzentren](/de/rechenzentren/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=data-centers).
+Mehr auf der [Seite für Rechenzentren](/de/rechenzentren/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=data-centers).

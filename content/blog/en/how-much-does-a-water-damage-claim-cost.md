@@ -2,7 +2,7 @@
 id: claim-cost
 slug: how-much-does-a-water-damage-claim-cost
 title: How much does a water damage claim cost a commercial building?
-description: The average US commercial water claim is about $89k. What drives the number, why time is the lever, and what that means for monitoring.
+description: The average US commercial water claim is about $89k. What drives the number, why time matters most, and what that means for monitoring.
 metaTitle: How much does a commercial water damage claim cost?
 date: 2026-07-30
 updated: 2026-07-30
@@ -26,7 +26,7 @@ faq3a: Monitoring shortens the loss duration. A leak that is found in days inste
 ---
 ## The number
 
-NAIOP puts the average US commercial water damage claim at about $89,000. That is one claim, one building, one event. Across a portfolio, the question is not whether a claim happens but how many, and how big each one gets before it is stopped.
+NAIOP puts the average US commercial water damage claim at about $89,000. That is a single claim at a single building. Across a portfolio, the question is not whether a claim happens but how many, and how big each one gets before it is stopped.
 
 ## What the money is spent on
 
@@ -40,7 +40,7 @@ A water claim is rarely about the pipe. The pipe repair is a plumber and a part.
 
 Every item on that list grows with time. A leak stopped on day one touches a subfloor. The same leak stopped on day twenty has reached two more units.
 
-## Time is the lever
+## Why time matters most
 
 That is why loss duration matters more than almost anything else. The water flow rate of a weeping joint is small. What makes it expensive is the number of days it runs unseen. In a building without a live view of its water, that number is set by chance: when a tenant notices, when a stain appears, when someone walks past the right spot in the basement.
 
@@ -48,7 +48,7 @@ Monitoring changes the variable. A model that has learned the building's normal 
 
 ## For owners and insurers
 
-For an owner, the comparison is simple: the monitoring of a building against a fraction of one claim at that building. For an insurer, the lever is the same but the view is the book: shorter loss duration across many buildings means lower severity across many claims, and live building data gives a risk signal that underwriting does not have today.
+An owner compares the monitoring of a building with a fraction of one claim at that building. For an insurer, the same mechanism applies across the whole book. Shorter loss duration across many buildings means lower severity across many claims, and live building data gives a risk signal that underwriting does not have today.
 
 ## A worked example without the water
 
@@ -57,6 +57,6 @@ Take a building where a riser joint begins to weep on a Monday.
 - **Found on day 3** by a flow deviation at night: a plumber, a part, one dried subfloor section behind an access panel.
 - **Found on day 24** by a stain in the apartment below: two apartments with wet drywall, a subfloor to replace, a ceiling to open and close, a tenant moved out for the works, and three site visits to find the source before any of it.
 
-Same joint, same trickle. The difference between the two bills is the time the water ran, and that is the only variable monitoring changes. It does not make pipes stronger. It makes the clock shorter.
+Same joint, same trickle. Monitoring does not make pipes stronger. The difference between the two bills is the time the water ran, and that is the only variable monitoring changes.
 
 AquaShield works with insurers in five ways, from subsidized hardware to a claims-response trigger. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).

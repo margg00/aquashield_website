@@ -37,11 +37,11 @@ The model is specific to its measuring point. A riser serving family apartments 
 
 ## What a deviation is
 
-A deviation is flow that the baseline does not explain, for long enough to matter. Not a single high reading, because showers happen. A pattern: night flow that stays elevated, a branch that runs when its neighbors are still, a riser whose flow no longer adds up to the flow of its branches. The model ranks deviations by severity, and the digital twin places them on the riser and the floors to check first.
+A deviation is flow that the baseline does not explain, for long enough to matter. A single high reading does not count, because showers happen. A deviation is a pattern, such as night flow that stays elevated, a branch that runs when its neighbors are still, or a riser whose flow no longer adds up to the flow of its branches. The model ranks deviations by severity, and the digital twin places them on the riser and the floors to check first.
 
 ## Why hydraulic systems need their own machine learning
 
-Generic anomaly detection treats every signal as a series of numbers. Water in pipes is not just numbers. Flow is physically linked across the network, and the topology says which sensors must agree with each other. AquaShield's models use those links: a deviation on a riser is checked against the branches it feeds, and a change on a branch is checked against the riser flow that should explain it. That is what lets the system tell a leak from a long shower.
+Generic anomaly detection treats every signal as a series of numbers. In pipes, flow is physically linked across the network, and the topology says which sensors must agree with each other. AquaShield's models use those links: a deviation on a riser is checked against the branches it feeds, and a change on a branch is checked against the riser flow that should explain it. That is what lets the system tell a leak from a long shower.
 
 ## Learning from the team
 

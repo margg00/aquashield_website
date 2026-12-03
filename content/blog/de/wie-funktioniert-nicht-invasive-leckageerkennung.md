@@ -27,7 +27,7 @@ faq3a: Die Sensoren lassen sich an jedes zugängliche Rohr klemmen, ob alt oder 
 ---
 ## Wasser durch die Rohrwand messen
 
-Der älteste Weg, Durchfluss zu messen: das Rohr aufschneiden und einen Zähler einsetzen. Das bedeutet einen Installateur, eine Abschaltung und eine Verbindung, die eines Tages selbst undicht werden kann. Die Ultraschall-Durchflussmessung vermeidet all das. Zwei Wandler sitzen aussen am Rohr, in einem leichten Winkel zueinander. Einer sendet einen Impuls durch die Rohrwand und das Wasser, der andere empfängt ihn. Wasser, das mit dem Impuls fliesst, beschleunigt ihn, Wasser, das dagegen fliesst, bremst ihn. Der Unterschied in der Laufzeit ergibt den Durchfluss.
+Der älteste Weg, Durchfluss zu messen, ist, das Rohr aufzuschneiden und einen Zähler einzusetzen. Das bedeutet einen Installateur, eine Abschaltung und eine Verbindung, die eines Tages selbst undicht werden kann. Die Ultraschall-Durchflussmessung vermeidet all das. Zwei Wandler sitzen aussen am Rohr, in einem leichten Winkel zueinander. Einer sendet einen Impuls durch die Rohrwand und das Wasser, der andere empfängt ihn. Wasser, das mit dem Impuls fliesst, beschleunigt ihn, Wasser, das dagegen fliesst, bremst ihn. Der Unterschied in der Laufzeit ergibt den Durchfluss.
 
 Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in etwa 30 Sekunden angeklemmt. Das Wasser bleibt die ganze Zeit an, und die Mieter merken nichts.
 

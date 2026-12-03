@@ -32,7 +32,7 @@ Ein System zur Leckageerkennung hat drei Aufgaben. Es muss das Leck bemerken. Es
 
 Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Der grösste Teil dieser Kosten ist Zeit. Ein geplatztes Rohr ist laut und wird schnell repariert. Teuer ist das langsame Leck in der Wand, das wochenlang läuft, bevor jemand einen Fleck sieht.
 
-Die nützliche Frage lautet deshalb nicht, welcher Sensor der beste ist. Sie lautet, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll.
+Die nützliche Frage lautet deshalb, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll.
 
 ## Die sechs Methoden
 
@@ -86,9 +86,9 @@ Sensoren an Steigleitungen und Versorgungsleitungen messen den Durchfluss rund u
 
 ## Warum das versteckte Leck entscheidet
 
-Stellen Sie sich eine Verbindung an einer Steigleitung zwischen zwei Stockwerken vor, die zu tropfen beginnt. Das Wasser läuft im Schacht nach unten. Es berührt keinen Punktsensor, weil im Schacht keiner liegt. Es passiert keinen Wohnungszähler, weil es nie eine Wohnung erreicht. Kein Ventil schliesst, weil der Durchfluss viel zu klein ist, um wie ein Rohrbruch auszusehen. Niemand ruft eine Fachperson, weil niemand etwas weiss.
+Angenommen, eine Verbindung an einer Steigleitung zwischen zwei Stockwerken beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es berührt weder Punktsensor noch Leckagekabel, weil im Schacht keines davon liegt. Es passiert keinen Wohnungszähler, weil es nie eine Wohnung erreicht. Kein Ventil schliesst, weil der Durchfluss viel zu klein ist, um wie ein Rohrbruch auszusehen. Niemand ruft eine Fachperson, weil niemand etwas weiss.
 
-Fünf der sechs Methoden sehen dieses Leck nie. Die durchflussbasierte Erkennung beobachtet das Rohr, aus dem das Wasser austritt. Das ist der Unterschied zwischen einem gefundenen Fleck und einem gefundenen Leck.
+Fünf der sechs Methoden sehen dieses Leck nie. Die durchflussbasierte Erkennung beobachtet das Rohr, aus dem das Wasser austritt.
 
 ## So macht es AquaShield
 

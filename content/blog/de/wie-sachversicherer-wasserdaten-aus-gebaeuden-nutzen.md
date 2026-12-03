@@ -27,7 +27,7 @@ faq3a: Pilotprojekte laufen mit Eigentümern in Europa und den USA. Der nächste
 ---
 ## Zwei Werte in einem Datensatz
 
-Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab. Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbarwohnungen kommen Tag für Tag hinzu. Der erste Wert von Live-Gebäudedaten für einen Versicherer ist deshalb einfach: Die Schäden, die eintreten, werden kürzer.
+Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab. Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbarwohnungen kommen Tag für Tag hinzu. Der erste Wert von Live-Gebäudedaten für einen Versicherer ist deshalb, dass die Schäden, die eintreten, kürzer werden.
 
 Der zweite Wert ist neuer. Heute wird das Wasserrisiko nach Baujahr, Bauweise und Schadenhistorie des Gebäudes gezeichnet. Live-Durchflussdaten pro Steigleitung sind ein Signal, das in dieser Akte nicht vorkommt: wie oft ein Gebäude von seinem Normalverlauf abweicht, und wie lange, bis die Ursache behoben ist. Für überwachte Gebäude ist dieses Signal heute verfügbar.
 

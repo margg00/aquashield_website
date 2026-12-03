@@ -28,27 +28,27 @@ faq3a: Das Modell arbeitet rund um die Uhr, und Alarme werden mit der Haustechni
 
 Fragen Sie einen Leiter Haustechnik, wie der letzte Wasserschaden gefunden wurde. Die Antwort ist fast nie "das System hat es uns gemeldet". Es ist ein Mieter am Telefon, ein Fleck, der sich über die Decke ausbreitet, eine Pfütze auf dem Kellerboden am Montagmorgen. Das Leck wurde entdeckt, nicht erkannt. Als es jemand bemerkte, lief es schon seit Tagen, manchmal seit Wochen.
 
-Diese Verzögerung ist das ganze Problem. Wasserschäden sind nicht teuer, weil Wasser teuer ist. Sie sind teuer wegen der Zeit: Jeder zusätzliche Tag durchnässt Unterböden, Trockenbau und die Wohnung darunter.
+Diese Verzögerung macht Wasserschäden teuer. Das Wasser selbst ist nicht teuer, aber jeder zusätzliche Tag durchnässt Unterböden, Trockenbau und die Wohnung darunter.
 
 ## Das Fünf-Termine-Problem
 
 Ist ein Leck bekannt, ist das Finden die nächste Aufgabe. Eine typische Suche in einem mehrstöckigen Gebäude: ein erster Termin, um den Schaden zu bestätigen, ein zweiter, um die Wand dort zu öffnen, wo der Fleck ist, ein dritter, wenn sich herausstellt, dass das Wasser von einem höheren Stockwerk kommt, ein vierter mit dem Installateur, ein fünfter für die Reparatur. Bis zu fünf Vor-Ort-Termine, und jedes Mal eine geöffnete Wand, für ein einziges Leck.
 
-Der Grund ist einfach. Wasser wandert. Der Fleck liegt selten unter der Quelle. Ohne Sicht darauf, wo der Durchfluss abweicht, folgt die Suche dem Wasser rückwärts, eine geöffnete Wand nach der anderen.
+Der Grund ist, dass Wasser wandert. Der Fleck liegt deshalb selten unter der Quelle. Ohne Sicht darauf, wo der Durchfluss abweicht, folgt die Suche dem Wasser rückwärts, eine geöffnete Wand nach der anderen.
 
 ## Warum Zähler es nicht sehen
 
 Die meisten Gebäude haben bereits Wasserzähler, manche davon intelligent. Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein verstecktes Leck in einer Steigleitung oder einer Zuleitung gehört zu keiner Einheit, also zeigt es sich in keinem einzelnen Zähler. In der Gebäudesumme versteckt es sich im normalen Verbrauch, der von Tag zu Tag weit stärker schwankt, als ein Leck hinzufügt.
 
-Lecks verstecken sich im Rauschen des normalen Verbrauchs. Deshalb ist Wasser zählen nicht dasselbe wie Wasser beobachten.
+Lecks verstecken sich im Rauschen des normalen Verbrauchs, deshalb ist Wasser zählen nicht dasselbe wie Wasser beobachten.
 
 ## Was eine Live-Ansicht ändert
 
-Belegung hat ein Dashboard. Energie hat ein Dashboard. HLK hat ein Dashboard. Wasser ist das eine Gebäudesystem ohne Live-Ansicht.
+Belegung, Energie und HLK haben je ein Dashboard. Wasser ist das eine Gebäudesystem ohne Live-Ansicht.
 
-Eine Live-Ansicht bedeutet einen Durchflusswert pro Steigleitung alle paar Minuten und ein Modell, das weiss, wie normal für diese Steigleitung aussieht: der nächtliche Normalverlauf, die Morgenspitze, Werktag gegenüber Wochenende. Eine Abweichung ist ein Durchflussmuster, das der Normalverlauf nicht erklärt. Die Haustechnik bekommt einen Alarm, der die Steigleitung und die zuerst zu prüfenden Stockwerke nennt, statt eines Flecks, von dem aus sie rückwärts arbeiten muss.
+Eine Live-Ansicht bedeutet Durchflusswerte pro Steigleitung rund um die Uhr und ein Modell, das weiss, wie normal für diese Steigleitung aussieht: der nächtliche Normalverlauf, die Morgenspitze, Werktag gegenüber Wochenende. Eine Abweichung ist ein Durchflussmuster, das der Normalverlauf nicht erklärt. Die Haustechnik bekommt einen Alarm, der die Steigleitung und die zuerst zu prüfenden Stockwerke nennt, statt eines Flecks, von dem aus sie rückwärts arbeiten muss.
 
-Das ändert die Suche von fünf Terminen zu einem gezielten. Die Reparatur ändert es nicht. Installateure reparieren weiterhin Rohre. Das System sagt ihnen nur, wo sie anfangen sollen.
+Das ändert die Suche von fünf Terminen zu einem gezielten. Die Reparatur ändert es nicht. Installateure reparieren weiterhin Rohre, und das System sagt ihnen nur, wo sie anfangen sollen.
 
 ## Was die ersten Standorte zeigen
 

@@ -26,7 +26,7 @@ faq3a: No. Billing stays with the meters. Leak detection adds the live view of t
 ---
 ## Two questions, two tools
 
-A smart water meter answers one question: how much water did this unit use? That is a billing question, and meters answer it well. Leak detection answers a different one: is water going somewhere it should not? That question is about the network, not the unit.
+A smart water meter answers one question: how much water did this unit use? That is a billing question, and meters answer it well. Leak detection answers a different one: is water going somewhere it should not? That question is about the network.
 
 The confusion is understandable. Both involve water, sensors and a dashboard. But a meter sits at the end of the pipe, where water is delivered. A leak detection sensor sits on the riser or the supply line, where water is shared. Hidden leaks happen in the shared part.
 
@@ -54,6 +54,6 @@ If a portfolio is deciding between adding meters and adding detection, three que
 2. **How often is the flow read?** Monthly or daily totals cannot show a night baseline. Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
 3. **Does it learn?** A meter reports consumption. Detection learns each riser's normal and ranks deviations by severity, so the team gets a place to check rather than a number to interpret.
 
-The answers usually show that the two tools are not competing. One bills, the other watches.
+The answers usually show that the two tools are not competing, because one bills and the other watches.
 
 See how portfolios run it on the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

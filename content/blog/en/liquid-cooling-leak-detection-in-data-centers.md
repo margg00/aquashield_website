@@ -29,7 +29,7 @@ faq3a: The sensors and the model watch residential risers today, in Europe and t
 
 Liquid cooling moves water or coolant through a loop to every rack. The standard way to catch a leak is a cable on the floor that reacts to moisture. It works, in the sense that it fires. But it fires after the liquid has left the loop, run down the rack and reached the floor. By then a rack has lost cooling and an outage clock is running.
 
-For a facility lead, water is not the pain. The outage is.
+For a facility lead, the outage hurts more than the water.
 
 ## Watching the loop instead
 
@@ -54,6 +54,6 @@ A first site is small on purpose.
 3. **Learn.** The models learn the loop's normal under the loads the row actually sees, which takes the first weeks.
 4. **Detect.** The facility team sees the first alerts on its own racks, with the branch named, and decides from there.
 
-The question a first site answers is not whether the physics works. It does on residential risers today. The question is what the alerts are worth to this facility, and that is answered on its own racks.
+The physics works on residential risers today. The question a first site answers is what the alerts are worth to this facility, and that is answered on its own racks.
 
-The way in is one cooling loop and one rack row. The sensors clamp on, the twin maps the loop, the model learns its normal, and the facility team sees the first alerts on its own racks. See the [data centers page](/data-centers/), or [book a 30-minute call](/book-a-call/?for=data-centers).
+See the [data centers page](/data-centers/), or [book a 30-minute call](/book-a-call/?for=data-centers).

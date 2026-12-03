@@ -37,11 +37,11 @@ Das Modell ist auf seine Messstelle zugeschnitten. Eine Steigleitung für Famili
 
 ## Was ist eine Abweichung?
 
-Eine Abweichung ist ein Durchfluss, den die Baseline nicht erklärt, und zwar lange genug, dass es zählt. Kein einzelner hoher Messwert, denn geduscht wird immer. Ein Muster: ein nächtlicher Durchfluss, der erhöht bleibt, ein Abzweig, der läuft, während seine Nachbarn stillstehen, eine Steigleitung, deren Durchfluss nicht mehr mit der Summe ihrer Abzweige übereinstimmt. Das Modell sortiert Abweichungen nach Schweregrad, und der digitale Zwilling verortet sie an der Steigleitung und den zuerst zu prüfenden Stockwerken.
+Eine Abweichung ist ein Durchfluss, den die Baseline nicht erklärt, und zwar lange genug, dass es zählt. Ein einzelner hoher Messwert zählt nicht, denn geduscht wird immer. Eine Abweichung ist ein Muster, etwa ein nächtlicher Durchfluss, der erhöht bleibt, ein Abzweig, der läuft, während seine Nachbarn stillstehen, oder eine Steigleitung, deren Durchfluss nicht mehr mit der Summe ihrer Abzweige übereinstimmt. Das Modell sortiert Abweichungen nach Schweregrad, und der digitale Zwilling verortet sie an der Steigleitung und den zuerst zu prüfenden Stockwerken.
 
 ## Warum hydraulische Systeme eigenes maschinelles Lernen brauchen
 
-Generische Anomalieerkennung behandelt jedes Signal als Zahlenreihe. Wasser in Rohren ist nicht nur Zahlen. Der Durchfluss ist physikalisch über das Netz verknüpft, und die Topologie sagt, welche Sensoren miteinander übereinstimmen müssen. Die Modelle von AquaShield nutzen diese Verknüpfungen: Eine Abweichung an einer Steigleitung wird mit den Abzweigen abgeglichen, die sie versorgt, und eine Veränderung an einem Abzweig mit dem Durchfluss der Steigleitung, der sie erklären müsste. Deshalb kann das System ein Leck von einer langen Dusche unterscheiden.
+Generische Anomalieerkennung behandelt jedes Signal als Zahlenreihe. In Rohren ist der Durchfluss physikalisch über das Netz verknüpft, und die Topologie sagt, welche Sensoren miteinander übereinstimmen müssen. Die Modelle von AquaShield nutzen diese Verknüpfungen: Eine Abweichung an einer Steigleitung wird mit den Abzweigen abgeglichen, die sie versorgt, und eine Veränderung an einem Abzweig mit dem Durchfluss der Steigleitung, der sie erklären müsste. Deshalb kann das System ein Leck von einer langen Dusche unterscheiden.
 
 ## Lernen von der Haustechnik
 

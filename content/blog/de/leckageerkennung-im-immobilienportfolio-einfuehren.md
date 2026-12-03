@@ -47,7 +47,7 @@ Die Erkennung läuft rund um die Uhr. Abweichungen werden nach Schweregrad sorti
 
 ## Dann ausrollen
 
-Nach dem ersten Gebäude kann das eigene Team des Portfolios die Sensoren anklemmen. Der Plan für jedes weitere Gebäude entsteht auf dieselbe Weise, der Zwilling wird erzeugt, die Modelle lernen, und das Dashboard wächst Gebäude für Gebäude. In Ihrem Tempo.
+Nach dem ersten Gebäude kann das eigene Team des Portfolios die Sensoren anklemmen. Der Plan für jedes weitere Gebäude entsteht auf dieselbe Weise, der Zwilling wird erzeugt, die Modelle lernen, und das Dashboard wächst Gebäude für Gebäude, in Ihrem Tempo.
 
 ## Eine Checkliste für die Einführung
 
@@ -63,6 +63,6 @@ Nach dem ersten Alarm:
 - Ob ab dem zweiten Gebäude das eigene Team des Portfolios installiert oder AquaShield.
 - Ob der Versicherer aggregierte Daten sehen soll. Das entscheidet der Eigentümer.
 
-Nichts auf dieser Liste setzt voraus, dass der Einkauf abgeschlossen ist, bevor das erste Gebäude startet. Genau darum geht es beim Start mit einem Gebäude.
+Nichts auf dieser Liste setzt voraus, dass der Einkauf abgeschlossen ist, bevor das erste Gebäude startet.
 
 AquaShield ist in über 25 Gebäuden in Europa und den USA live. Mehr auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

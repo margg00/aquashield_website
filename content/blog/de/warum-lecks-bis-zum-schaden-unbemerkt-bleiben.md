@@ -31,7 +31,7 @@ faq3a: Meist der nächtliche Normalverlauf. Wenn die Hähne geschlossen sind und
 
 **Sie sind anfangs klein.** Eine undichte Verbindung fügt einer Steigleitung, die Tausende Liter am Tag führt, ein Rinnsal hinzu. Am Hauptzähler des Gebäudes ist dieses Rinnsal ein Rundungsfehler. Der normale Verbrauch schwankt zwischen einem Dienstag und einem Sonntag weit stärker, als das Leck hinzufügt.
 
-**Niemand beobachtet das Wasser.** Belegung hat ein Dashboard. Energie hat ein Dashboard. HLK hat ein Dashboard. Wasser wartet in den meisten Gebäuden auf einen Anruf.
+**Niemand beobachtet das Wasser.** Belegung, Energie und HLK haben je ein Dashboard. Wasser wartet in den meisten Gebäuden auf einen Anruf.
 
 ## Wie sehen die ersten Anzeichen aus?
 
@@ -45,7 +45,7 @@ AquaShield ist in über 25 Gebäuden in Europa und den USA live, und jedes davon
 
 ## Der Unterschied in der Praxis
 
-Ohne Live-Ansicht wird das Leck entdeckt. Mit Live-Ansicht wird es erkannt: am Muster, in der Nacht, bevor ein Mieter etwas sieht. Die Haustechnik bekommt eine Steigleitung und ein Stockwerk statt eines Flecks, und die Suche beginnt am richtigen Ort.
+Ohne Live-Ansicht wird das Leck entdeckt. Mit Live-Ansicht wird es am Muster erkannt, in der Nacht, bevor ein Mieter etwas sieht. Die Haustechnik bekommt eine Steigleitung und ein Stockwerk statt eines Flecks, und die Suche beginnt am richtigen Ort.
 
 ## Wo Sie suchen sollten, wenn Sie von Hand suchen
 
@@ -53,8 +53,8 @@ Solange ein Gebäude keine Live-Ansicht hat, finden drei Gewohnheiten mehr als z
 
 1. **Lesen Sie den Hauptzähler nachts ab.** Um 23 Uhr und um 5 Uhr, in einer Nacht ohne bekannten Verbrauch. Eine Differenz weit über dem üblichen Nachtverbrauch des Gebäudes ist eine Prüfung der Steigleitungen wert.
 2. **Gehen Sie die Schächte ab, nicht die Flure.** Lecks beginnen dort, wo die Steigleitungen sind. Hinter einer Schachttür, die immer geschlossen ist, bleibt ein Fleck am längsten unbemerkt.
-3. **Dokumentieren Sie die Flecken.** Ein Fleck, der nach dem Streichen wiederkommt, ist eine Quelle, kein Einzelfall. Wer festhält, wo und wann, macht aus drei scheinbar unabhängigen Beschwerden eine Steigleitung.
+3. **Dokumentieren Sie die Flecken.** Kommt ein Fleck nach dem Streichen wieder, ist die Quelle noch aktiv. Wer festhält, wo und wann, macht aus drei scheinbar unabhängigen Beschwerden eine Steigleitung.
 
-Eine Live-Ansicht erledigt alle drei automatisch, rund um die Uhr, an jeder Steigleitung. Genau darum geht es.
+Eine Live-Ansicht erledigt alle drei automatisch, rund um die Uhr, an jeder Steigleitung.
 
 Wie das für ein Portfolio aussieht, sehen Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

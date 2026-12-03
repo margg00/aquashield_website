@@ -47,7 +47,7 @@ Detection runs around the clock. Deviations are ranked by severity and localized
 
 ## Then roll out
 
-After the first building, the portfolio's own team can clamp on the sensors. The plan for each next building is made the same way, the twin is generated, the models learn, and the dashboard grows building by building. At your pace.
+After the first building, the portfolio's own team can clamp on the sensors. The plan for each next building is made the same way, the twin is generated, the models learn, and the dashboard grows building by building, at your pace.
 
 ## A rollout checklist
 
@@ -63,6 +63,6 @@ After the first alert:
 - Whether the portfolio's own team installs from building two, or AquaShield does.
 - Whether the insurer should see aggregate data, which is the owner's decision.
 
-Nothing on the list needs procurement to finish before the first building starts. That is the point of starting with one.
+Nothing on the list needs procurement to finish before the first building starts.
 
 AquaShield is live in 25+ buildings in Europe and the US. See the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

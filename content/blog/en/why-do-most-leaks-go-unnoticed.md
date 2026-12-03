@@ -29,7 +29,7 @@ faq3a: Usually the night baseline. When taps are closed and flow still does not 
 
 **They are small at first.** A weeping joint adds a trickle to a riser that moves thousands of liters a day. On the building's main meter, that trickle is a rounding error. Normal consumption swings by far more between a Tuesday and a Sunday than the leak adds.
 
-**Nothing is watching.** Occupancy has a dashboard. Energy has a dashboard. HVAC has a dashboard. Water, in most buildings, waits for a phone call.
+**Nothing is watching.** Occupancy, energy and HVAC each have a dashboard. Water, in most buildings, waits for a phone call.
 
 ## What the first signs look like
 
@@ -43,7 +43,7 @@ AquaShield is live in 25+ buildings in Europe and the US, and each of them repor
 
 ## The difference in practice
 
-Without a live view, the leak is discovered. With one, it is detected: by the pattern, at night, before a tenant sees anything. The team gets a riser and a floor instead of a stain, and the search starts in the right place.
+Without a live view, the leak is discovered. With one, it is detected by the pattern, at night, before a tenant sees anything. The team gets a riser and a floor instead of a stain, and the search starts in the right place.
 
 ## Where to look if you are looking by hand
 
@@ -51,8 +51,8 @@ Until a building has a live view, three habits catch more than random inspection
 
 1. **Check the main meter at night.** Read it at 11 p.m. and 5 a.m. on a night with no known use. A difference that is far above the building's usual night use is worth a riser check.
 2. **Walk the shafts, not the corridors.** Leaks start where the risers are. A shaft door that is always closed is where a stain goes unseen longest.
-3. **Log the stains.** A stain that reappears after painting is a source, not a one-off. Logging where and when turns three unrelated complaints into one riser.
+3. **Log the stains.** A stain that reappears after painting means the source is still active. Logging where and when turns three unrelated complaints into one riser.
 
-A live view does all three automatically, around the clock, on every riser, which is the point.
+A live view does all three automatically, around the clock, on every riser.
 
 See what this looks like for a portfolio on the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

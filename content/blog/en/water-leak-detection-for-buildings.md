@@ -32,7 +32,7 @@ A leak detection system has three jobs. It has to notice the leak. It has to say
 
 The average US commercial water damage claim is $89k. Most of that cost is time. A burst pipe is loud and gets fixed fast. The expensive leak is the slow one inside a wall that runs for weeks before anyone sees a stain.
 
-So the useful question is not which sensor is best. It is which method sees the slow, hidden leak early and tells your team where to go.
+So the useful question is which method sees the slow, hidden leak early and tells your team where to go.
 
 ## The six methods
 
@@ -86,9 +86,9 @@ Sensors on the risers and supply lines read the flow around the clock. Models le
 
 ## Why the hidden leak decides
 
-Picture a joint on a riser between two floors that starts to weep. The water runs down inside the shaft. It touches no spot sensor, because there is none in the shaft. It passes no unit meter, because it never reaches a unit. No valve closes, because the flow is far too small to look like a burst. Nobody calls a technician, because nobody knows.
+Picture a joint on a riser between two floors that starts to weep. The water runs down inside the shaft. It touches no spot sensor and no leak cable, because there is none in the shaft. It passes no unit meter, because it never reaches a unit. No valve closes, because the flow is far too small to look like a burst. Nobody calls a technician, because nobody knows.
 
-Five of the six methods never see this leak. Flow-based detection watches the pipe the water leaves from. That is the difference between finding a stain and finding a leak.
+Five of the six methods never see this leak. Flow-based detection watches the pipe the water leaves from.
 
 ## How AquaShield does it
 

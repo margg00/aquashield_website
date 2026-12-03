@@ -27,7 +27,7 @@ faq3a: Ja. Eine Renovation, ein neuer Abzweig oder ein versetzter Sensor wird im
 ---
 ## Warum ein Modell der Rohre
 
-Ein Sensor sieht das Wasser, das an ihm vorbeifliesst. Ein Steigleitungssensor im Erdgeschoss sieht das Wasser für jedes Stockwerk darüber. Ein Abzweigsensor sieht ein Stockwerk. Meldet der Steigleitungssensor mehr Durchfluss als normal und der Abzweigsensor im 3. OG nicht, fliesst das zusätzliche Wasser an anderer Stelle der Steigleitung ab. Für diese Schlussfolgerung braucht es eine Karte davon, wer was sieht. Der digitale Zwilling ist diese Karte.
+Ein Sensor sieht das Wasser, das an ihm vorbeifliesst. Ein Steigleitungssensor im Erdgeschoss sieht das Wasser für jedes Stockwerk darüber. Ein Abzweigsensor sieht ein Stockwerk. Meldet der Steigleitungssensor mehr Durchfluss als normal und der Abzweigsensor im 3. OG nicht, fliesst das zusätzliche Wasser an anderer Stelle der Steigleitung ab. Für diese Schlussfolgerung braucht es eine Karte davon, wer was sieht, und der digitale Zwilling ist diese Karte.
 
 ## Was der Zwilling enthält
 
@@ -57,8 +57,8 @@ Drei Begriffe tauchen zusammen auf und werden leicht verwechselt.
 - Den **Zwilling** gibt es pro Gebäude. Er kennt die Form: welche Steigleitung welche Stockwerke versorgt, welcher Sensor welches Wasser sieht. Er nimmt die Abweichungen des Modells und verortet sie.
 - Das **Dashboard** ist das, was die Haustechnik sieht: jede Messstelle gegenüber ihrem Normalverlauf, die Alarmliste nach Schweregrad sortiert und zu jedem Alarm die Steigleitung und die Stockwerke aus dem Zwilling.
 
-Das Modell findet, der Zwilling verortet, das Dashboard meldet. Ein Portfolio hat einen Zwilling pro Gebäude, ein Modell pro Messstelle und ein Dashboard.
+Ein Portfolio hat einen Zwilling pro Gebäude, ein Modell pro Messstelle und ein Dashboard.
 
 ## Wie es weitergeht
 
-Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, bildet einen Kühlkreislauf im Rechenzentrum ab: Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Die Topologie ist eine andere, die Methode ist dieselbe. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
+Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, bildet einen Kühlkreislauf im Rechenzentrum ab: Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Die Methode ist dieselbe, angewandt auf eine andere Topologie. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).

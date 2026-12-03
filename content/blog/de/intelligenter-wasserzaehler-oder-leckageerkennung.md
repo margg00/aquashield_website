@@ -27,13 +27,13 @@ faq3a: Nein. Die Abrechnung bleibt bei den Zählern. Leckageerkennung ergänzt d
 ---
 ## Zwei Fragen, zwei Werkzeuge
 
-Ein intelligenter Wasserzähler beantwortet eine Frage: Wie viel Wasser hat diese Einheit verbraucht? Das ist eine Abrechnungsfrage, und Zähler beantworten sie gut. Leckageerkennung beantwortet eine andere: Fliesst Wasser irgendwohin, wo es nicht hingehört? Diese Frage betrifft das Netz, nicht die Einheit.
+Ein intelligenter Wasserzähler beantwortet eine Frage: Wie viel Wasser hat diese Einheit verbraucht? Das ist eine Abrechnungsfrage, und Zähler beantworten sie gut. Leckageerkennung beantwortet eine andere: Fliesst Wasser irgendwohin, wo es nicht hingehört? Diese Frage betrifft das Netz.
 
 Die Verwechslung ist verständlich. Bei beiden geht es um Wasser, Sensoren und ein Dashboard. Aber ein Zähler sitzt am Ende der Leitung, wo das Wasser ankommt. Ein Sensor für die Leckageerkennung sitzt an der Steigleitung oder der Versorgungsleitung, wo das Wasser geteilt wird. Versteckte Lecks entstehen im gemeinsamen Teil.
 
 ## Warum sich ein Leck vor Zählern versteckt
 
-Stellen Sie sich eine Steigleitung vor, die zehn Wohnungen versorgt. Eine Verbindung an der Steigleitung zwischen dem 3. und dem 4. OG beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es passiert keinen Zähler, weil es nie eine Wohnung erreicht. Der Hauptzähler des Gebäudes sieht einen kleinen Anstieg, aber der Hauptzähler sieht alles, und alles schwankt von Tag zu Tag weit stärker, als eine undichte Verbindung hinzufügt. Das Leck steckt im Rauschen.
+Nehmen Sie eine Steigleitung, die zehn Wohnungen versorgt. Eine Verbindung an der Steigleitung zwischen dem 3. und dem 4. OG beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es passiert keinen Zähler, weil es nie eine Wohnung erreicht. Der Hauptzähler des Gebäudes sieht einen kleinen Anstieg, aber der Hauptzähler sieht alles, und alles schwankt von Tag zu Tag weit stärker, als eine undichte Verbindung hinzufügt. Das Leck steckt im Rauschen.
 
 Dieses Muster steht hinter dem Grossteil der Schäden, für die deutsche Versicherer im Jahr 2025 insgesamt 5,18 Mrd. € zahlten: kein geplatztes Rohr, das eine Wohnung in einer Stunde flutet, sondern ein langsames Leck, das wochenlang lief, bevor jemand einen Fleck sah.
 
@@ -55,6 +55,6 @@ Wenn ein Portfolio zwischen mehr Zählern und Leckageerkennung entscheidet, mach
 2. **Wie oft wird gemessen?** Monatliche oder tägliche Summen können keinen nächtlichen Normalverlauf zeigen. Leckageerkennung misst rund um die Uhr, denn der Unterschied zwischen normal und Leck ist um 3 Uhr nachts am deutlichsten.
 3. **Lernt das System?** Ein Zähler meldet Verbrauch. Leckageerkennung lernt den Normalverlauf jeder Steigleitung und sortiert Abweichungen nach Schweregrad, damit das Team einen Ort zum Prüfen bekommt statt einer Zahl zum Deuten.
 
-Die Antworten zeigen meist, dass die beiden Werkzeuge nicht konkurrieren. Das eine rechnet ab, das andere beobachtet.
+Die Antworten zeigen meist, dass die beiden Werkzeuge nicht konkurrieren, denn das eine rechnet ab und das andere beobachtet.
 
 Wie Portfolios das umsetzen, sehen Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

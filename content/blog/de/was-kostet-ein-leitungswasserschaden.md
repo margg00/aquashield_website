@@ -2,7 +2,7 @@
 id: claim-cost
 slug: was-kostet-ein-leitungswasserschaden
 title: Was kostet ein Leitungswasserschaden in einem Wohngebäude?
-description: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Was die Summe treibt, warum Zeit der Hebel ist und was das für die Überwachung bedeutet.
+description: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Was die Summe treibt, warum die Zeit am meisten zählt und was das für die Überwachung bedeutet.
 metaDescription: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV 2025). Was die Summe treibt und warum die Zeit der Hebel ist.
 date: 2026-07-30
 updated: 2026-07-30
@@ -40,7 +40,7 @@ Bei einem Wasserschaden geht es selten um das Rohr. Die Reparatur des Rohrs ist 
 
 Jeder Posten auf dieser Liste wächst mit der Zeit. Ein Leck, das am ersten Tag gestoppt wird, erreicht einen Unterboden. Dasselbe Leck, gestoppt am zwanzigsten Tag, hat zwei weitere Einheiten erreicht.
 
-## Zeit ist der Hebel
+## Warum die Zeit am meisten zählt
 
 Deshalb zählt die Schadendauer mehr als fast alles andere. Der Durchfluss an einer undichten Verbindung ist klein. Teuer wird sie durch die Zahl der Tage, die sie unbemerkt läuft. In einem Gebäude ohne Live-Ansicht seines Wassers bestimmt der Zufall diese Zahl: wann ein Mieter etwas bemerkt, wann ein Fleck erscheint, wann jemand im Keller an der richtigen Stelle vorbeigeht.
 
@@ -48,7 +48,7 @@ Deshalb zählt die Schadendauer mehr als fast alles andere. Der Durchfluss an ei
 
 ## Was das für Eigentümer und Versicherer heisst
 
-Für einen Eigentümer ist der Vergleich einfach: die Überwachung eines Gebäudes gegen einen Bruchteil eines einzigen Schadens in diesem Gebäude. Für einen Versicherer ist der Hebel derselbe, aber der Blick gilt dem Bestand: Eine kürzere Schadendauer in vielen Gebäuden bedeutet eine geringere Schadenhöhe bei vielen Schäden, und Live-Gebäudedaten liefern ein Risikosignal, das dem Underwriting heute fehlt.
+Ein Eigentümer vergleicht die Überwachung eines Gebäudes mit einem Bruchteil eines einzigen Schadens in diesem Gebäude. Für einen Versicherer gilt derselbe Zusammenhang über den ganzen Bestand. Eine kürzere Schadendauer in vielen Gebäuden bedeutet eine geringere Schadenhöhe bei vielen Schäden, und Live-Gebäudedaten liefern ein Risikosignal, das dem Underwriting heute fehlt.
 
 ## Ein Rechenbeispiel, trocken durchgespielt
 
@@ -57,6 +57,6 @@ Nehmen Sie ein Gebäude, in dem an einem Montag eine Verbindung an einer Steigle
 - **Gefunden an Tag 3** durch eine nächtliche Durchflussabweichung: ein Installateur, ein Ersatzteil, ein getrocknetes Stück Unterboden hinter einer Revisionsöffnung.
 - **Gefunden an Tag 24** durch einen Fleck in der Wohnung darunter: zwei Wohnungen mit nassem Trockenbau, ein Unterboden zum Ersetzen, eine Decke zum Öffnen und Schliessen, ein Mieter, der für die Arbeiten auszieht, und drei Vor-Ort-Termine, um die Quelle zu finden, bevor irgendetwas davon beginnt.
 
-Dieselbe Verbindung, dasselbe Rinnsal. Der Unterschied zwischen den beiden Rechnungen ist die Zeit, die das Wasser lief, und das ist die einzige Variable, die Überwachung verändert. Sie macht Rohre nicht stärker. Sie macht die Uhr kürzer.
+Dieselbe Verbindung, dasselbe Rinnsal. Überwachung macht Rohre nicht stärker. Der Unterschied zwischen den beiden Rechnungen ist die Zeit, die das Wasser lief, und das ist die einzige Variable, die Überwachung verändert.
 
 AquaShield arbeitet mit Versicherern in fünf Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).

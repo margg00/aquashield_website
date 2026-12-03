@@ -26,7 +26,7 @@ faq3a: Das Gebäude, die Steigleitung, wie weit und wie lange der Durchfluss vom
 ---
 ## Erkennung ist nicht Ortung
 
-Viele Systeme können Ihnen sagen, dass ein Gebäude mehr Wasser verbraucht, als es sollte. Das ist Erkennung, und für sich allein löst sie eine Suche im ganzen Gebäude aus. Die Ortung ist der Teil, der den Alarm nützlich macht: Sie sagt der Haustechnik, wohin sie gehen soll.
+Viele Systeme können Ihnen sagen, dass ein Gebäude mehr Wasser verbraucht, als es sollte. Das ist Erkennung, und für sich allein löst sie eine Suche im ganzen Gebäude aus. Die Ortung ist der Teil, der den Alarm nützlich macht, weil sie der Haustechnik sagt, wohin sie gehen soll.
 
 ## Wie der Zwilling schliesst
 
@@ -55,7 +55,5 @@ Ohne Ortung startet ein Alarm, der sagt "das Gebäude verbraucht zu viel Wasser"
 1. Der Alarm nennt Steigleitung B und das 3. bis 5. OG. Die Haustechnik öffnet den Schachtzugang im 3. OG, nicht die Decke unter dem ersten Fleck.
 2. Die Zeile "Zuerst prüfen" nennt das Absperrventil im 3. OG. Ist die Verbindung gefunden, wird der Abschnitt der Steigleitung in Minuten abgesperrt, und die Wohnungen darüber sind einen Nachmittag lang eingeschränkt versorgt statt eine Woche.
 3. Das Ergebnis fliesst zurück ins System. Lag die Quelle im 4. OG, lernt das Modell, wie eine Abweichung im 4. OG an dieser Steigleitung aussieht.
-
-Die Reparatur bleibt, wie sie immer war. Was schrumpft, ist die Suche.
 
 Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
