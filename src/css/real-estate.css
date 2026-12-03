@@ -1,3 +1,3 @@
-/* Real estate page: the tenant story section sits on grey, the number band below it on black. */
-.page-real-estate .re-grey { background: #222326; border-color: rgba(255, 255, 255, 0.08); }
+/* Real estate page: the tenant story section and the number band below it both sit on plain black. */
+.page-real-estate .re-black { background: var(--bg-primary); }
 .page-real-estate .re-black .anchor-bg { background: var(--bg-primary); }
