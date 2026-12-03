@@ -59,4 +59,4 @@ Take a building where a riser joint begins to weep on a Monday.
 
 Same joint, same trickle. Monitoring does not make pipes stronger. The difference between the two bills is the time the water ran, and that is the only variable monitoring changes.
 
-AquaShield works with insurers in five ways, from subsidized hardware to a claims-response trigger. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).
+AquaShield works with insurers in four ways, from subsidized hardware to a claims-response trigger. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).

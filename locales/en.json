@@ -186,7 +186,7 @@
     },
     "book-a-call": {
       "title": "Book a 30-min discovery call | AquaShield",
-      "description": "Book a 30-minute call with the AquaShield founders. Let's find your ideal solution together. No pilot form, no commitment."
+      "description": "Book a 30-minute call with the AquaShield founders. Let's find your ideal solution together. No commitment."
     },
     "imprint": {
       "title": "Imprint | AquaShield",
@@ -463,15 +463,11 @@
       ]
     },
     "ways": {
-      "h2": "Five ways to work together",
+      "h2": "Four ways to work together",
       "items": [
         {
           "name": "Insurer-subsidized hardware",
           "text": "The carrier funds sensors in the insured portfolio."
-        },
-        {
-          "name": "Premium discount",
-          "text": "Monitored buildings earn a lower rate."
         },
         {
           "name": "Bundled rider",
@@ -496,7 +492,7 @@
         },
         {
           "name": "Pick the model",
-          "text": "We agree on one of the five models together."
+          "text": "We agree on one of the four models together."
         },
         {
           "name": "Go live",

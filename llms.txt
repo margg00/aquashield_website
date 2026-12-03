@@ -29,7 +29,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [Home](https://aquashieldai.com/): what AquaShield does and who it is for
 - [Product](https://aquashieldai.com/product/): sensors, machine learning, digital twin, FAQ
 - [Real estate](https://aquashieldai.com/real-estate/): leak detection for apartment and office portfolios, sample alert, FAQ
-- [Insurance](https://aquashieldai.com/insurance/): claim severity, risk data, five ways to work together
+- [Insurance](https://aquashieldai.com/insurance/): claim severity, risk data, four ways to work together
 - [Data centers](https://aquashieldai.com/data-centers/): leak detection for liquid cooling, per rack branch
 - [Team](https://aquashieldai.com/team/): founders, team and offices
 - [Blog](https://aquashieldai.com/blog/): leak detection, water damage and building data
@@ -40,7 +40,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [Water leak detection for buildings: six methods compared](https://aquashieldai.com/blog/water-leak-detection-for-buildings/): Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection. What each method sees, what it misses, and which one fits a large portfolio.
 - [How do you roll out leak detection across a real estate portfolio?](https://aquashieldai.com/blog/how-to-roll-out-leak-detection-across-a-portfolio/): Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all of them.
 - [How do you detect a leak in a liquid-cooled data center before the outage?](https://aquashieldai.com/blog/liquid-cooling-leak-detection-in-data-centers/): Floor leak cables fire after the water is on the floor. Clamp-on flow sensing per rack sees the deviation in the loop itself. How the same model that watches risers watches a cooling loop.
-- [How can property insurers use live building water data?](https://aquashieldai.com/blog/how-can-insurers-use-building-water-data/): Five ways a carrier can work with leak detection, from subsidized hardware to a claims-response trigger, and what the data can and cannot be used for.
+- [How can property insurers use live building water data?](https://aquashieldai.com/blog/how-can-insurers-use-building-water-data/): Four ways a carrier can work with leak detection, from subsidized hardware to a claims-response trigger, and what the data can and cannot be used for.
 - [What does riser-level leak localization mean?](https://aquashieldai.com/blog/what-does-riser-level-localization-mean/): Detection says that something is wrong. Localization says where. How AquaShield narrows a deviation to the riser and the floors to look at.
 - [Why do most leaks go unnoticed until there is damage?](https://aquashieldai.com/blog/why-do-most-leaks-go-unnoticed/): Leaks hide in the noise of normal consumption and run in the parts of a building nobody looks at. What a live view of the risers changes.
 - [What is a digital twin of a building's plumbing?](https://aquashieldai.com/blog/what-is-a-digital-twin-of-a-buildings-plumbing/): A model of the risers, branches and sensors that turns a flow deviation into a place to look. What it contains, how it is built, and what it is for.

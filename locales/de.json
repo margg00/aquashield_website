@@ -186,7 +186,7 @@
     },
     "book-a-call": {
       "title": "30-min Erstgespräch buchen | AquaShield",
-      "description": "Buchen Sie 30 Minuten mit den AquaShield-Gründern. Finden wir gemeinsam Ihre ideale Lösung. Kein Pilotformular, keine Verpflichtung."
+      "description": "Buchen Sie 30 Minuten mit den AquaShield-Gründern. Finden wir gemeinsam Ihre ideale Lösung. Keine Verpflichtung."
     },
     "imprint": {
       "title": "Impressum | AquaShield",
@@ -463,15 +463,11 @@
       ]
     },
     "ways": {
-      "h2": "Fünf Wege der Zusammenarbeit",
+      "h2": "Vier Wege der Zusammenarbeit",
       "items": [
         {
           "name": "Vom Versicherer finanzierte Hardware",
           "text": "Der Versicherer finanziert die Sensoren im versicherten Portfolio."
-        },
-        {
-          "name": "Prämienrabatt",
-          "text": "Überwachte Gebäude erhalten einen tieferen Tarif."
         },
         {
           "name": "Gebündelter Zusatzbaustein",
@@ -496,7 +492,7 @@
         },
         {
           "name": "Modell wählen",
-          "text": "Wir einigen uns gemeinsam auf eines der fünf Modelle."
+          "text": "Wir einigen uns gemeinsam auf eines der vier Modelle."
         },
         {
           "name": "Live gehen",

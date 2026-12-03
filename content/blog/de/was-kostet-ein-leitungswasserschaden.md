@@ -59,4 +59,4 @@ Nehmen Sie ein Gebäude, in dem an einem Montag eine Verbindung an einer Steigle
 
 Dieselbe Verbindung, dasselbe Rinnsal. Überwachung macht Rohre nicht stärker. Der Unterschied zwischen den beiden Rechnungen ist die Zeit, die das Wasser lief, und das ist die einzige Variable, die Überwachung verändert.
 
-AquaShield arbeitet mit Versicherern in fünf Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).
+AquaShield arbeitet mit Versicherern in vier Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).

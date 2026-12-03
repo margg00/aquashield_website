@@ -2,9 +2,9 @@
 id: insurer-data
 slug: wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen
 title: Wie können Sachversicherer Live-Wasserdaten aus Gebäuden nutzen?
-description: Fünf Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion, und wofür die Daten genutzt werden können und wofür nicht.
+description: Vier Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion, und wofür die Daten genutzt werden können und wofür nicht.
 metaTitle: Wie Sachversicherer Live-Wasserdaten aus Gebäuden nutzen
-metaDescription: Fünf Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, und wofür die Daten genutzt werden können und wofür nicht.
+metaDescription: Vier Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, und wofür die Daten genutzt werden können und wofür nicht.
 date: 2026-10-22
 updated: 2026-10-22
 author: Paul Beckers
@@ -12,7 +12,7 @@ authorId: paul-beckers
 segment: insurance
 segmentLabel: Versicherungen
 coverAlt: Umriss eines Schilds aus einzelnen Datenpunkten, im Inneren ein weiches Feld aus Daten.
-answer: Live-Wasserdaten aus überwachten Gebäuden geben einem Versicherer zwei Dinge, die er heute nicht hat: eine kürzere Schadendauer bei den Schäden, die eintreten, und ein Risikosignal pro Gebäude für Underwriting und Vertragserneuerung. AquaShield arbeitet mit Versicherern in fünf Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion.
+answer: Live-Wasserdaten aus überwachten Gebäuden geben einem Versicherer zwei Dinge, die er heute nicht hat: eine kürzere Schadendauer bei den Schäden, die eintreten, und ein Risikosignal pro Gebäude für Underwriting und Vertragserneuerung. AquaShield arbeitet mit Versicherern in vier Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion.
 statValue: 5,18 Mrd. €
 statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
@@ -20,10 +20,10 @@ statDate: 2025
 definition: Ein Risikosignal ist ein Messwert, der mit der Wahrscheinlichkeit oder der Schwere eines Schadens zusammenhängt. Bei Wasserschäden sind die Live-Durchflussabweichungen eines Gebäudes und ihre Dauer ein solches Signal, heute verfügbar nur für überwachte Gebäude.
 faq1q: Kann der Versicherer Mieterdaten sehen?
 faq1a: Nein. Teilen lassen sich, mit Zustimmung des Eigentümers, nur aggregierte Daten: Durchflussabweichungen pro Gebäude, Anzahl und Dauer der Alarme, Datenabdeckung. Daten auf Ebene der Einheiten und Mieterdaten bleiben beim Eigentümer.
-faq2q: Welches der fünf Modelle ist am häufigsten?
-faq2a: Das hängt vom Bestand ab. Ein Prämienrabatt ist für Versicherungsnehmer am einfachsten zu verstehen. Ein Auslöser für die Schadenreaktion wirkt am direktesten auf die Schadenhöhe. Das entscheidet sich im 30-minütigen Gespräch.
+faq2q: Welches der vier Modelle ist am häufigsten?
+faq2a: Das hängt vom Bestand ab. Ein Auslöser für die Schadenreaktion wirkt am direktesten auf die Schadenhöhe. Das entscheidet sich im 30-minütigen Gespräch.
 faq3q: Arbeitet AquaShield heute schon mit Versicherern?
-faq3a: Pilotprojekte laufen mit Eigentümern in Europa und den USA. Der nächste Schritt ist ein Bestand, gemeinsam mit einem Versicherer durchgearbeitet.
+faq3a: AquaShield ist bei Eigentümern in über 25 Gebäuden in Europa und den USA live. Der nächste Schritt ist ein Bestand, gemeinsam mit einem Versicherer durchgearbeitet.
 ---
 ## Zwei Werte in einem Datensatz
 
@@ -31,15 +31,14 @@ Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab. Ein Leck, das drei W
 
 Der zweite Wert ist neuer. Heute wird das Wasserrisiko nach Baujahr, Bauweise und Schadenhistorie des Gebäudes gezeichnet. Live-Durchflussdaten pro Steigleitung sind ein Signal, das in dieser Akte nicht vorkommt: wie oft ein Gebäude von seinem Normalverlauf abweicht, und wie lange, bis die Ursache behoben ist. Für überwachte Gebäude ist dieses Signal heute verfügbar.
 
-## Fünf Wege der Zusammenarbeit
+## Vier Wege der Zusammenarbeit
 
 1. **Vom Versicherer finanzierte Hardware.** Der Versicherer finanziert die Sensoren im versicherten Portfolio. Der Eigentümer bekommt die Überwachung, der Versicherer eine kürzere Schadendauer im ganzen Bestand.
-2. **Prämienrabatt.** Überwachte Gebäude erhalten einen tieferen Tarif, so wie eine überwachte Brandmeldeanlage beim Feuerrisiko.
-3. **Gebündelter Zusatzbaustein.** Die Überwachung wird als Zusatzbaustein mit der Police verkauft.
-4. **Risikodaten.** Aggregierte Abweichungsdaten fliessen in Risikoscoring und Vertragserneuerung ein.
-5. **Schadenreaktion.** Ein Alarm startet den Schadenprozess, bevor der Mieter anruft. Schadenregulierer und Installateur sind unterwegs, solange die Schadendauer noch kurz ist.
+2. **Gebündelter Zusatzbaustein.** Die Überwachung wird als Zusatzbaustein mit der Police verkauft.
+3. **Risikodaten.** Aggregierte Abweichungsdaten fliessen in Risikoscoring und Vertragserneuerung ein.
+4. **Schadenreaktion.** Ein Alarm startet den Schadenprozess, bevor der Mieter anruft. Schadenregulierer und Installateur sind unterwegs, solange die Schadendauer noch kurz ist.
 
-Welches Modell passt, hängt vom Bestand, vom Portfolio und vom Markt ab. Die meisten Gespräche beginnen mit zwei der fünf und enden bei einem.
+Welches Modell passt, hängt vom Bestand, vom Portfolio und vom Markt ab. Die meisten Gespräche beginnen mit zwei der vier und enden bei einem.
 
 ## Was die Daten sind, und was nicht
 
@@ -54,4 +53,4 @@ Mit Zustimmung des Eigentümers kann AquaShield aggregierte Durchflussabweichung
 
 ## Der nächste Schritt
 
-Pilotprojekte laufen mit Eigentümern in Europa und den USA. Für einen Versicherer ist der nächste Schritt ein Bestand, gemeinsam durchgearbeitet: welche Gebäude, welche Daten, welches der fünf Modelle. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).
+AquaShield ist bei Eigentümern in über 25 Gebäuden in Europa und den USA live. Für einen Versicherer ist der nächste Schritt ein Bestand, gemeinsam durchgearbeitet: welche Gebäude, welche Daten, welches der vier Modelle. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).
