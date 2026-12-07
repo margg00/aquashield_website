@@ -516,9 +516,10 @@
       for (i = 0; i < t.bars.length; i++) { r = smooth(i * 0.055, i * 0.055 + 0.4, q); put(t.bars[i], "strokeDashoffset", String(r4(1 - r))); }
       var done = q >= 1, it = t.it;
       if (done !== it.done) { it.done = done; it.el.classList.toggle("is-done", done); }
-      // the tile's number is invisible until the tile comes into focus, then fades in while it counts from 60 percent
+      // the tile's number is invisible until the tile comes into focus, then fades in
       it.nums.forEach(function (n) {
-        var text = done ? n.parsed.text : n.parsed.at(n.parsed.num * (0.6 + 0.4 * smooth(0, 1, q)));
+        // a sourced figure always shows its real value: scrolling only fades it in, it never counts through other numbers
+        var text = n.parsed.text;
         if (text !== n.shown) { n.shown = text; n.el.textContent = text; }
         put(n.el, "opacity", String(r2(smooth(0.04, 0.3, q))));
       });
@@ -719,9 +720,10 @@
       it.el.style.setProperty("--p", String(p));
       var done = p >= 1;
       if (done !== it.done) { it.done = done; it.el.classList.toggle("is-done", done); }
-      // the number stays invisible at the start, fades in as it counts, and counts from 60 percent of its value
+      // the number stays invisible at the start and fades in
       it.nums.forEach(function (n) {
-        var text = done ? n.parsed.text : n.parsed.at(n.parsed.num * (0.6 + 0.4 * ease(p)));
+        // a sourced figure always shows its real value: scrolling only fades it in, it never counts through other numbers
+        var text = n.parsed.text;
         if (text !== n.shown) { n.shown = text; n.el.textContent = text; }
         var o = done ? "" : String(r2(smooth(0.05, 0.35, p)));
         if (o !== n.op) { n.op = o; n.el.style.opacity = o; }
