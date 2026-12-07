@@ -166,9 +166,20 @@
   });
 
   // ---------- Calendly, loaded on interaction only ----------
-  var calendlyLoaded = false;
+  // Calendly loads on the first click. If it fails or takes longer than five seconds (a blocked network, a strict
+  // firewall), the button switches back on and a plain link to the booking page appears, so nobody is left stuck.
+  var calendlyLoaded = false, calendlyFailed = false;
   function loadCalendly(cb) {
-    if (calendlyLoaded && window.Calendly) return cb();
+    if (calendlyLoaded && window.Calendly) return cb(true);
+    var settled = false, timer = null;
+    var finish = function (ok) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      calendlyLoaded = ok;
+      calendlyFailed = !ok;
+      cb(ok);
+    };
     var css = document.createElement("link");
     css.rel = "stylesheet";
     css.href = "https://assets.calendly.com/assets/external/widget.css";
@@ -176,18 +187,37 @@
     var s = document.createElement("script");
     s.src = "https://assets.calendly.com/assets/external/widget.js";
     s.async = true;
-    s.onload = function () { calendlyLoaded = true; cb(); };
+    s.onload = function () { finish(Boolean(window.Calendly)); };
+    s.onerror = function () { finish(false); };
+    timer = setTimeout(function () { finish(false); }, 5000);
     document.head.appendChild(s);
+  }
+  function calendlyFallback(btn, url) {
+    if (btn.nextElementSibling && btn.nextElementSibling.hasAttribute("data-calendly-note")) return;
+    var note = document.createElement("p");
+    note.className = "book-note";
+    note.setAttribute("data-calendly-note", "");
+    note.setAttribute("role", "status");
+    note.appendChild(document.createTextNode((btn.getAttribute("data-calendly-fail") || "The calendar did not load.") + " "));
+    var link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = btn.getAttribute("data-calendly-open") || "Open the booking page in a new tab";
+    note.appendChild(link);
+    btn.insertAdjacentElement("afterend", note);
   }
   document.querySelectorAll("[data-calendly]").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
       e.preventDefault();
       var url = btn.getAttribute("data-calendly");
+      // after one failed load, the button itself opens the booking page (a direct click may open a tab)
+      if (calendlyFailed) { window.open(url, "_blank", "noopener"); return; }
       btn.disabled = true;
-      loadCalendly(function () {
+      loadCalendly(function (ok) {
         btn.disabled = false;
-        if (window.Calendly) window.Calendly.initPopupWidget({ url: url });
-        else window.open(url, "_blank", "noopener");
+        if (ok && window.Calendly) window.Calendly.initPopupWidget({ url: url });
+        else calendlyFallback(btn, url);
       });
     });
   });

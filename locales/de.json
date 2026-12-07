@@ -791,6 +791,8 @@
     ],
     "pick": "Termin wählen",
     "pickNote": "Öffnet den Kalender. Lädt ein Terminbuchungs-Widget von Calendly.",
+    "pickFail": "Der Kalender konnte nicht geladen werden.",
+    "pickOpen": "Buchungsseite in neuem Tab öffnen",
     "or": "Oder schreiben Sie uns ein paar Zeilen und wir antworten mit Terminvorschlägen.",
     "form": {
       "name": "Name",

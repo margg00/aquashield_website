@@ -18,7 +18,7 @@
           <ul class="book-outcomes">
 {{#each book.outcomes}}            <li>{{this}}</li>
 {{/each}}          </ul>
-          <button type="button" class="btn btn-primary btn-lg btn-block" data-calendly="https://calendly.com/tbaumeister-aquashieldai/aquashield-demo">{{book.pick}}</button>
+          <button type="button" class="btn btn-primary btn-lg btn-block" data-calendly="https://calendly.com/tbaumeister-aquashieldai/aquashield-demo" data-calendly-fail="{{book.pickFail}}" data-calendly-open="{{book.pickOpen}}">{{book.pick}}</button>
           <p class="book-note">{{book.pickNote}}</p>
           <p class="book-note">{{cta.fallback}} <a href="mailto:{{cta.email}}">{{cta.email}}</a></p>
         </div>
