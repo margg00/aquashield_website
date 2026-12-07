@@ -116,9 +116,10 @@
   .hero-visual .hx-flow { display: block; animation: hx-flow 3.9s linear 3; }
   .hero-visual .hx-pulse { animation: hx-pulse 2.4s ease-out 4 forwards; }
   .hero-visual .hx-pulse-2 { animation-delay: -1.2s; }
-  /* Ambient, forever, in the resting view: the monitored buildings and the flagged one. */
-  .hero-visual .hx-node-ring { animation: hx-pulse 3s ease-out infinite; }
-  .hero-visual .hx-flag-ring { animation: hx-pulse 2.8s ease-out infinite; }
+  /* Once the resting view is in: three pulses on the monitored buildings (each starts at its own delay, set in
+     src/hero.js) and on the flagged one. They end invisible and the view rests. */
+  .hero-visual .hx-node-ring { animation: hx-pulse 3s ease-out 3 forwards; }
+  .hero-visual .hx-flag-ring { animation: hx-pulse 2.8s ease-out 11.2s 3 both; }
 }
 /* hx-cam and hx-close are generated next to the drawing by src/hero.js. Percentages are of 11.2 s. */
 @keyframes hx-world-o { 0%, 26.79% { opacity: 0; } 33.93%, 100% { opacity: 1; } }
@@ -203,7 +204,7 @@
   .hm-play.is-playing .hm-live { animation: hm-draw 2.2s cubic-bezier(0.3, 0, 0.2, 1) 0.2s both; }
   .hm-play.is-playing .hm-drift { animation: hm-drift 9s linear infinite; }
 
-  .hm-play.is-playing .hm-lc-leds { animation: hm-breathe 2.6s ease-in-out infinite; }
+  .hm-play.is-playing .hm-lc-leds { animation: hm-breathe 2.6s ease-in-out 3; }
   .hm-play.is-playing .hm-lc-hot { animation: hm-fade 0.35s ease-out 1.3s both; }
   .hm-play.is-playing .r3-halo { animation: hm-halo 1.8s ease-out 1.3s infinite both; }
   .hm-play.is-playing .r3-halo-2 { animation-delay: 2.2s; }

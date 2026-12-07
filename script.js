@@ -78,20 +78,35 @@
   if (toggle && nav) {
     var closeLabel = toggle.getAttribute("data-close") || toggle.textContent;
     var openLabel = toggle.querySelector(".nav-toggle-label") ? toggle.querySelector(".nav-toggle-label").textContent : "";
+    var wideNav = window.matchMedia("(min-width: 1100px)");
+    var behindNav = document.querySelectorAll("main, .site-footer");
     var setNav = function (open) {
       nav.classList.toggle("is-open", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       document.body.classList.toggle("nav-open", open);
+      // the page behind the open menu is out of reach for keyboard, pointer and screen reader
+      behindNav.forEach(function (el) { el.toggleAttribute("inert", open); });
       var label = toggle.querySelector(".nav-toggle-label");
       if (label) label.textContent = open ? (toggle.getAttribute("data-close-label") || openLabel) : openLabel;
+      // closing hides the menu items: focus that was on one of them goes back to the menu button
+      if (!open && !wideNav.matches && nav.contains(document.activeElement)) toggle.focus();
     };
     toggle.addEventListener("click", function () {
       setNav(!nav.classList.contains("is-open"));
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && nav.classList.contains("is-open")) { setNav(false); toggle.focus(); }
+      if (!nav.classList.contains("is-open")) return;
+      if (e.key === "Escape") { setNav(false); toggle.focus(); return; }
+      if (e.key !== "Tab") return;
+      // Tab stays inside the open menu: the close button, the menu items in their order, then round again
+      var stops = [toggle].concat(Array.prototype.filter.call(nav.querySelectorAll("a[href], button"), function (el) { return el.getClientRects().length > 0; }));
+      var at = stops.indexOf(document.activeElement);
+      var to = null;
+      if (e.shiftKey) { if (at <= 0) to = stops[stops.length - 1]; }
+      else if (at < 0 || at === stops.length - 1) to = stops[0];
+      if (to) { e.preventDefault(); to.focus(); }
     });
-    window.matchMedia("(min-width: 1100px)").addEventListener("change", function (e) {
+    wideNav.addEventListener("change", function (e) {
       if (e.matches) setNav(false);
     });
     void closeLabel;
@@ -99,15 +114,36 @@
 
 
   // ---------- Sectors dropdown (desktop) ----------
+  // In the phone menu the three sector links are a labelled group and the button is hidden (styles.css).
+  // On desktop this is the only place that shows and hides the list, so aria-expanded always says what is on
+  // screen: open while the mouse is over it or keyboard focus is inside it, a click or Enter on the button
+  // toggles it, Escape and a click elsewhere close it. Without JavaScript, CSS opens it on hover and focus.
   var drops = document.querySelectorAll("[data-dropdown]");
   drops.forEach(function (drop) {
     var btn = drop.querySelector("[data-drop-toggle]");
     var desktop = window.matchMedia("(min-width: 1100px)");
-    var setOpen = function (open) { drop.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", open ? "true" : "false"); };
-    btn.addEventListener("click", function () { if (!desktop.matches) return; setOpen(!drop.classList.contains("is-open")); });
+    var hover = false;
+    var isOpen = function () { return drop.classList.contains("is-open"); };
+    var setOpen = function (open) {
+      open = open && desktop.matches;
+      drop.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    var byKeyboard = function (el) { try { return el.matches(":focus-visible"); } catch (err) { return true; } };
+    drop.classList.add("has-js");
+    drop.addEventListener("pointerenter", function (e) { if (e.pointerType !== "mouse") return; hover = true; setOpen(true); });
+    drop.addEventListener("pointerleave", function (e) { if (e.pointerType !== "mouse") return; hover = false; if (!drop.contains(document.activeElement)) setOpen(false); });
+    drop.addEventListener("focusin", function (e) { if (byKeyboard(e.target)) setOpen(true); });
+    drop.addEventListener("focusout", function (e) { if (!hover && !drop.contains(e.relatedTarget)) setOpen(false); });
+    // under the mouse the list is already open and a click keeps it open, otherwise (keyboard, touch) a click toggles
+    btn.addEventListener("click", function () { setOpen(hover || !isOpen()); });
     document.addEventListener("click", function (e) { if (!drop.contains(e.target)) setOpen(false); });
-    drop.addEventListener("keydown", function (e) { if (e.key === "Escape") { setOpen(false); btn.focus(); } });
-    drop.addEventListener("mouseleave", function () { setOpen(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !isOpen()) return;
+      if (drop.contains(document.activeElement)) btn.focus();
+      setOpen(false);
+    });
+    desktop.addEventListener("change", function () { hover = false; setOpen(false); });
   });
 
 
@@ -285,9 +321,10 @@
   });
 
 
-  // ---------- Spotlight on cards and media (pointer devices only) ----------
+  // ---------- Spotlight on things you can click (pointer devices only) ----------
+  // Only blog cards (links) and FAQ rows (the question opens the answer). Boxes that do nothing get no hover effect.
   if (window.matchMedia("(hover: hover)").matches) {
-    var spots = document.querySelectorAll(".media, .step-visual, .segment, .stat-box, .alert-card, .person, .post-card, .group, .ways li, .path li, .offices li, .promise-list li, .faq-item, .book-card, .status-box, .blocks > div");
+    var spots = document.querySelectorAll("a.post-card, .faq-item");
     spots.forEach(function (el) {
       el.classList.add("spot");
       el.addEventListener("pointermove", function (e) {

@@ -81,16 +81,16 @@ Playwright must be available (`npm install --no-save playwright axe-core` if it 
 ```
 node tools/qa/sweep.js <screenshot-folder> 390,768,1024,1440 index.html product/ team/
 node tools/qa/links.js
-node tools/qa/qa.js
-node tools/qa/boxes.js
+node tools/qa/qa.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html
+node tools/qa/boxes.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html
 (cd preview && find . -name "*.html" | sed 's|^\./||' | xargs node ../tools/qa/imgcheck.js)
 node tools/qa/pinned.js
 ```
 
 - `sweep.js`: no sideways scrolling, no broken images, no console errors. Add `--shots` for full-page screenshots.
 - `links.js`: every internal link, image, hreflang and canonical target exists.
-- `qa.js`: accessibility (axe), duplicate ids, clipped text.
-- `boxes.js`: boxes in one row have equal size.
+- `qa.js`: accessibility (axe), duplicate ids, clipped text. It needs the list of pages and checks nothing without one. Known remaining notes as of 7 December 2026: screen-reader-only text reported as clipped (a false alarm), small inline links in blog text, and colour contrast hits on text that is mid-fade.
+- `boxes.js`: boxes in one row have equal size. It also needs the list of pages. The alumni tags on the Team page differ in width by design.
 - `imgcheck.js`: every image and video on the pages it is given loads and is visible. It needs the list of pages and checks nothing without one.
 - `pinned.js`: the home pinned band holds still, plays and releases at three screen sizes.
 

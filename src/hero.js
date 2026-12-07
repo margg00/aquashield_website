@@ -10,7 +10,7 @@
             8.6 to 10.6 s the camera pulls back again
     Act 3  from 10.6 s    the portfolio: a city block, every building monitored,
                           the flagged building outlined (in by 11.2 s). It stays:
-                          only the blue node pulses and the flag ring keep moving.
+                          the blue node rings and the flag ring pulse three times, then it rests.
 
   Everything is drawn in one isometric projection. Pipes are tubes: in this
   projection a tube of radius r along any of the three axes is 2.45 r wide on
@@ -113,7 +113,8 @@ module.exports = function heroBuildingSvg(t, opts) {
       for (let f = 1; f < n; f++) fl += seg(Q(0, f * FH, d), Q(w, f * FH, d)) + seg(Q(w, f * FH, d), Q(w, f * FH, 0));
       c += `<path class="hx-nb-floor" d="${fl}"/>`;
       const top = Q(w / 2, h, d / 2);
-      c += ring(top, 12, "hx-node-ring", ` style="animation-delay:${n2(-idx * 0.37)}s"`);
+      // three pulses each, staggered, starting as the city view fades in (9.4 s into the 11.2 s sequence)
+      c += ring(top, 12, "hx-node-ring", ` style="animation-delay:${n2(9.4 + idx * 0.37)}s"`);
       c += ring(top, 8, "hx-node");
       c += `</g>`;
     });

@@ -1,0 +1,9 @@
+/* ---------- Book a call: the action on the first screen ----------
+   A compact top on this page only, so "Pick a time" is visible without scrolling at 1280 by 800 and 375 by 812.
+   Spacing and type size only. The headline uses the section headline size here. */
+.page-book-a-call .page-hero { padding: clamp(24px, 3.75vw, 48px) 0 clamp(24px, 3.2vw, 40px); }
+.page-book-a-call .page-hero .eyebrow { margin-bottom: 12px; }
+.page-book-a-call .page-hero h1 { font-size: var(--fs-h2); line-height: 1.1; hyphens: manual; }
+.page-book-a-call .page-hero .lead { margin-top: 12px; }
+.page-book-a-call .book-founders { margin-top: 20px; }
+.page-book-a-call .page-hero + .section { padding-top: clamp(24px, 3.75vw, 48px); }

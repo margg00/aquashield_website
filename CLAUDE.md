@@ -33,8 +33,8 @@ dependencies. Never edit the generated pages by hand.
    it with `cd preview && python3 -m http.server 4173`, then run:
    - `node tools/qa/sweep.js <screenshot-folder> 390,768,1024,1440 index.html product/ team/`
    - `node tools/qa/links.js`
-   - `node tools/qa/qa.js`
-   - `node tools/qa/boxes.js`
+   - `node tools/qa/qa.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html`
+   - `node tools/qa/boxes.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html`
    - `node tools/qa/pinned.js`
    - `node tools/qa/imgcheck.js <pages>`. It needs the list of pages and checks nothing
      without one: `cd preview && find . -name "*.html" | sed 's|^\./||' | xargs node ../tools/qa/imgcheck.js`
