@@ -777,12 +777,14 @@ body.nav-open { overflow: hidden; }
 .logo-wall-group .logo-label { margin-bottom: 12px; }
 .logo-wall { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 30px; list-style: none; }
 .logo-wall li { display: flex; align-items: center; min-height: 34px; }
-.logo-wall img { width: auto; max-width: 190px; opacity: 0.88; }
+.logo-wall img { width: auto; max-width: 190px; opacity: 0.88; transition: opacity 200ms ease, transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.logo-wall li:hover img { opacity: 1; transform: translateY(-2px); }
 .logo-wall .logo-mono { filter: brightness(0) invert(1); }
 .logo-wall .logo-soft { filter: grayscale(1) brightness(1.75) contrast(0.95); }
 .logo-wall .logo-badge { filter: invert(1) hue-rotate(180deg) brightness(1.05); border-radius: 6px; }
 .logo-wall img[src$="tsinghua.png"] { max-width: 150px; }
-.logo-word { color: var(--text-primary); font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; opacity: 0.86; }
+.logo-word { color: var(--text-primary); font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; opacity: 0.86; transition: opacity 200ms ease; }
+.logo-wall li:hover .logo-word { opacity: 1; }
 .groups-after-logos { margin-top: 40px; }
 @media (min-width: 900px) { .proof-grid .logo-wall-groups { gap: 28px; } }
 
@@ -1039,8 +1041,10 @@ body.nav-open { overflow: hidden; }
 }
 
 
-/* ---------- Hover: spotlight and lift, only on things you can click ---------- */
-/* script.js puts .spot on blog cards (links) and FAQ rows. A FAQ row reacts while its question is hovered. */
+/* ---------- Hover ---------- */
+/* Spotlight, lift and glow say "you can click this", so only links and FAQ rows get them: script.js puts .spot on
+   blog cards and FAQ rows, and a FAQ row reacts while its question is hovered. The quiet effects further down
+   (sheen and slight zoom on pictures, logos, team photos, figures) stay on everything: they do not suggest a click. */
 
 .spot { position: relative; isolation: isolate; transition: border-color 240ms ease, transform 320ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 320ms ease; }
 .spot::after {
@@ -1057,10 +1061,33 @@ body.nav-open { overflow: hidden; }
 @media (hover: hover) {
   .spot:where(a):hover, .spot:where(.faq-item:has(> summary:hover)) { border-color: rgb(var(--accent-rgb) / 0.45); box-shadow: 0 22px 54px rgba(0, 0, 0, 0.42), 0 0 0 1px rgb(var(--accent-rgb) / 0.18); transform: translateY(-3px); }
   .spot:where(a):hover::after, .spot:where(.faq-item:has(> summary:hover))::after { opacity: 1; }
+  .media::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(115deg, transparent 32%, rgba(255, 255, 255, 0.09) 50%, transparent 68%);
+    transform: translateX(-130%);
+    transition: transform 1100ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
+  }
+  .media:hover::before { transform: translateX(130%); }
+  .media img, .media video, .step-visual img, .step-visual svg { transition: transform 800ms cubic-bezier(0.2, 0.8, 0.2, 1), filter 500ms ease; }
+  .media:hover img, .media:hover video, .step-visual:hover img { transform: scale(1.045); }
+  .media-zoom:hover img, .media-zoom:hover video { transform: scale(1.41); }
+  .step-visual:hover svg { transform: scale(1.03); }
   .media img { filter: saturate(0.92); }
+  .media:hover img { filter: saturate(1.05); }
+  .alert-card:hover .spark-live { stroke-dasharray: 1; animation: spark-draw 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+  .alert-card:hover .spark-end { animation: spark-end 1.3s ease forwards; }
   .segment:hover .link-arrow::after, .post-card:hover .link-arrow::after { transform: translateX(4px); }
+  .person:hover .person-avatar { background: rgb(var(--accent-rgb) / 0.28); box-shadow: 0 0 0 6px rgb(var(--accent-rgb) / 0.1); }
+  .person-avatar { transition: background 240ms ease, box-shadow 240ms ease; }
+  .stat-box:hover .stat-value, .problem-tile:hover .stat-value { color: var(--accent-light); }
   .stat-value { transition: color 240ms ease; }
 }
+@keyframes spark-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes spark-end { 0%, 85% { opacity: 0; } 100% { opacity: 1; } }
 
 
 /* ---------- Product visuals (vector, see src/visuals.js) ---------- */
@@ -1183,6 +1210,7 @@ body.nav-open { overflow: hidden; }
 /* ---------- Problem band (home) ---------- */
 .problem-grid { display: grid; gap: 20px; }
 .problem-tile { display: flex; flex-direction: column; min-width: 0; padding: 28px 24px 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); background: rgba(13, 13, 13, 0.7); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: border-color 240ms ease; }
+.problem-tile:hover { border-color: rgba(255, 255, 255, 0.22); }
 .problem-pic svg { display: block; width: 100%; height: 96px; overflow: visible; }
 .problem-value { margin-top: 18px; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 3.4rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 :lang(de) .problem-value, :lang(fr) .problem-value { font-size: clamp(2rem, 1rem + 2vw, 2.8rem); }
