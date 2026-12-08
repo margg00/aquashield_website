@@ -889,4 +889,20 @@
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.1 });
     reveals.forEach(function (el) { ro.observe(el); });
   }
+  // ---------- Portfolio video: swap the drawing for the YouTube player (privacy mode) only after a click ----------
+  document.querySelectorAll("[data-yt]").forEach(function (box) {
+    var btn = box.querySelector(".pf-play");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(box.getAttribute("data-yt")) + "?autoplay=1&rel=0";
+      f.title = box.getAttribute("data-yt-title") || "Video";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      box.classList.add("is-video");
+      box.innerHTML = "";
+      box.appendChild(f);
+      f.focus();
+    });
+  });
 })();
