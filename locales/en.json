@@ -101,7 +101,7 @@
         "count": true
       },
       {
-        "value": "30 s",
+        "value": "2 min",
         "label": "Per sensor",
         "line": "clamp-on install, no pipe cutting"
       },
