@@ -38,7 +38,7 @@ This is the pattern that makes water claims expensive, at an average of $89k per
 
 ## What leak detection does differently
 
-AquaShield's sensors clamp onto the riser and the supply lines, in about 30 seconds each, with no pipe cutting. They read flow around the clock. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to your building's specific water usage. A weeping joint changes the night baseline, because water keeps moving when every tap is closed. AquaShield sees the pattern that no meter can.
+AquaShield's sensors clamp onto the riser and the supply lines, in two minutes each, with no pipe cutting. They read flow around the clock. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to your building's specific water usage. A weeping joint changes the night baseline, because water keeps moving when every tap is closed. AquaShield sees the pattern that no meter can.
 
 Then the digital twin places it. The alert names the riser and the floors to check.
 

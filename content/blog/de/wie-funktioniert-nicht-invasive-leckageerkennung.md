@@ -4,7 +4,7 @@ slug: wie-funktioniert-nicht-invasive-leckageerkennung
 title: Was ist nicht-invasive Leckageerkennung?
 description: Ein verdecktes Leck läuft, bis es jemand bemerkt. Nicht-invasive Sensoren werden aussen an die Rohre geklemmt, das Wasser bleibt an, und die Haustechnik erhält die Steigleitung und die zuerst zu prüfenden Stockwerke.
 metaTitle: Was ist nicht-invasive Leckageerkennung im Gebäude?
-metaDescription: Ein verdecktes Leck läuft, bis es jemand bemerkt. Sensoren werden aussen an die Rohre geklemmt, ohne Rohrschnitt, und die Haustechnik weiss, wo sie zuerst prüft.
+metaDescription: Ein verdecktes Leck läuft, bis es jemand bemerkt. Sensoren werden aussen an Rohre geklemmt, ohne Rohrschnitt, und die Haustechnik weiss, wo sie zuerst prüft.
 date: 2026-07-02
 updated: 2026-07-02
 author: Marguerite Benoist
@@ -13,7 +13,7 @@ segment: product
 segmentLabel: Produkt
 coverAlt: Zwei Clamp-on-Sensoren aussen an einem Rohr.
 answer: Nicht-invasive Leckageerkennung überwacht das Wasser eines Gebäudes von ausserhalb des Rohrs. Die Sensoren werden ohne Installateur und ohne Rohrschnitt an die Steigleitungen geklemmt, und das Wasser bleibt an. Tritt ein Leck auf, erhält die Haustechnik die Steigleitung und die zuerst zu prüfenden Stockwerke.
-statValue: Etwa 30 s
+statValue: 2 min
 statLabel: pro Sensor, Clamp-on, kein Rohrschnitt, das Wasser bleibt an, an den AquaShield-Standorten, die heute live sind.
 statSource: AquaShield-Installationen
 statDate: 2026
@@ -35,7 +35,7 @@ Der Durchfluss in einer Steigleitung im Wohnhaus ist um 3 Uhr nachts niedrig. Ei
 
 Der älteste Weg, Durchfluss zu messen, ist, das Rohr aufzuschneiden und einen Zähler einzusetzen. Das bedeutet einen Installateur, eine Abschaltung und eine Verbindung, die eines Tages selbst undicht werden kann. Die nicht-invasive Messung vermeidet all das.
 
-Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in etwa 30 Sekunden angeklemmt. Das Wasser bleibt die ganze Zeit an, und die Mieter merken nichts.
+Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in zwei Minuten angeklemmt. Das Wasser bleibt die ganze Zeit an, und die Mieter merken nichts.
 
 ## Vom Alarm zum richtigen Ort
 

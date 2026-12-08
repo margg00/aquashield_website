@@ -1,5 +1,7 @@
 # CLAIMS.md
 
+**8 Dec 2026 (Felix and Marguerite):** the install time is "2 minutes per sensor" everywhere on the site (Home proof strip, What we do, Real estate, blog posts, llms.txt). It replaces "30 seconds per sensor". The Product page is now called "What we do".
+
 **3 Dec 2026 (Felix), sensors:** the first cell of the home proof strip now reads "100+ Sensors installed, in Europe and the US" instead of "25+ Buildings live". Felix stated the figure in a preview comment. "25+ buildings" stays where it appears elsewhere.
 
 **3 Dec 2026 (Felix):** the premium discount model and all pilot wording are off the site. The Insurance page and the insurer post list four ways to work together (insurer-subsidized hardware, bundled rider, risk data, claims response). Where the post said pilots are running, it now says AquaShield is live in 25+ buildings with owners in Europe and the US. Reason: no premium promise and no pilot language on the site.

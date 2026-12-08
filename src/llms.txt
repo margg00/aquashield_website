@@ -15,7 +15,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 ## Facts
 
 - Product: clamp-on ultrasonic flow sensors, machine learning models, digital twin of the building's plumbing
-- Install: 30 seconds per sensor, no pipe cutting, the water stays on
+- Install: two minutes per sensor, no pipe cutting, the water stays on
 - Buildings live: 25+ in Europe and the US
 - Time to localize a leak: same day, instead of weeks or months
 - Localization: to the riser and the floors to check first

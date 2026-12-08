@@ -2,9 +2,9 @@
 id: install-time
 slug: wie-lange-dauert-installation-leckageerkennung
 title: Wie lange dauert die Installation einer Leckageerkennung im Gebäude?
-description: Etwa 30 Sekunden pro Sensor, kein Rohrschnitt, das Wasser bleibt an. Ein Tag pro Gebäude, und der digitale Zwilling am selben Tag.
+description: Zwei Minuten pro Sensor, kein Rohrschnitt, das Wasser bleibt an. Ein Tag pro Gebäude, und der digitale Zwilling am selben Tag.
 metaTitle: Wie lange dauert die Installation der Leckageerkennung?
-metaDescription: Etwa 30 Sekunden pro Sensor, kein Rohrschnitt, das Wasser bleibt an. Ein Gebäude dauert einen Tag, und die Alarme starten nach den ersten Wochen.
+metaDescription: Zwei Minuten pro Sensor, kein Rohrschnitt, das Wasser bleibt an. Ein Gebäude dauert einen Tag, und die Alarme starten nach den ersten Wochen.
 date: 2026-08-27
 updated: 2026-08-27
 author: Tim Baumeister
@@ -12,7 +12,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Ein Wasserrohr mit einem Clamp-on-Sensor, eingerahmt von einem Stoppuhr-Bogen.
-answer: Etwa 30 Sekunden pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Abschaltung der Wasserversorgung. Ein typisches Gebäude ist an einem Tag fertig, der digitale Zwilling entsteht am selben Tag, und in den ersten Wochen passt sich das System an den spezifischen Wasserverbrauch des Gebäudes an.
+answer: Zwei Minuten pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Abschaltung der Wasserversorgung. Ein typisches Gebäude ist an einem Tag fertig, der digitale Zwilling entsteht am selben Tag, und in den ersten Wochen passt sich das System an den spezifischen Wasserverbrauch des Gebäudes an.
 statValue: 25+ Gebäude
 statLabel: live mit AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
@@ -27,7 +27,7 @@ faq3a: Nach den ersten Wochen, sobald sich das System an den spezifischen Wasser
 ---
 ## Die kurze Antwort
 
-Etwa 30 Sekunden pro Sensor. Diese Zahl ist der Grund, warum nicht-invasive Überwachung im Portfoliomassstab funktioniert. Ein Durchflusssensor, für den es einen Installateur, eine Abschaltung und ein aufgeschnittenes Rohr braucht, würde ein Gebäude pro Steigleitung einen Tag Störung kosten. Ein Clamp-on-Sensor kostet eine Halterung und eine halbe Minute.
+Zwei Minuten pro Sensor. Diese Zahl ist der Grund, warum nicht-invasive Überwachung im Portfoliomassstab funktioniert. Ein Durchflusssensor, für den es einen Installateur, eine Abschaltung und ein aufgeschnittenes Rohr braucht, würde ein Gebäude pro Steigleitung einen Tag Störung kosten. Ein Clamp-on-Sensor kostet eine Halterung und zwei Minuten.
 
 ## So sieht ein Installationstag aus
 

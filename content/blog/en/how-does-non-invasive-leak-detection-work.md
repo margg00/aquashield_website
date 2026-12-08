@@ -11,7 +11,7 @@ segment: product
 segmentLabel: Product
 coverAlt: Two clamp-on sensors on the outside of a pipe.
 answer: Non-invasive leak detection watches a building's water from outside the pipe. Sensors clamp onto the risers without a plumber or pipe cutting, and the water stays on. When a leak appears, the maintenance team gets the riser and the floors to check first.
-statValue: About 30 s
+statValue: 2 min
 statLabel: per sensor, clamp-on, no pipe cutting, the water stays on at the AquaShield sites live today.
 statSource: AquaShield installs
 statDate: 2026
@@ -33,7 +33,7 @@ Flow in a residential riser at 3 a.m. is low. A night flow that no longer return
 
 The oldest way to measure flow is to cut the pipe and put a meter in it. That means a plumber, a shutdown, and a joint that can itself leak one day. Non-invasive sensing avoids all of that.
 
-The sensor is strapped to the pipe with a bracket. Each sensor clamps on in about 30 seconds. The water stays on the whole time, and the tenants never notice.
+The sensor is strapped to the pipe with a bracket. Each sensor clamps on in two minutes. The water stays on the whole time, and the tenants never notice.
 
 ## From an alert to a place to look
 

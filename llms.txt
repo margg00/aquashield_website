@@ -15,7 +15,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 ## Facts
 
 - Product: clamp-on ultrasonic flow sensors, machine learning models, digital twin of the building's plumbing
-- Install: 30 seconds per sensor, no pipe cutting, the water stays on
+- Install: two minutes per sensor, no pipe cutting, the water stays on
 - Buildings live: 25+ in Europe and the US
 - Time to localize a leak: same day, instead of weeks or months
 - Localization: to the riser and the floors to check first
@@ -44,7 +44,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [What does riser-level leak localization mean?](https://aquashieldai.com/blog/what-does-riser-level-localization-mean/): Detection says that something is wrong. Localization says where. Why naming the riser and the floors to check first changes the search.
 - [Why do most leaks go unnoticed until there is damage?](https://aquashieldai.com/blog/why-do-most-leaks-go-unnoticed/): Leaks hide in the noise of normal consumption and run in the parts of a building nobody looks at. What a live view of the risers changes.
 - [What is a digital twin of a building's plumbing?](https://aquashieldai.com/blog/what-is-a-digital-twin-of-a-buildings-plumbing/): A model of a building's plumbing that turns a leak alert into a place to look, so the maintenance team knows which riser and floors to check first.
-- [How long does it take to install leak detection in a building?](https://aquashieldai.com/blog/how-long-does-it-take-to-install-leak-sensors/): About 30 seconds per sensor, no pipe cutting, the water stays on. A day for a building, and the digital twin the same day.
+- [How long does it take to install leak detection in a building?](https://aquashieldai.com/blog/how-long-does-it-take-to-install-leak-sensors/): Two minutes per sensor, no pipe cutting, the water stays on. A day for a building, and the digital twin the same day.
 - [What is a flow baseline?](https://aquashieldai.com/blog/what-is-a-flow-baseline/): Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages miss it, and what a maintenance team gets from an alert.
 - [How much does a water damage claim cost a commercial building?](https://aquashieldai.com/blog/how-much-does-a-water-damage-claim-cost/): The average US commercial water claim is about $89k. What drives the number, why time matters most, and what that means for monitoring.
 - [Smart water meters or leak detection: what is the difference?](https://aquashieldai.com/blog/smart-water-meters-vs-leak-detection/): Meters count consumption per unit. Leak detection watches flow at the riser and learns normal. Why a leak can hide from every meter in the building.

@@ -2,9 +2,9 @@
 id: install-time
 slug: how-long-does-it-take-to-install-leak-sensors
 title: How long does it take to install leak detection in a building?
-description: About 30 seconds per sensor, no pipe cutting, the water stays on. A day for a building, and the digital twin the same day.
+description: Two minutes per sensor, no pipe cutting, the water stays on. A day for a building, and the digital twin the same day.
 metaTitle: How long does it take to install leak detection?
-metaDescription: About 30 seconds per sensor, no pipe cutting, and the water stays on. A building takes a day, and alerts start after the first weeks.
+metaDescription: Two minutes per sensor, no pipe cutting, and the water stays on. A building takes a day, and alerts start after the first weeks.
 date: 2026-08-27
 updated: 2026-08-27
 author: Tim Baumeister
@@ -12,7 +12,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
 coverAlt: A water pipe with a clamp-on sensor, framed by a stopwatch arc.
-answer: About 30 seconds per sensor. The sensors clamp onto the outside of existing pipes, so there is no pipe cutting and no shutdown of the water supply. A typical building is done in a day, the digital twin is built the same day, and over the first weeks the system adapts to the building's specific water usage.
+answer: Two minutes per sensor. The sensors clamp onto the outside of existing pipes, so there is no pipe cutting and no shutdown of the water supply. A typical building is done in a day, the digital twin is built the same day, and over the first weeks the system adapts to the building's specific water usage.
 statValue: 25+ buildings
 statLabel: live with AquaShield in Europe and the US.
 statSource: AquaShield sites
@@ -27,7 +27,7 @@ faq3a: After the first weeks, once the system has adapted to your building's spe
 ---
 ## The short answer
 
-About 30 seconds per sensor. That number is the reason non-invasive monitoring works at portfolio scale. A flow sensor that needed a plumber, a shutdown and a cut pipe would cost a building a day of disruption per riser. A clamp-on sensor costs a bracket and half a minute.
+Two minutes per sensor. That number is the reason non-invasive monitoring works at portfolio scale. A flow sensor that needed a plumber, a shutdown and a cut pipe would cost a building a day of disruption per riser. A clamp-on sensor costs a bracket and two minutes.
 
 ## What a day looks like
 

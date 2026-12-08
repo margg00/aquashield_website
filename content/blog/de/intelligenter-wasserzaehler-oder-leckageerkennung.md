@@ -39,7 +39,7 @@ Dieses Muster steht hinter dem Grossteil der Schäden, für die deutsche Versich
 
 ## Was Leckageerkennung anders macht
 
-Die Sensoren von AquaShield werden an die Steigleitung und die Versorgungsleitungen geklemmt, in etwa 30 Sekunden pro Stück, ohne Rohrschnitt. Sie messen den Durchfluss rund um die Uhr. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den spezifischen Wasserverbrauch Ihres Gebäudes an. Eine undichte Verbindung verändert den nächtlichen Durchfluss, weil Wasser weiterfliesst, wenn jeder Hahn geschlossen ist. AquaShield sieht das Muster, das kein Zähler sehen kann.
+Die Sensoren von AquaShield werden an die Steigleitung und die Versorgungsleitungen geklemmt, in zwei Minuten pro Stück, ohne Rohrschnitt. Sie messen den Durchfluss rund um die Uhr. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den spezifischen Wasserverbrauch Ihres Gebäudes an. Eine undichte Verbindung verändert den nächtlichen Durchfluss, weil Wasser weiterfliesst, wenn jeder Hahn geschlossen ist. AquaShield sieht das Muster, das kein Zähler sehen kann.
 
 Dann verortet der digitale Zwilling die Abweichung. Der Alarm nennt die Steigleitung und die zu prüfenden Stockwerke.
 

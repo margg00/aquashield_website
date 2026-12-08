@@ -394,7 +394,8 @@ subjects["riser-level"] = () => {
   };
 };
 
-// Install time: a pipe, a clamp and a stopwatch arc sweeping 30 seconds, half the dial.
+// Install time: a pipe, a clamp and a stopwatch arc. The arc is a symbol for a short install, not a scale
+// (the site says two minutes per sensor).
 subjects["install-time"] = () => {
   const cx = 980;
   const cy = 470;
@@ -409,7 +410,7 @@ subjects["install-time"] = () => {
     const r2 = r1 + (big ? 16 : 7);
     ticks += `<line x1="${f(cx + Math.cos(a) * r1)}" y1="${f(cy + Math.sin(a) * r1)}" x2="${f(cx + Math.cos(a) * r2)}" y2="${f(cy + Math.sin(a) * r2)}" stroke="${C.light}" stroke-opacity="${i <= 30 ? 0.7 : big ? 0.3 : 0.14}" stroke-width="${big ? 2 : 1}"/>`;
   }
-  // sweep 0 -> 30 seconds, as fading segments
+  // the sweep, as fading segments
   let sweep = "";
   const n = 60;
   for (let i = 0; i < n; i++) {

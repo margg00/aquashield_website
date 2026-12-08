@@ -67,7 +67,7 @@ These come from Felix, the team review on 13 November 2026, and the company inst
   - 100+ sensors installed, in Europe and the US (Felix, 3 December 2026, home proof strip)
   - An average leak is detected after 29 days, source Schultz et al., 2018 (Felix, 8 December 2026, home problem tile)
   - 25+ buildings live
-  - 30 seconds per sensor
+  - 2 minutes per sensor (was 30 seconds until 8 December 2026, changed by Felix and Marguerite)
   - Same day to localize a leak, instead of weeks or months
   - $89k to $2k per leak event, in simulations
   - Market figures with their source, by region (Felix, 2 December 2026, from the KPI files of 25 November). English site, US figures: $89k average US commercial water claim (NAIOP), +55% insurance cost per US apartment 2021 to 2024 (NAA). German site, German figures: 5,18 Mrd. € tap-water claims 2025 and 4.669 € average claim 2025 (GDV). No Swiss figure is used, because no national Swiss statistic exists.
@@ -124,7 +124,7 @@ Run `node build.js` after adding files, then commit.
 ### Claims to confirm before the site goes live
 
 - "The first" in the headline is hard to prove.
-- 30 seconds per sensor: "an hour" and "under 15 minutes" were also said before.
+- 2 minutes per sensor: "30 seconds", "an hour" and "under 15 minutes" were also said before.
 - $89k to $2k: the meeting notes say $89K to about $2K, the spoken figure was $100K to below $2K.
 - "Same day" to localize: it rephrases "hours instead of weeks or months" from the team meeting. No measured figure exists.
 

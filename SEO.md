@@ -34,7 +34,7 @@ Insurance comes first, because it is the sales priority.
 - **People:** heads of technical property management, facility and maintenance leads, asset managers, sustainability and risk managers, the insurance buyer in the company.
 - **Their problem:** hidden leaks in risers and supply lines are found by a tenant call or a ceiling stain. Finding the source takes several site visits.
 - **What they search for:** water leak detection for apartment buildings and commercial buildings, how to prevent water damage across a portfolio, smart meters versus leak detection, installation effort.
-- **What convinces them:** 30 seconds per sensor with no pipe cutting, the leak localized to a riser the same day, one view of the whole portfolio.
+- **What convinces them:** two minutes per sensor with no pipe cutting, the leak localized to a riser the same day, one view of the whole portfolio.
 - **Page:** Real estate, Product. Posts: all posts in the Real estate and Product groups.
 
 ### ICP 3: Data center operators with liquid cooling

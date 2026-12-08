@@ -12,7 +12,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Isometrische Skyline aus Gebäudeblöcken mit verbundenen Knoten, die im ganzen Portfolio aufleuchten.
-answer: In vier Schritten pro Gebäude. Erfassen: Sie senden den Leitungsplan, AquaShield platziert die Sensoren und baut den digitalen Zwilling. Installieren: etwa 30 Sekunden pro Sensor, kein Rohrschnitt. Lernen: Das System passt sich in den ersten Wochen an den spezifischen Wasserverbrauch des Gebäudes an. Erkennen: Abweichungen werden nach Schweregrad sortiert und bis zur Steigleitung geortet. Beginnen Sie mit einem Gebäude und rollen Sie in Ihrem Tempo aus.
+answer: In vier Schritten pro Gebäude. Erfassen: Sie senden den Leitungsplan, AquaShield platziert die Sensoren und baut den digitalen Zwilling. Installieren: zwei Minuten pro Sensor, kein Rohrschnitt. Lernen: Das System passt sich in den ersten Wochen an den spezifischen Wasserverbrauch des Gebäudes an. Erkennen: Abweichungen werden nach Schweregrad sortiert und bis zur Steigleitung geortet. Beginnen Sie mit einem Gebäude und rollen Sie in Ihrem Tempo aus.
 statValue: 25+ Gebäude
 statLabel: live mit AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
@@ -35,7 +35,7 @@ Senden Sie den Leitungsplan, oder führen Sie uns einmal entlang der Steigleitun
 
 ## Schritt 2: Installieren
 
-Etwa 30 Sekunden pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Abschaltung. Ein Gebäude ist ein Tag. Die Mieter merken nichts.
+Zwei Minuten pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Abschaltung. Ein Gebäude ist ein Tag. Die Mieter merken nichts.
 
 ## Schritt 3: Lernen
 

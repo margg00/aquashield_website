@@ -12,7 +12,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
 coverAlt: Isometric skyline of building blocks with connected nodes lighting up across the portfolio.
-answer: In four steps per building. Map: send the plumbing plan, AquaShield places the sensors and builds the digital twin. Install: about 30 seconds per sensor, no pipe cutting. Learn: the system adapts to the building's specific water usage over the first weeks. Detect: deviations are ranked and localized to the riser. Start with one building and roll out at your pace.
+answer: In four steps per building. Map: send the plumbing plan, AquaShield places the sensors and builds the digital twin. Install: two minutes per sensor, no pipe cutting. Learn: the system adapts to the building's specific water usage over the first weeks. Detect: deviations are ranked and localized to the riser. Start with one building and roll out at your pace.
 statValue: 25+ buildings
 statLabel: live with AquaShield in Europe and the US.
 statSource: AquaShield sites
@@ -35,7 +35,7 @@ Send the plumbing plan, or walk us through the risers once. From the plan, AquaS
 
 ## Step 2: Install
 
-About 30 seconds per sensor. The sensors clamp onto the outside of existing pipes, so there is no pipe cutting and no shutdown. A building is a day. Tenants do not notice.
+Two minutes per sensor. The sensors clamp onto the outside of existing pipes, so there is no pipe cutting and no shutdown. A building is a day. Tenants do not notice.
 
 ## Step 3: Learn
 
