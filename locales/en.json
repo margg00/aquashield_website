@@ -113,7 +113,8 @@
       {
         "from": "$89k",
         "to": "$2k",
-        "label": "Estimated cost per leak event"
+        "label": "Estimated cost per leak event",
+        "line": "when the leak is caught early"
       }
     ]
   },

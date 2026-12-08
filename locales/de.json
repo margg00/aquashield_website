@@ -113,7 +113,8 @@
       {
         "from": "89.000 $",
         "to": "2.000 $",
-        "label": "Geschätzte Kosten pro Leckereignis"
+        "label": "Geschätzte Kosten pro Leckereignis",
+        "line": "wenn das Leck früh erkannt wird"
       }
     ]
   },
