@@ -113,8 +113,7 @@
       {
         "from": "89.000 $",
         "to": "2.000 $",
-        "label": "Durchschnittliche Kosten pro Leckereignis",
-        "line": "in unseren Simulationen"
+        "label": "Geschätzte Kosten pro Leckereignis"
       }
     ]
   },

@@ -113,8 +113,7 @@
       {
         "from": "$89k",
         "to": "$2k",
-        "label": "Average cost per leak event",
-        "line": "in our simulations"
+        "label": "Estimated cost per leak event"
       }
     ]
   },
