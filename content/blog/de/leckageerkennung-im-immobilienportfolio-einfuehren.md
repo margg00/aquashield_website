@@ -12,12 +12,12 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Isometrische Skyline aus Gebäudeblöcken mit verbundenen Knoten, die im ganzen Portfolio aufleuchten.
-answer: In vier Schritten pro Gebäude. Erfassen: Sie senden den Leitungsplan, AquaShield platziert die Sensoren und baut den digitalen Zwilling. Installieren: etwa 30 Sekunden pro Sensor, kein Rohrschnitt. Lernen: Das Modell lernt den normalen Durchfluss des Gebäudes in den ersten Wochen. Erkennen: Abweichungen werden nach Schweregrad sortiert und bis zur Steigleitung geortet. Beginnen Sie mit einem Gebäude und rollen Sie in Ihrem Tempo aus.
+answer: In vier Schritten pro Gebäude. Erfassen: Sie senden den Leitungsplan, AquaShield platziert die Sensoren und baut den digitalen Zwilling. Installieren: etwa 30 Sekunden pro Sensor, kein Rohrschnitt. Lernen: Das System passt sich in den ersten Wochen an den spezifischen Wasserverbrauch des Gebäudes an. Erkennen: Abweichungen werden nach Schweregrad sortiert und bis zur Steigleitung geortet. Beginnen Sie mit einem Gebäude und rollen Sie in Ihrem Tempo aus.
 statValue: 25+ Gebäude
 statLabel: live mit AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
 statDate: 2026
-definition: Eine Messstelle ist eine Sensorposition an der gemeinsamen Rohrinstallation, meist an einer Steigleitung oder einer Versorgungsleitung, so gewählt, dass sie möglichst viel vom Netz sieht. Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
+definition: Eine Messstelle ist eine Sensorposition an der gemeinsamen Rohrinstallation, meist an einer Steigleitung oder einer Versorgungsleitung. Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
 faq1q: Welches Gebäude zuerst?
 faq1a: Das Gebäude, das Sie am meisten Wasserschäden gekostet hat, oder das mit den meisten Einheiten an den wenigsten Steigleitungen. Beide liefern den schnellsten Nachweis.
 faq2q: Wie viele Messstellen braucht ein Gebäude?
@@ -31,23 +31,23 @@ Einführungen im Portfolio scheitern, wenn sie mit einem Plan für das ganze Por
 
 ## Schritt 1: Erfassen
 
-Senden Sie den Leitungsplan, oder führen Sie uns einmal entlang der Steigleitungen. Anhand des Plans platziert AquaShield die Messstellen dort, wo sie das meiste Wasser sehen, und baut den digitalen Zwilling: welche Steigleitung welche Stockwerke versorgt, welcher Sensor welches Wasser sieht. Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
+Senden Sie den Leitungsplan, oder führen Sie uns einmal entlang der Steigleitungen. Anhand des Plans platziert AquaShield die Messstellen und baut den digitalen Zwilling der Rohrinstallation. Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
 
 ## Schritt 2: Installieren
 
-Etwa 30 Sekunden pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt und messen durch die Wand, es gibt also keinen Rohrschnitt und keine Abschaltung. Ein Gebäude ist ein Tag. Die Mieter merken nichts.
+Etwa 30 Sekunden pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Abschaltung. Ein Gebäude ist ein Tag. Die Mieter merken nichts.
 
 ## Schritt 3: Lernen
 
-Jede Messstelle bekommt ihr eigenes Modell, und es verbringt die ersten Wochen damit, den normalen Durchfluss des Gebäudes zu lernen: den nächtlichen Normalverlauf, die Morgenspitze, den Wochenrhythmus. Noch keine Alarme. Ein Alarm, bevor der Normalverlauf bekannt ist, wäre eine Vermutung.
+In den ersten Wochen passt sich das System an den spezifischen Wasserverbrauch des Gebäudes an. Noch keine Alarme. Ein Alarm, bevor der Normalverlauf bekannt ist, wäre eine Vermutung.
 
 ## Schritt 4: Erkennen
 
-Die Erkennung läuft rund um die Uhr. Abweichungen werden nach Schweregrad sortiert, und der Zwilling ortet sie bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken. Die Haustechnik bekommt einen Ort, an den sie gehen kann. Jeder Alarm wird mit dem Team geprüft, und das Ergebnis fliesst zurück ins Modell.
+Die Erkennung läuft rund um die Uhr. Abweichungen werden nach Schweregrad sortiert, und der Zwilling ortet sie bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken. Die Haustechnik bekommt einen Ort, an den sie gehen kann.
 
 ## Dann ausrollen
 
-Nach dem ersten Gebäude kann das eigene Team des Portfolios die Sensoren anklemmen. Der Plan für jedes weitere Gebäude entsteht auf dieselbe Weise, der Zwilling wird erzeugt, die Modelle lernen, und das Dashboard wächst Gebäude für Gebäude, in Ihrem Tempo.
+Nach dem ersten Gebäude kann das eigene Team des Portfolios die Sensoren anklemmen. Der Plan für jedes weitere Gebäude entsteht auf dieselbe Weise, der Zwilling wird erzeugt, und das Dashboard wächst Gebäude für Gebäude, in Ihrem Tempo.
 
 ## Eine Checkliste für die Einführung
 

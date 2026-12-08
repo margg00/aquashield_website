@@ -12,12 +12,12 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
 coverAlt: Isometric skyline of building blocks with connected nodes lighting up across the portfolio.
-answer: In four steps per building. Map: send the plumbing plan, AquaShield places the sensors and builds the digital twin. Install: about 30 seconds per sensor, no pipe cutting. Learn: the model learns the building's normal flow over the first weeks. Detect: deviations are ranked and localized to the riser. Start with one building and roll out at your pace.
+answer: In four steps per building. Map: send the plumbing plan, AquaShield places the sensors and builds the digital twin. Install: about 30 seconds per sensor, no pipe cutting. Learn: the system adapts to the building's specific water usage over the first weeks. Detect: deviations are ranked and localized to the riser. Start with one building and roll out at your pace.
 statValue: 25+ buildings
 statLabel: live with AquaShield in Europe and the US.
 statSource: AquaShield sites
 statDate: 2026
-definition: A measuring point is a sensor position on the shared plumbing, usually a riser or a supply line, chosen so that it sees as much of the network as possible. A building needs far fewer measuring points than it has apartments.
+definition: A measuring point is a sensor position on the shared plumbing, usually a riser or a supply line. A building needs far fewer measuring points than it has apartments.
 faq1q: Which building first?
 faq1a: The one that has cost you the most in water damage, or the one with the most units on the fewest risers. Both give the fastest proof.
 faq2q: How many measuring points does a building need?
@@ -31,23 +31,23 @@ Portfolio rollouts fail when they start with a portfolio-wide plan. Procurement,
 
 ## Step 1: Map
 
-Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points where they see the most water and builds the digital twin: which riser feeds which floors, which sensor sees which water. A building needs far fewer measuring points than it has apartments.
+Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points and builds the digital twin of the plumbing. A building needs far fewer measuring points than it has apartments.
 
 ## Step 2: Install
 
-About 30 seconds per sensor. The sensors clamp onto the outside of existing pipes and read through the wall, so there is no pipe cutting and no shutdown. A building is a day. Tenants do not notice.
+About 30 seconds per sensor. The sensors clamp onto the outside of existing pipes, so there is no pipe cutting and no shutdown. A building is a day. Tenants do not notice.
 
 ## Step 3: Learn
 
-Each measuring point gets its own model, and it spends the first weeks learning the building's normal flow: the night baseline, the morning peak, the weekly rhythm. No alerts yet. An alert before normal is known would be a guess.
+Over the first weeks, the system adapts to the building's specific water usage. No alerts yet. An alert before normal is known would be a guess.
 
 ## Step 4: Detect
 
-Detection runs around the clock. Deviations are ranked by severity and localized by the twin to the riser and the floors to check first. The maintenance team gets a place to go. Every alert is reviewed with the team and the outcome goes back into the model.
+Detection runs around the clock. Deviations are ranked by severity and localized by the twin to the riser and the floors to check first. The maintenance team gets a place to go.
 
 ## Then roll out
 
-After the first building, the portfolio's own team can clamp on the sensors. The plan for each next building is made the same way, the twin is generated, the models learn, and the dashboard grows building by building, at your pace.
+After the first building, the portfolio's own team can clamp on the sensors. The plan for each next building is made the same way, the twin is generated, and the dashboard grows building by building, at your pace.
 
 ## A rollout checklist
 
