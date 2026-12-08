@@ -899,9 +899,22 @@
       f.title = box.getAttribute("data-yt-title") || "Video";
       f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
       f.allowFullscreen = true;
+      // YouTube refuses to play (error 153) when the page sends no referrer, so send the site address
+      f.referrerPolicy = "strict-origin-when-cross-origin";
       box.classList.add("is-video");
       box.innerHTML = "";
       box.appendChild(f);
+      // a plain link under the player, for browsers or previews that block the YouTube player
+      var alt = box.getAttribute("data-yt-alt");
+      if (alt) {
+        var a = document.createElement("a");
+        a.className = "pf-yt-link";
+        a.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(box.getAttribute("data-yt"));
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = alt;
+        box.insertAdjacentElement("afterend", a);
+      }
       f.focus();
     });
   });
