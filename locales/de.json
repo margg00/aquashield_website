@@ -95,15 +95,10 @@
     "to": "auf",
     "items": [
       {
-        "value": "100+",
-        "label": "Installierte Sensoren",
-        "line": "in Europa und den USA",
-        "count": true
-      },
-      {
-        "value": "2 min",
-        "label": "Pro Sensor",
-        "line": "Clamp-on-Montage, kein Rohrschnitt"
+        "from": "89.000 $",
+        "to": "2.000 $",
+        "label": "Geschätzte Kosten pro Leckereignis",
+        "line": "wenn das Leck früh erkannt wird"
       },
       {
         "value": "Am selben Tag",
@@ -111,10 +106,15 @@
         "line": "statt Wochen oder Monaten"
       },
       {
-        "from": "89.000 $",
-        "to": "2.000 $",
-        "label": "Geschätzte Kosten pro Leckereignis",
-        "line": "wenn das Leck früh erkannt wird"
+        "value": "2 min",
+        "label": "Pro Sensor",
+        "line": "Clamp-on-Montage, kein Rohrschnitt"
+      },
+      {
+        "value": "100+",
+        "label": "Installierte Sensoren",
+        "line": "in Europa und den USA",
+        "count": true
       }
     ]
   },

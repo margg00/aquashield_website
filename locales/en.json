@@ -95,15 +95,10 @@
     "to": "to",
     "items": [
       {
-        "value": "100+",
-        "label": "Sensors installed",
-        "line": "in Europe and the US",
-        "count": true
-      },
-      {
-        "value": "2 min",
-        "label": "Per sensor",
-        "line": "clamp-on install, no pipe cutting"
+        "from": "$89k",
+        "to": "$2k",
+        "label": "Estimated cost per leak event",
+        "line": "when the leak is caught early"
       },
       {
         "value": "Same day",
@@ -111,10 +106,15 @@
         "line": "instead of weeks or months"
       },
       {
-        "from": "$89k",
-        "to": "$2k",
-        "label": "Estimated cost per leak event",
-        "line": "when the leak is caught early"
+        "value": "2 min",
+        "label": "Per sensor",
+        "line": "clamp-on install, no pipe cutting"
+      },
+      {
+        "value": "100+",
+        "label": "Sensors installed",
+        "line": "in Europe and the US",
+        "count": true
       }
     ]
   },
