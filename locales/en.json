@@ -234,7 +234,7 @@
         },
         {
           "name": "Learn",
-          "text": "Our models learn each building's normal water usage.",
+          "text": "Our hydraulic models detect leaks and other anomalies in the live water data.",
           "alt": "A calm waveform moves inside a soft band: the building's normal rhythm."
         },
         {
