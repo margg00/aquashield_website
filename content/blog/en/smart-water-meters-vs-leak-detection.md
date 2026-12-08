@@ -16,7 +16,7 @@ statValue: $89k
 statLabel: average US commercial water damage claim.
 statSource: NAIOP
 statDate: 2024
-definition: A measuring point is a position on the plumbing where a clamp-on ultrasonic sensor reads flow. Unlike a meter, it sits on the shared network, upstream of the units, where hidden leaks live.
+definition: A measuring point is a position on the plumbing where a clamp-on sensor reads flow. Unlike a meter, it sits on the shared network, upstream of the units, where hidden leaks live.
 faq1q: We already have smart meters. Do we still need this?
 faq1a: Meters answer who used how much. Leak detection answers whether water is going where it should not. They do different jobs, and a hidden leak in the shared network is invisible to the first.
 faq2q: Can you use our meter data?
@@ -38,9 +38,9 @@ This is the pattern that makes water claims expensive, at an average of $89k per
 
 ## What leak detection does differently
 
-AquaShield's sensors clamp onto the riser and the supply lines, in about 30 seconds each, with no pipe cutting. They read flow around the clock. A model per measuring point learns what normal looks like for that riser: the night baseline, the morning peak, the weekly rhythm. A weeping joint changes the night baseline, because water keeps moving when every tap is closed. The model sees the pattern that no meter can.
+AquaShield's sensors clamp onto the riser and the supply lines, in about 30 seconds each, with no pipe cutting. They read flow around the clock. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to your building's specific water usage. A weeping joint changes the night baseline, because water keeps moving when every tap is closed. AquaShield sees the pattern that no meter can.
 
-Then the digital twin places it. Because the twin knows which sensor sees which water, a deviation on the riser with no deviation on the branches points at the riser itself. The alert names the riser and the floors to check.
+Then the digital twin places it. The alert names the riser and the floors to check.
 
 ## Keep the meters, add the view
 
@@ -52,7 +52,7 @@ If a portfolio is deciding between adding meters and adding detection, three que
 
 1. **Does it read the risers, or the units?** Meters read units. A leak in the shared network sits upstream of every unit.
 2. **How often is the flow read?** Monthly or daily totals cannot show a night baseline. Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
-3. **Does it learn?** A meter reports consumption. Detection learns each riser's normal and ranks deviations by severity, so the team gets a place to check rather than a number to interpret.
+3. **Does it learn?** A meter reports consumption. Detection learns each building's normal and ranks deviations by severity, so the team gets a place to check rather than a number to interpret.
 
 The answers usually show that the two tools are not competing, because one bills and the other watches.
 

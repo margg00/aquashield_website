@@ -20,7 +20,7 @@ definition: Leckageerkennung heisst zu bemerken, dass Wasser ein Rohrnetz dort v
 faq1q: Welche Leckageerkennung ist die beste für ein Gewerbe- oder Wohngebäude?
 faq1a: Das hängt davon ab, wo das Risiko liegt. Für einen einzelnen Raum genügt ein Punktsensor. In einem ganzen Gebäude oder einem Portfolio entstehen die grossen Schäden durch versteckte Lecks in Steigleitungen und Versorgungsleitungen, und die durchflussbasierte Erkennung ist die Methode, die diese beobachtet.
 faq2q: Lässt sich Leckageerkennung ohne Rohrschnitt installieren?
-faq2a: Ja. Clamp-on-Ultraschallsensoren sitzen aussen auf dem Rohr. Die Sensoren von AquaShield brauchen etwa 30 Sekunden pro Stück, und das Wasser bleibt an.
+faq2a: Ja. Clamp-on-Sensoren sitzen aussen auf dem Rohr. Die Sensoren von AquaShield brauchen etwa 30 Sekunden pro Stück, und das Wasser bleibt an.
 faq3q: Sagt die Leckageerkennung, wo das Leck ist?
 faq3a: Die meisten Methoden melden, dass Wasser einen Sensor erreicht hat. Durchflussbasierte Erkennung mit einem digitalen Zwilling ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
 faq4q: Erkennen intelligente Wasserzähler Lecks?
@@ -94,8 +94,8 @@ Fünf der sechs Methoden sehen dieses Leck nie. Die durchflussbasierte Erkennung
 
 AquaShield ist durchflussbasierte Leckageerkennung für grosse Portfolios.
 
-- **Anklemmen.** Ultraschall-Durchflusssensoren werden in etwa 30 Sekunden pro Stück aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohrschnitt, und das Wasser bleibt an. Mehr dazu in [Wie funktioniert nicht-invasive Leckageerkennung](/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/).
-- **Lernen.** Unsere eigenen Machine-Learning-Modelle lernen den normalen Durchfluss jedes Gebäudes.
+- **Anklemmen.** Sensoren werden in etwa 30 Sekunden pro Stück aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohrschnitt, und das Wasser bleibt an. Mehr dazu in [Wie funktioniert nicht-invasive Leckageerkennung](/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/).
+- **Erkennen.** Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Das System passt sich an den spezifischen Wasserverbrauch Ihres Gebäudes an.
 - **Orten.** Ein digitaler Zwilling der Rohrinstallation macht aus einer Abweichung eine Steigleitung und die zuerst zu prüfenden Stockwerke, am selben Tag statt nach Wochen oder Monaten.
 
 AquaShield ist in 25+ Gebäuden in Europa und den USA live. In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $.

@@ -20,7 +20,7 @@ definition: Water leak detection means noticing water that leaves a pipe network
 faq1q: What is the best water leak detection system for a commercial building?
 faq1a: It depends on where the risk sits. A spot sensor is enough for one room. In a whole building or a portfolio, the large claims come from hidden leaks in risers and supply lines, and flow-based detection is the method that watches them.
 faq2q: Can water leak detection be installed without cutting pipes?
-faq2a: Yes. Clamp-on ultrasonic flow sensors sit on the outside of the pipe. AquaShield's sensors take about 30 seconds each, and the water stays on.
+faq2a: Yes. Clamp-on flow sensors sit on the outside of the pipe. AquaShield's sensors take about 30 seconds each, and the water stays on.
 faq3q: Does water leak detection tell you where the leak is?
 faq3a: Most methods tell you that water has reached a sensor. Flow-based detection with a digital twin localizes the leak to a riser and the floors to check first, the same day instead of weeks or months.
 faq4q: Do smart water meters detect leaks?
@@ -94,8 +94,8 @@ Five of the six methods never see this leak. Flow-based detection watches the pi
 
 AquaShield is flow-based water leak detection built for large portfolios.
 
-- **Clamp on.** Ultrasonic flow sensors clamp onto the outside of risers and supply lines in about 30 seconds each. No pipe cutting, and the water stays on. More in [how non-invasive leak detection works](/blog/how-does-non-invasive-leak-detection-work/).
-- **Learn.** Our own machine learning models learn each building's normal flow.
+- **Clamp on.** Sensors clamp onto the outside of risers and supply lines in about 30 seconds each. No pipe cutting, and the water stays on. More in [how non-invasive leak detection works](/blog/how-does-non-invasive-leak-detection-work/).
+- **Detect.** Our hydraulic models detect leaks and other anomalies in the live water data. The system adapts to your building's specific water usage.
 - **Locate.** A digital twin of the plumbing turns a deviation into a riser and the floors to check first, the same day instead of weeks or months.
 
 AquaShield is live in 25+ buildings in Europe and the US. In our simulations, the cost per leak event falls from $89k to $2k.
