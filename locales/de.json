@@ -44,7 +44,7 @@
     "email": "founders@aquashieldai.com",
     "titles": {
       "home": "Das nächste Leck früh erkennen.",
-      "realEstate": "Das nächste Leck früh erkennen.",
+      "realEstate": "Lassen Sie Ihre ersten Gebäude überwachen.",
       "insurance": "Den nächsten Schaden klein halten.",
       "dataCenters": "Das nächste Leck vor dem Ausfall erkennen."
     },
@@ -431,6 +431,18 @@
       {
         "q": "Mit wie vielen Gebäuden beginnen wir?",
         "a": "Mit einem. Ausrollen, wenn Sie gesehen haben, dass es funktioniert."
+      },
+      {
+        "q": "Wie lange dauert die Installation?",
+        "a": "Etwa zwei Minuten pro Sensor, ohne Installateur und ohne Rohrschnitt. Das Wasser bleibt an."
+      },
+      {
+        "q": "Geht das auch in bewohnten Gebäuden?",
+        "a": "Ja. Die Sensoren werden montiert, ohne das Wasser abzustellen."
+      },
+      {
+        "q": "Funktioniert das mit unseren bestehenden Systemen?",
+        "a": "Ja. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System."
       }
     ],
     "live": "Live in über 25 Gebäuden in Europa und den USA. Forschung mit den Facility-Teams von MIT und EPFL."

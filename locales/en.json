@@ -44,7 +44,7 @@
     "email": "founders@aquashieldai.com",
     "titles": {
       "home": "Catch the next leak early.",
-      "realEstate": "Catch the next leak early.",
+      "realEstate": "Get your first buildings monitored.",
       "insurance": "Cut the next claim short.",
       "dataCenters": "Catch the next leak before the outage."
     },
@@ -431,6 +431,18 @@
       {
         "q": "How many buildings to start?",
         "a": "One. Roll out when you have seen it work."
+      },
+      {
+        "q": "How long does installation take?",
+        "a": "About two minutes per sensor, without a plumber or pipe cutting. The water stays on."
+      },
+      {
+        "q": "Can we install in occupied buildings?",
+        "a": "Yes. Sensors go on without shutting off the water."
+      },
+      {
+        "q": "Does it work with the systems we already use?",
+        "a": "Yes. Alerts go directly to your integrated Building or Property Management System."
       }
     ],
     "live": "Live in 25+ buildings in Europe and the US. Research with MIT and EPFL facilities."
