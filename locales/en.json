@@ -366,7 +366,7 @@
   "realEstate": {
     "eyebrow": "Real estate",
     "h1": "Find the leak before the damage happens.",
-    "lead": "For portfolio teams with in-house maintenance, from a few hundred units to hundreds of thousands.",
+    "lead": "For portfolios with in-house maintenance, from a few hundred units to hundreds of thousands.",
     "visual": {
       "alt": "Six buildings of a portfolio, each watched by a riser sensor. One building shows a deviation on riser B and an alert names the floors to look at.",
       "legendOk": "Watched",
