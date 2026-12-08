@@ -2,9 +2,9 @@
 id: digital-twin
 slug: was-ist-ein-digitaler-zwilling-der-rohrinstallation
 title: Was ist ein digitaler Zwilling der Rohrinstallation eines Gebäudes?
-description: Ein Modell der Steigleitungen, Abzweige und Sensoren, das aus einer Durchflussabweichung einen Ort macht, den man zuerst prüft. Was er enthält, wie er gebaut wird und wofür er da ist.
+description: Ein Modell der Rohrinstallation eines Gebäudes, das aus einem Leckalarm einen Ort zum Prüfen macht, damit die Haustechnik weiss, welche Steigleitung und welche Stockwerke sie zuerst prüft.
 metaTitle: Was ist ein digitaler Zwilling der Rohrinstallation?
-metaDescription: Ein Modell der Steigleitungen, Abzweige und Sensoren, das aus einer Durchflussabweichung einen Ort zum Prüfen macht. Was er enthält und wofür er da ist.
+metaDescription: Ein Modell der Rohrinstallation, das aus einem Leckalarm einen Ort zum Prüfen macht. Wofür er da ist und was er der Haustechnik bringt.
 date: 2026-09-10
 updated: 2026-09-10
 author: Marguerite Benoist
@@ -12,53 +12,35 @@ authorId: marguerite-benoist
 segment: product
 segmentLabel: Produkt
 coverAlt: Isometrisches Drahtgittermodell eines mehrstöckigen Gebäudes mit drei leuchtenden Steigleitungen und einer hervorgehobenen Messstelle.
-answer: Ein digitaler Zwilling der Rohrinstallation eines Gebäudes ist ein Modell der Steigleitungen, Abzweige und Messstellen, und davon, welcher Sensor welches Wasser sieht. AquaShield baut ihn aus den Sensorpositionen und dem Leitungsplan. Seine Aufgabe ist, aus einer Abweichung an einem Sensor die Steigleitung und die zuerst zu prüfenden Stockwerke zu machen.
+answer: Ein digitaler Zwilling der Rohrinstallation eines Gebäudes ist ein Softwaremodell seiner Steigleitungen und Abzweige. Seine Aufgabe ist, aus einem Leckalarm die Steigleitung und die zuerst zu prüfenden Stockwerke zu machen, damit die Suche am richtigen Ort beginnt.
 statValue: 25+ Gebäude
 statLabel: live mit AquaShield in Europa und den USA, jedes mit eigenem digitalem Zwilling.
 statSource: AquaShield-Standorte
 statDate: 2026
-definition: Ein digitaler Zwilling ist ein Softwaremodell eines physischen Systems, das mit diesem im Gleichschritt gehalten wird. Bei der Rohrinstallation enthält das Modell die Netztopologie (welches Rohr welches versorgt) und die Live-Messwerte der Sensoren darauf.
+definition: Ein digitaler Zwilling ist ein Softwaremodell eines physischen Systems, das mit diesem im Gleichschritt gehalten wird. Bei der Rohrinstallation ist dieses System das Rohrnetz des Gebäudes.
 faq1q: Braucht es die originalen Leitungspläne?
-faq1a: Sie helfen, und die meisten Gebäude haben sie. Wo Pläne fehlen, wird der Zwilling aus den Sensorpositionen und einem einzigen Rundgang entlang der Steigleitungen gebaut.
+faq1a: Sie helfen, und die meisten Gebäude haben sie. Wo Pläne fehlen, erfüllt ein einziger Rundgang entlang der Steigleitungen denselben Zweck.
 faq2q: Wie genau ist die Ortung?
 faq2a: Bis zur Steigleitung oder zum Gebäudeabschnitt. Der Zwilling sagt der Haustechnik, welche Steigleitung und welche Stockwerke zuerst zu prüfen sind, damit die Suche am richtigen Ort beginnt.
 faq3q: Ändert sich der Zwilling, wenn sich das Gebäude ändert?
-faq3a: Ja. Eine Renovation, ein neuer Abzweig oder ein versetzter Sensor wird im Zwilling nachgeführt, und das Modell lernt den Normalverlauf für die betroffenen Messstellen neu.
+faq3a: Ja. Eine Renovation, ein neuer Abzweig oder ein versetzter Sensor wird im Zwilling nachgeführt, und das System passt sich an die Änderung an.
 ---
-## Warum ein Modell der Rohre
+## Warum die Suche so lange dauert
 
-Ein Sensor sieht das Wasser, das an ihm vorbeifliesst. Ein Steigleitungssensor im Erdgeschoss sieht das Wasser für jedes Stockwerk darüber. Ein Abzweigsensor sieht ein Stockwerk. Meldet der Steigleitungssensor mehr Durchfluss als normal und der Abzweigsensor im 3. OG nicht, fliesst das zusätzliche Wasser an anderer Stelle der Steigleitung ab. Für diese Schlussfolgerung braucht es eine Karte davon, wer was sieht, und der digitale Zwilling ist diese Karte.
+Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke. Ein Fleck zeigt, wo das Wasser ankommt, und das ist oft nicht dort, wo das Leck ist. Die Haustechnik sucht von dort aus rückwärts, und jede falsche Vermutung bedeutet einen weiteren Vor-Ort-Termin und eine weitere geöffnete Wand.
 
-## Was der Zwilling enthält
-
-Drei Dinge.
-
-1. **Topologie.** Steigleitungen, Abzweige, Versorgungsleitungen und was welches versorgt. Das stammt aus dem Leitungsplan und den Sensorpositionen.
-2. **Messstellen.** Wo jeder Clamp-on-Durchflusssensor in der Topologie sitzt, und damit, welches Wasser er sieht.
-3. **Zustand.** Die Live-Messwerte und der gelernte Normalverlauf jeder Messstelle, laufend aktualisiert.
-
-Der Zwilling ist keine 3D-Darstellung, auch wenn er sich als solche zeichnen lässt. Er ist ein Graph mit Zahlen darauf.
-
-## Wie AquaShield den Zwilling baut
-
-Der Zwilling entsteht aus zwei Eingaben: dem Leitungsplan und den Sensorpositionen. Ein Portfolio sendet den Plan oder führt uns einmal entlang der Steigleitungen, und AquaShield platziert die Sensoren dort, wo sie am meisten sehen. Danach wird der Zwilling erzeugt, und die Modelle beginnen, den Normalverlauf zu lernen. Ein Gebäude braucht weit weniger Sensoren, als es Wohnungen hat.
+Ein verdecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.
 
 ## Wofür der Zwilling da ist
 
-Der Zwilling beantwortet die Frage, die auf jeden Alarm folgt: Wo schauen wir zuerst nach? Eine Abweichung an einer Steigleitung ohne passende Abweichung an einem Abzweig zeigt auf die Steigleitung selbst. Eine Abweichung an einem Abzweig zeigt auf dieses Stockwerk. Der Alarm nennt die Steigleitung und die zu prüfenden Stockwerke, und die Haustechnik geht dorthin, statt die Wand unter dem ersten Fleck zu öffnen.
+Der Zwilling beantwortet die Frage, die auf jeden Alarm folgt: Wo schauen wir zuerst nach? Der Defekt wird auf den Rohrabschnitt genau geortet, für eine effiziente Wartung und Reparatur. Der Alarm nennt die Steigleitung und die zu prüfenden Stockwerke, und die Haustechnik geht dorthin, statt die Wand unter dem ersten Fleck zu öffnen.
 
-Er beantwortet auch eine Frage aus der Planung: Wo würde ein weiterer Sensor am meisten bringen? Weil der Zwilling weiss, welches Wasser jeder Sensor sieht, kann er zeigen, welcher Teil des Netzes bisher nur aus der Ferne gesehen wird.
+Die Ortung gelingt am selben Tag statt nach Wochen oder Monaten, und Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 
-## Zwilling, Dashboard, Modell: Wer macht was?
+## Was es vom Gebäude braucht
 
-Drei Begriffe tauchen zusammen auf und werden leicht verwechselt.
-
-- Das **Modell** gibt es pro Messstelle. Es lernt den normalen Durchfluss und markiert Abweichungen. Über die Form des Gebäudes weiss es nichts.
-- Den **Zwilling** gibt es pro Gebäude. Er kennt die Form: welche Steigleitung welche Stockwerke versorgt, welcher Sensor welches Wasser sieht. Er nimmt die Abweichungen des Modells und verortet sie.
-- Das **Dashboard** ist das, was die Haustechnik sieht: jede Messstelle gegenüber ihrem Normalverlauf, die Alarmliste nach Schweregrad sortiert und zu jedem Alarm die Steigleitung und die Stockwerke aus dem Zwilling.
-
-Ein Portfolio hat einen Zwilling pro Gebäude, ein Modell pro Messstelle und ein Dashboard.
+Ein Portfolio sendet den Leitungsplan oder führt uns einmal entlang der Steigleitungen. Die Sensoren werden ohne Installateur und ohne Rohrschnitt an Ihre Rohre geklemmt, und das Wasser bleibt an. Ein Gebäude braucht weit weniger Sensoren, als es Wohnungen hat.
 
 ## Wie es weitergeht
 
-Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, bildet einen Kühlkreislauf im Rechenzentrum ab: Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Die Methode ist dieselbe, angewandt auf eine andere Topologie. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
+Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, bildet einen Kühlkreislauf im Rechenzentrum ab: Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
