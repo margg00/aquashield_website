@@ -1202,6 +1202,7 @@ body.nav-open { overflow: hidden; }
   body.has-reveal .anchor-stat.is-playing:nth-child(2) .anchor-bar span { transition-delay: 200ms; }
 }
 .anchor-label { color: var(--text-secondary); font-size: 1.05rem; }
+.anchor-stat .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.68rem; }
 .anchor-line { margin-top: clamp(28px, 4vw, 40px); max-width: none; font-size: clamp(1.4rem, 0.9rem + 1.75vw, 2.2rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
 /* desktop: the line fills the full width of the two boxes in one line (100cqw = container width, divisor = line length in em per language) */
 @media (min-width: 1024px) { .anchor-band .container { container-type: inline-size; } .anchor-line { font-size: calc(100cqw / 28); } :lang(de) .anchor-line { font-size: calc(100cqw / 39.85); } :lang(fr) .anchor-line { font-size: calc(100cqw / 38.1); } }
