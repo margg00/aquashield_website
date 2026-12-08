@@ -211,7 +211,8 @@
         },
         {
           "value": "Up to 5",
-          "label": "Site visits to find one hidden leak, a wall opened each time",
+          "label": "Site visits to find one hidden leak, a wall opened each time. On average a leak is only detected after 29 days.",
+          "source": "Schultz et al., 2018",
           "confirm": false
         },
         {

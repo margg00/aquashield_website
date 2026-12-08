@@ -211,7 +211,8 @@
         },
         {
           "value": "Bis zu 5",
-          "label": "Vor-Ort-Termine, um ein verstecktes Leck zu finden, jedes Mal mit einer geöffneten Wand",
+          "label": "Vor-Ort-Termine, um ein verstecktes Leck zu finden, jedes Mal mit einer geöffneten Wand. Im Schnitt wird ein Leck erst nach 29 Tagen entdeckt.",
+          "source": "Schultz et al., 2018",
           "confirm": false
         },
         {

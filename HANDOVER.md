@@ -65,6 +65,7 @@ These come from Felix, the team review on 13 November 2026, and the company inst
 - **Currency with symbols:** `$89k`, `€4.91bn` in English, `4.669 €`, `5,18 Mrd. €` in German.
 - **Only these company numbers may appear** (see `CLAIMS.md` for the basis of each):
   - 100+ sensors installed, in Europe and the US (Felix, 3 December 2026, home proof strip)
+  - An average leak is detected after 29 days, source Schultz et al., 2018 (Felix, 8 December 2026, home problem tile)
   - 25+ buildings live
   - 30 seconds per sensor
   - Same day to localize a leak, instead of weeks or months
