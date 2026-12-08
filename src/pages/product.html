@@ -1,7 +1,7 @@
     <section class="page-hero page-hero-split">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">{{nav.product}}</p>
+          <p class="eyebrow">{{home.hero.eyebrow}}</p>
           <h1>{{product.h1}}</h1>
           <p class="lead">{{product.lead}}</p>
           <div class="hero-actions">
@@ -17,6 +17,8 @@
         </div>
       </div>
     </section>
+
+{{> counter}}
 
     <section class="section section-alt" aria-labelledby="install-title">
       <div class="container split">
@@ -59,6 +61,20 @@
         <figure class="twin-model-figure" data-reveal>
           {{{twinModelSvg}}}
         </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="integrate-title">
+      <div class="container split split-reverse">
+        <div>
+          <div class="section-head">
+            <h2 id="integrate-title">{{product.integrate.h2}}</h2>
+            <p>{{product.integrate.text}}</p>
+          </div>
+        </div>
+        <div>
+{{> alert-card}}
+        </div>
       </div>
     </section>
 

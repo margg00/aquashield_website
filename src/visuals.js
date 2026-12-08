@@ -92,7 +92,8 @@ function rackSvg(t) {
 
 function mlSvg(t) {
   const C = t.product.data.chart;
-  const riserWord = t.product.install.labels.riser;
+  // tile label: "Building" when the copy sets one, the riser word otherwise
+  const riserWord = t.product.ml.tile || t.product.install.labels.riser;
   const W = 640, H = 480, cols = 3, rows = 2, pad = 24, gap = 16;
   const tw = (W - pad * 2 - gap * (cols - 1)) / cols, th = (H - pad * 2 - 44 - gap * (rows - 1)) / rows;
   const f1 = (n) => n.toFixed(1);

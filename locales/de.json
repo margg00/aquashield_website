@@ -21,7 +21,7 @@
   },
   "nav": {
     "home": "Start",
-    "product": "Produkt",
+    "product": "Was wir tun",
     "realEstate": "Immobilien",
     "insurance": "Versicherungen",
     "dataCenters": "Rechenzentren",
@@ -161,8 +161,8 @@
       "description": "KI-Leckageerkennung für grosse Immobilienportfolios. AquaShield erkennt und ortet Wasserlecks mit Clamp-on-Sensoren, ohne Rohrschnitt, bis zur Steigleitung."
     },
     "product": {
-      "title": "Nicht-invasive Leckageerkennung: So funktioniert AquaShield",
-      "description": "Clamp-on-Ultraschallsensoren, eigene Machine-Learning-Modelle und ein digitaler Zwilling, der ein Wasserleck auf eine Steigleitung eingrenzt. Ohne Rohrschnitt."
+      "title": "Was wir tun: nicht-invasive Leckageerkennung | AquaShield",
+      "description": "AquaShield überwacht das Wasser in jedem Gebäude Ihres Portfolios und ortet Lecks bis zum Rohrabschnitt. Clamp-on-Sensoren, ohne Installateur und Rohrschnitt."
     },
     "real-estate": {
       "title": "Leckageerkennung für Immobilienportfolios | AquaShield",
@@ -293,13 +293,13 @@
     }
   },
   "product": {
-    "h1": "So funktioniert AquaShield",
-    "lead": "Die Sensoren werden aussen an Ihre Rohre geklemmt, und unsere Modelle lernen, wie Wasser durch jedes Gebäude fliesst. Erkennen wir ein Leck, erhält Ihr Team einen klaren Ort für die Reparatur.",
+    "h1": "Was wir tun",
+    "lead": "Wir überwachen das Wasser in jedem Gebäude Ihres Portfolios. Erkennen wir ein Leck, erhält Ihr Team einen klaren Ort für die Reparatur.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on-Sensor",
         "live": "Normaler Durchfluss",
-        "baseline": "Gelernte Baseline",
+        "baseline": "Normalbereich",
         "twin": "Digitaler Zwilling",
         "alert": "Alarm: Strang B",
         "legendOk": "Normaler Durchfluss",
@@ -313,8 +313,8 @@
       }
     },
     "install": {
-      "h2": "Wie läuft eine Installation ab?",
-      "text": "Jeder Sensor lässt sich in jedem Gebäude nachrüsten, ohne das Wasser abzustellen. Ihr eigenes Team kann die Sensoren im ganzen Portfolio einfach montieren.",
+      "h2": "In Minuten installiert, ohne Unterbrechung.",
+      "text": "Die Sensoren werden in je zwei Minuten an Ihre Rohre geklemmt, ohne Installateur und ohne Rohrschnitt. Das Wasser bleibt an, und Ihr eigenes Team kann sie im ganzen Portfolio ausrollen.",
       "visualAlt": "Diagramm: Clamp-on-Sensoren an einer Steigleitung und an einem Abzweig.",
       "labels": {
         "riser": "Steigleitung",
@@ -323,16 +323,17 @@
       }
     },
     "data": {
-      "h2": "Welche Daten bekomme ich?",
-      "text": "Ein Dashboard mit dem Live-Durchfluss jeder Messstelle. Unsere Modelle melden, was der normale Durchfluss eines Gebäudes nicht erklärt, und machen daraus klare Schritte für Ihr Team. Jeder Alarm nennt Gebäude und Steigleitung und fliesst in jedes technische Tool, das Sie bereits nutzen.",
+      "h2": "Jedes Gebäude überwacht, rund um die Uhr.",
+      "text": "Wir beobachten das Wasser in jedem Gebäude und lernen, wie normal dort aussieht. Sie sehen Ihr ganzes Portfolio in einer Ansicht.",
       "chart": {
-        "baseline": "Gelernte Baseline",
+        "baseline": "Normalbereich",
         "actual": "Live-Durchfluss"
       }
     },
     "ml": {
-      "h2": "Messstellen",
-      "visualAlt": "Messstellen, jede mit ihrem gelernten Normalverlauf und dem Live-Durchfluss. Eine Steigleitung weicht ab und wird markiert."
+      "h2": "Live-Wasserdaten",
+      "visualAlt": "Sechs Gebäude, jedes mit seinem Normalbereich und dem Live-Durchfluss. Eines verlässt seinen Normalbereich und wird gemeldet.",
+      "tile": "Gebäude"
     },
     "twin": {
       "h2": "Der digitale Zwilling",
@@ -346,7 +347,7 @@
       },
       {
         "q": "Wie lange dauert ein Rollout?",
-        "a": "Ein Gebäude ist an einem Tag live. Jeder Sensor ist in etwa 30 Sekunden ohne Abschaltung angeklemmt, und Ihr eigenes Team kann ihn montieren. So gehen viele Gebäude parallel live."
+        "a": "Ein Gebäude ist an einem Tag live. Jeder Sensor ist in zwei Minuten ohne Abschaltung angeklemmt, und Ihr eigenes Team kann ihn montieren. So gehen viele Gebäude parallel live."
       },
       {
         "q": "Wer sieht die Daten?",
@@ -358,9 +359,13 @@
       }
     ],
     "twinModel": {
-      "h2": "Der digitale Zwilling, in 3D",
-      "caption": "Steigleitungen, Abzweige und Sensoren eines Gebäudes, so wie unser Modell sie sieht.",
+      "h2": "Ein klarer Ort für jedes Leck.",
+      "caption": "Beginnt ein Leck, orten wir es auf den Rohrabschnitt genau. Ihr Team weiss am selben Tag, wo zu reparieren ist, statt wochen- oder monatelang zu suchen.",
       "alt": "3D-Zeichnung eines gläsernen Hochhauses mit seinen Steigleitungen, den Abzweigen auf jedem Stockwerk und Clamp-on-Sensoren an den Steigleitungen. Ein Abschnitt einer Steigleitung und die Stockwerke darum sind rot markiert."
+    },
+    "integrate": {
+      "h2": "Alarme in den Systemen, die Sie schon nutzen.",
+      "text": "Alarme gehen direkt in Ihr Gebäude- oder Property-Management-System. Jeder nennt das Gebäude und den Rohrabschnitt, damit Ihr Team sofort handeln kann."
     }
   },
   "realEstate": {

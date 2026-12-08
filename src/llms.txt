@@ -27,7 +27,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 ## Pages
 
 - [Home](https://aquashieldai.com/): what AquaShield does and who it is for
-- [Product](https://aquashieldai.com/product/): sensors, machine learning, digital twin, FAQ
+- [What we do](https://aquashieldai.com/product/): install in minutes, every building monitored, a clear location for every leak, alerts in your own tools, FAQ
 - [Real estate](https://aquashieldai.com/real-estate/): leak detection for apartment and office portfolios, sample alert, FAQ
 - [Insurance](https://aquashieldai.com/insurance/): claim severity, risk data, four ways to work together
 - [Data centers](https://aquashieldai.com/data-centers/): leak detection for liquid cooling, per rack branch

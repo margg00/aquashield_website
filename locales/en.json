@@ -21,7 +21,7 @@
   },
   "nav": {
     "home": "Home",
-    "product": "Product",
+    "product": "What we do",
     "realEstate": "Real estate",
     "insurance": "Insurance",
     "dataCenters": "Data centers",
@@ -161,8 +161,8 @@
       "description": "AI water leak detection for large building portfolios. AquaShield detects and localizes leaks with clamp-on sensors, no pipe cutting, down to the riser."
     },
     "product": {
-      "title": "Non-invasive water leak detection: how AquaShield works",
-      "description": "Clamp-on ultrasonic flow sensors, our own machine learning models and a digital twin that narrows a water leak to a riser. No pipe cutting."
+      "title": "What we do: non-invasive water leak detection | AquaShield",
+      "description": "AquaShield monitors the water in every building of your portfolio and localizes leaks to the pipe section. Clamp-on sensors, no plumber, no pipe cutting."
     },
     "real-estate": {
       "title": "Water leak detection for real estate portfolios | AquaShield",
@@ -293,13 +293,13 @@
     }
   },
   "product": {
-    "h1": "How AquaShield works",
-    "lead": "Sensors clamp onto your pipes, and our models learn how water moves through each building. When we detect a leak, your team receives a clear location for the repair.",
+    "h1": "What we do",
+    "lead": "We monitor the water in every building of your portfolio. When we detect a leak, your team receives a clear location for the repair.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on sensor",
         "live": "Normal flow",
-        "baseline": "Learned baseline",
+        "baseline": "Normal range",
         "twin": "Digital twin",
         "alert": "Alert: riser B",
         "legendOk": "Normal flow",
@@ -313,8 +313,8 @@
       }
     },
     "install": {
-      "h2": "What does an install look like?",
-      "text": "Each sensor retrofits to any building without the need to shut off the water. Your own team can easily install them across the portfolio.",
+      "h2": "Installed in minutes, with no disruption.",
+      "text": "Sensors clamp onto your pipes in two minutes each, without a plumber or pipe cutting. The water stays on, and your own team can roll them out across the portfolio.",
       "visualAlt": "Diagram: clamp-on sensors on a riser and on a branch.",
       "labels": {
         "riser": "Riser",
@@ -323,16 +323,17 @@
       }
     },
     "data": {
-      "h2": "What data do I get?",
-      "text": "One dashboard with live flow for every measuring point. Our models flag what each building's normal flow does not explain and turn it into clear steps your team can act on. Each alert names the building and the riser, and goes into any technical tool you already use.",
+      "h2": "Every building monitored, around the clock.",
+      "text": "We watch the water in each building and learn what normal looks like there. You see your whole portfolio in one view.",
       "chart": {
-        "baseline": "Learned baseline",
+        "baseline": "Normal range",
         "actual": "Live flow"
       }
     },
     "ml": {
-      "h2": "Measuring points",
-      "visualAlt": "Measuring points, each with its learned baseline band and live flow. One riser departs from its baseline and is flagged."
+      "h2": "Live water data",
+      "visualAlt": "Six buildings, each with its normal range and its live water flow. One leaves its normal range and is flagged.",
+      "tile": "Building"
     },
     "twin": {
       "h2": "The digital twin",
@@ -346,7 +347,7 @@
       },
       {
         "q": "How long does a rollout take?",
-        "a": "A building is live in a day. Each sensor clamps on in about 30 seconds with no shutdown, and your own team can install them, so many buildings go live in parallel."
+        "a": "A building is live in a day. Each sensor clamps on in two minutes with no shutdown, and your own team can install them, so many buildings go live in parallel."
       },
       {
         "q": "Who sees the data?",
@@ -358,9 +359,13 @@
       }
     ],
     "twinModel": {
-      "h2": "The digital twin, in 3D",
-      "caption": "Risers, branches and sensors of a building, as our model sees them.",
+      "h2": "A clear location for every leak.",
+      "caption": "When a leak starts, we localize it to the pipe section. Your team knows where to repair the same day, instead of searching for weeks or months.",
       "alt": "3D drawing of a glass tower with its risers, the branches on every floor and clamp-on sensors on the risers. One riser segment and the floors around it are marked red."
+    },
+    "integrate": {
+      "h2": "Alerts in the tools you already use.",
+      "text": "Alerts go directly into your Building or Property Management System. Each one names the building and the pipe section, so your team can act right away."
     }
   },
   "realEstate": {
