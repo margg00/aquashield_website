@@ -22,7 +22,7 @@ faq1a: Nein. Ein Zähler zählt den Verbrauch pro Einheit. Ein Leck in einer Ste
 faq2q: Muss man Wände öffnen, um ein Leck zu finden?
 faq2a: Heute oft. Mit einer Live-Ansicht pro Steigleitung beginnt die Suche an der richtigen Steigleitung und den richtigen Stockwerken, also werden weniger Wände geöffnet.
 faq3q: Wie schnell kommt ein Alarm?
-faq3a: Das Modell arbeitet rund um die Uhr, und Alarme werden mit der Haustechnik geprüft, bevor sie eskalieren.
+faq3a: Das Modell arbeitet rund um die Uhr, und Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 ---
 ## Entdeckt, nicht erkannt
 
@@ -46,13 +46,9 @@ Lecks verstecken sich im Rauschen des normalen Verbrauchs, deshalb ist Wasser z�
 
 Belegung, Energie und HLK haben je ein Dashboard. Wasser ist das eine Gebäudesystem ohne Live-Ansicht.
 
-Eine Live-Ansicht bedeutet Durchflusswerte pro Steigleitung rund um die Uhr und ein Modell, das weiss, wie normal für diese Steigleitung aussieht: der nächtliche Normalverlauf, die Morgenspitze, Werktag gegenüber Wochenende. Eine Abweichung ist ein Durchflussmuster, das der Normalverlauf nicht erklärt. Die Haustechnik bekommt einen Alarm, der die Steigleitung und die zuerst zu prüfenden Stockwerke nennt, statt eines Flecks, von dem aus sie rückwärts arbeiten muss.
+Eine Live-Ansicht bedeutet Durchflussdaten pro Steigleitung rund um die Uhr. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Die Haustechnik bekommt einen Alarm, der die Steigleitung und die zuerst zu prüfenden Stockwerke nennt, statt eines Flecks, von dem aus sie rückwärts arbeiten muss.
 
 Das ändert die Suche von fünf Terminen zu einem gezielten. Die Reparatur ändert es nicht. Installateure reparieren weiterhin Rohre, und das System sagt ihnen nur, wo sie anfangen sollen.
-
-## Was die ersten Standorte zeigen
-
-An den Standorten, an denen AquaShield live ist, passten drei gemeldete Schäden zu einem klaren Durchflussmuster in den Daten. Jeder Alarm wird mit der Haustechnik geprüft, und jedes Feedback fliesst zurück ins Modell, so wird es mit jedem Gebäude schärfer.
 
 ## Was Sie diese Woche tun können
 
@@ -60,6 +56,6 @@ Drei Dinge, die ein Portfolio tun kann, bevor ein einziger Sensor installiert is
 
 1. **Ziehen Sie die letzten fünf Wasserschäden heran** und notieren Sie, wo jedes Leck gefunden wurde und wie lange es lief. Das Muster ist meist dasselbe: gemeinsames Netz, Wochen, von einem Mieter gefunden.
 2. **Wählen Sie das Gebäude** mit den meisten Einheiten an den wenigsten Steigleitungen. Es ist der schnellste Nachweis dafür, was eine Live-Ansicht bringt.
-3. **Schicken Sie den Leitungsplan.** Die Sensorpositionen und der digitale Zwilling werden daraus geplant, bevor jemand vor Ort ist.
+3. **Schicken Sie den Leitungsplan.** Die Installation wird daraus geplant, bevor jemand vor Ort ist.
 
 Wenn Sie ein Portfolio mit eigener Haustechnik betreiben, [beginnen Sie mit einem Gebäude](/de/immobilien/) und sehen Sie, ob die Alarme etwas taugen. Der erste Schritt ist ein [30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

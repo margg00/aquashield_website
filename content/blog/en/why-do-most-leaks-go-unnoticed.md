@@ -37,7 +37,7 @@ By the time a leak is discovered, it has usually announced itself three times. F
 
 ## What a live view changes
 
-A clamp-on sensor on the riser reads the flow around the clock. A model learns that riser's normal: the night baseline, the morning peak, the weekly rhythm. The night baseline is the tell. When every tap is closed and the flow still does not return to its usual level, water is moving where it should not. The model flags it, and the digital twin names the riser and the floors to check first.
+Sensors clamp onto the risers without a plumber or pipe cutting, and the water stays on. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to the building's specific water usage. The team gets the riser and the floors to check first.
 
 AquaShield is live in 25+ buildings in Europe and the US, and each of them reports around the clock.
 

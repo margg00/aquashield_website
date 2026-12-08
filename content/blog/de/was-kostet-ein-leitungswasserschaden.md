@@ -44,7 +44,7 @@ Jeder Posten auf dieser Liste wächst mit der Zeit. Ein Leck, das am ersten Tag 
 
 Deshalb zählt die Schadendauer mehr als fast alles andere. Der Durchfluss an einer undichten Verbindung ist klein. Teuer wird sie durch die Zahl der Tage, die sie unbemerkt läuft. In einem Gebäude ohne Live-Ansicht seines Wassers bestimmt der Zufall diese Zahl: wann ein Mieter etwas bemerkt, wann ein Fleck erscheint, wann jemand im Keller an der richtigen Stelle vorbeigeht.
 
-Überwachung verändert diese Variable. Ein Modell, das den normalen Durchfluss des Gebäudes gelernt hat, sieht einen nächtlichen Durchfluss, der nicht mehr auf sein übliches Niveau zurückgeht, und der digitale Zwilling verortet ihn an einer Steigleitung. Die Haustechnik prüft diese Steigleitung in Tagen, nicht in Wochen.
+Überwachung verändert diese Variable. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und der Defekt wird auf den Rohrabschnitt genau geortet. Die Haustechnik bekommt die Steigleitung und die zuerst zu prüfenden Stockwerke und prüft sie in Tagen, nicht in Wochen.
 
 ## Was das für Eigentümer und Versicherer heisst
 

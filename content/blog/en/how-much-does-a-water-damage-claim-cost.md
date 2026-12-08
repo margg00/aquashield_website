@@ -44,7 +44,7 @@ Every item on that list grows with time. A leak stopped on day one touches a sub
 
 That is why loss duration matters more than almost anything else. The water flow rate of a weeping joint is small. What makes it expensive is the number of days it runs unseen. In a building without a live view of its water, that number is set by chance: when a tenant notices, when a stain appears, when someone walks past the right spot in the basement.
 
-Monitoring changes the variable. A model that has learned the building's normal flow sees a night baseline that no longer returns to its usual level, and the digital twin places it on a riser. The team checks that riser in days, not weeks.
+Monitoring changes the variable. Our hydraulic models detect leaks and other anomalies in the live water data, and the defect is localized to the pipe section. The team gets the riser and the floors to check first, and checks them in days, not weeks.
 
 ## For owners and insurers
 

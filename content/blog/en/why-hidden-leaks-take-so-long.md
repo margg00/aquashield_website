@@ -22,7 +22,7 @@ faq1a: No. A meter counts consumption per unit. A leak in a riser or a supply li
 faq2q: Do you have to open walls to find a leak?
 faq2a: Often, today. With a live view per riser the search starts at the right riser and the right floors, so fewer walls get opened.
 faq3q: How fast is an alert?
-faq3a: The model watches around the clock and alerts are reviewed with the maintenance team before they escalate.
+faq3a: The model watches around the clock, and alerts go directly to your integrated Building or Property Management System.
 ---
 ## Discovered, not detected
 
@@ -46,13 +46,9 @@ Leaks hide in the noise of normal use, which is why counting water is not the sa
 
 Occupancy, energy and HVAC each have a dashboard. Water is the one building system without a live view.
 
-A live view means flow readings per riser around the clock, and a model that knows what normal looks like for that riser: the night baseline, the morning peak, weekday against weekend. A deviation is a flow pattern that normal does not explain. The maintenance team gets an alert that names the riser and the floors to check first, instead of a stain to work backwards from.
+A live view means flow data per riser around the clock. Our hydraulic models detect leaks and other anomalies in the live water data. The maintenance team gets an alert that names the riser and the floors to check first, instead of a stain to work backwards from.
 
 It changes the search from five visits to one targeted one. It does not change the repair. Plumbers still fix pipes, and the system only tells them where to start.
-
-## What the first sites show
-
-At the sites where AquaShield is live, three reported damages matched a clear flow signature in the data. Every alert is reviewed with the maintenance team, and every piece of feedback goes back into the model, so it gets sharper with every building.
 
 ## What to do this week
 
@@ -60,6 +56,6 @@ Three things a portfolio can do before any sensor is installed.
 
 1. **Pull the last five water claims** and note where each leak was found and how long it had run. The pattern is usually the same: shared network, weeks, found by a tenant.
 2. **Pick the building** with the most units on the fewest risers. It is the fastest proof of a live view.
-3. **Send the plumbing plan.** The sensor positions and the digital twin are planned from it before anyone is on site.
+3. **Send the plumbing plan.** The installation is planned from it before anyone is on site.
 
 If you run a portfolio with an in-house maintenance team, [start with one building](/real-estate/) and see whether the alerts are worth it. The first step is a [30-minute call](/book-a-call/?for=real-estate).

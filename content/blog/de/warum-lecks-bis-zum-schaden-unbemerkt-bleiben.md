@@ -39,7 +39,7 @@ Bis ein Leck entdeckt wird, hat es sich meist dreimal angekündigt. Zuerst als F
 
 ## Was eine Live-Ansicht ändert
 
-Ein Clamp-on-Sensor an der Steigleitung misst den Durchfluss rund um die Uhr. Ein Modell lernt den Normalverlauf dieser Steigleitung: den nächtlichen Normalverlauf, die Morgenspitze, den Wochenrhythmus. Der nächtliche Normalverlauf verrät das Leck. Wenn jeder Hahn geschlossen ist und der Durchfluss trotzdem nicht auf sein übliches Niveau zurückgeht, fliesst Wasser dorthin, wo es nicht hingehört. Das Modell markiert es, und der digitale Zwilling nennt die Steigleitung und die zuerst zu prüfenden Stockwerke.
+Sensoren werden an den Steigleitungen angeklemmt, ohne Installateur und ohne Rohrschnitt. Das Wasser bleibt an. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den spezifischen Wasserverbrauch des Gebäudes an. Die Haustechnik bekommt die Steigleitung und die zuerst zu prüfenden Stockwerke.
 
 AquaShield ist in über 25 Gebäuden in Europa und den USA live, und jedes davon meldet rund um die Uhr Daten.
 
