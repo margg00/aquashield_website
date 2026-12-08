@@ -678,29 +678,17 @@ subjects["liquid-cooling"] = () => {
   };
 };
 
-// Non-invasive: an ultrasonic V-path through a pipe, sensors outside.
+// Non-invasive: one sensor clamped on the outside of a pipe, water flowing inside.
+// No signal path is drawn: we do not show how the sensor measures.
 subjects["non-invasive"] = () => {
   const py = 470;
   const pr = 120;
-  const ax = 620;
-  const bx = 1180;
-  const mid = (ax + bx) / 2;
-  const v = [[ax, py - pr + 6], [mid, py + pr - 6], [bx, py - pr + 6]];
+  const mid = 900;
   let streams = "";
   for (let k = 0; k < 9; k++) {
     const y = py - pr + 22 + k * ((pr * 2 - 44) / 8);
     const speed = 1 - Math.pow((y - py) / pr, 2);
     streams += `<line x1="0" y1="${f(y)}" x2="${W}" y2="${f(y)}" stroke="${C.accent}" stroke-opacity="${f(0.05 + speed * 0.12)}" stroke-dasharray="${f(30 + speed * 90)} ${f(40 + (1 - speed) * 60)}"/>`;
-  }
-  // wavefront arcs along the beam
-  let fronts = "";
-  for (let i = 1; i < 10; i++) {
-    const t = i / 10;
-    const seg = t < 0.5 ? 0 : 1;
-    const lt = seg === 0 ? t * 2 : (t - 0.5) * 2;
-    const p = [v[seg][0] + (v[seg + 1][0] - v[seg][0]) * lt, v[seg][1] + (v[seg + 1][1] - v[seg][1]) * lt];
-    const ang = Math.atan2(v[seg + 1][1] - v[seg][1], v[seg + 1][0] - v[seg][0]) * (180 / Math.PI);
-    fronts += `<path d="M0 -16 A16 16 0 0 1 0 16" transform="translate(${f(p[0])} ${f(p[1])}) rotate(${f(ang)})" fill="none" stroke="${C.bright}" stroke-opacity="0.45" stroke-width="1.4"/>`;
   }
   const sensor = (x) => `
     <rect x="${x - 54}" y="${py - pr - 58}" width="108" height="46" rx="10" fill="url(#sensorG)" stroke="${C.light}" stroke-opacity="0.35"/>
@@ -721,12 +709,8 @@ subjects["non-invasive"] = () => {
       <rect x="0" y="${py + pr}" width="${W}" height="10" fill="url(#wallG)" opacity="0.6"/>
       <rect x="0" y="${py + pr + 10}" width="${W}" height="60" fill="#000" opacity="0.4" filter="url(#g24)"/>
     </g>
-    ${sensor(ax)}${sensor(bx)}
-    ${glow(`<polyline points="${pts(v)}" fill="none" stroke="${C.bright}" stroke-width="3" stroke-linejoin="round"/>`, "g10", 1)}
-    <polyline points="${pts(v)}" fill="none" stroke="#fff" stroke-width="1" stroke-linejoin="round" opacity="0.8"/>
-    ${fronts}
-    <circle cx="${mid}" cy="${py + pr - 6}" r="40" fill="${C.bright}" opacity="0.35" filter="url(#g24)"/>
-    <circle cx="${mid}" cy="${py + pr - 6}" r="5" fill="#fff"/>`
+    ${sensor(mid)}
+    <circle cx="${mid}" cy="${py - pr - 4}" r="60" fill="${C.bright}" opacity="0.18" filter="url(#g24)"/>`
   };
 };
 
