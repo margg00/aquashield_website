@@ -1215,7 +1215,7 @@ body.nav-open { overflow: hidden; }
 .problem-value { margin-top: 18px; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 3.4rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 :lang(de) .problem-value, :lang(fr) .problem-value { font-size: clamp(2rem, 1rem + 2vw, 2.8rem); }
 .problem-label { margin-top: 10px; color: var(--text-secondary); font-size: 1.02rem; }
-.problem-tile .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.78rem; }
+.problem-tile .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.68rem; }
 .problem-line { max-width: none; font-size: clamp(1.4rem, 0.7rem + 1.7vw, 2.1rem); }
 :lang(de) .problem-line { font-size: clamp(1.3rem, 0.55rem + 1.3vw, 1.7rem); }
 /* the German heading is longer: give it room so it stays on two lines and the pinned band still fits a 720px screen */
