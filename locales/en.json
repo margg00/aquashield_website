@@ -259,13 +259,13 @@
         },
         {
           "name": "Data centers",
-          "text": "Flow sensing per rack for liquid cooling.",
+          "text": "Sensing per rack for liquid cooling.",
           "key": "data-centers"
         }
       ]
     },
     "portfolio": {
-      "h2": "One view of your whole portfolio.",
+      "h2": "Your whole portfolio, monitored from one place.",
       "line": "Start with one site and add buildings as you go.",
       "building": "Building 14",
       "detail": "Riser B · floors 9 to 11",

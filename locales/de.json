@@ -259,13 +259,13 @@
         },
         {
           "name": "Rechenzentren",
-          "text": "Durchflussmessung pro Rack bei Flüssigkeitskühlung.",
+          "text": "Messung pro Rack bei Flüssigkeitskühlung.",
           "key": "data-centers"
         }
       ]
     },
     "portfolio": {
-      "h2": "Eine Ansicht für Ihr ganzes Portfolio.",
+      "h2": "Ihr ganzes Portfolio, überwacht an einem Ort.",
       "line": "Starten Sie mit einem Standort und nehmen Sie Gebäude nach und nach dazu.",
       "building": "Gebäude 14",
       "detail": "Steigleitung B · 9. bis 11. OG",
