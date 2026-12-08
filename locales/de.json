@@ -611,11 +611,11 @@
   "team": {
     "eyebrow": "Team",
     "h1": "Forschende und Ingenieure, die Deep Tech für Wasser bauen.",
-    "lead": "Wir bringen Forschung in Robotik und maschinellem Lernen zum am meisten vernachlässigten System jedes Gebäudes, von Zürich und San Francisco aus.",
+    "lead": "Wir bringen Forschung in Robotik und maschinellem Lernen zum am wenigsten überwachten System jedes Gebäudes, von Zürich und San Francisco aus.",
     "join": {
       "title": "Kommen Sie zu uns",
-      "line": "Ingenieure und Forschende: Schreiben Sie den Gründern.",
-      "button": "Stellen Sie sich vor"
+      "line": "Wir suchen immer talentierte Forschende und Ingenieure. Möchten Sie Teil unseres Teams werden?",
+      "button": "Kontaktieren Sie uns hier"
     },
     "story": {
       "h2": "Unser Weg hierher",

@@ -611,11 +611,11 @@
   "team": {
     "eyebrow": "Team",
     "h1": "Researchers and engineers building deep tech for water.",
-    "lead": "We bring robotics and machine learning research to the most neglected system in every building, from Zurich and San Francisco.",
+    "lead": "We bring robotics and machine learning research to the most undermonitored system in every building, from Zurich and San Francisco.",
     "join": {
       "title": "Join us",
-      "line": "Engineers and researchers: write to the founders.",
-      "button": "Introduce yourself"
+      "line": "We're always looking for talented Researchers and Engineers. Want to join our team?",
+      "button": "Contact us here"
     },
     "story": {
       "h2": "How we got here",
