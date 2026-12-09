@@ -57,4 +57,6 @@ Ein erster Standort ist bewusst klein.
 
 Die Physik funktioniert heute an Steigleitungen in Wohngebäuden. Ein erster Standort beantwortet die Frage, was die Alarme dieser Anlage wert sind, und die Antwort kommt von den eigenen Racks.
 
+Beide Methoden im direkten Vergleich finden Sie in [Leckagekabel oder Durchflussmessung](/de/blog/leckagekabel-oder-durchflussmessung-im-rechenzentrum/).
+
 Mehr auf der [Seite für Rechenzentren](/de/rechenzentren/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=data-centers).

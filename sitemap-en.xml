@@ -64,6 +64,78 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/team/"/>
   </url>
   <url>
+    <loc>https://aquashieldai.com/blog/water-leak-detection-for-apartment-buildings/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/water-leak-detection-for-apartment-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leckageerkennung-fuer-mehrfamilienhaeuser/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/water-leak-detection-for-apartment-buildings/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/water-leak-detection-for-apartment-buildings.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/how-insurers-reduce-water-damage-claims/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-insurers-reduce-water-damage-claims/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leitungswasserschaeden-reduzieren/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/how-insurers-reduce-water-damage-claims/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/how-insurers-reduce-water-damage-claims.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/leak-cable-or-flow-sensing-in-data-centers/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/leak-cable-or-flow-sensing-in-data-centers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leckagekabel-oder-durchflussmessung-im-rechenzentrum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/leak-cable-or-flow-sensing-in-data-centers/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/leak-cable-or-flow-sensing-in-data-centers.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/business-case-for-water-leak-detection/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/business-case-for-water-leak-detection/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/lohnt-sich-leckageerkennung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/business-case-for-water-leak-detection/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/business-case-for-water-leak-detection.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/signs-and-causes-of-hidden-water-leaks/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/signs-and-causes-of-hidden-water-leaks/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/ursachen-und-anzeichen-versteckter-wasserlecks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/signs-and-causes-of-hidden-water-leaks/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/signs-and-causes-of-hidden-water-leaks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/what-to-do-when-a-leak-alert-arrives/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/what-to-do-when-a-leak-alert-arrives/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/was-tun-bei-einem-leckalarm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/what-to-do-when-a-leak-alert-arrives/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/what-to-do-when-a-leak-alert-arrives.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/leak-detection-and-building-management-systems/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/leak-detection-and-building-management-systems/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leckageerkennung-und-gebaeudeleittechnik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/leak-detection-and-building-management-systems/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/leak-detection-and-building-management-systems.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/shutoff-valves-or-leak-detection/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/shutoff-valves-or-leak-detection/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/absperrventil-oder-leckageerkennung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/shutoff-valves-or-leak-detection/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/shutoff-valves-or-leak-detection.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aquashieldai.com/blog/water-leak-detection-glossary/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/water-leak-detection-glossary/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/glossar-leckageerkennung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/water-leak-detection-glossary/"/>
+    <image:image><image:loc>https://aquashieldai.com/assets/img/blog/water-leak-detection-glossary.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://aquashieldai.com/blog/water-leak-detection-for-buildings/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/water-leak-detection-for-buildings/"/>

@@ -552,10 +552,10 @@ const GUIDE_ID = "methods-compared";
 // The row shows the posts of the page's own language. An id without a post in that language is left out.
 const READ_MORE = {
   home: [GUIDE_ID, "non-invasive", "digital-twin"],
-  product: [GUIDE_ID, "flow-baseline", "riser-level"],
-  "real-estate": ["hidden-leaks", "rollout", GUIDE_ID],
-  insurance: ["claim-cost", "insurer-data", GUIDE_ID],
-  "data-centers": ["liquid-cooling", GUIDE_ID]
+  product: [GUIDE_ID, "integrations", "flow-baseline"],
+  "real-estate": ["apartment-checklist", "business-case", GUIDE_ID],
+  insurance: ["reduce-claims", "claim-cost", "insurer-data"],
+  "data-centers": ["liquid-cooling", "cable-vs-flow", GUIDE_ID]
 };
 
 // Related posts under a post, from the list of the same language (newest first). Order of choice:

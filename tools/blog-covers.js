@@ -783,6 +783,462 @@ subjects["methods-compared"] = () => {
   };
 };
 
+// Blend two hex colours (t = 0 gives a, t = 1 gives b).
+const mix = (a, b, t) => {
+  const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const [p, q] = [rgb(a), rgb(b)];
+  return "#" + p.map((v, i) => Math.round(v + (q[i] - v) * t).toString(16).padStart(2, "0")).join("");
+};
+
+// Stacked strokes that shade any path as a round pipe: dark rim, soft highlight along the middle.
+const tube = (d, w, dark = "#060d12", light = "#5b8aa2") => {
+  let out = "";
+  const n = 10;
+  for (let i = 0; i < n; i++) {
+    const t = i / (n - 1);
+    out += `<path d="${d}" stroke="${mix(dark, light, Math.pow(t, 1.5))}" stroke-width="${f(w * (1 - t * 0.92))}"/>`;
+  }
+  return `<g fill="none" stroke-linejoin="round">${out}</g>`;
+};
+
+// Apartment checklist: the face of an apartment block as a grid of windows, one riser glowing through all floors.
+subjects["apartment-checklist"] = () => {
+  const r = rng(47);
+  const x0 = 650;
+  const x1 = 1350;
+  const top = 170;
+  const base = 772;
+  const floors = 7;
+  const cols = 9;
+  const fh = (base - top) / floors;
+  const bay = (x1 - x0) / cols;
+  const px = x0 + bay * 6; // the riser runs between two window bays
+  const my = base + 40; // supply main below ground
+  let windows = "";
+  let slabs = "";
+  let collars = "";
+  for (let k = 0; k < floors; k++) {
+    const y = top + k * fh;
+    if (k) slabs += `<line x1="${x0}" y1="${f(y)}" x2="${x1}" y2="${f(y)}" stroke="${C.light}" stroke-opacity="0.08"/>`;
+    for (let c = 0; c < cols; c++) {
+      const wx = x0 + c * bay + (bay - 40) / 2;
+      const near = c === 5 || c === 6;
+      const lit = !near && r() < 0.17;
+      const door = k === floors - 1 && c === 2;
+      windows += `<rect x="${f(wx)}" y="${f(y + (door ? 14 : 20))}" width="40" height="${f(door ? fh - 14 : fh - 40)}" rx="2" fill="${lit && !door ? C.accent : "#0d1921"}" fill-opacity="${lit && !door ? 0.2 : 0.9}" stroke="${near ? C.accent : C.light}" stroke-opacity="${near ? 0.45 : 0.18}"/>`;
+    }
+    collars += `<rect x="${f(px - 8)}" y="${f(y + fh - 3)}" width="16" height="6" rx="2" fill="#dff6ff"/>`;
+  }
+  const riser = `<polyline points="${pts([[x0 - 170, my], [px, my], [px, top + 16]])}" fill="none" stroke="${C.bright}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  return {
+    defs: `
+    <linearGradient id="facadeG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13202a"/><stop offset="1" stop-color="#0a1218"/></linearGradient>
+    <linearGradient id="groundG" x1="${x0 - 300}" x2="${x1 + 200}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.light}" stop-opacity="0"/><stop offset="0.4" stop-color="${C.light}" stop-opacity="0.5"/><stop offset="0.75" stop-color="${C.light}" stop-opacity="0.5"/><stop offset="1" stop-color="${C.light}" stop-opacity="0"/></linearGradient>
+    <linearGradient id="mainG" x1="${x0 - 170}" x2="${px}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff"/></linearGradient>
+    <mask id="mainMask"><rect width="${W}" height="${H}" fill="url(#mainG)"/></mask>`,
+    body: `
+    <rect x="${x0}" y="${top + 20}" width="${x1 - x0}" height="${base - top}" fill="#000" opacity="0.5" filter="url(#g24)"/>
+    <rect x="${x0}" y="${top}" width="${x1 - x0}" height="${base - top}" fill="url(#facadeG)" fill-opacity="0.92" stroke="${C.light}" stroke-opacity="0.32"/>
+    <rect x="${x0 - 8}" y="${top - 10}" width="${x1 - x0 + 16}" height="10" fill="#16252e" stroke="${C.light}" stroke-opacity="0.3"/>
+    ${slabs}${windows}
+    <rect x="${x0 - 300}" y="${base}" width="${x1 - x0 + 500}" height="1.5" fill="url(#groundG)"/>
+    <ellipse cx="${px}" cy="${(top + base) / 2}" rx="70" ry="300" fill="${C.bright}" opacity="0.2" filter="url(#g60)"/>
+    <g mask="url(#mainMask)">${glow(riser, "g10", 1)}<polyline points="${pts([[px, my], [px, top + 16]])}" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="1.5"/></g>
+    ${collars}`
+  };
+};
+
+// Reduce claims: rings spreading from one point, cut off where they reach a bright vertical line.
+subjects["reduce-claims"] = () => {
+  const cx = 960;
+  const cy = 450;
+  const lx = 1250;
+  let rings = "";
+  let hits = "";
+  for (let i = 0; i < 7; i++) {
+    const rad = 36 + i * 60;
+    const t = i / 6;
+    rings += `<circle cx="${cx}" cy="${cy}" r="${rad}" fill="none" stroke="${mix(C.anomaly, C.light, Math.min(1, t * 2.6))}" stroke-opacity="${f(0.8 - t * 0.68)}" stroke-width="${f(2.8 - t * 1.4)}"/>`;
+    if (rad > lx - cx) {
+      const dy = Math.sqrt(rad * rad - (lx - cx) * (lx - cx));
+      [cy - dy, cy + dy].forEach((y) => { hits += `<circle cx="${lx}" cy="${f(y)}" r="3" fill="#fff" opacity="${f(1 - t * 0.5)}"/>`; });
+    }
+  }
+  const bar = `<rect x="${lx - 2.5}" y="50" width="5" height="800" rx="2.5" fill="url(#barG)"/>`;
+  return {
+    defs: `
+    <clipPath id="leftOf"><rect x="0" y="0" width="${lx}" height="${H}"/></clipPath>
+    <radialGradient id="spreadG" cx="${cx}" cy="${cy}" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.anomaly}" stop-opacity="0.16"/><stop offset="0.5" stop-color="${C.accent}" stop-opacity="0.06"/><stop offset="1" stop-color="${C.accent}" stop-opacity="0"/></radialGradient>
+    <linearGradient id="barG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.bright}" stop-opacity="0"/><stop offset="0.25" stop-color="${C.bright}"/><stop offset="0.5" stop-color="#fff"/><stop offset="0.75" stop-color="${C.bright}"/><stop offset="1" stop-color="${C.bright}" stop-opacity="0"/></linearGradient>`,
+    body: `
+    <g clip-path="url(#leftOf)">
+      <circle cx="${cx}" cy="${cy}" r="400" fill="url(#spreadG)"/>
+      ${rings}
+    </g>
+    <rect x="${lx - 60}" y="120" width="120" height="660" fill="${C.bright}" opacity="0.14" filter="url(#g60)"/>
+    ${glow(bar, "g10", 1)}
+    ${hits}
+    <circle cx="${cx}" cy="${cy}" r="34" fill="${C.anomaly}" opacity="0.4" filter="url(#g24)"/>
+    <circle cx="${cx}" cy="${cy}" r="6" fill="#ffd2c4"/>`
+  };
+};
+
+// Cable or flow sensing: a sensing cable on the floor with a dull orange point, a pipe above it with a bright ring.
+subjects["cable-vs-flow"] = () => {
+  const r = rng(71);
+  const cx = 1000;
+  const cy = 640;
+  const P = (x, y, z) => [cx + x * 0.95 - y * 0.6, cy + x * 0.24 + y * 0.36 - z];
+  const seg = (a, b) => `M${f(a[0])},${f(a[1])} L${f(b[0])},${f(b[1])}`;
+  const L = 520; // half length of both lines
+  const zp = 270; // pipe height above the floor
+  let floor = "";
+  for (let i = -8; i <= 8; i++) floor += `<path d="${seg(P(i * 90, -360, 0), P(i * 90, 360, 0))}"/>`;
+  for (let j = -4; j <= 4; j++) floor += `<path d="${seg(P(-720, j * 90, 0), P(720, j * 90, 0))}"/>`;
+  const cable = seg(P(-L, 0, 0), P(L, 0, 0));
+  const pipe = seg(P(-L, 0, zp), P(L, 0, zp));
+  // a small puddle that has just reached the cable
+  const wx = -170;
+  const puddle = [];
+  for (let i = 0; i < 14; i++) {
+    const a = (i / 14) * Math.PI * 2;
+    const k = 0.82 + r() * 0.36;
+    puddle.push(P(wx + 20 + Math.cos(a) * 120 * k, 74 + Math.sin(a) * 70 * k, 0));
+  }
+  puddle.push(puddle[0]);
+  const wet = P(wx, 0, 0);
+  // the ring on the pipe, split so its far half sits behind the pipe
+  const rx0 = 210;
+  const rr = 38;
+  const arc = (t0, t1) => {
+    const list = [];
+    for (let i = 0; i <= 24; i++) {
+      const t = t0 + ((t1 - t0) * i) / 24;
+      list.push(P(rx0, Math.cos(t) * rr, zp + Math.sin(t) * rr));
+    }
+    return pts(list);
+  };
+  const mid = 0.47; // direction of the viewer in the ring's plane
+  const ringBack = `<polyline points="${arc(mid + Math.PI / 2, mid + Math.PI * 1.5)}" fill="none" stroke="${C.accent}" stroke-width="8" stroke-linecap="round"/>`;
+  const ringFront = `<polyline points="${arc(mid - Math.PI / 2, mid + Math.PI / 2)}" fill="none" stroke="${C.bright}" stroke-width="8" stroke-linecap="round"/>`;
+  const rc = P(rx0, 0, zp);
+  const hangers = [-300, 400].map((x) => { const [hx, hy] = P(x, 0, zp); return `<rect x="${f(hx - 1.5)}" y="0" width="3" height="${f(hy)}" fill="url(#hangG)"/><rect x="${f(hx - 9)}" y="${f(hy - 30)}" width="18" height="8" rx="2" fill="#1b2d38" stroke="${C.light}" stroke-opacity="0.35"/>`; }).join("");
+  return {
+    defs: `
+    <radialGradient id="tileFade" cx="${cx}" cy="${cy}" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="tileMask"><rect width="${W}" height="${H}" fill="url(#tileFade)"/></mask>
+    <linearGradient id="runFade" x1="${cx - L * 0.95}" x2="${cx + L * 0.95}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.2" stop-color="#fff"/><stop offset="0.82" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="runMask"><rect width="${W}" height="${H}" fill="url(#runFade)"/></mask>
+    <linearGradient id="hangG" x1="0" y1="0" x2="0" y2="1"><stop offset="0.1" stop-color="${C.light}" stop-opacity="0"/><stop offset="1" stop-color="${C.light}" stop-opacity="0.4"/></linearGradient>`,
+    body: `
+    <g mask="url(#tileMask)" fill="none" stroke="${C.light}" stroke-opacity="0.16">${floor}</g>
+    <path d="${smoothPath(puddle)} Z" fill="${C.accent}" fill-opacity="0.1" stroke="${C.light}" stroke-opacity="0.3"/>
+    <g mask="url(#runMask)">
+      <path d="${cable}" fill="none" stroke="#000" stroke-opacity="0.6" stroke-width="14" filter="url(#g4)" transform="translate(0 6)"/>
+      <path d="${cable}" fill="none" stroke="#2b4453" stroke-width="7"/>
+      <path d="${cable}" fill="none" stroke="${C.light}" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 8"/>
+    </g>
+    <circle cx="${f(wet[0])}" cy="${f(wet[1])}" r="22" fill="${C.anomaly}" opacity="0.3" filter="url(#g10)"/>
+    <circle cx="${f(wet[0])}" cy="${f(wet[1])}" r="7" fill="${C.anomaly}" opacity="0.8"/>
+    <circle cx="${f(rc[0])}" cy="${f(rc[1])}" r="70" fill="${C.bright}" opacity="0.3" filter="url(#g24)"/>
+    ${hangers}
+    ${ringBack}
+    <g mask="url(#runMask)">${tube(pipe, 46, "#060d12", "#6f9fb7")}</g>
+    ${glow(ringFront, "g10", 1)}`
+  };
+};
+
+// Business case: two stacks of slabs, a tall dim orange one (cost of doing nothing) and a short bright blue one.
+subjects["business-case"] = () => {
+  const s = 130;
+  const h = 40;
+  const gap = 9;
+  const gy = 630; // back corner of both stacks at ground level
+  const dark = "#0a1218";
+  const stack = (ox, n, col, lit) => {
+    const iso = (x, y, z) => [ox + (x - y) * 0.866, gy + (x + y) * 0.5 - z];
+    let out = "";
+    for (let k = 0; k < n; k++) {
+      const z0 = k * (h + gap);
+      const z1 = z0 + h;
+      const top = [iso(0, 0, z1), iso(s, 0, z1), iso(s, s, z1), iso(0, s, z1)];
+      const left = [iso(0, s, z0), iso(s, s, z0), iso(s, s, z1), iso(0, s, z1)];
+      const right = [iso(s, 0, z0), iso(s, s, z0), iso(s, s, z1), iso(s, 0, z1)];
+      const so = lit ? 0.95 : 0.42;
+      out += `<polygon points="${pts(left)}" fill="${mix(dark, col, lit ? 0.42 : 0.13)}" stroke="${col}" stroke-opacity="${so}"/>`;
+      out += `<polygon points="${pts(right)}" fill="${mix(dark, col, lit ? 0.26 : 0.07)}" stroke="${col}" stroke-opacity="${so}"/>`;
+      out += `<polygon points="${pts(top)}" fill="${mix(dark, col, lit ? 0.72 : 0.2)}" stroke="${lit ? "#dffbff" : col}" stroke-opacity="${lit ? 1 : 0.5}"/>`;
+    }
+    return out;
+  };
+  const xa = 850;
+  const xb = 1190;
+  let ground = "";
+  const g = (x, y) => [1020 + (x - y) * 0.866, gy + 65 + (x + y) * 0.5];
+  for (let i = -7; i <= 7; i++) {
+    const [a, b, c, d] = [g(i * 65, -455), g(i * 65, 455), g(-455, i * 65), g(455, i * 65)];
+    ground += `<line x1="${f(a[0])}" y1="${f(a[1])}" x2="${f(b[0])}" y2="${f(b[1])}"/><line x1="${f(c[0])}" y1="${f(c[1])}" x2="${f(d[0])}" y2="${f(d[1])}"/>`;
+  }
+  const tall = stack(xa, 8, C.anomaly, false);
+  const short = stack(xb, 2, C.accent, true);
+  return {
+    defs: `
+    <radialGradient id="bcFade" cx="1020" cy="${gy + 65}" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="bcMask"><rect width="${W}" height="${H}" fill="url(#bcFade)"/></mask>`,
+    body: `
+    <g mask="url(#bcMask)" stroke="${C.light}" stroke-opacity="0.08">${ground}</g>
+    <ellipse cx="${xa}" cy="${gy + 70}" rx="150" ry="50" fill="#000" opacity="0.6" filter="url(#g24)"/>
+    <ellipse cx="${xb}" cy="${gy + 70}" rx="170" ry="60" fill="${C.bright}" opacity="0.22" filter="url(#g24)"/>
+    ${tall}
+    <ellipse cx="${xb}" cy="${gy - 20}" rx="150" ry="110" fill="${C.bright}" opacity="0.2" filter="url(#g60)"/>
+    <g filter="url(#g10)" opacity="0.8">${short}</g>${short}`
+  };
+};
+
+// Leak signs: an elbow joint with one bright drop forming under it and a faint stain on the surface below.
+subjects["leak-signs"] = () => {
+  const r = rng(83);
+  const ex = 1040; // the vertical leg
+  const ey = 330; // the horizontal leg
+  const w = 60;
+  const bend = 74;
+  const run = `M0,${ey} H${ex - bend} Q${ex},${ey} ${ex},${ey - bend} V0`;
+  const fitting = `M${ex - bend - 40},${ey} H${ex - bend} Q${ex},${ey} ${ex},${ey - bend} V${ey - bend - 40}`;
+  const dx = ex - bend - 14; // the drop hangs under the joint
+  const dy = ey + w / 2 + 6;
+  const drop = `<path d="M${dx},${dy} C${dx - 3},${dy + 14} ${dx - 13},${dy + 22} ${dx - 13},${dy + 33} a13,13 0 0 0 26,0 C${dx + 13},${dy + 22} ${dx + 3},${dy + 14} ${dx},${dy} Z" fill="url(#dropFill)"/>`;
+  const sy = 736; // centre of the stain
+  let stain = "";
+  for (let j = 0; j < 4; j++) {
+    const k = 0.34 + j * 0.22;
+    const list = [];
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2;
+      const n = 0.86 + r() * 0.28;
+      list.push([dx + 14 * j + Math.cos(a) * 250 * k * n, sy + Math.sin(a) * 50 * k * n]);
+    }
+    list.push(list[0]);
+    stain += `<path d="${smoothPath(list)} Z" fill="${C.anomaly}" fill-opacity="${j === 0 ? 0.07 : 0.025}" stroke="${C.anomaly}" stroke-opacity="${f(0.3 - j * 0.06)}" stroke-width="1.2"/>`;
+  }
+  return {
+    defs: `
+    <linearGradient id="legFadeH" x1="0" x2="1"><stop offset="0.1" stop-color="#fff" stop-opacity="0"/><stop offset="0.36" stop-color="#fff"/></linearGradient>
+    <linearGradient id="legFadeV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset="0.2" stop-color="#000" stop-opacity="0"/></linearGradient>
+    <mask id="legMask"><rect width="${W}" height="${H}" fill="url(#legFadeH)"/><rect width="${W}" height="${H}" fill="url(#legFadeV)"/></mask>
+    <linearGradient id="dropFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.bright}"/><stop offset="0.7" stop-color="#e9fdff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="floorEdge" x1="${dx - 520}" x2="${dx + 520}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.light}" stop-opacity="0"/><stop offset="0.5" stop-color="${C.light}" stop-opacity="0.4"/><stop offset="1" stop-color="${C.light}" stop-opacity="0"/></linearGradient>`,
+    body: `
+    <g mask="url(#legMask)">
+      ${tube(run, w)}
+      ${tube(fitting, w + 14, "#0a151c", "#7fb0c8")}
+      <rect x="${ex - bend - 58}" y="${ey - w / 2 - 12}" width="20" height="${w + 24}" rx="4" fill="#1b2d38" stroke="${C.light}" stroke-opacity="0.45"/>
+      <rect x="${ex - w / 2 - 12}" y="${ey - bend - 58}" width="${w + 24}" height="20" rx="4" fill="#1b2d38" stroke="${C.light}" stroke-opacity="0.45"/>
+    </g>
+    <rect x="${dx - 520}" y="${sy - 74}" width="1040" height="1.5" fill="url(#floorEdge)"/>
+    <ellipse cx="${dx + 20}" cy="${sy}" rx="200" ry="34" fill="${C.anomaly}" opacity="0.11" filter="url(#g24)"/>
+    ${stain}
+    <line x1="${dx}" y1="${dy + 64}" x2="${dx}" y2="${sy - 14}" stroke="${C.light}" stroke-opacity="0.14" stroke-dasharray="2 8"/>
+    <path d="M${dx - 18},${ey + w / 2 + 7} H${dx + 12}" stroke="${C.bright}" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="${dx}" cy="${dy + 28}" r="46" fill="${C.bright}" opacity="0.4" filter="url(#g24)"/>
+    ${glow(drop, "g4", 0.9)}
+    <ellipse cx="${dx - 4}" cy="${dy + 30}" rx="3" ry="6" fill="#fff" opacity="0.9"/>`
+  };
+};
+
+// Alert response: a cut through a building, one floor marked by a bright point, a path of light leading up to it.
+subjects["alert-response"] = () => {
+  const r = rng(97);
+  const x0 = 800;
+  const x1 = 1250;
+  const ground = 772;
+  const fh = 104;
+  const floors = 6;
+  const top = ground - floors * fh;
+  const core = 1182; // centre of the stair shaft
+  const lvl = 4; // the marked floor, ground floor = 0
+  const walk = (k) => ground - k * fh - 18;
+  let shell = "";
+  for (let k = 0; k <= floors; k++) {
+    const y = ground - k * fh;
+    const open = k > 0 && k < floors;
+    const slab = (a, b) => `<rect x="${a}" y="${y - 7}" width="${b - a}" height="7" fill="#17262f" stroke="${C.light}" stroke-opacity="${k === floors ? 0.45 : 0.3}"/>`;
+    shell += open ? slab(x0, core - 36) + slab(core + 36, x1) : slab(x0, x1);
+    if (k < floors) {
+      const n = 1 + Math.floor(r() * 2);
+      for (let i = 0; i < n; i++) {
+        const x = Math.round(x0 + 70 + r() * (core - 130 - x0 - 70));
+        shell += `<line x1="${x}" y1="${y - fh}" x2="${x}" y2="${y - 7}" stroke="${C.light}" stroke-opacity="0.1"/>`;
+      }
+    }
+  }
+  // outer walls, with a door opening at ground level on the left
+  shell += `<rect x="${x0}" y="${top - 7}" width="8" height="${floors * fh - 78}" fill="#17262f" stroke="${C.light}" stroke-opacity="0.3"/>`;
+  shell += `<rect x="${x1 - 8}" y="${top - 7}" width="8" height="${floors * fh}" fill="#17262f" stroke="${C.light}" stroke-opacity="0.3"/>`;
+  shell += `<line x1="${core - 36}" y1="${top}" x2="${core - 36}" y2="${ground - fh}" stroke="${C.light}" stroke-opacity="0.14"/>`;
+  let hatch = "";
+  for (let x = 480; x < 1500; x += 18) hatch += `<path d="M${x} ${ground + 4} l-20 36" stroke="${C.light}" stroke-opacity="${f(0.12 * (1 - Math.abs(x - 1000) / 520))}"/>`;
+  const sx = 560; // where the path starts, outside the door
+  const tx = 930; // the marked point
+  const c = 20;
+  const legs = [
+    [`M${sx},${walk(0)} H${core - c} Q${core},${walk(0)} ${core},${walk(0) - c}`, "pathA"],
+    [`M${core},${walk(0) - c} V${walk(lvl) + c}`, "pathB"],
+    [`M${core},${walk(lvl) + c} Q${core},${walk(lvl)} ${core - c},${walk(lvl)} H${tx}`, "pathC"]
+  ];
+  const route = legs.map(([d, id]) => `<path d="${d}" fill="none" stroke="url(#${id})" stroke-width="4" stroke-linecap="round"/>`).join("");
+  return {
+    defs: `
+    <linearGradient id="pathA" x1="${sx}" x2="${core}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.accent}" stop-opacity="0"/><stop offset="0.35" stop-color="${C.accent}" stop-opacity="0.8"/><stop offset="1" stop-color="${C.accent}"/></linearGradient>
+    <linearGradient id="pathB" x1="0" y1="${walk(0)}" x2="0" y2="${walk(lvl)}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.accent}"/><stop offset="1" stop-color="${C.bright}"/></linearGradient>
+    <linearGradient id="pathC" x1="${core}" x2="${tx}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.bright}"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="arGround" x1="440" x2="1520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.light}" stop-opacity="0"/><stop offset="0.5" stop-color="${C.light}" stop-opacity="0.5"/><stop offset="1" stop-color="${C.light}" stop-opacity="0"/></linearGradient>`,
+    body: `
+    <rect x="${x0}" y="${top}" width="${x1 - x0}" height="${floors * fh}" fill="#081017" opacity="0.75"/>
+    <rect x="${x0 + 8}" y="${ground - (lvl + 1) * fh}" width="${x1 - x0 - 16}" height="${fh - 7}" fill="${C.bright}" opacity="0.07"/>
+    ${shell}
+    <rect x="440" y="${ground}" width="1080" height="1.5" fill="url(#arGround)"/>
+    ${hatch}
+    ${glow(route, "g10", 1)}
+    <circle cx="${sx}" cy="${walk(0)}" r="4" fill="${C.light}" opacity="0.7"/>
+    <circle cx="${tx}" cy="${walk(lvl)}" r="46" fill="${C.bright}" opacity="0.5" filter="url(#g24)"/>
+    <circle cx="${tx}" cy="${walk(lvl)}" r="20" fill="none" stroke="${C.bright}" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="${tx}" cy="${walk(lvl)}" r="7" fill="#fff"/>`
+  };
+};
+
+// Integrations: one glowing hub, thin lines to four smaller square nodes.
+subjects["integrations"] = () => {
+  const cx = 990;
+  const cy = 450;
+  const nodes = [[690, 256, 100], [1300, 230, 84], [730, 670, 84], [1270, 646, 104]];
+  let links = "";
+  let squares = "";
+  nodes.forEach(([x, y, s], i) => {
+    links += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${C.accent}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+    const t = 0.42 + i * 0.07;
+    const [qx, qy] = [cx + (x - cx) * t, cy + (y - cy) * t];
+    links += `<circle cx="${f(qx)}" cy="${f(qy)}" r="9" fill="${C.bright}" opacity="0.6" filter="url(#g4)"/><circle cx="${f(qx)}" cy="${f(qy)}" r="3" fill="#fff"/>`;
+    const q = s * 0.2;
+    squares += `<rect x="${x - s / 2}" y="${y - s / 2}" width="${s}" height="${s}" rx="12" fill="#0b151c" stroke="${C.light}" stroke-opacity="0.55" stroke-width="1.5"/>`;
+    squares += `<rect x="${f(x - q)}" y="${f(y - q)}" width="${f(q * 2)}" height="${f(q * 2)}" rx="4" fill="${C.accent}" fill-opacity="0.12" stroke="${C.accent}" stroke-opacity="0.6"/>`;
+  });
+  const core = `<circle cx="${cx}" cy="${cy}" r="26" fill="url(#hubG)"/>`;
+  return {
+    defs: `
+    <radialGradient id="hubG"><stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#b8f6ff"/><stop offset="1" stop-color="${C.accent}"/></radialGradient>`,
+    body: `
+    <circle cx="${cx}" cy="${cy}" r="150" fill="${C.accent}" opacity="0.22" filter="url(#g60)"/>
+    ${links}${squares}
+    <circle cx="${cx}" cy="${cy}" r="100" fill="#081219" opacity="0.6"/>
+    <circle cx="${cx}" cy="${cy}" r="100" fill="none" stroke="${C.light}" stroke-opacity="0.2" stroke-dasharray="2 8"/>
+    <circle cx="${cx}" cy="${cy}" r="62" fill="none" stroke="${C.bright}" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="${cx}" cy="${cy}" r="60" fill="${C.bright}" opacity="0.3" filter="url(#g24)"/>
+    ${glow(core, "g10", 0.7)}`
+  };
+};
+
+// Shutoff valves: one pipe, a valve with its handwheel on the left half, a bright ring clamped on the right half.
+subjects["shutoff-valves"] = () => {
+  const py = 530;
+  const pr = 36;
+  const vx = 740; // valve
+  const wy = 300; // handwheel centre
+  const wr = [108, 30]; // handwheel radii, seen from slightly above
+  const kx = 1200; // ring
+  const kr = [13, pr + 14]; // curvature and half height of the band
+  const kw = 17; // half width of the band
+  let spokes = "";
+  [28, 152, 208, 332].forEach((deg) => {
+    const a = (deg * Math.PI) / 180;
+    spokes += `<line x1="${vx}" y1="${wy}" x2="${f(vx + Math.cos(a) * wr[0])}" y2="${f(wy + Math.sin(a) * wr[1])}" stroke="#7fa8bd" stroke-width="5" stroke-linecap="round"/>`;
+  });
+  const flange = (x) => `<rect x="${x - 8}" y="${py - pr - 15}" width="16" height="${pr * 2 + 30}" rx="3" fill="url(#steelV)" stroke="${C.light}" stroke-opacity="0.35"/>`;
+  const ring = `<path d="M${kx - kw},${py - kr[1]} A${kr[0]},${kr[1]} 0 0 0 ${kx - kw},${py + kr[1]} H${kx + kw} A${kr[0]},${kr[1]} 0 0 1 ${kx + kw},${py - kr[1]} Z" fill="url(#ringG)"/>`;
+  return {
+    defs: `
+    <linearGradient id="pipeH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a161d"/><stop offset="0.25" stop-color="#1f3d4e"/><stop offset="0.4" stop-color="#6c9cb5"/><stop offset="0.55" stop-color="#22404f"/><stop offset="1" stop-color="#050b0f"/></linearGradient>
+    <linearGradient id="steelV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14232c"/><stop offset="0.38" stop-color="#8fb9cf"/><stop offset="0.6" stop-color="#335364"/><stop offset="1" stop-color="#091217"/></linearGradient>
+    <linearGradient id="ringG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b7f99"/><stop offset="0.36" stop-color="#eaffff"/><stop offset="0.6" stop-color="${C.bright}"/><stop offset="1" stop-color="#0a6076"/></linearGradient>
+    <linearGradient id="steelH" x1="0" x2="1"><stop offset="0" stop-color="#1a2c37"/><stop offset="0.4" stop-color="#a9d0e3"/><stop offset="1" stop-color="#22394a"/></linearGradient>
+    <linearGradient id="pipeFade" x1="0" x2="1"><stop offset="0.08" stop-color="#fff" stop-opacity="0"/><stop offset="0.32" stop-color="#fff"/><stop offset="0.86" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="pipeMask"><rect width="${W}" height="${H}" fill="url(#pipeFade)"/></mask>`,
+    body: `
+    <g mask="url(#pipeMask)">
+      <rect x="0" y="${py + pr - 4}" width="${W}" height="40" fill="#000" opacity="0.5" filter="url(#g24)"/>
+      <rect x="0" y="${py - pr}" width="${W}" height="${pr * 2}" fill="url(#pipeH)"/>
+      <rect x="0" y="${py - pr * 0.22}" width="${W}" height="2" fill="#fff" opacity="0.14"/>
+    </g>
+    <!-- valve body, bonnet and stem -->
+    <rect x="${vx - 6}" y="${wy}" width="12" height="${py - pr - 84 - wy}" fill="url(#steelH)"/>
+    <polygon points="${pts([[vx - 46, py - pr - 6], [vx + 46, py - pr - 6], [vx + 24, py - pr - 74], [vx - 24, py - pr - 74]])}" fill="#14232c" stroke="${C.light}" stroke-opacity="0.35"/>
+    <rect x="${vx - 34}" y="${py - pr - 86}" width="68" height="12" rx="3" fill="url(#steelV)" stroke="${C.light}" stroke-opacity="0.35"/>
+    <rect x="${vx - 62}" y="${py - pr - 7}" width="124" height="${pr * 2 + 14}" rx="10" fill="url(#steelV)" stroke="${C.light}" stroke-opacity="0.3"/>
+    ${flange(vx - 70)}${flange(vx + 70)}
+    <!-- handwheel -->
+    <ellipse cx="${vx}" cy="${wy + 14}" rx="${wr[0]}" ry="${wr[1]}" fill="#000" opacity="0.45" filter="url(#g10)"/>
+    ${spokes}
+    <ellipse cx="${vx}" cy="${wy}" rx="${wr[0]}" ry="${wr[1]}" fill="none" stroke="url(#steelH)" stroke-width="11"/>
+    <ellipse cx="${vx}" cy="${wy - 2}" rx="${wr[0]}" ry="${wr[1]}" fill="none" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+    <ellipse cx="${vx}" cy="${wy}" rx="18" ry="7" fill="#22394a" stroke="${C.light}" stroke-opacity="0.6"/>
+    <!-- the ring -->
+    <ellipse cx="${kx}" cy="${py}" rx="80" ry="110" fill="${C.bright}" opacity="0.28" filter="url(#g60)"/>
+    ${glow(ring, "g10", 1)}`
+  };
+};
+
+// Glossary: a grid of outlined tiles, each with a simple pipe symbol, one tile lit.
+subjects["glossary"] = () => {
+  const s = 108;
+  const gap = 24;
+  const cols = 5;
+  const rows = 4;
+  const gx = 1000 - (cols * s + (cols - 1) * gap) / 2;
+  const gy = 450 - (rows * s + (rows - 1) * gap) / 2;
+  const lit = [3, 1];
+  // symbols on a 100 x 100 field
+  const glyphs = [
+    `<path d="M18,50 H82"/>`,
+    `<path d="M18,50 H44 Q52,50 52,58 V82"/>`,
+    `<path d="M18,50 H82 M50,50 V82"/>`,
+    `<path d="M18,50 H32 M68,50 H82 M32,36 L68,64 V36 L32,64 Z"/>`,
+    `<path d="M18,34 H82 M50,46 C47,55 39,61 39,69 a11,11 0 0 0 22,0 C61,61 53,55 50,46 Z"/>`,
+    `<path d="M18,50 H32 M68,50 H82 M50,50 L60,38"/><circle cx="50" cy="50" r="18"/>`,
+    `<path d="M18,50 H64 M64,34 V66"/>`,
+    `<path d="M18,50 H36 M36,32 L64,42 V58 L36,68 Z M64,50 H82"/>`,
+    `<path d="M18,50 H82"/><ellipse cx="50" cy="50" rx="8" ry="21"/>`,
+    `<path d="M18,50 H80 M66,36 L80,50 L66,64"/>`,
+    `<path d="M50,18 V82 M38,36 H62 M38,64 H62"/>`,
+    `<path d="M18,50 H82 M50,18 V82"/>`,
+    `<path d="M18,50 H30 M70,50 H82 M42,39 L61,50 L42,61 Z"/><circle cx="50" cy="50" r="20"/>`,
+    `<path d="M18,50 H40 M60,50 H82"/><rect x="40" y="36" width="20" height="28" rx="3"/>`,
+    `<path d="M28,24 V58 a12,12 0 0 0 24,0 V46 H82"/>`,
+    `<path d="M18,40 H82 M18,60 H82"/>`,
+    `<path d="M22,56 H60 Q70,56 70,66 V78 M44,56 V38 M32,38 H56"/>`,
+    `<path d="M18,62 H36 V36 H64 V62 H82"/>`,
+    `<path d="M18,50 H82 M43,26 V74 M57,26 V74"/>`,
+    `<path d="M18,56 H82 M42,56 L64,26"/>`
+  ];
+  let tiles = "";
+  let hot = "";
+  for (let j = 0; j < rows; j++) {
+    for (let i = 0; i < cols; i++) {
+      const x = gx + i * (s + gap);
+      const y = gy + j * (s + gap);
+      const on = i === lit[0] && j === lit[1];
+      const fade = Math.max(0.35, 1 - Math.hypot(i - lit[0], j - lit[1]) * 0.19);
+      const glyph = `<g transform="translate(${f(x)} ${f(y)}) scale(${s / 100})" fill="none" stroke="${on ? "#fff" : C.light}" stroke-opacity="${on ? 1 : 0.6}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">${glyphs[j * cols + i]}</g>`;
+      if (on) {
+        hot = `<rect x="${f(x)}" y="${f(y)}" width="${s}" height="${s}" rx="14" fill="${C.bright}" opacity="0.45" filter="url(#g24)"/>
+        <rect x="${f(x)}" y="${f(y)}" width="${s}" height="${s}" rx="14" fill="#0d3140" stroke="${C.bright}" stroke-width="2"/>
+        ${glow(glyph, "g4", 0.9)}`;
+      } else {
+        tiles += `<g opacity="${f(fade)}"><rect x="${f(x)}" y="${f(y)}" width="${s}" height="${s}" rx="14" fill="#0b151c" fill-opacity="0.7" stroke="${C.light}" stroke-opacity="0.3"/>${glyph}</g>`;
+      }
+    }
+  }
+  return { body: `${tiles}${hot}` };
+};
+
 // Stage settings per id: where the focus sits, tint.
 const STAGE = {
   "hidden-leaks": { fx: 1010, fy: 420, tint2: "#2a1410" },
@@ -797,7 +1253,16 @@ const STAGE = {
   "liquid-cooling": { fx: 1030, fy: 410, grid: false, tint: "#00c8e0" },
   "non-invasive": { fx: 900, fy: 470, gridR: 700 },
   "unnoticed": { fx: 1040, fy: 520, grid: false },
-  "methods-compared": { fx: 1020, fy: 440, gridR: 700 }
+  "methods-compared": { fx: 1020, fy: 440, gridR: 700 },
+  "apartment-checklist": { fx: 1000, fy: 450, gridR: 640 },
+  "reduce-claims": { fx: 1040, fy: 450, gridR: 440 },
+  "cable-vs-flow": { fx: 1000, fy: 480, grid: false },
+  "business-case": { fx: 1020, fy: 480, grid: false },
+  "leak-signs": { fx: 980, fy: 440, gridR: 640 },
+  "alert-response": { fx: 1020, fy: 440, gridR: 640 },
+  "integrations": { fx: 990, fy: 450, gridR: 680 },
+  "shutoff-valves": { fx: 970, fy: 470, gridR: 700 },
+  "glossary": { fx: 1000, fy: 450, grid: false }
 };
 
 function svgFor(id) {

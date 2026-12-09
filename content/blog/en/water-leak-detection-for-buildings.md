@@ -33,7 +33,7 @@ A leak detection system has three jobs. It has to notice the leak. It has to say
 
 The average US commercial water damage claim is $89k. Most of that cost is time. A burst pipe is loud and gets fixed fast. The expensive leak is the slow one inside a wall that runs for weeks before anyone sees a stain.
 
-So the useful question is which method sees the slow, hidden leak early and tells your team where to go.
+So the useful question is which method sees the slow, hidden leak early and tells your team where to go. The terms used below are explained in the [water leak detection glossary](/blog/water-leak-detection-glossary/).
 
 ## The six methods
 
@@ -78,7 +78,7 @@ A valve cut into the supply line that closes when the flow looks abnormal.
 
 - **Sees:** a burst, and stops it.
 - **Costs:** every valve needs a plumber, a cut pipe and a water shutdown. On a shared line, closing the valve cuts the water for every tenant behind it.
-- **Fits:** single homes and single supply lines.
+- **Fits:** single homes and single supply lines. More in [shutoff valves or leak detection](/blog/shutoff-valves-or-leak-detection/).
 
 ### 5. Acoustic search
 

@@ -57,4 +57,6 @@ A first site is small on purpose.
 
 The physics works on residential risers today. The question a first site answers is what the alerts are worth to this facility, and that is answered on its own racks.
 
+The two methods are set side by side in [leak cable or flow sensing](/blog/leak-cable-or-flow-sensing-in-data-centers/).
+
 See the [data centers page](/data-centers/), or [book a 30-minute call](/book-a-call/?for=data-centers).

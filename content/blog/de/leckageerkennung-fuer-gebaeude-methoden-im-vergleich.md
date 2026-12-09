@@ -34,7 +34,7 @@ Ein System zur Leckageerkennung hat drei Aufgaben. Es muss das Leck bemerken. Es
 
 Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Der grösste Teil dieser Kosten ist Zeit. Ein geplatztes Rohr ist laut und wird schnell repariert. Teuer ist das langsame Leck in der Wand, das wochenlang läuft, bevor jemand einen Fleck sieht.
 
-Die nützliche Frage lautet deshalb, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll.
+Die nützliche Frage lautet deshalb, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll. Die Begriffe dazu erklärt das [Glossar Leckageerkennung](/de/blog/glossar-leckageerkennung/).
 
 ## Die sechs Methoden
 
@@ -79,7 +79,7 @@ Ein Ventil, das in die Versorgungsleitung eingebaut wird und schliesst, wenn der
 
 - **Sieht:** einen Rohrbruch, und stoppt ihn.
 - **Kostet:** Jedes Ventil braucht einen Installateur, einen Rohrschnitt und eine Wasserabstellung. An einer gemeinsamen Leitung stellt das geschlossene Ventil allen Mietern dahinter das Wasser ab.
-- **Passt zu:** Einfamilienhäusern und einzelnen Versorgungsleitungen.
+- **Passt zu:** Einfamilienhäusern und einzelnen Versorgungsleitungen. Mehr dazu in [Absperrventil oder Leckageerkennung](/de/blog/absperrventil-oder-leckageerkennung/).
 
 ### 5. Akustische Ortung
 

@@ -86,7 +86,7 @@ Done on 1 December 2026:
 - **Share previews:** image size and X card tags on every page.
 - **`llms.txt`** is the summary AI assistants read. It now says who AquaShield is for, lists the approved facts and links every blog post. The build writes it from `src/llms.txt`, so new posts appear on their own.
 - **`robots.txt`** names the crawlers of ChatGPT, Claude, Perplexity and Google's AI products and allows them.
-- **Blog:** 13 posts per language, each with a direct answer at the top, a sourced figure, a definition and questions with answers. This is the format AI assistants quote.
+- **Blog:** 22 posts per language (13 until 9 December 2026), each with a direct answer at the top, a sourced figure, a definition and questions with answers. This is the format AI assistants quote.
 
 ## 5. What the site still lacks
 
@@ -99,10 +99,13 @@ Done on 1 December 2026:
 In this order. Each one is a blog post in both languages, in the existing post format, using only approved facts.
 
 1. **Water leak detection for buildings: six methods compared.** Done on 1 December 2026. The guide for the head term. It links to Product, Real estate and three other posts. Still open: a link to it from the main pages.
-2. **Water leak detection for apartment buildings: a buyer's checklist.** For ICP 2.
-3. **How insurers reduce tap-water claims: what works.** For ICP 1, with the GDV and NAIOP figures.
-4. **Leak cable or flow sensing in a liquid-cooled data center.** For ICP 3.
-5. **Glossary pages:** riser, flow baseline, clamp-on sensor, tap-water damage. Short definitions are what AI assistants quote most.
+2. **Water leak detection for apartment buildings: a buyer's checklist.** Done on 9 December 2026. For ICP 2.
+3. **How do property insurers reduce water damage claims?** Done on 9 December 2026. For ICP 1.
+4. **Leak cable or flow sensing in a liquid-cooled data center.** Done on 9 December 2026. For ICP 3.
+5. **Glossary.** Done on 9 December 2026 as one post with all terms. Short definitions are what AI assistants quote most.
+6. Also added on 9 December 2026: signs and causes of hidden leaks, the business case, what to do when an alert arrives, connection to building and property management systems, shutoff valves or leak detection.
+
+Still open: water data for ESG reporting. It needs a statement from the team on what AquaShield data can be used for in a report, so it was not written.
 
 After that, one post every two weeks, as the Blog page already says.
 
