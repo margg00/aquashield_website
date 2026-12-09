@@ -16,6 +16,7 @@ answer: Ein intelligenter Zähler zählt, wie viel Wasser eine Einheit verbrauch
 statValue: 5,18 Mrd. €
 statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
+statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
 definition: Eine Messstelle ist eine Position an der Rohrinstallation, an der ein Clamp-on-Sensor den Durchfluss misst. Anders als ein Zähler sitzt sie am gemeinsamen Netz, vor den Einheiten, dort, wo versteckte Lecks entstehen.
 faq1q: Wir haben schon intelligente Zähler. Brauchen wir das trotzdem?
@@ -35,7 +36,7 @@ Die Verwechslung ist verständlich. Bei beiden geht es um Wasser, Sensoren und e
 
 Nehmen Sie eine Steigleitung, die zehn Wohnungen versorgt. Eine Verbindung an der Steigleitung zwischen dem 3. und dem 4. OG beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es passiert keinen Zähler, weil es nie eine Wohnung erreicht. Der Hauptzähler des Gebäudes sieht einen kleinen Anstieg, aber der Hauptzähler sieht alles, und alles schwankt von Tag zu Tag weit stärker, als eine undichte Verbindung hinzufügt. Das Leck steckt im Rauschen.
 
-Dieses Muster steht hinter dem Grossteil der Schäden, für die deutsche Versicherer im Jahr 2025 insgesamt 5,18 Mrd. € zahlten: kein geplatztes Rohr, das eine Wohnung in einer Stunde flutet, sondern ein langsames Leck, das wochenlang lief, bevor jemand einen Fleck sah.
+Dieses Muster steht hinter dem Grossteil der Schäden, [für die deutsche Versicherer im Jahr 2025 insgesamt 5,18 Mrd. € zahlten](/de/blog/was-kostet-ein-leitungswasserschaden/): kein geplatztes Rohr, das eine Wohnung in einer Stunde flutet, sondern ein langsames Leck, das wochenlang lief, bevor jemand einen Fleck sah.
 
 ## Was Leckageerkennung anders macht
 
@@ -52,7 +53,7 @@ Nichts davon ersetzt die Zähler. Die Abrechnung bleibt, wo sie ist. Was ein Por
 Wenn ein Portfolio zwischen mehr Zählern und Leckageerkennung entscheidet, machen drei Fragen den Unterschied klar.
 
 1. **Wird an den Steigleitungen gemessen oder an den Einheiten?** Zähler messen Einheiten. Ein Leck im gemeinsamen Netz liegt vor jeder Einheit.
-2. **Wie oft wird gemessen?** Monatliche oder tägliche Summen können keinen nächtlichen Normalverlauf zeigen. Leckageerkennung misst rund um die Uhr, denn der Unterschied zwischen normal und Leck ist um 3 Uhr nachts am deutlichsten.
+2. **Wie oft wird gemessen?** Monatliche oder tägliche Summen [können keinen nächtlichen Normalverlauf zeigen](/de/blog/was-ist-eine-durchfluss-baseline/). Leckageerkennung misst rund um die Uhr, denn der Unterschied zwischen normal und Leck ist um 3 Uhr nachts am deutlichsten.
 3. **Lernt das System?** Ein Zähler meldet Verbrauch. Leckageerkennung lernt den Normalverlauf jedes Gebäudes und sortiert Abweichungen nach Schweregrad, damit das Team einen Ort zum Prüfen bekommt statt einer Zahl zum Deuten.
 
 Die Antworten zeigen meist, dass die beiden Werkzeuge nicht konkurrieren, denn das eine rechnet ab und das andere beobachtet.

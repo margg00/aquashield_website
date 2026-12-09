@@ -34,7 +34,7 @@ Eine Steigleitung versorgt die übereinanderliegenden Wohnungen eines Strangs. E
 
 ## Was der Alarm sagt
 
-Der Alarm nennt das Gebäude, die Steigleitung und die zuerst zu prüfenden Stockwerke. Gebäude und Steigleitung sagen, wo. Wie weit und wie lange der Durchfluss vom Normalverlauf abweicht, sagt, wie ernst. Die Zeile "Zuerst prüfen" sagt, was in den ersten zehn Minuten vor Ort zu tun ist. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
+Der Alarm nennt das Gebäude, die Steigleitung und die zuerst zu prüfenden Stockwerke. Gebäude und Steigleitung sagen, wo. [Wie weit und wie lange der Durchfluss vom Normalverlauf abweicht](/de/blog/was-ist-eine-durchfluss-baseline/), sagt, wie ernst. Die Zeile "Zuerst prüfen" sagt, was in den ersten zehn Minuten vor Ort zu tun ist. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 
 ## Was sich am Tag eines Alarms ändert
 

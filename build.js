@@ -19,6 +19,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { execFileSync } = require("child_process");
 
 const ROOT = __dirname;
 const PREVIEW = process.argv.includes("--preview");
@@ -284,20 +285,44 @@ function fieldPhotos() {
 const VIDEO = { id: "v_sXY5t6ih8", name: "AquaShield Launch Video", uploadDate: "2026-12-08T00:39:56-08:00", duration: "PT45S" };
 const AREA_SERVED = [{ "@type": "Place", name: "Europe" }, { "@type": "Country", name: "United States" }];
 
-function organizationLd(t) {
+// Width and height of a PNG file, read from its header. null if unreadable.
+function pngSize(file) {
+  try {
+    const b = fs.readFileSync(file);
+    if (b.toString("ascii", 1, 4) !== "PNG") return null;
+    return { width: b.readUInt32BE(16), height: b.readUInt32BE(20) };
+  } catch (err) { /* unreadable file: no size */ }
+  return null;
+}
+
+const ORG_ID = `${SITE_URL}/#organization`;
+const LOGO = "assets/img/logo-mark.png";
+const LINKEDIN = "https://www.linkedin.com/company/aquashieldai";
+// The founders are the team entries whose role says so ("Co-Founder", "Mitgründer", "Mitgründerin").
+const isFounder = (p) => /co-founder|mitgründer/i.test(p.role || "");
+const personPhoto = (id) => (exists(`assets/img/team/people/${id}.webp`) ? `${SITE_URL}/assets/img/team/people/${id}.webp` : "");
+// Breadcrumbs carry the menu label of a page, not its long title.
+const CRUMB_LABEL = { product: (t) => t.nav.product, "real-estate": (t) => t.nav.realEstate, insurance: (t) => t.nav.insurance, "data-centers": (t) => t.nav.dataCenters, team: (t) => t.nav.team, blog: (t) => t.nav.blog, "book-a-call": (t) => t.nav.cta, imprint: (t) => t.footer.imprint };
+
+function organizationLd(t, lang) {
+  const teamUrl = SITE_URL + urlFor("team", lang);
+  const logo = pngSize(path.join(ROOT, LOGO));
   return {
     "@type": "Organization",
-    "@id": `${SITE_URL}/#organization`,
+    "@id": ORG_ID,
     name: "AquaShield",
+    alternateName: "AquaShield AI",
     legalName: "AquaShield AI Inc.",
     url: SITE_URL + "/",
-    logo: `${SITE_URL}/assets/img/logo-mark.png`,
+    logo: { "@type": "ImageObject", url: `${SITE_URL}/${LOGO}`, ...(logo || {}) },
     description: t.canonical,
     email: "founders@aquashieldai.com",
-    sameAs: ["https://www.linkedin.com/company/aquashieldinc/"],
+    founder: t.team.people.filter(isFounder).map((p) => ({ "@type": "Person", "@id": `${teamUrl}#${p.id}`, name: p.name, jobTitle: p.role, url: `${teamUrl}#${p.id}` })),
+    contactPoint: { "@type": "ContactPoint", contactType: "sales", email: "founders@aquashieldai.com", availableLanguage: ["English", "German"] },
+    sameAs: [LINKEDIN],
     address: [
       { "@type": "PostalAddress", streetAddress: "500 Sansome Street", postalCode: "94111", addressLocality: "San Francisco", addressRegion: "CA", addressCountry: "US" },
-      { "@type": "PostalAddress", streetAddress: "Technoparkstrasse 1", postalCode: "8005", addressLocality: "Zürich", addressCountry: "CH" }
+      { "@type": "PostalAddress", streetAddress: "Technoparkstrasse 1", postalCode: "8005", addressLocality: lang === "de" ? "Zürich" : "Zurich", addressCountry: "CH" }
     ],
     areaServed: AREA_SERVED,
     knowsAbout: t.service.topics
@@ -305,45 +330,62 @@ function organizationLd(t) {
 }
 
 function jsonLdFor(pageKey, t, lang, url, extra) {
-  const graph = [organizationLd(t)];
-  const name = t.pages[pageKey] ? t.pages[pageKey].title : "AquaShield";
+  const graph = [organizationLd(t, lang)];
+  const org = { "@id": ORG_ID };
+  const pageMeta = t.pages[pageKey] || {};
   if (pageKey === "home") {
-    graph.push({ "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL + "/", name: "AquaShield", inLanguage: lang, publisher: { "@id": `${SITE_URL}/#organization` } });
+    // one site in two languages: both home pages describe the same WebSite node
+    graph.push({ "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL + "/", name: "AquaShield", alternateName: "AquaShield AI", description: t.canonical, inLanguage: LANGS, publisher: org });
   }
   if (pageKey === "home" && t.home.portfolio.transcript) {
     // the launch video behind "Watch the video" on Home, with its spoken text
-    graph.push({ "@type": "VideoObject", name: VIDEO.name, description: t.home.portfolio.videoDesc, thumbnailUrl: `https://i.ytimg.com/vi/${VIDEO.id}/maxresdefault.jpg`, uploadDate: VIDEO.uploadDate, duration: VIDEO.duration, embedUrl: `https://www.youtube-nocookie.com/embed/${VIDEO.id}`, url: `https://www.youtube.com/watch?v=${VIDEO.id}`, inLanguage: "en", transcript: t.home.portfolio.transcript.join(" "), publisher: { "@id": `${SITE_URL}/#organization` } });
+    graph.push({ "@type": "VideoObject", "@id": `${url}#video`, name: VIDEO.name, description: t.home.portfolio.videoDesc, thumbnailUrl: `https://i.ytimg.com/vi/${VIDEO.id}/maxresdefault.jpg`, uploadDate: VIDEO.uploadDate, duration: VIDEO.duration, embedUrl: `https://www.youtube-nocookie.com/embed/${VIDEO.id}`, url: `https://www.youtube.com/watch?v=${VIDEO.id}`, inLanguage: "en", transcript: t.home.portfolio.transcript.join(" "), publisher: org });
   }
   if (["home", "real-estate", "insurance", "data-centers"].includes(pageKey)) {
-    graph.push({ "@type": "Service", name: t.service.name, serviceType: t.service.type, description: t.canonical, provider: { "@id": `${SITE_URL}/#organization` }, areaServed: AREA_SERVED, url });
+    // Home describes the service as a whole. A sector page names its own kind of service (its page title
+    // without the brand) and its audience (the sector name from Home).
+    const sector = pageKey === "home" ? null : (t.home.who.items.find((it) => it.key === pageKey) || {}).name;
+    const serviceType = pageKey === "home" ? t.service.type : String(pageMeta.title || t.service.type).replace(/\s*\|\s*AquaShield$/, "");
+    graph.push({ "@type": "Service", "@id": `${url}#service`, name: t.service.name, serviceType, description: t.canonical, provider: org, areaServed: AREA_SERVED, ...(sector ? { audience: { "@type": "BusinessAudience", audienceType: sector } } : {}), url });
   }
   if (pageKey !== "home" && pageKey !== "404") {
-    graph.push({ "@type": "BreadcrumbList", itemListElement: [
+    const crumb = CRUMB_LABEL[pageKey] ? CRUMB_LABEL[pageKey](t) : pageMeta.title || "AquaShield";
+    graph.push({ "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [
       { "@type": "ListItem", position: 1, name: t.nav.home, item: `${SITE_URL}/${lang === DEFAULT_LANG ? "" : lang + "/"}` },
-      { "@type": "ListItem", position: 2, name, item: url }
+      { "@type": "ListItem", position: 2, name: crumb, item: url }
     ] });
   }
   if (extra && extra.faq && extra.faq.length) {
-    graph.push({ "@type": "FAQPage", mainEntity: extra.faq.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: q.a } })) });
+    graph.push({ "@type": "FAQPage", "@id": `${url}#faq`, name: extra.faqName || t.blog.faqTitle, url, inLanguage: lang, mainEntity: extra.faq.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: q.a } })) });
   }
   if (extra && extra.people) {
-    extra.people.forEach((p) => graph.push({ "@type": "Person", "@id": `${url}#${p.id}`, name: p.name, jobTitle: p.role, alumniOf: p.alumni, worksFor: { "@id": `${SITE_URL}/#organization` } }));
+    graph.push({ "@type": "AboutPage", "@id": `${url}#webpage`, url, name: pageMeta.title, description: pageMeta.description, inLanguage: lang, about: org });
+    extra.people.forEach((p) => {
+      const image = personPhoto(p.id);
+      graph.push({ "@type": "Person", "@id": `${url}#${p.id}`, name: p.name, jobTitle: p.role, ...(p.line ? { description: p.line } : {}), url: `${url}#${p.id}`, ...(image ? { image } : {}), alumniOf: p.alumni, worksFor: org });
+    });
+  }
+  if (extra && extra.blogPosts) {
+    // the blog index lists every post of this language
+    graph.push({ "@type": "Blog", "@id": `${url}#blog`, url, name: pageMeta.title, description: pageMeta.description, inLanguage: lang, publisher: org, blogPost: extra.blogPosts.map((p) => ({ "@type": "BlogPosting", "@id": `${p.url}#article`, headline: p.title, description: p.description, url: p.url, datePublished: p.date, dateModified: p.updated || p.date, author: { "@type": "Person", "@id": p.authorUrl, name: p.author, url: p.authorUrl }, ...(p.image ? { image: p.image } : {}) })) });
   }
   if (extra && extra.article) {
     const a = extra.article;
+    const blogUrl = SITE_URL + urlFor("blog", lang);
     // A post's breadcrumb is Home > Blog > post, not Home > post.
     const crumbs = graph.find((g) => g["@type"] === "BreadcrumbList");
     if (crumbs) {
       crumbs.itemListElement = [
         crumbs.itemListElement[0],
-        { "@type": "ListItem", position: 2, name: t.nav.blog, item: SITE_URL + urlFor("blog", lang) },
+        { "@type": "ListItem", position: 2, name: t.nav.blog, item: blogUrl },
         { "@type": "ListItem", position: 3, name: a.title, item: url }
       ];
     }
     const image = a.coverImages
       ? a.coverImages.map((im) => ({ "@type": "ImageObject", url: im.url, width: im.width, height: im.height }))
       : `${SITE_URL}/assets/img/og-default.png`;
-    graph.push({ "@type": "Article", "@id": `${url}#article`, headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: lang, articleSection: a.segmentLabel, wordCount: a.words, author: { "@type": "Person", name: a.author, url: a.authorUrl, ...(a.authorRole ? { jobTitle: a.authorRole } : {}) }, publisher: { "@id": `${SITE_URL}/#organization` }, mainEntityOfPage: url, image });
+    // The author is the same node as the person on the Team page. A post may set `keywords:` in its front matter.
+    graph.push({ "@type": "Article", "@id": `${url}#article`, headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: lang, articleSection: a.segmentLabel, ...(a.keywords ? { keywords: a.keywords } : {}), wordCount: a.words, author: { "@type": "Person", "@id": a.authorUrl, name: a.author, url: a.authorUrl, ...(a.authorRole ? { jobTitle: a.authorRole } : {}) }, publisher: org, isPartOf: { "@id": `${blogUrl}#blog` }, mainEntityOfPage: url, image });
   }
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
 }
@@ -497,6 +539,65 @@ function loadPosts(lang) {
   }).sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
+// --- Links between pages and posts -------------------------------------
+// The guide post that every main page and most posts link to.
+const GUIDE_ID = "methods-compared";
+
+// "Read more" row on the main pages: post ids per page, in the order shown. This is the one place to change them.
+// The row shows the posts of the page's own language. An id without a post in that language is left out.
+const READ_MORE = {
+  home: [GUIDE_ID, "non-invasive", "digital-twin"],
+  product: [GUIDE_ID, "flow-baseline", "riser-level"],
+  "real-estate": ["hidden-leaks", "rollout", GUIDE_ID],
+  insurance: ["claim-cost", "insurer-data", GUIDE_ID],
+  "data-centers": ["liquid-cooling", GUIDE_ID]
+};
+
+// Related posts under a post, from the list of the same language (newest first). Order of choice:
+// 1. posts of the same segment: the guide first if it is one of them, then the next older ones in turn,
+//    starting over at the newest, so every post of a segment is linked from its neighbours,
+// 2. the guide, 3. the newest other posts. A post never links to itself.
+function relatedPosts(post, list, count = 3) {
+  const picked = [];
+  const add = (p) => { if (p && p.id !== post.id && !picked.includes(p) && picked.length < count) picked.push(p); };
+  const segment = list.filter((p) => p.segment === post.segment);
+  const at = segment.findIndex((p) => p.id === post.id);
+  add(segment.find((p) => p.id === GUIDE_ID));
+  for (let k = 1; k < segment.length; k++) add(segment[(at + k) % segment.length]);
+  add(list.find((p) => p.id === GUIDE_ID));
+  list.forEach(add);
+  return picked;
+}
+
+// --- Sitemap dates for the main pages ----------------------------------
+// The day a main page last changed: the last git commit date of the files it is built from (its template,
+// the partials it includes, the layout, the copy of its language, and the posts where the page lists them).
+// If one of these files has changes that are not committed yet, the page is changing now and gets today's date.
+// Without git (or without history for the files) the page gets no date.
+const lastmodCache = {};
+function git(args) {
+  return execFileSync("git", args, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+}
+function partialsOf(file, seen = new Set()) {
+  if (seen.has(file) || !exists(file)) return seen;
+  seen.add(file);
+  for (const m of read(file).matchAll(/\{\{>\s*([^}\s]+)\s*\}\}/g)) partialsOf(`src/partials/${m[1]}.html`, seen);
+  return seen;
+}
+function pageLastmod(pageKey, lang) {
+  const files = [...partialsOf(`src/pages/${pageKey}.html`), ...partialsOf("src/layout.html"), `locales/${lang}.json`];
+  if (pageKey === "blog" || READ_MORE[pageKey]) files.push(`content/blog/${lang}`);
+  const key = files.join("|");
+  if (!(key in lastmodCache)) {
+    try {
+      const d = new Date();
+      const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      lastmodCache[key] = git(["status", "--porcelain", "--", ...files]) ? today : git(["log", "-1", "--format=%cs", "--", ...files]);
+    } catch (err) { lastmodCache[key] = ""; }
+  }
+  return /^\d{4}-\d{2}-\d{2}$/.test(lastmodCache[key]) ? lastmodCache[key] : "";
+}
+
 // theme.css and styles.css are inlined into every page so nothing render-blocking
 // is fetched. Comments and runs of whitespace are stripped. Page-specific files in
 // src/css/*.css are appended after styles.css in filename order.
@@ -545,7 +646,7 @@ function build() {
       severitySvg: visuals.severitySvg(t),
       portfolioSvg: visuals.portfolioSvg(t),
       productHeroSvg: visuals.productHeroSvg(t),
-      posts: posts[lang].map((p, i) => ({ ...p, url: urlFor("blog", lang) + p.slug + "/", date: formatDate(p.date, lang), dateIso: p.date, updated: p.updated && p.updated !== p.date ? formatDate(p.updated, lang) : "", updatedIso: p.updated || p.date, displayTitle: displayTitle(p.title, lang), authorRole: ((t.team.people || []).find((q) => q.id === p.authorId) || {}).role || "", minutes: readingMinutes(p.words), featured: i === 0 })),
+      posts: posts[lang].map((p, i) => ({ ...p, url: urlFor("blog", lang) + p.slug + "/", date: formatDate(p.date, lang), dateIso: p.date, updated: p.updated && p.updated !== p.date ? formatDate(p.updated, lang) : "", updatedIso: p.updated || p.date, displayTitle: displayTitle(p.title, lang), authorRole: ((t.team.people || []).find((q) => q.id === p.authorId) || {}).role || "", minutes: readingMinutes(p.words), featured: i === 0, eager: i < 2 })),
       logoGroups: partners.map((g) => ({ key: g.key, label: t.logos[g.key], items: g.items.map((it) => ({ ...it, name: t.logos[it.key] || it.name })) })),
       team: { ...t.team, people: t.team.people.map(withAvatar), advisors: (t.team.advisors || []).map(withAvatar) },
       media
@@ -565,6 +666,7 @@ function build() {
       const pageMeta = t.pages[pageKey] || {};
       const ctaKey = CTA_KEY[pageKey] || "home";
       const section = t[camel(pageKey)] || {};
+      const xDefault = (pageVars.altLangs && !pageVars.altLangs.includes(DEFAULT_LANG)) ? url : SITE_URL + urlFor(pageKey, DEFAULT_LANG, slugOverride !== undefined && pageVars.altSlugs ? pageVars.altSlugs[DEFAULT_LANG] : slugOverride);
       const ctx = {
         ...base,
         page: {
@@ -576,11 +678,12 @@ function build() {
           ctaQuery: ctaKey === "home" ? "" : `?for=${pageKey}`,
           faqTitle: section.faqTitle || "",
           faq: section.faq || [],
+          readMore: (READ_MORE[pageKey] || []).map((id) => base.posts.find((q) => q.id === id)).filter(Boolean),
           ["is" + pascal(pageKey)]: true,
           ...pageVars
         },
         alternates,
-        xDefault: (pageVars.altLangs && !pageVars.altLangs.includes(DEFAULT_LANG)) ? url : SITE_URL + urlFor(pageKey, DEFAULT_LANG, slugOverride !== undefined && pageVars.altSlugs ? pageVars.altSlugs[DEFAULT_LANG] : slugOverride),
+        xDefault,
         jsonLd: jsonLdFor(pageKey, t, lang, url, extraLd)
       };
       const trace = `${lang}/${pageKey}${slugOverride ? "/" + slugOverride : ""}`;
@@ -592,7 +695,7 @@ function build() {
       writeOut(outRel, html);
       if (pageKey !== "404") {
         sitemapEntries[lang] = sitemapEntries[lang] || [];
-        sitemapEntries[lang].push({ url, alternates, lastmod: pageVars.isPost ? String(pageVars.post.updatedIso || pageVars.post.dateIso || "").slice(0, 10) : "", image: pageVars.isPost && pageVars.post.cover ? SITE_URL + pageVars.post.cover.src : "" });
+        sitemapEntries[lang].push({ url, alternates, xDefault, lastmod: pageVars.isPost ? String(pageVars.post.updatedIso || pageVars.post.dateIso || "").slice(0, 10) : pageLastmod(pageKey, lang), image: pageVars.isPost && pageVars.post.cover ? SITE_URL + pageVars.post.cover.src : "" });
       }
     };
 
@@ -601,8 +704,9 @@ function build() {
       if (key === "blog-post") return;
       if (!ROUTES[key]) throw new Error(`No route for page ${key}`);
       const extra = {};
-      if (t[camel(key)] && t[camel(key)].faq) extra.faq = t[camel(key)].faq;
+      if (t[camel(key)] && t[camel(key)].faq) { extra.faq = t[camel(key)].faq; extra.faqName = t[camel(key)].faqTitle; }
       if (key === "team") extra.people = t.team.people;
+      if (key === "blog") extra.blogPosts = base.posts.map((p) => ({ title: p.title, description: p.description, url: SITE_URL + p.url, date: p.dateIso, updated: p.updatedIso, author: p.author, authorUrl: SITE_URL + urlFor("team", lang) + "#" + p.authorId, image: p.cover ? SITE_URL + p.cover.og : "" }));
       renderPage(key, key, {}, extra);
     });
 
@@ -615,7 +719,7 @@ function build() {
         if (match) { altSlugs[l] = `${ROUTES.blog[l]}/${match.slug}`; altLangs.push(l); }
       });
       const postView = base.posts.find((p) => p.slug === post.slug);
-      renderPage("blog", "blog-post", { post: postView, title: post.metaTitle || post.title, description: post.metaDescription || post.description, altSlugs, altLangs, isPost: true, faq: [] }, { faq: post.faq, article: { ...post, authorUrl: SITE_URL + urlFor("team", lang) + "#" + post.authorId, authorRole: postView.authorRole } }, altSlugs[lang]);
+      renderPage("blog", "blog-post", { post: postView, title: post.metaTitle || post.title, description: post.metaDescription || post.description, altSlugs, altLangs, isPost: true, faq: [], related: relatedPosts(postView, base.posts) }, { faq: post.faq, faqName: `${t.blog.faqTitle}: ${post.title}`, article: { ...post, authorUrl: SITE_URL + urlFor("team", lang) + "#" + post.authorId, authorRole: postView.authorRole } }, altSlugs[lang]);
     });
   });
 
@@ -631,7 +735,7 @@ function build() {
   writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapIndex}\n</sitemapindex>\n`);
   langsBuilt.forEach((l) => {
     const urls = (sitemapEntries[l] || []).map((e) => {
-      const alts = e.alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${a.url}"/>`).join("\n");
+      const alts = e.alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${a.url}"/>`).concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${e.xDefault}"/>`).join("\n");
       const img = e.image ? `\n    <image:image><image:loc>${e.image}</image:loc></image:image>` : "";
       const mod = e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : "";
       return `  <url>\n    <loc>${e.url}</loc>${mod}\n${alts}${img}\n  </url>`;

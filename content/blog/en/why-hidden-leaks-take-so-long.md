@@ -38,9 +38,9 @@ The reason is that water travels, so the stain is rarely under the source. Witho
 
 ## Why meters do not see it
 
-Most buildings already have water meters, some of them smart. A meter counts consumption per unit or per building. A hidden leak in a riser or a supply line does not belong to a unit, so it shows up in no single meter. On the building total it hides inside normal consumption, which swings by far more from day to day than a leak adds.
+Most buildings already have [water meters, some of them smart](/blog/smart-water-meters-vs-leak-detection/). A meter counts consumption per unit or per building. A hidden leak in a riser or a supply line does not belong to a unit, so it shows up in no single meter. On the building total it hides inside normal consumption, which swings by far more from day to day than a leak adds.
 
-Leaks hide in the noise of normal use, which is why counting water is not the same as watching it.
+[Leaks hide in the noise of normal use](/blog/why-do-most-leaks-go-unnoticed/), which is why counting water is not the same as watching it.
 
 ## What a live view changes
 

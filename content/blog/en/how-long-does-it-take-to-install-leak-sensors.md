@@ -27,7 +27,7 @@ faq3a: After the first weeks, once the system has adapted to your building's spe
 ---
 ## The short answer
 
-Two minutes per sensor. That number is the reason non-invasive monitoring works at portfolio scale. A flow sensor that needed a plumber, a shutdown and a cut pipe would cost a building a day of disruption per riser. A clamp-on sensor costs a bracket and two minutes.
+Two minutes per sensor. That number is the reason [non-invasive monitoring](/blog/how-does-non-invasive-leak-detection-work/) works at portfolio scale. A flow sensor that needed a plumber, a shutdown and a cut pipe would cost a building a day of disruption per riser. A clamp-on sensor costs a bracket and two minutes.
 
 ## What a day looks like
 
@@ -57,4 +57,4 @@ Plan for a day per building, and for the first weeks before the first alert.
 
 ## Start with one building
 
-One building is a day. From there, roll out at your pace. See the deployment path on the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).
+One building is a day. From there, [roll out at your pace](/blog/how-to-roll-out-leak-detection-across-a-portfolio/). See the deployment path on the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

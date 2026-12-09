@@ -34,7 +34,7 @@ The confusion is understandable. Both involve water, sensors and a dashboard. Bu
 
 Picture a riser feeding ten apartments. A joint on the riser between floors 3 and 4 starts weeping. The water runs down inside the shaft. It passes no meter, because it never reaches an apartment. The building's main meter sees a small increase, but the main meter sees everything, and everything swings by far more from day to day than a weeping joint adds. The leak is inside the noise.
 
-This is the pattern that makes water claims expensive, at an average of $89k per US commercial claim: not a burst pipe that floods an apartment in an hour, but a slow leak that ran for weeks before anyone saw a stain.
+This is the pattern that makes water claims expensive, at [an average of $89k per US commercial claim](/blog/how-much-does-a-water-damage-claim-cost/): not a burst pipe that floods an apartment in an hour, but a slow leak that ran for weeks before anyone saw a stain.
 
 ## What leak detection does differently
 
@@ -51,7 +51,7 @@ Nothing about this replaces the meters. Billing stays where it is. What a portfo
 If a portfolio is deciding between adding meters and adding detection, three questions make the difference clear.
 
 1. **Does it read the risers, or the units?** Meters read units. A leak in the shared network sits upstream of every unit.
-2. **How often is the flow read?** Monthly or daily totals cannot show a night baseline. Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
+2. **How often is the flow read?** Monthly or daily totals [cannot show a night baseline](/blog/what-is-a-flow-baseline/). Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
 3. **Does it learn?** A meter reports consumption. Detection learns each building's normal and ranks deviations by severity, so the team gets a place to check rather than a number to interpret.
 
 The answers usually show that the two tools are not competing, because one bills and the other watches.

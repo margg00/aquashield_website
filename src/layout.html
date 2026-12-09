@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{page.title}}</title>
   <meta name="description" content="{{page.description}}">
-  <link rel="canonical" href="{{page.url}}">
+{{#if page.is404}}  <meta name="robots" content="noindex">
+{{/if}}  <link rel="canonical" href="{{page.url}}">
 {{#each alternates}}  <link rel="alternate" hreflang="{{lang}}" href="{{url}}">
 {{/each}}  <link rel="alternate" hreflang="x-default" href="{{xDefault}}">
   <meta property="og:type" content="website">

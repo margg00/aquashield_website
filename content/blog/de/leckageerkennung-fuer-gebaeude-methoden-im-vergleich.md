@@ -15,6 +15,7 @@ answer: Leckageerkennung ist jedes System, das bemerkt, wenn Wasser aus den Leit
 statValue: 4.669 €
 statLabel: kostet ein Leitungswasserschaden in Deutschland im Durchschnitt.
 statSource: GDV
+statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
 definition: Leckageerkennung heisst zu bemerken, dass Wasser ein Rohrnetz dort verlässt, wo es nicht hingehört. Ein System erkennt entweder das Wasser, nachdem es ausgetreten ist, oder die Veränderung des Durchflusses im Rohr, während es austritt.
 faq1q: Welche Leckageerkennung ist die beste für ein Gewerbe- oder Wohngebäude?

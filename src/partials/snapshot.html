@@ -7,7 +7,7 @@
 {{#each snapshot.items}}          <li class="snap-tile{{#if feature}} snap-feature{{/if}}" data-reveal>
             <p class="snap-value">{{value}}</p>
             <p class="snap-label">{{label}}</p>
-            <p class="snap-source">{{common.source}}: {{source}}</p>
+            <p class="snap-source">{{common.source}}: {{#if sourceUrl}}<a class="source-link" href="{{sourceUrl}}" target="_blank" rel="noopener">{{source}}</a>{{/if}}{{#unless sourceUrl}}{{source}}{{/unless}}</p>
           </li>
 {{/each}}        </ul>
         <p class="snap-note">{{snapshot.note}}</p>

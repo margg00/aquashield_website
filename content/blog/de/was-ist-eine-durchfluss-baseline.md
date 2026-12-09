@@ -33,7 +33,7 @@ Stehen Sie um 3 Uhr nachts neben einer Steigleitung in einem Wohnhaus, steht das
 
 Strom, Gas und HLK haben Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke.
 
-Die Abweichungen, auf die es am meisten ankommt, sind langsam und klein, etwa ein nächtlicher Durchfluss, der nicht mehr auf sein übliches Niveau zurückgeht. Sie sind nur vor dem richtigen Rhythmus sichtbar, und eine Steigleitung für Familienwohnungen und eine Steigleitung für Büros im selben Gebäude haben unterschiedliche Rhythmen.
+Die Abweichungen, auf die es am meisten ankommt, sind langsam und klein, etwa [ein nächtlicher Durchfluss, der nicht mehr auf sein übliches Niveau zurückgeht](/de/blog/warum-lecks-bis-zum-schaden-unbemerkt-bleiben/). Sie sind nur vor dem richtigen Rhythmus sichtbar, und eine Steigleitung für Familienwohnungen und eine Steigleitung für Büros im selben Gebäude haben unterschiedliche Rhythmen.
 
 ## Was ist eine Abweichung?
 
@@ -52,6 +52,6 @@ Genau deshalb werden die ersten Wochen mit Lernen statt mit Alarmen verbracht. E
 
 Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Das System passt sich an den spezifischen Wasserverbrauch Ihres Gebäudes an.
 
-Der Defekt wird auf den Rohrabschnitt genau geortet, für eine effiziente Wartung und Reparatur. Die Haustechnik erhält die Steigleitung und die zuerst zu prüfenden Stockwerke, am selben Tag statt nach Wochen oder Monaten, und Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
+Der Defekt wird auf den Rohrabschnitt genau geortet, für eine effiziente Wartung und Reparatur. Die Haustechnik erhält [die Steigleitung und die zuerst zu prüfenden Stockwerke](/de/blog/was-bedeutet-leckortung-bis-zur-steigleitung/), am selben Tag statt nach Wochen oder Monaten, und Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 
 Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).

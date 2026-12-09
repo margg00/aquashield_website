@@ -27,7 +27,7 @@ faq3a: Nach den ersten Wochen, sobald sich das System an den spezifischen Wasser
 ---
 ## Die kurze Antwort
 
-Zwei Minuten pro Sensor. Diese Zahl ist der Grund, warum nicht-invasive Überwachung im Portfoliomassstab funktioniert. Ein Durchflusssensor, für den es einen Installateur, eine Abschaltung und ein aufgeschnittenes Rohr braucht, würde ein Gebäude pro Steigleitung einen Tag Störung kosten. Ein Clamp-on-Sensor kostet eine Halterung und zwei Minuten.
+Zwei Minuten pro Sensor. Diese Zahl ist der Grund, warum [nicht-invasive Überwachung](/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/) im Portfoliomassstab funktioniert. Ein Durchflusssensor, für den es einen Installateur, eine Abschaltung und ein aufgeschnittenes Rohr braucht, würde ein Gebäude pro Steigleitung einen Tag Störung kosten. Ein Clamp-on-Sensor kostet eine Halterung und zwei Minuten.
 
 ## So sieht ein Installationstag aus
 
@@ -57,4 +57,4 @@ Planen Sie einen Tag pro Gebäude ein, und die ersten Wochen vor dem ersten Alar
 
 ## Mit einem Gebäude beginnen
 
-Ein Gebäude ist ein Tag. Von dort aus rollen Sie in Ihrem Tempo aus. Den Ablauf der Einführung finden Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).
+Ein Gebäude ist ein Tag. Von dort aus [rollen Sie in Ihrem Tempo aus](/de/blog/leckageerkennung-im-immobilienportfolio-einfuehren/). Den Ablauf der Einführung finden Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

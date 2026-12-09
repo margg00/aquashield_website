@@ -15,6 +15,7 @@ answer: Ein Leitungswasserschaden in einem Wohngebäude kostet in Deutschland la
 statValue: 4.669 €
 statLabel: kostet ein Leitungswasserschaden in Deutschland im Durchschnitt.
 statSource: GDV
+statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
 definition: Die Schadendauer ist die Zeit zwischen dem Beginn eines Lecks und dem Moment, in dem es gestoppt wird. Bei Wasserschäden ist die Schadendauer der grösste einzelne Treiber der Schadenhöhe, weil sich der Schaden aufbaut, solange das Wasser läuft.
 faq1q: Gilt der Durchschnitt auch für Gewerbeimmobilien?
@@ -36,7 +37,7 @@ Bei einem Wasserschaden geht es selten um das Rohr. Die Reparatur des Rohrs ist 
 - Trockenbau und Dämmung, die herausmüssen.
 - Nachbareinheiten unter und neben der Quelle.
 - Betriebsunterbrechung oder Mietausfall während der Arbeiten.
-- Die Suche selbst: Vor-Ort-Termine und geöffnete Wände, um die Quelle zu finden.
+- Die Suche selbst: [Vor-Ort-Termine und geöffnete Wände, um die Quelle zu finden](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/).
 
 Jeder Posten auf dieser Liste wächst mit der Zeit. Ein Leck, das am ersten Tag gestoppt wird, erreicht einen Unterboden. Dasselbe Leck, gestoppt am zwanzigsten Tag, hat zwei weitere Einheiten erreicht.
 
@@ -59,4 +60,4 @@ Nehmen Sie ein Gebäude, in dem an einem Montag eine Verbindung an einer Steigle
 
 Dieselbe Verbindung, dasselbe Rinnsal. Überwachung macht Rohre nicht stärker. Der Unterschied zwischen den beiden Rechnungen ist die Zeit, die das Wasser lief, und das ist die einzige Variable, die Überwachung verändert.
 
-AquaShield arbeitet mit Versicherern in vier Modellen, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).
+AquaShield [arbeitet mit Versicherern in vier Modellen](/de/blog/wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen/), von subventionierter Hardware bis zum Auslöser für die Schadenreaktion. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).

@@ -1,0 +1,9 @@
+{{#if page.readMore}}    <section class="read-more" aria-labelledby="read-more-title">
+      <div class="container">
+        <h2 id="read-more-title" class="read-more-title">{{blog.readMoreTitle}}</h2>
+        <ul class="read-more-list">
+{{#each page.readMore}}          <li><a class="read-more-link" href="{{url}}"><span class="read-more-name">{{displayTitle}}</span><span class="read-more-arrow" aria-hidden="true">&rarr;</span></a></li>
+{{/each}}        </ul>
+      </div>
+    </section>
+{{/if}}

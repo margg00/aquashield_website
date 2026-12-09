@@ -27,7 +27,7 @@ faq3a: Die Sensoren und das Modell überwachen heute Steigleitungen in Wohngebä
 ---
 ## Das Problem mit dem Boden
 
-Flüssigkeitskühlung führt Wasser oder Kühlmittel in einem Kreislauf zu jedem Rack. Der übliche Weg, ein Leck zu erkennen, ist ein Kabel am Boden, das auf Feuchtigkeit reagiert. Es funktioniert, in dem Sinne, dass es anschlägt. Aber es schlägt an, nachdem die Flüssigkeit den Kreislauf verlassen hat, am Rack heruntergelaufen ist und den Boden erreicht hat. Bis dahin hat ein Rack seine Kühlung verloren, und die Uhr bis zum Ausfall läuft.
+Flüssigkeitskühlung führt Wasser oder Kühlmittel in einem Kreislauf zu jedem Rack. Der übliche Weg, ein Leck zu erkennen, ist [ein Kabel am Boden, das auf Feuchtigkeit reagiert](/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/). Es funktioniert, in dem Sinne, dass es anschlägt. Aber es schlägt an, nachdem die Flüssigkeit den Kreislauf verlassen hat, am Rack heruntergelaufen ist und den Boden erreicht hat. Bis dahin hat ein Rack seine Kühlung verloren, und die Uhr bis zum Ausfall läuft.
 
 Für Facility-Verantwortliche wiegt der Ausfall schwerer als das Wasser.
 
@@ -39,7 +39,7 @@ Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Dur
 
 ## Pro Rack, nicht pro Raum
 
-Ein Leckagekabel sagt Ihnen, dass der Raum ein Leck hat. Die Messung pro Abzweig sagt Ihnen, welches Rack. Ein digitaler Zwilling des Kreislaufs ortet die Abweichung bis zum Abzweig. Leckt Abzweig 3, nennt der Alarm Rack 3.
+Ein Leckagekabel sagt Ihnen, dass der Raum ein Leck hat. Die Messung pro Abzweig sagt Ihnen, welches Rack. [Ein digitaler Zwilling des Kreislaufs](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/) ortet die Abweichung bis zum Abzweig. Leckt Abzweig 3, nennt der Alarm Rack 3.
 
 ## Von der Steigleitung zur Flüssigkeitskühlung
 

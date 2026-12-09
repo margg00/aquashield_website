@@ -118,6 +118,16 @@
 
 .post-body .article-faq { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
 .post-body .article-faq h2 { margin-bottom: 18px; font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem); }
+/* Related posts: three rows with thin lines, the title is the link */
+.post-related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+.post-related h2 { margin-bottom: 18px; font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem); }
+.post-related-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+.post-related-list li { border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+.post-related-link { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 18px 0; color: var(--text-primary); text-decoration: none; }
+.post-related-name { font-size: 1.0625rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; transition: color 200ms ease; }
+.post-related-arrow { color: var(--accent); font-size: 1.25rem; line-height: 1; transition: transform 200ms ease; }
+.post-related-link:hover .post-related-name, .post-related-link:focus-visible .post-related-name { color: var(--accent-light); }
+.post-related-link:hover .post-related-arrow { transform: translateX(4px); }
 .post-back { margin-top: 44px; }
 
 /* Tables in posts: scroll sideways on phones instead of squeezing */

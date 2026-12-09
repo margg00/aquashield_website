@@ -39,13 +39,13 @@ Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in zwei 
 
 ## Vom Alarm zum richtigen Ort
 
-Zu wissen, dass etwas nicht stimmt, ist die halbe Arbeit. Die andere Hälfte ist zu wissen, wo. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den spezifischen Wasserverbrauch jedes Gebäudes an. Ein digitaler Zwilling der Rohrinstallation grenzt den Alarm dann auf die Steigleitung und die zuerst zu prüfenden Stockwerke ein, am selben Tag statt nach Wochen oder Monaten.
+Zu wissen, dass etwas nicht stimmt, ist die halbe Arbeit. Die andere Hälfte ist zu wissen, wo. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den spezifischen Wasserverbrauch jedes Gebäudes an. Ein [digitaler Zwilling der Rohrinstallation](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/) grenzt den Alarm dann auf die Steigleitung und die zuerst zu prüfenden Stockwerke ein, am selben Tag statt nach Wochen oder Monaten.
 
 Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System. Die Haustechnik bekommt einen Ort, an den sie gehen kann, statt eines Flecks, von dem aus sie rückwärts suchen muss.
 
 ## Was das für ein Portfolio bedeutet
 
-Nicht-invasive Messung verändert die Wirtschaftlichkeit der Überwachung. Kein Rohrschnitt heisst kein Installateur pro Sensor und keine Abschaltung pro Gebäude. Ein Tag Installation deckt ein Gebäude ab. Nach dem ersten Gebäude kann das eigene Team des Portfolios die Sensoren anklemmen.
+Nicht-invasive Messung verändert die Wirtschaftlichkeit der Überwachung. Kein Rohrschnitt heisst kein Installateur pro Sensor und keine Abschaltung pro Gebäude. [Ein Tag Installation deckt ein Gebäude ab](/de/blog/wie-lange-dauert-installation-leckageerkennung/). Nach dem ersten Gebäude kann das eigene Team des Portfolios die Sensoren anklemmen.
 
 ## Was vor einer Installation zu prüfen ist
 

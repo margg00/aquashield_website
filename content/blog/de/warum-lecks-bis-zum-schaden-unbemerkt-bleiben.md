@@ -29,13 +29,13 @@ faq3a: Meist der nächtliche Normalverlauf. Wenn die Hähne geschlossen sind und
 
 **Sie beginnen dort, wo niemand hinschaut.** Steigleitungen verlaufen in Schächten. Versorgungsleitungen verlaufen über Decken und unter Böden. Die Teile eines Gebäudes, die am meisten Wasser führen, sind die Teile, an denen niemand vorbeigeht.
 
-**Sie sind anfangs klein.** Eine undichte Verbindung fügt einer Steigleitung, die Tausende Liter am Tag führt, ein Rinnsal hinzu. Am Hauptzähler des Gebäudes ist dieses Rinnsal ein Rundungsfehler. Der normale Verbrauch schwankt zwischen einem Dienstag und einem Sonntag weit stärker, als das Leck hinzufügt.
+**Sie sind anfangs klein.** Eine undichte Verbindung fügt einer Steigleitung, die Tausende Liter am Tag führt, ein Rinnsal hinzu. Am [Hauptzähler des Gebäudes](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/) ist dieses Rinnsal ein Rundungsfehler. Der normale Verbrauch schwankt zwischen einem Dienstag und einem Sonntag weit stärker, als das Leck hinzufügt.
 
 **Niemand beobachtet das Wasser.** Belegung, Energie und HLK haben je ein Dashboard. Wasser wartet in den meisten Gebäuden auf einen Anruf.
 
 ## Wie sehen die ersten Anzeichen aus?
 
-Bis ein Leck entdeckt wird, hat es sich meist dreimal angekündigt. Zuerst als Fleck, den jemand für alt hielt. Dann als Geruch im Treppenhaus. Dann als Wasser auf dem Kellerboden an einem Montagmorgen. Zwischen den Anzeichen liegen Wochen, und jedes zeigt sich weit unterhalb der Quelle. Die Suche, die folgt, arbeitet sich vom letzten Anzeichen rückwärts vor, eine geöffnete Wand nach der anderen.
+Bis ein Leck entdeckt wird, hat es sich meist dreimal angekündigt. Zuerst als Fleck, den jemand für alt hielt. Dann als Geruch im Treppenhaus. Dann als Wasser auf dem Kellerboden an einem Montagmorgen. Zwischen den Anzeichen liegen Wochen, und jedes zeigt sich weit unterhalb der Quelle. [Die Suche, die folgt](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/), arbeitet sich vom letzten Anzeichen rückwärts vor, eine geöffnete Wand nach der anderen.
 
 ## Was eine Live-Ansicht ändert
 

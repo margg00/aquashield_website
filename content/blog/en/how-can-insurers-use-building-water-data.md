@@ -25,7 +25,7 @@ faq3a: AquaShield is live in 25+ buildings with owners in Europe and the US. The
 ---
 ## Two values in one dataset
 
-Water damage severity is driven by time. A leak that runs for three weeks costs more than the same leak stopped in three days, because subfloors, drywall and neighboring units are added day by day. So the first value of live building data to an insurer is that the claims that happen get shorter.
+[Water damage severity is driven by time](/blog/how-much-does-a-water-damage-claim-cost/). A leak that runs for three weeks costs more than the same leak stopped in three days, because subfloors, drywall and neighboring units are added day by day. So the first value of live building data to an insurer is that the claims that happen get shorter.
 
 The second value is newer. Today, water risk is underwritten from the building's age, construction and claims history. Live flow data per riser is a signal that does not exist in that file: how often a building deviates from its normal, and for how long before it is fixed. For monitored buildings, that signal is available now.
 

@@ -27,13 +27,13 @@ faq3a: Usually the night baseline. When taps are closed and flow still does not 
 
 **They start where nobody looks.** Risers run in shafts. Supply lines run above ceilings and under floors. The parts of a building that carry the most water are the parts no one walks past.
 
-**They are small at first.** A weeping joint adds a trickle to a riser that moves thousands of liters a day. On the building's main meter, that trickle is a rounding error. Normal consumption swings by far more between a Tuesday and a Sunday than the leak adds.
+**They are small at first.** A weeping joint adds a trickle to a riser that moves thousands of liters a day. On [the building's main meter](/blog/smart-water-meters-vs-leak-detection/), that trickle is a rounding error. Normal consumption swings by far more between a Tuesday and a Sunday than the leak adds.
 
 **Nothing is watching.** Occupancy, energy and HVAC each have a dashboard. Water, in most buildings, waits for a phone call.
 
 ## What the first signs look like
 
-By the time a leak is discovered, it has usually announced itself three times. First as a stain that someone assumed was old. Then as a smell in a stairwell. Then as water on a basement floor on a Monday morning. Each sign is weeks apart, and each is downstream of the source. The search that follows works backwards from the last sign, one opened wall at a time.
+By the time a leak is discovered, it has usually announced itself three times. First as a stain that someone assumed was old. Then as a smell in a stairwell. Then as water on a basement floor on a Monday morning. Each sign is weeks apart, and each is downstream of the source. [The search that follows](/blog/why-hidden-leaks-take-so-long/) works backwards from the last sign, one opened wall at a time.
 
 ## What a live view changes
 

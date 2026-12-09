@@ -37,13 +37,13 @@ The sensor is strapped to the pipe with a bracket. Each sensor clamps on in two 
 
 ## From an alert to a place to look
 
-Knowing that something is wrong is half the job. The other half is knowing where. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to each building's specific water usage. A digital twin of the building's plumbing then narrows the alert to the riser and the floors to check first, the same day instead of weeks or months.
+Knowing that something is wrong is half the job. The other half is knowing where. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to each building's specific water usage. A [digital twin of the building's plumbing](/blog/what-is-a-digital-twin-of-a-buildings-plumbing/) then narrows the alert to the riser and the floors to check first, the same day instead of weeks or months.
 
 Alerts go directly to your integrated Building or Property Management System. The maintenance team gets a place to go, not a stain to work backwards from.
 
 ## What this means for a portfolio
 
-Non-invasive sensing changes the economics of monitoring. No pipe cutting means no plumber per sensor and no shutdown per building. A day of installs covers a building. After the first building, a portfolio's own team can clamp on the sensors.
+Non-invasive sensing changes the economics of monitoring. No pipe cutting means no plumber per sensor and no shutdown per building. [A day of installs covers a building](/blog/how-long-does-it-take-to-install-leak-sensors/). After the first building, a portfolio's own team can clamp on the sensors.
 
 ## What to check before an install
 

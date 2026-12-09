@@ -27,7 +27,7 @@ faq3a: The sensors and the model watch residential risers today, in Europe and t
 ---
 ## The problem with the floor
 
-Liquid cooling moves water or coolant through a loop to every rack. The standard way to catch a leak is a cable on the floor that reacts to moisture. It works, in the sense that it fires. But it fires after the liquid has left the loop, run down the rack and reached the floor. By then a rack has lost cooling and an outage clock is running.
+Liquid cooling moves water or coolant through a loop to every rack. The standard way to catch a leak is [a cable on the floor that reacts to moisture](/blog/water-leak-detection-for-buildings/). It works, in the sense that it fires. But it fires after the liquid has left the loop, run down the rack and reached the floor. By then a rack has lost cooling and an outage clock is running.
 
 For a facility lead, the outage hurts more than the water.
 
@@ -39,7 +39,7 @@ Our hydraulic models detect leaks and other anomalies in the live flow data. The
 
 ## Per rack, not per room
 
-A leak cable tells you that the room has a leak. Per-branch sensing tells you which rack. A digital twin of the loop localizes the deviation to the branch. When branch 3 leaks, the alert names rack 3.
+A leak cable tells you that the room has a leak. Per-branch sensing tells you which rack. [A digital twin of the loop](/blog/what-is-a-digital-twin-of-a-buildings-plumbing/) localizes the deviation to the branch. When branch 3 leaks, the alert names rack 3.
 
 ## From residential risers to liquid cooling
 

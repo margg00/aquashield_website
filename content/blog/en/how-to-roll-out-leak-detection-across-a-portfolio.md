@@ -31,7 +31,7 @@ Portfolio rollouts fail when they start with a portfolio-wide plan. Procurement,
 
 ## Step 1: Map
 
-Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points and builds the digital twin of the plumbing. A building needs far fewer measuring points than it has apartments.
+Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points and builds the [digital twin of the plumbing](/blog/what-is-a-digital-twin-of-a-buildings-plumbing/). A building needs far fewer measuring points than it has apartments.
 
 ## Step 2: Install
 
@@ -61,7 +61,7 @@ After the first alert:
 
 - The order of the next buildings, usually by water-damage history.
 - Whether the portfolio's own team installs from building two, or AquaShield does.
-- Whether the insurer should see aggregate data, which is the owner's decision.
+- Whether [the insurer should see aggregate data](/blog/how-can-insurers-use-building-water-data/), which is the owner's decision.
 
 Nothing on the list needs procurement to finish before the first building starts.
 

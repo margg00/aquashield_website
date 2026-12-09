@@ -15,6 +15,7 @@ answer: Weil niemand das Wasser beobachtet. Ein verstecktes Leck wird entdeckt, 
 statValue: 5,18 Mrd. €
 statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
+statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
 definition: Die Ortung eines Lecks ist der Schritt nach der Erkennung. Sie grenzt die Quelle einer Durchflussabweichung auf eine Steigleitung oder einen Gebäudeabschnitt ein, damit die Haustechnik weiss, wo sie zuerst suchen muss.
 faq1q: Reicht ein intelligenter Wasserzähler?
@@ -38,9 +39,9 @@ Der Grund ist, dass Wasser wandert. Der Fleck liegt deshalb selten unter der Que
 
 ## Warum Zähler es nicht sehen
 
-Die meisten Gebäude haben bereits Wasserzähler, manche davon intelligent. Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein verstecktes Leck in einer Steigleitung oder einer Zuleitung gehört zu keiner Einheit, also zeigt es sich in keinem einzelnen Zähler. In der Gebäudesumme versteckt es sich im normalen Verbrauch, der von Tag zu Tag weit stärker schwankt, als ein Leck hinzufügt.
+Die meisten Gebäude haben bereits [Wasserzähler, manche davon intelligent](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/). Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein verstecktes Leck in einer Steigleitung oder einer Zuleitung gehört zu keiner Einheit, also zeigt es sich in keinem einzelnen Zähler. In der Gebäudesumme versteckt es sich im normalen Verbrauch, der von Tag zu Tag weit stärker schwankt, als ein Leck hinzufügt.
 
-Lecks verstecken sich im Rauschen des normalen Verbrauchs, deshalb ist Wasser zählen nicht dasselbe wie Wasser beobachten.
+[Lecks verstecken sich im Rauschen des normalen Verbrauchs](/de/blog/warum-lecks-bis-zum-schaden-unbemerkt-bleiben/), deshalb ist Wasser zählen nicht dasselbe wie Wasser beobachten.
 
 ## Was eine Live-Ansicht ändert
 

@@ -52,7 +52,7 @@
             </div>
             <p class="stat-value problem-value">{{home.problem.stats.0.value}}</p>
             <p class="problem-label">{{home.problem.stats.0.label}}</p>
-            {{#if home.problem.stats.0.source}}<p class="stat-source">{{common.source}}: {{home.problem.stats.0.source}}</p>{{/if}}
+            {{#if home.problem.stats.0.source}}<p class="stat-source">{{common.source}}: {{#if home.problem.stats.0.sourceUrl}}<a class="source-link" href="{{home.problem.stats.0.sourceUrl}}" target="_blank" rel="noopener">{{home.problem.stats.0.source}}</a>{{/if}}{{#unless home.problem.stats.0.sourceUrl}}{{home.problem.stats.0.source}}{{/unless}}</p>{{/if}}
           </div>
           <div class="problem-tile" data-reveal data-scrub>
             <span class="pb-focus" aria-hidden="true"></span>
@@ -69,7 +69,7 @@
             </div>
             <p class="stat-value problem-value">{{home.problem.stats.1.value}}</p>
             <p class="problem-label">{{home.problem.stats.1.label}}</p>
-            {{#if home.problem.stats.1.source}}<p class="stat-source">{{common.source}}: {{home.problem.stats.1.source}}</p>{{/if}}
+            {{#if home.problem.stats.1.source}}<p class="stat-source">{{common.source}}: {{#if home.problem.stats.1.sourceUrl}}<a class="source-link" href="{{home.problem.stats.1.sourceUrl}}" target="_blank" rel="noopener">{{home.problem.stats.1.source}}</a>{{/if}}{{#unless home.problem.stats.1.sourceUrl}}{{home.problem.stats.1.source}}{{/unless}}</p>{{/if}}
           </div>
           <div class="problem-tile" data-reveal data-scrub>
             <span class="pb-focus" aria-hidden="true"></span>
@@ -81,7 +81,7 @@
             </div>
             <p class="stat-value problem-value">{{home.problem.stats.2.value}}</p>
             <p class="problem-label">{{home.problem.stats.2.label}}</p>
-            {{#if home.problem.stats.2.source}}<p class="stat-source">{{common.source}}: {{home.problem.stats.2.source}}</p>{{/if}}
+            {{#if home.problem.stats.2.source}}<p class="stat-source">{{common.source}}: {{#if home.problem.stats.2.sourceUrl}}<a class="source-link" href="{{home.problem.stats.2.sourceUrl}}" target="_blank" rel="noopener">{{home.problem.stats.2.source}}</a>{{/if}}{{#unless home.problem.stats.2.sourceUrl}}{{home.problem.stats.2.source}}{{/unless}}</p>{{/if}}
           </div>
         </div>
         <p class="anchor-line problem-line" data-reveal data-scrub="85 45" data-scrub-words>{{home.problem.line}}</p>
@@ -176,7 +176,7 @@
       </div>
     </section>
 
-
+{{> read-more}}
     <section class="cta-band">
       <div class="container cta-inner">
         <h2 id="cta-title">{{home.final.h2}}</h2>

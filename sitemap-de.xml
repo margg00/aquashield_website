@@ -2,54 +2,73 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aquashieldai.com/de/blog/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/gespraech-buchen/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/book-a-call/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/gespraech-buchen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/book-a-call/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/rechenzentren/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/data-centers/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/rechenzentren/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/data-centers/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/impressum/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/imprint/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/imprint/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/versicherungen/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/insurance/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/versicherungen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/insurance/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/produkt/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/product/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/produkt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/product/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/immobilien/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/real-estate/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/immobilien/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/real-estate/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/team/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/team/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/team/"/>
   </url>
   <url>
     <loc>https://aquashieldai.com/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/water-leak-detection-for-buildings/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/water-leak-detection-for-buildings/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/water-leak-detection-for-buildings.webp</image:loc></image:image>
   </url>
   <url>
@@ -57,6 +76,7 @@
     <lastmod>2026-11-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-to-roll-out-leak-detection-across-a-portfolio/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leckageerkennung-im-immobilienportfolio-einfuehren/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/how-to-roll-out-leak-detection-across-a-portfolio/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/how-to-roll-out-leak-detection-across-a-portfolio.webp</image:loc></image:image>
   </url>
   <url>
@@ -64,6 +84,7 @@
     <lastmod>2026-10-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/liquid-cooling-leak-detection-in-data-centers/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/liquid-cooling-leak-detection-in-data-centers/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/liquid-cooling-leak-detection-in-data-centers.webp</image:loc></image:image>
   </url>
   <url>
@@ -71,6 +92,7 @@
     <lastmod>2026-10-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-can-insurers-use-building-water-data/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/how-can-insurers-use-building-water-data/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/how-can-insurers-use-building-water-data.webp</image:loc></image:image>
   </url>
   <url>
@@ -78,6 +100,7 @@
     <lastmod>2026-10-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/what-does-riser-level-localization-mean/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/was-bedeutet-leckortung-bis-zur-steigleitung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/what-does-riser-level-localization-mean/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/what-does-riser-level-localization-mean.webp</image:loc></image:image>
   </url>
   <url>
@@ -85,6 +108,7 @@
     <lastmod>2026-09-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/why-do-most-leaks-go-unnoticed/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/warum-lecks-bis-zum-schaden-unbemerkt-bleiben/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/why-do-most-leaks-go-unnoticed/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/why-do-most-leaks-go-unnoticed.webp</image:loc></image:image>
   </url>
   <url>
@@ -92,6 +116,7 @@
     <lastmod>2026-09-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/what-is-a-digital-twin-of-a-buildings-plumbing/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/what-is-a-digital-twin-of-a-buildings-plumbing/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/what-is-a-digital-twin-of-a-buildings-plumbing.webp</image:loc></image:image>
   </url>
   <url>
@@ -99,6 +124,7 @@
     <lastmod>2026-08-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-long-does-it-take-to-install-leak-sensors/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/wie-lange-dauert-installation-leckageerkennung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/how-long-does-it-take-to-install-leak-sensors/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/how-long-does-it-take-to-install-leak-sensors.webp</image:loc></image:image>
   </url>
   <url>
@@ -106,6 +132,7 @@
     <lastmod>2026-08-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/what-is-a-flow-baseline/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/was-ist-eine-durchfluss-baseline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/what-is-a-flow-baseline/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/what-is-a-flow-baseline.webp</image:loc></image:image>
   </url>
   <url>
@@ -113,6 +140,7 @@
     <lastmod>2026-07-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-much-does-a-water-damage-claim-cost/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/was-kostet-ein-leitungswasserschaden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/how-much-does-a-water-damage-claim-cost/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/how-much-does-a-water-damage-claim-cost.webp</image:loc></image:image>
   </url>
   <url>
@@ -120,6 +148,7 @@
     <lastmod>2026-07-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/smart-water-meters-vs-leak-detection/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/smart-water-meters-vs-leak-detection/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/smart-water-meters-vs-leak-detection.webp</image:loc></image:image>
   </url>
   <url>
@@ -127,6 +156,7 @@
     <lastmod>2026-07-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/how-does-non-invasive-leak-detection-work/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/how-does-non-invasive-leak-detection-work/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/how-does-non-invasive-leak-detection-work.webp</image:loc></image:image>
   </url>
   <url>
@@ -134,6 +164,7 @@
     <lastmod>2026-06-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aquashieldai.com/blog/why-hidden-leaks-take-so-long/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://aquashieldai.com/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aquashieldai.com/blog/why-hidden-leaks-take-so-long/"/>
     <image:image><image:loc>https://aquashieldai.com/assets/img/blog/why-hidden-leaks-take-so-long.webp</image:loc></image:image>
   </url>
 </urlset>

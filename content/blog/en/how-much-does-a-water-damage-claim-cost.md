@@ -36,7 +36,7 @@ A water claim is rarely about the pipe. The pipe repair is a plumber and a part.
 - Drywall and insulation that have to come out.
 - Neighboring units below and beside the source.
 - Business interruption or loss of rent while the work is done.
-- The search itself: site visits and walls opened to find the source.
+- The search itself: [site visits and walls opened to find the source](/blog/why-hidden-leaks-take-so-long/).
 
 Every item on that list grows with time. A leak stopped on day one touches a subfloor. The same leak stopped on day twenty has reached two more units.
 
@@ -59,4 +59,4 @@ Take a building where a riser joint begins to weep on a Monday.
 
 Same joint, same trickle. Monitoring does not make pipes stronger. The difference between the two bills is the time the water ran, and that is the only variable monitoring changes.
 
-AquaShield works with insurers in four ways, from subsidized hardware to a claims-response trigger. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).
+AquaShield [works with insurers in four ways](/blog/how-can-insurers-use-building-water-data/), from subsidized hardware to a claims-response trigger. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).

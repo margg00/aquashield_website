@@ -4,7 +4,7 @@
     "locale": "de_CH",
     "htmlLang": "de"
   },
-  "canonical": "AquaShield erkennt und ortet Lecks in komplexen Rohrnetzen mit nicht-invasiven Sensoren und KI.",
+  "canonical": "AquaShield erkennt und ortet Lecks in komplexen Rohrnetzen mit nicht-invasiven Sensoren, eigenen hydraulischen Modellen und selbst trainierten Machine-Learning-Modellen.",
   "tagline": "Der Rauchmelder für das Wassersystem Ihres Gebäudes.",
   "service": {
     "name": "AquaShield Leckageerkennung und Ortung",
@@ -182,7 +182,7 @@
     },
     "blog": {
       "title": "Blog zur Leckageerkennung | AquaShield",
-      "description": "Leckageerkennung, Wasserschäden und Gebäudedaten, geschrieben von den AquaShield-Gründern. Ein Beitrag alle zwei Wochen."
+      "description": "Leckageerkennung, Wasserschäden und Gebäudedaten, geschrieben vom AquaShield-Team. Ein Beitrag alle zwei Wochen."
     },
     "book-a-call": {
       "title": "30-min Erstgespräch buchen | AquaShield",
@@ -208,6 +208,7 @@
           "value": "4.669 €",
           "label": "Durchschnittlicher Leitungswasserschaden in Deutschland 2025",
           "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986",
           "confirm": false
         },
         {
@@ -220,6 +221,7 @@
           "value": "5,18 Mrd. €",
           "label": "Leitungswasserschäden in Deutschland 2025",
           "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986",
           "confirm": false
         }
       ],
@@ -400,12 +402,14 @@
         {
           "value": "4.669 €",
           "label": "Durchschnittlicher Leitungswasserschaden in Deutschland 2025",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025"
+          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
         },
         {
           "value": "5,18 Mrd. €",
           "label": "Leitungswasserschäden in Deutschland 2025",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025"
+          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
         }
       ],
       "line": "AquaShield wird pro Gebäude bepreist, zu einem Bruchteil eines einzigen Schadens.",
@@ -812,7 +816,9 @@
     "faqTitle": "Fragen",
     "definitionLabel": "Definition",
     "allPosts": "Alle Beiträge",
-    "crumbsLabel": "Brotkrümelnavigation"
+    "crumbsLabel": "Brotkrümelnavigation",
+    "relatedTitle": "Weitere Beiträge",
+    "readMoreTitle": "Mehr zum Thema"
   },
   "book": {
     "h1": "30-min Erstgespräch buchen",
@@ -893,17 +899,20 @@
         "value": "68 %",
         "label": "Wahrscheinlichkeit, dass ein Portfolio mit 20 Gebäuden in einem Jahr mindestens einen Leitungswasserschaden hat",
         "source": "Eigene Berechnung aus GDV-Zahlen 2025",
+        "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986",
         "feature": true
       },
       {
         "value": "1 von 18",
         "label": "versicherten Wohngebäuden meldet pro Jahr einen Leitungswasserschaden",
-        "source": "Eigene Berechnung aus GDV-Zahlen 2025"
+        "source": "Eigene Berechnung aus GDV-Zahlen 2025",
+        "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
       },
       {
         "value": "49 %",
         "label": "der Schadenkosten in der Wohngebäudeversicherung entfallen auf Leitungswasser",
-        "source": "GDV, 2005 bis 2024"
+        "source": "GDV, 2005 bis 2024",
+        "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
       },
       {
         "value": "29 Tage",

@@ -33,7 +33,7 @@ Ein verdecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt 
 
 ## Wofür der Zwilling da ist
 
-Der Zwilling beantwortet die Frage, die auf jeden Alarm folgt: Wo schauen wir zuerst nach? Der Defekt wird auf den Rohrabschnitt genau geortet, für eine effiziente Wartung und Reparatur. Der Alarm nennt die Steigleitung und die zu prüfenden Stockwerke, und die Haustechnik geht dorthin, statt die Wand unter dem ersten Fleck zu öffnen.
+Der Zwilling beantwortet die Frage, die auf jeden Alarm folgt: Wo schauen wir zuerst nach? Der Defekt wird auf den Rohrabschnitt genau geortet, für eine effiziente Wartung und Reparatur. Der Alarm [nennt die Steigleitung und die zu prüfenden Stockwerke](/de/blog/was-bedeutet-leckortung-bis-zur-steigleitung/), und die Haustechnik geht dorthin, statt die Wand unter dem ersten Fleck zu öffnen.
 
 Die Ortung gelingt am selben Tag statt nach Wochen oder Monaten, und Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 
@@ -43,4 +43,4 @@ Ein Portfolio sendet den Leitungsplan oder führt uns einmal entlang der Steigle
 
 ## Wie es weitergeht
 
-Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, bildet einen Kühlkreislauf im Rechenzentrum ab: Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
+Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, bildet [einen Kühlkreislauf im Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/) ab: Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).

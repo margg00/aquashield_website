@@ -21,7 +21,7 @@
       <div class="post-body">
         {{#if page.post.statValue}}<div class="stat-callout">
           <p class="stat-value">{{page.post.statValue}}</p>
-          <p>{{page.post.statLabel}} <span class="muted">({{common.source}}: {{page.post.statSource}}, {{page.post.statDate}})</span></p>
+          <p>{{page.post.statLabel}} <span class="muted">({{common.source}}: {{#if page.post.statSourceUrl}}<a class="source-link" href="{{page.post.statSourceUrl}}" target="_blank" rel="noopener">{{page.post.statSource}}</a>{{/if}}{{#unless page.post.statSourceUrl}}{{page.post.statSource}}{{/unless}}, {{page.post.statDate}})</span></p>
         </div>{{/if}}
         {{#if page.post.definition}}<div class="definition"><strong>{{blog.definitionLabel}}</strong>{{page.post.definition}}</div>{{/if}}
         <div class="prose">
@@ -33,6 +33,12 @@
 {{#each page.post.faq}}            <details class="faq-item"><summary>{{q}}</summary><p>{{a}}</p></details>
 {{/each}}          </div>
         </div>{{/if}}
+        {{#if page.related}}<nav class="post-related" aria-labelledby="related-title">
+          <h2 id="related-title">{{blog.relatedTitle}}</h2>
+          <ul class="post-related-list">
+{{#each page.related}}            <li><a class="post-related-link" href="{{url}}"><span class="post-related-name">{{displayTitle}}</span><span class="post-related-arrow" aria-hidden="true">&rarr;</span></a></li>
+{{/each}}          </ul>
+        </nav>{{/if}}
         <p class="post-back"><a class="link-arrow" href="{{urls.blog}}">{{blog.allPosts}}</a></p>
       </div>
     </article>

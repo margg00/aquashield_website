@@ -16,6 +16,7 @@ answer: Live-Wasserdaten aus überwachten Gebäuden geben einem Versicherer zwei
 statValue: 5,18 Mrd. €
 statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
+statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
 definition: Ein Risikosignal ist ein Messwert, der mit der Wahrscheinlichkeit oder der Schwere eines Schadens zusammenhängt. Bei Wasserschäden sind die Live-Durchflussabweichungen eines Gebäudes und ihre Dauer ein solches Signal, heute verfügbar nur für überwachte Gebäude.
 faq1q: Kann der Versicherer Mieterdaten sehen?
@@ -27,7 +28,7 @@ faq3a: AquaShield ist bei Eigentümern in über 25 Gebäuden in Europa und den U
 ---
 ## Zwei Werte in einem Datensatz
 
-Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab. Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbarwohnungen kommen Tag für Tag hinzu. Der erste Wert von Live-Gebäudedaten für einen Versicherer ist deshalb, dass die Schäden, die eintreten, kürzer werden.
+[Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab](/de/blog/was-kostet-ein-leitungswasserschaden/). Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbarwohnungen kommen Tag für Tag hinzu. Der erste Wert von Live-Gebäudedaten für einen Versicherer ist deshalb, dass die Schäden, die eintreten, kürzer werden.
 
 Der zweite Wert ist neuer. Heute wird das Wasserrisiko nach Baujahr, Bauweise und Schadenhistorie des Gebäudes gezeichnet. Live-Durchflussdaten pro Steigleitung sind ein Signal, das in dieser Akte nicht vorkommt: wie oft ein Gebäude von seinem Normalverlauf abweicht, und wie lange, bis die Ursache behoben ist. Für überwachte Gebäude ist dieses Signal heute verfügbar.
 

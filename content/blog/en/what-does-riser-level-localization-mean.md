@@ -33,7 +33,7 @@ A riser serves a column of apartments. Narrowing a leak to a riser and three flo
 
 ## What the alert says
 
-The alert names the building, the riser and the floors to check first. The building and riser say where. How far the flow is from normal, and for how long, says how serious. The check-first line says what to do in the first ten minutes on site. Alerts go directly to your integrated Building or Property Management System.
+The alert names the building, the riser and the floors to check first. The building and riser say where. [How far the flow is from normal](/blog/what-is-a-flow-baseline/), and for how long, says how serious. The check-first line says what to do in the first ten minutes on site. Alerts go directly to your integrated Building or Property Management System.
 
 ## What changes on the day of an alert
 

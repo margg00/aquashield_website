@@ -31,7 +31,7 @@ Einführungen im Portfolio scheitern, wenn sie mit einem Plan für das ganze Por
 
 ## Schritt 1: Erfassen
 
-Senden Sie den Leitungsplan, oder führen Sie uns einmal entlang der Steigleitungen. Anhand des Plans platziert AquaShield die Messstellen und baut den digitalen Zwilling der Rohrinstallation. Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
+Senden Sie den Leitungsplan, oder führen Sie uns einmal entlang der Steigleitungen. Anhand des Plans platziert AquaShield die Messstellen und baut den [digitalen Zwilling der Rohrinstallation](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/). Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
 
 ## Schritt 2: Installieren
 
@@ -61,7 +61,7 @@ Nach dem ersten Alarm:
 
 - Die Reihenfolge der nächsten Gebäude, meist nach Wasserschadenhistorie.
 - Ob ab dem zweiten Gebäude das eigene Team des Portfolios installiert oder AquaShield.
-- Ob der Versicherer aggregierte Daten sehen soll. Das entscheidet der Eigentümer.
+- Ob [der Versicherer aggregierte Daten sehen soll](/de/blog/wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen/). Das entscheidet der Eigentümer.
 
 Nichts auf dieser Liste setzt voraus, dass der Einkauf abgeschlossen ist, bevor das erste Gebäude startet.
 

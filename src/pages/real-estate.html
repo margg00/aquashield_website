@@ -46,7 +46,7 @@
             <p class="anchor-value stat-value">{{value}}</p>
             <div class="anchor-bar" aria-hidden="true"><span></span></div>
             <p class="anchor-label">{{label}}</p>
-            {{#if source}}<p class="stat-source">{{common.source}}: {{source}}</p>{{/if}}
+            {{#if source}}<p class="stat-source">{{common.source}}: {{#if sourceUrl}}<a class="source-link" href="{{sourceUrl}}" target="_blank" rel="noopener">{{source}}</a>{{/if}}{{#unless sourceUrl}}{{source}}{{/unless}}</p>{{/if}}
           </div>
 {{/each}}        </div>
         <p class="anchor-line" data-reveal>{{realEstate.anchor.line}}</p>
@@ -67,6 +67,7 @@
       </div>
     </section>
 
+{{> read-more}}
 {{> faq}}
 
 {{> cta}}

@@ -31,7 +31,7 @@ A hidden leak runs until someone notices, and every extra day adds secondary dam
 
 ## What the twin is for
 
-The twin answers the question that follows every alert: where do we look first? The defect is localized to the pipe section for efficient maintenance and repair. The alert names the riser and the floors to check, and the maintenance team goes there instead of opening the wall under the first stain.
+The twin answers the question that follows every alert: where do we look first? The defect is localized to the pipe section for efficient maintenance and repair. The alert [names the riser and the floors to check](/blog/what-does-riser-level-localization-mean/), and the maintenance team goes there instead of opening the wall under the first stain.
 
 Localizing takes the same day instead of weeks or months, and alerts go directly to your integrated Building or Property Management System.
 
@@ -41,4 +41,4 @@ A portfolio sends the plumbing plan, or walks us through the risers once. Sensor
 
 ## Where this goes next
 
-The same twin that models a residential riser models a cooling loop in a data center: supply, return, branches per rack, sensors per branch. See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).
+The same twin that models a residential riser models [a cooling loop in a data center](/blog/liquid-cooling-leak-detection-in-data-centers/): supply, return, branches per rack, sensors per branch. See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).

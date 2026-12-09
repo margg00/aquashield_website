@@ -33,7 +33,7 @@ Stand next to a residential riser at 3 a.m. and the water is nearly still. At 7 
 
 Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry tenant call or a ceiling stain.
 
-The deviations that matter most are slow and small, such as a night flow that no longer returns to its usual level. They are only visible against the right rhythm, and a riser serving family apartments and a riser serving offices in the same building have different ones.
+The deviations that matter most are slow and small, such as [a night flow that no longer returns to its usual level](/blog/why-do-most-leaks-go-unnoticed/). They are only visible against the right rhythm, and a riser serving family apartments and a riser serving offices in the same building have different ones.
 
 ## What a deviation is
 
@@ -52,6 +52,6 @@ Getting this right is why the first weeks are spent learning rather than alertin
 
 Our hydraulic models detect leaks and other anomalies in the live water data. The system adapts to your building's specific water usage.
 
-The defect is localized to the pipe section for efficient maintenance and repair. The maintenance team gets the riser and the floors to check first, the same day instead of weeks or months, and alerts go directly to your integrated Building or Property Management System.
+The defect is localized to the pipe section for efficient maintenance and repair. The maintenance team gets [the riser and the floors to check first](/blog/what-does-riser-level-localization-mean/), the same day instead of weeks or months, and alerts go directly to your integrated Building or Property Management System.
 
 See [how AquaShield works](/product/), or [book a 30-minute call](/book-a-call/).
