@@ -1,0 +1,36 @@
+# GitHub Pages settings.
+#
+# GitHub Pages publishes every file in this repository, and turns every
+# Markdown file into a web page. This list keeps the internal notes and the
+# build inputs off the public site. The finished pages are not affected.
+#
+# When you add a new internal note or a new source folder, add it here too.
+# Checked by: node tools/qa/published.js
+
+exclude:
+  # Internal notes
+  - "*.md"
+  - CLAIMS.md
+  - CLAUDE.md
+  - COPY.md
+  - EDITING_GUIDE.md
+  - FEEDBACK-2026-12-01.md
+  - HANDOVER.md
+  - README.md
+  - REVIEW.md
+  - SEO.md
+  # Build inputs. The build writes the finished pages from these.
+  - build.js
+  - content
+  - data
+  - locales
+  - src
+  - tools
+  - package.json
+  - package-lock.json
+  # Local folders and the defaults GitHub Pages would otherwise drop
+  - preview
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock

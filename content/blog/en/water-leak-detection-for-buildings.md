@@ -5,7 +5,8 @@ title: Water leak detection for buildings: six methods compared
 description: Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection. What each method sees, what it misses, and which one fits a large portfolio.
 metaDescription: Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection compared. Which one fits a large portfolio.
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-09
+order: 1
 author: Paul Beckers
 authorId: paul-beckers
 segment: product

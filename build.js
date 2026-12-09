@@ -536,7 +536,12 @@ function loadPosts(lang) {
       if (meta[`faq${i}q`]) faq.push({ q: meta[`faq${i}q`], a: meta[`faq${i}a`] });
     }
     return { ...meta, slug, html, faq, words: body.split(/\s+/).length };
-  }).sort((a, b) => (a.date < b.date ? 1 : -1));
+  }).sort((a, b) =>
+    // Newest first. Posts of the same day follow their "order" number, then the address,
+    // so the list comes out the same on every build.
+    String(b.date).localeCompare(String(a.date)) ||
+    (parseInt(a.order, 10) || 999) - (parseInt(b.order, 10) || 999) ||
+    String(a.slug).localeCompare(String(b.slug)));
 }
 
 // --- Links between pages and posts -------------------------------------

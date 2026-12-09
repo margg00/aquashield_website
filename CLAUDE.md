@@ -36,6 +36,8 @@ dependencies. Never edit the generated pages by hand.
    - `node tools/qa/qa.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html`
    - `node tools/qa/boxes.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html`
    - `node tools/qa/pinned.js`
+   - `node tools/qa/published.js`. Internal notes and build inputs stay off the public site (`_config.yml`),
+     and nothing a page loads is on that list.
    - `node tools/qa/imgcheck.js <pages>`. It needs the list of pages and checks nothing
      without one: `cd preview && find . -name "*.html" | sed 's|^\./||' | xargs node ../tools/qa/imgcheck.js`
    Look at screenshots at 1440px and 390px. Animated sections only play when scrolled into

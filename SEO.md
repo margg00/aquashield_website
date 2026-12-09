@@ -90,8 +90,8 @@ Done on 1 December 2026:
 
 ## 5. What the site still lacks
 
-1. **The words "water leak" on the main pages.** Home shows "Non-invasive leak detection" above the headline (the team changed it on 8 December 2026 from "AI water leak detection for buildings"). The visible text of Home, Product, Real estate, Insurance and Data centers never says "water leak". Titles help, but Google weighs the visible text more.
-2. **Links to the guide page** from the main pages. The guide itself is done, see section 6.
+1. **The words "water leak" on the main pages.** Done on 9 December 2026 in the small label above each headline, for example "Water leak detection for real estate". The headlines themselves do not carry the term.
+2. **Links to the guide page** from the main pages. Done on 9 December 2026 with the "Read more" rows.
 3. **Thin main pages.** They have 230 to 340 words each. That is right for selling, and it means the blog has to carry the search traffic.
 
 ## 6. Content to add next

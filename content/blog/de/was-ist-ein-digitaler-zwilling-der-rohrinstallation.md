@@ -5,8 +5,9 @@ title: Was ist ein digitaler Zwilling der Rohrinstallation eines Gebäudes?
 description: Ein Modell der Rohrinstallation eines Gebäudes, das aus einem Leckalarm einen Ort zum Prüfen macht, damit die Haustechnik weiss, welche Steigleitung und welche Stockwerke sie zuerst prüft.
 metaTitle: Was ist ein digitaler Zwilling der Rohrinstallation?
 metaDescription: Ein Modell der Rohrinstallation, das aus einem Leckalarm einen Ort zum Prüfen macht. Wofür er da ist und was er der Haustechnik bringt.
-date: 2026-09-10
-updated: 2026-09-10
+date: 2026-11-06
+updated: 2026-12-09
+order: 7
 author: Marguerite Benoist
 authorId: marguerite-benoist
 segment: product

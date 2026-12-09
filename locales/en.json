@@ -195,7 +195,7 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Non-invasive leak detection",
+      "eyebrow": "Non-invasive water leak detection",
       "h1": "Leak detection for large portfolios.",
       "visualAlt": "Inside a water pipe, a clamp-on sensor sends sound waves across the flow. The view pulls back to a glass building where riser B lights up at floor 3, then to a city block of monitored buildings.",
       "sub": "Localize leaks before damage happens."
@@ -383,7 +383,7 @@
     }
   },
   "realEstate": {
-    "eyebrow": "Real estate",
+    "eyebrow": "Water leak detection for real estate",
     "h1": "Find the leak before the damage happens.",
     "lead": "For portfolios of all sizes, with in-house maintenance.",
     "visual": {
@@ -468,7 +468,7 @@
     "live": "Live in 25+ buildings in Europe and the US. Research with MIT and EPFL facilities."
   },
   "insurance": {
-    "eyebrow": "Insurance",
+    "eyebrow": "Water leak detection for insurers",
     "h1": "Shorter loss duration. Lower claim severity.",
     "lead": "For property underwriters and claims teams who want shorter losses and better risk data.",
     "story": {
@@ -562,7 +562,7 @@
     }
   },
   "dataCenters": {
-    "eyebrow": "Data centers",
+    "eyebrow": "Leak detection for liquid cooling",
     "h1": "Detect the leak before the outage happens.",
     "lead": "For operations leads running liquid cooling, where the real cost is the outage.",
     "visual": {
@@ -874,12 +874,6 @@
         "title": "Contact",
         "lines": [
           "founders@aquashieldai.com"
-        ]
-      },
-      {
-        "title": "Analytics",
-        "lines": [
-          "This site uses cookieless analytics that stores no personal data and sets no cookies."
         ]
       }
     ],

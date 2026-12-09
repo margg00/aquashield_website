@@ -4,8 +4,9 @@ slug: smart-water-meters-vs-leak-detection
 title: Smart water meters or leak detection: what is the difference?
 description: Meters count consumption per unit. Leak detection watches flow at the riser and learns normal. Why a leak can hide from every meter in the building.
 metaTitle: Smart water meters vs leak detection: the difference
-date: 2026-07-16
-updated: 2026-07-16
+date: 2026-11-06
+updated: 2026-12-09
+order: 11
 author: Tim Baumeister
 authorId: tim-baumeister
 segment: real-estate

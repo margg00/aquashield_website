@@ -5,8 +5,9 @@ title: How long does it take to install leak detection in a building?
 description: Two minutes per sensor, no pipe cutting, the water stays on. A day for a building, and the digital twin the same day.
 metaTitle: How long does it take to install leak detection?
 metaDescription: Two minutes per sensor, no pipe cutting, and the water stays on. A building takes a day, and alerts start after the first weeks.
-date: 2026-08-27
-updated: 2026-08-27
+date: 2026-11-06
+updated: 2026-12-09
+order: 8
 author: Tim Baumeister
 authorId: tim-baumeister
 segment: real-estate

@@ -5,7 +5,8 @@ title: Leckageerkennung für Gebäude: sechs Methoden im Vergleich
 description: Punktsensoren, Leckagekabel, intelligente Zähler, Absperrventile, akustische Ortung und durchflussbasierte Erkennung. Was jede Methode sieht, was sie übersieht und welche zu einem grossen Portfolio passt.
 metaDescription: Punktsensoren, Leckagekabel, intelligente Zähler, Absperrventile, akustische Ortung und Durchflussmessung im Vergleich. Was zu einem grossen Portfolio passt.
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-09
+order: 1
 author: Paul Beckers
 authorId: paul-beckers
 segment: product

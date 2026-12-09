@@ -5,8 +5,9 @@ title: Wie erkennen Sie ein Leck im flüssigkeitsgekühlten Rechenzentrum vor de
 description: Leckagekabel am Boden schlagen erst an, wenn das Wasser schon auf dem Boden ist. Clamp-on-Durchflussmessung pro Rack sieht die Abweichung im Kreislauf selbst.
 metaTitle: Leck im flüssigkeitsgekühlten Rechenzentrum erkennen
 metaDescription: Leckagekabel schlagen erst an, wenn das Wasser auf dem Boden ist. Clamp-on-Durchflussmessung pro Rack sieht die Abweichung im Kühlkreislauf selbst.
-date: 2026-10-29
-updated: 2026-10-29
+date: 2026-11-06
+updated: 2026-12-09
+order: 3
 author: Paul Beckers
 authorId: paul-beckers
 segment: data-centers

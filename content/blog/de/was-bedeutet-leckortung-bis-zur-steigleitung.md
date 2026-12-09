@@ -4,8 +4,9 @@ slug: was-bedeutet-leckortung-bis-zur-steigleitung
 title: Was bedeutet Leckortung bis zur Steigleitung?
 description: Die Erkennung sagt, dass etwas nicht stimmt. Die Ortung sagt, wo. Warum es die Suche verändert, wenn der Alarm die Steigleitung und die zuerst zu prüfenden Stockwerke nennt.
 metaDescription: Die Erkennung sagt, dass etwas nicht stimmt. Die Ortung sagt, wo. Warum Steigleitung und Stockwerke die Suche verändern.
-date: 2026-10-08
-updated: 2026-10-08
+date: 2026-11-06
+updated: 2026-12-09
+order: 5
 author: Marguerite Benoist
 authorId: marguerite-benoist
 segment: product

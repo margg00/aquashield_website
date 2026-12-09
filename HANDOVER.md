@@ -87,6 +87,7 @@ node tools/qa/qa.js index.html product/ real-estate/ insurance/ data-centers/ te
 node tools/qa/boxes.js index.html product/ real-estate/ insurance/ data-centers/ team/ blog/ book-a-call/ de/index.html
 (cd preview && find . -name "*.html" | sed 's|^\./||' | xargs node ../tools/qa/imgcheck.js)
 node tools/qa/pinned.js
+node tools/qa/published.js
 ```
 
 - `sweep.js`: no sideways scrolling, no broken images, no console errors. Add `--shots` for full-page screenshots.
@@ -95,6 +96,7 @@ node tools/qa/pinned.js
 - `boxes.js`: boxes in one row have equal size. It also needs the list of pages. The alumni tags on the Team page differ in width by design.
 - `imgcheck.js`: every image and video on the pages it is given loads and is visible. It needs the list of pages and checks nothing without one.
 - `pinned.js`: the home pinned band holds still, plays and releases at three screen sizes.
+- `published.js`: `_config.yml` keeps every internal note and build input off the public site, and nothing a page loads is on that list. Add new notes and source folders to `_config.yml`.
 
 At the last check all of these passed on all 62 pages. Always look at screenshots at 1440 and 390 pixels wide before telling Felix something is done. Animated sections only play when scrolled into view, so scroll like a visitor before taking a screenshot.
 

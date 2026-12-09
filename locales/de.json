@@ -384,7 +384,7 @@
     }
   },
   "realEstate": {
-    "eyebrow": "Immobilien",
+    "eyebrow": "Leckageerkennung für Immobilien",
     "h1": "Das Leck finden, bevor der Schaden entsteht.",
     "lead": "Für Portfolios jeder Grösse, mit eigener Haustechnik.",
     "visual": {
@@ -470,7 +470,7 @@
     "live": "Live in über 25 Gebäuden in Europa und den USA. Forschung mit den Facility-Teams von MIT und EPFL."
   },
   "insurance": {
-    "eyebrow": "Versicherungen",
+    "eyebrow": "Leckageerkennung für Versicherer",
     "h1": "Kürzere Schadendauer. Geringere Schadenhöhe.",
     "lead": "Für Underwriter und Schadenteams in der Sachversicherung, die kürzere Schäden und bessere Risikodaten wollen.",
     "story": {
@@ -564,7 +564,7 @@
     }
   },
   "dataCenters": {
-    "eyebrow": "Rechenzentren",
+    "eyebrow": "Leckageerkennung für Flüssigkeitskühlung",
     "h1": "Das Leck erkennen, bevor der Ausfall eintritt.",
     "lead": "Für Betriebsverantwortliche mit Flüssigkeitskühlung, bei denen der Ausfall das eigentliche Risiko ist.",
     "visual": {
@@ -876,12 +876,6 @@
         "title": "Kontakt",
         "lines": [
           "founders@aquashieldai.com"
-        ]
-      },
-      {
-        "title": "Analytics",
-        "lines": [
-          "Diese Website nutzt cookielose Analytics, die keine personenbezogenen Daten speichern und keine Cookies setzen."
         ]
       }
     ],
