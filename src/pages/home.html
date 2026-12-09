@@ -148,6 +148,12 @@
           {{{portfolioStageSvg}}}
           <button class="pf-play" type="button"><span class="pf-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span>{{home.portfolio.play}}</span></button>
         </div>
+        <details class="pf-transcript">
+          <summary>{{home.portfolio.transcriptTitle}}</summary>
+          {{#if home.portfolio.transcriptNote}}<p class="pf-transcript-note">{{home.portfolio.transcriptNote}}</p>{{/if}}
+{{#each home.portfolio.transcript}}          <p>{{this}}</p>
+{{/each}}          <p><a href="https://www.youtube.com/watch?v=v_sXY5t6ih8" rel="noopener">{{home.portfolio.videoLink}}</a></p>
+        </details>
       </div>
     </section>
 

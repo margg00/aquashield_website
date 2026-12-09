@@ -36,6 +36,17 @@ Die nützliche Frage lautet deshalb, welche Methode das langsame, versteckte Lec
 
 ## Die sechs Methoden
 
+Die sechs Methoden im Überblick:
+
+| Methode | Was sie sieht | Was sie übersieht oder kostet | Passt zu |
+| --- | --- | --- | --- |
+| Punktsensoren | Wasser genau an dieser Stelle | Alles in Wänden und Schächten | Einzelnen Räumen und Technikräumen |
+| Leckagekabel | Flüssigkeit auf dem Boden entlang des Kabels | Das Leck selbst, bis das Wasser den Boden erreicht hat | Serverräumen und Archiven |
+| Intelligente Wasserzähler | Verbrauch und Verschwendung in jeder Einheit | Lecks im gemeinsamen Netz | Der Abrechnung |
+| Automatische Absperrventile | Einen Rohrbruch, und stoppt ihn | Einen Installateur, einen Rohrschnitt und eine Wasserabstellung pro Ventil | Einfamilienhäusern und einzelnen Versorgungsleitungen |
+| Akustische Ortung | Die genaue Position eines vermuteten Lecks | Jedes Leck, das noch niemand bemerkt hat | Dem letzten Schritt, bevor eine Wand geöffnet wird |
+| Durchflussbasierte Erkennung | Versteckte Lecks im gemeinsamen Netz, solange sie noch klein sind | Braucht einen Sensor an jeder Steigleitung und Versorgungsleitung | Ganzen Gebäuden und grossen Portfolios |
+
 ### 1. Punktsensoren
 
 Ein kleines Gerät auf dem Boden, unter einem Waschbecken oder neben einem Boiler. Es meldet, sobald Wasser es berührt.

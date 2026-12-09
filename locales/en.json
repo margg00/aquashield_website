@@ -273,7 +273,16 @@
       "videoAlt": "Not playing? Watch it on YouTube",
       "building": "Building 14",
       "detail": "Riser B · floors 9 to 11",
-      "alt": "A city block drawn in thin lines, dim at first. One building lights up with blue sensors on its risers, then more buildings follow in waves until the whole block is watched. At the end one riser in Building 14 turns red and an alert card names riser B, floors 9 to 11."
+      "alt": "A city block drawn in thin lines, dim at first. One building lights up with blue sensors on its risers, then more buildings follow in waves until the whole block is watched. At the end one riser in Building 14 turns red and an alert card names riser B, floors 9 to 11.",
+      "transcriptTitle": "Read the video transcript",
+      "transcriptNote": "",
+      "transcript": [
+        "You don't know this yet, but somewhere in one of your buildings, a water disaster is already forming. It starts small, a crack, a pinhole. Weeks pass, the damage compounds, and by the time it's visible, it's already a six-figure event.",
+        "AquaShield monitors in real time every pipe in every building. The moment something starts to fail, we know where it is, and maintenance is already on the way.",
+        "Test in 10 buildings, scale across thousands. Every asset class, every building type, one solution. Protect every building for a fraction of one major claim."
+      ],
+      "videoDesc": "AquaShield launch video: how a hidden leak grows into a six-figure water damage event, and how AquaShield monitors every building and tells maintenance where to go.",
+      "videoLink": "Watch the video on YouTube"
     },
     "proof": {
       "line": "Research with MIT and EPFL facilities.",
@@ -352,6 +361,10 @@
       {
         "q": "Who sees the data?",
         "a": "You and the people you name. We do not sell data, see the privacy policy."
+      },
+      {
+        "q": "Does it work with the systems we already use?",
+        "a": "Yes. AquaShield integrates with the Building or Property Management System you already use, for example RealPage. Alerts go directly into it."
       },
       {
         "q": "What does it cost?",
@@ -447,7 +460,7 @@
       },
       {
         "q": "Does it work with the systems we already use?",
-        "a": "Yes. Alerts go directly to your integrated Building or Property Management System."
+        "a": "Yes. AquaShield integrates with the Building or Property Management System you already use, for example RealPage. Alerts go directly into it."
       }
     ],
     "live": "Live in 25+ buildings in Europe and the US. Research with MIT and EPFL facilities."

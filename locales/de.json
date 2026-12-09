@@ -273,7 +273,16 @@
       "videoAlt": "Startet nicht? Auf YouTube ansehen",
       "building": "Gebäude 14",
       "detail": "Steigleitung B · 9. bis 11. OG",
-      "alt": "Ein Häuserblock in feinen Linien, zuerst dunkel. Ein Gebäude leuchtet auf, mit blauen Sensoren an seinen Steigleitungen, dann folgen in Wellen weitere Gebäude, bis der ganze Block überwacht ist. Am Ende wird eine Steigleitung in Gebäude 14 rot und eine Alarmkarte nennt Steigleitung B, 9. bis 11. OG."
+      "alt": "Ein Häuserblock in feinen Linien, zuerst dunkel. Ein Gebäude leuchtet auf, mit blauen Sensoren an seinen Steigleitungen, dann folgen in Wellen weitere Gebäude, bis der ganze Block überwacht ist. Am Ende wird eine Steigleitung in Gebäude 14 rot und eine Alarmkarte nennt Steigleitung B, 9. bis 11. OG.",
+      "transcriptTitle": "Transkript des Videos lesen",
+      "transcriptNote": "Das Video ist auf Englisch. Hier der gesprochene Text auf Deutsch.",
+      "transcript": [
+        "Sie wissen es noch nicht, aber irgendwo in einem Ihrer Gebäude entsteht bereits ein Wasserschaden. Er beginnt klein, mit einem Riss, einem winzigen Loch. Wochen vergehen, der Schaden wächst, und wenn er sichtbar wird, ist er bereits ein sechsstelliges Ereignis.",
+        "AquaShield überwacht in Echtzeit jedes Rohr in jedem Gebäude. In dem Moment, in dem etwas zu versagen beginnt, wissen wir, wo es ist, und die Haustechnik ist bereits unterwegs.",
+        "Testen Sie in 10 Gebäuden, skalieren Sie auf Tausende. Jede Anlageklasse, jeder Gebäudetyp, eine Lösung. Schützen Sie jedes Gebäude für einen Bruchteil eines einzigen grossen Schadens."
+      ],
+      "videoDesc": "AquaShield Launch-Video: wie aus einem versteckten Leck ein sechsstelliger Wasserschaden wird und wie AquaShield jedes Gebäude überwacht und der Haustechnik den Ort nennt.",
+      "videoLink": "Video auf YouTube ansehen"
     },
     "proof": {
       "line": "Forschung mit den Facility-Teams von MIT und EPFL.",
@@ -352,6 +361,10 @@
       {
         "q": "Wer sieht die Daten?",
         "a": "Sie und die Personen, die Sie benennen. Wir verkaufen keine Daten, siehe Datenschutzerklärung."
+      },
+      {
+        "q": "Funktioniert das mit unseren bestehenden Systemen?",
+        "a": "Ja. AquaShield lässt sich in das Gebäude- oder Property-Management-System integrieren, das Sie bereits nutzen, zum Beispiel RealPage. Alarme gehen direkt dorthin."
       },
       {
         "q": "Was kostet es?",
@@ -447,7 +460,7 @@
       },
       {
         "q": "Funktioniert das mit unseren bestehenden Systemen?",
-        "a": "Ja. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System."
+        "a": "Ja. AquaShield lässt sich in das Gebäude- oder Property-Management-System integrieren, das Sie bereits nutzen, zum Beispiel RealPage. Alarme gehen direkt dorthin."
       }
     ],
     "live": "Live in über 25 Gebäuden in Europa und den USA. Forschung mit den Facility-Teams von MIT und EPFL."

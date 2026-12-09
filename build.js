@@ -172,7 +172,24 @@ function markdownToHtml(md) {
   const flushList = () => {
     if (list) { html += `<${list.type}>\n${list.items.map((t) => `<li>${inlineMd(t)}</li>`).join("\n")}\n</${list.type}>\n`; list = null; }
   };
+  // pipe tables: a header row, a |---| row, then body rows
+  let table = null;
+  const cells = (row) => row.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+  const flushTable = () => {
+    if (!table) return;
+    const head = table.rows[0], body = table.rows.slice(1);
+    html += `<div class="table-wrap" tabindex="0" role="region" aria-label="${escapeHtml(head.join(", "))}"><table>\n<thead><tr>${head.map((c) => `<th scope="col">${inlineMd(c)}</th>`).join("")}</tr></thead>\n<tbody>\n` +
+      body.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${inlineMd(c)}</th>` : `<td>${inlineMd(c)}</td>`)).join("")}</tr>`).join("\n") + `\n</tbody>\n</table></div>\n`;
+    table = null;
+  };
   for (const line of lines) {
+    if (/^\|.*\|\s*$/.test(line)) {
+      flushPara(); flushList();
+      if (!table) table = { rows: [] };
+      if (!/^\|[\s:|-]+\|\s*$/.test(line)) table.rows.push(cells(line));
+      continue;
+    }
+    flushTable();
     const h = line.match(/^(#{1,4})\s+(.*)$/);
     const ol = line.match(/^\d+\.\s+(.*)$/);
     const ul = line.match(/^[-*]\s+(.*)$/);
@@ -192,7 +209,7 @@ function markdownToHtml(md) {
       para.push(line.trim());
     }
   }
-  flushPara(); flushList();
+  flushPara(); flushList(); flushTable();
   return html;
 }
 
@@ -263,6 +280,8 @@ function fieldPhotos() {
 
 // --- JSON-LD -----------------------------------------------------------
 // "Europe and the US", the same wording as on the pages.
+// The launch video on YouTube (same id as data-yt in src/pages/home.html)
+const VIDEO = { id: "v_sXY5t6ih8", name: "AquaShield Launch Video", uploadDate: "2026-12-08T00:39:56-08:00", duration: "PT45S" };
 const AREA_SERVED = [{ "@type": "Place", name: "Europe" }, { "@type": "Country", name: "United States" }];
 
 function organizationLd(t) {
@@ -290,6 +309,10 @@ function jsonLdFor(pageKey, t, lang, url, extra) {
   const name = t.pages[pageKey] ? t.pages[pageKey].title : "AquaShield";
   if (pageKey === "home") {
     graph.push({ "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL + "/", name: "AquaShield", inLanguage: lang, publisher: { "@id": `${SITE_URL}/#organization` } });
+  }
+  if (pageKey === "home" && t.home.portfolio.transcript) {
+    // the launch video behind "Watch the video" on Home, with its spoken text
+    graph.push({ "@type": "VideoObject", name: VIDEO.name, description: t.home.portfolio.videoDesc, thumbnailUrl: `https://i.ytimg.com/vi/${VIDEO.id}/maxresdefault.jpg`, uploadDate: VIDEO.uploadDate, duration: VIDEO.duration, embedUrl: `https://www.youtube-nocookie.com/embed/${VIDEO.id}`, url: `https://www.youtube.com/watch?v=${VIDEO.id}`, inLanguage: "en", transcript: t.home.portfolio.transcript.join(" "), publisher: { "@id": `${SITE_URL}/#organization` } });
   }
   if (["home", "real-estate", "insurance", "data-centers"].includes(pageKey)) {
     graph.push({ "@type": "Service", name: t.service.name, serviceType: t.service.type, description: t.canonical, provider: { "@id": `${SITE_URL}/#organization` }, areaServed: AREA_SERVED, url });
@@ -320,7 +343,7 @@ function jsonLdFor(pageKey, t, lang, url, extra) {
     const image = a.coverImages
       ? a.coverImages.map((im) => ({ "@type": "ImageObject", url: im.url, width: im.width, height: im.height }))
       : `${SITE_URL}/assets/img/og-default.png`;
-    graph.push({ "@type": "Article", "@id": `${url}#article`, headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: lang, articleSection: a.segmentLabel, wordCount: a.words, author: { "@type": "Person", name: a.author, url: a.authorUrl }, publisher: { "@id": `${SITE_URL}/#organization` }, mainEntityOfPage: url, image });
+    graph.push({ "@type": "Article", "@id": `${url}#article`, headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: lang, articleSection: a.segmentLabel, wordCount: a.words, author: { "@type": "Person", name: a.author, url: a.authorUrl, ...(a.authorRole ? { jobTitle: a.authorRole } : {}) }, publisher: { "@id": `${SITE_URL}/#organization` }, mainEntityOfPage: url, image });
   }
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
 }
@@ -522,7 +545,7 @@ function build() {
       severitySvg: visuals.severitySvg(t),
       portfolioSvg: visuals.portfolioSvg(t),
       productHeroSvg: visuals.productHeroSvg(t),
-      posts: posts[lang].map((p, i) => ({ ...p, url: urlFor("blog", lang) + p.slug + "/", date: formatDate(p.date, lang), dateIso: p.date, updated: p.updated && p.updated !== p.date ? formatDate(p.updated, lang) : "", updatedIso: p.updated || p.date, displayTitle: displayTitle(p.title, lang), minutes: readingMinutes(p.words), featured: i === 0 })),
+      posts: posts[lang].map((p, i) => ({ ...p, url: urlFor("blog", lang) + p.slug + "/", date: formatDate(p.date, lang), dateIso: p.date, updated: p.updated && p.updated !== p.date ? formatDate(p.updated, lang) : "", updatedIso: p.updated || p.date, displayTitle: displayTitle(p.title, lang), authorRole: ((t.team.people || []).find((q) => q.id === p.authorId) || {}).role || "", minutes: readingMinutes(p.words), featured: i === 0 })),
       logoGroups: partners.map((g) => ({ key: g.key, label: t.logos[g.key], items: g.items.map((it) => ({ ...it, name: t.logos[it.key] || it.name })) })),
       team: { ...t.team, people: t.team.people.map(withAvatar), advisors: (t.team.advisors || []).map(withAvatar) },
       media
@@ -592,7 +615,7 @@ function build() {
         if (match) { altSlugs[l] = `${ROUTES.blog[l]}/${match.slug}`; altLangs.push(l); }
       });
       const postView = base.posts.find((p) => p.slug === post.slug);
-      renderPage("blog", "blog-post", { post: postView, title: post.metaTitle || post.title, description: post.metaDescription || post.description, altSlugs, altLangs, isPost: true, faq: [] }, { faq: post.faq, article: { ...post, authorUrl: SITE_URL + urlFor("team", lang) + "#" + post.authorId } }, altSlugs[lang]);
+      renderPage("blog", "blog-post", { post: postView, title: post.metaTitle || post.title, description: post.metaDescription || post.description, altSlugs, altLangs, isPost: true, faq: [] }, { faq: post.faq, article: { ...post, authorUrl: SITE_URL + urlFor("team", lang) + "#" + post.authorId, authorRole: postView.authorRole } }, altSlugs[lang]);
     });
   });
 

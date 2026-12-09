@@ -1,5 +1,7 @@
 # CLAIMS.md
 
+**10 Dec 2026 (Felix):** the FAQ on What we do and Real estate now says AquaShield integrates with the Building or Property Management System the customer already uses, "for example RealPage". RealPage as a named example comes from Felix. Marguerite should confirm that an integration with RealPage specifically can be promised. Home also carries the spoken text of the launch video (YouTube auto captions, read on 10 Dec 2026). Its wording ("every pipe in every building", "six-figure event", "test in 10 buildings") is the video's own.
+
 **9 Dec 2026 (Felix):** new band "The risk in numbers" on Real estate and Insurance. No figure in it is invented. `data/sites.json` (customer names and counts from the old live counter) is deleted from the repository.
 
 | Claim | Where | Basis |

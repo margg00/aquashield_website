@@ -36,6 +36,17 @@ So the useful question is which method sees the slow, hidden leak early and tell
 
 ## The six methods
 
+The six methods at a glance:
+
+| Method | What it sees | What it misses or costs | Best for |
+| --- | --- | --- | --- |
+| Spot sensors | Water at that exact spot | Everything inside walls and shafts | Single rooms and plant rooms |
+| Leak cables | Liquid on the floor along the cable | The leak itself, until water has reached the floor | Server rooms and archives |
+| Smart water meters | Use and waste inside each unit | Leaks in the shared network | Billing |
+| Automatic shutoff valves | A burst, and stops it | A plumber, a cut pipe and a shutdown for every valve | Single homes and single supply lines |
+| Acoustic search | The exact position of a suspected leak | Every leak nobody has noticed yet | The last step before a wall is opened |
+| Flow-based detection | Hidden leaks in the shared network while they are still small | Needs a sensor on each riser and supply line | Whole buildings and large portfolios |
+
 ### 1. Spot sensors
 
 A small device on the floor, under a sink or next to a water heater. It reports when water touches it.

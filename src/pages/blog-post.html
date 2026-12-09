@@ -13,7 +13,7 @@
         </div>
         <h1>{{page.post.displayTitle}}</h1>
         <p class="direct-answer">{{page.post.answer}}</p>
-        <p class="post-byline">{{common.by}} <a href="{{urls.team}}#{{page.post.authorId}}">{{page.post.author}}</a></p>
+        <p class="post-byline">{{common.by}} <a href="{{urls.team}}#{{page.post.authorId}}">{{page.post.author}}</a>{{#if page.post.authorRole}}, {{page.post.authorRole}}{{/if}}</p>
       </header>
       {{#if page.post.cover}}<figure class="post-cover">
         <img src="{{page.post.cover.src}}" srcset="{{page.post.cover.src800}} 800w, {{page.post.cover.src}} 1600w" sizes="(min-width: 980px) 920px, calc(100vw - 32px)" width="1600" height="900" alt="{{page.post.cover.alt}}" fetchpriority="high" decoding="async">
