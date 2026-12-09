@@ -27,7 +27,6 @@ Writes the same pages into `preview/` (ignored by git) with relative links, so t
 | Path | What it is |
 | --- | --- |
 | `locales/en.json`, `de.json` | Every string on the site, including the labels inside the hero animation and the counter. Change words here. |
-| `data/sites.json` | Inputs for the live counter: site, buildings, measuring points, go-live date, leaks found. Never typed numbers. |
 | `content/blog/<lang>/*.md` | Blog posts, Markdown with front matter. |
 | `src/layout.html` | The page shell: head, header, footer. |
 | `src/pages/*.html` | One template per page. |
@@ -45,6 +44,5 @@ Writes the same pages into `preview/` (ignored by git) with relative links, so t
 ## Rules
 
 - Every fact on the site traces to `CLAIMS.md`. Anything unconfirmed carries `[TO CONFIRM: ...]` in the locale file, which the build renders as a visible amber chip.
-- The counter is computed from `data/sites.json`. Never type a number into a page.
 - No en dashes, no semicolons, no superlatives.
 - See `EDITING_GUIDE.md` for how to change words, pictures and pages.

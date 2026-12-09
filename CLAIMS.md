@@ -1,5 +1,17 @@
 # CLAIMS.md
 
+**9 Dec 2026 (Felix):** new band "The risk in numbers" on Real estate and Insurance. No figure in it is invented. `data/sites.json` (customer names and counts from the old live counter) is deleted from the repository.
+
+| Claim | Where | Basis |
+| --- | --- | --- |
+| "70%" of US apartment firms filed a water damage claim in a single year | English band | NMHC survey of 160 apartment firms (February 2023, claims in 2022), 70.2%, read in Multifamily Dive, 12 Jul 2023. The NMHC original is paid and was not read. "Water damage" includes weather events. |
+| "61%" of apartment firms raised their deductibles | English band | Same NMHC survey, quoted in the NMHC and NAA joint testimony of 2 Nov 2023, footnote 5. |
+| "$250k" highest deductible per occurrence that lenders allow | English band | Fannie Mae Multifamily Guide, Part II, Chapter 5, Section 501.02B: 250,000 USD for blanket limit policies (50,000 and 100,000 for single properties). A cap, not an observed deductible. |
+| "68 %" chance of at least one tap-water claim per year in a portfolio of 20 buildings | German band | Own calculation: 1.07 m tap-water claims on 19.2 m residential building insurance contracts in 2025 (GDV) gives 5.6 % per contract and year. 1 - (1 - 0.056)^20 = 68 %. Assumes one contract per building and independent claims. Not every contract includes tap water, so the true rate is somewhat higher. |
+| "1 von 18" insured residential buildings has a tap-water claim per year | German band | Same calculation: 1 / 0.056 = 17.9. |
+| "49 %" of residential building claims cost is tap water | German band | GDV, 2005 to 2024. |
+| "29 days" until an average leak is detected | Both bands, Home | Schultz et al., 2018, as given by Felix on 8 Dec 2026. |
+
 **8 Dec 2026 (Felix and Marguerite):** the install time is "2 minutes per sensor" everywhere on the site (Home proof strip, What we do, Real estate, blog posts, llms.txt). It replaces "30 seconds per sensor". The Product page is now called "What we do".
 
 **3 Dec 2026 (Felix), sensors:** the first cell of the home proof strip now reads "100+ Sensors installed, in Europe and the US" instead of "25+ Buildings live". Felix stated the figure in a preview comment. "25+ buildings" stays where it appears elsewhere.

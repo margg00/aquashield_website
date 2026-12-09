@@ -872,5 +872,32 @@
   "notFound": {
     "h1": "That page is not here.",
     "line": "The link may be old. Try the home page, or email founders@aquashieldai.com."
+  },
+  "snapshot": {
+    "h2": "The risk in numbers.",
+    "items": [
+      {
+        "value": "70%",
+        "label": "of US apartment firms filed a water damage claim in a single year",
+        "source": "NMHC survey of 160 apartment firms, 2023",
+        "feature": true
+      },
+      {
+        "value": "61%",
+        "label": "of apartment firms raised their deductibles to keep cover affordable",
+        "source": "NMHC survey, 2023"
+      },
+      {
+        "value": "$250k",
+        "label": "is the highest deductible per occurrence that lenders allow, so one leak can stay fully with the owner",
+        "source": "Fannie Mae Multifamily Guide"
+      },
+      {
+        "value": "29 days",
+        "label": "until an average leak is detected",
+        "source": "Schultz et al., 2018"
+      }
+    ],
+    "note": "Survey figures come from the NMHC survey of 160 US apartment firms, published in 2023."
   }
 }

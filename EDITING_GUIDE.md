@@ -25,9 +25,9 @@ Prompt for AI:
 Change the wording on the AquaShield website. The text lives in locales/en.json and de.json. Change [describe the text] to [new text] in both languages, run node build.js, and show me the result at 390px and 1440px.
 ```
 
-## Change the live counter
+## Change the numbers under the hero and in "The risk in numbers"
 
-Open `data/sites.json`. Each site has `buildings`, `points` (measuring points) and `liveSince` (the go-live date). `leaksFound` is the total. The site computes readings from these inputs. Never type a readings number anywhere.
+The four figures under the hero are in the locale files under `proofStrip`. The four tiles of "The risk in numbers" (Real estate and Insurance pages) are under `snapshot`. Every tile needs a source. Only use figures listed in `CLAIMS.md`, and add new ones there first.
 
 ## Add or change a blog post
 

@@ -1,0 +1,15 @@
+    <section class="section snapshot" aria-labelledby="snapshot-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="snapshot-title">{{snapshot.h2}}</h2>
+        </div>
+        <ul class="snap-grid">
+{{#each snapshot.items}}          <li class="snap-tile{{#if feature}} snap-feature{{/if}}" data-reveal>
+            <p class="snap-value">{{value}}</p>
+            <p class="snap-label">{{label}}</p>
+            <p class="snap-source">{{common.source}}: {{source}}</p>
+          </li>
+{{/each}}        </ul>
+        <p class="snap-note">{{snapshot.note}}</p>
+      </div>
+    </section>
