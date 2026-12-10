@@ -137,7 +137,7 @@
     "sensor": "Clamp-on sensor",
     "listening": "Listening inside the pipe",
     "located": "Leak located: riser B, floor 3",
-    "portfolio": "Every building in view"
+    "portfolio": "Every building with a detected leak"
   },
   "logos": {
     "backed": "Backed by",

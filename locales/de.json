@@ -137,7 +137,7 @@
     "sensor": "Clamp-on-Sensor",
     "listening": "Hört ins Rohr hinein",
     "located": "Leck geortet: Steigleitung B, 3. OG",
-    "portfolio": "Jedes Gebäude im Blick"
+    "portfolio": "Jedes Gebäude mit erkanntem Leck"
   },
   "logos": {
     "backed": "Unterstützt von",
