@@ -850,9 +850,10 @@
     },
     "confirm": "",
     "founders": {
-      "line": "Sie sprechen mit Paul oder Marguerite, den Gründern. Dreissig Minuten, ohne Folien.",
+      "line": "Sie sprechen eine halbe Stunde mit Paul, Marguerite oder Tim darüber, was Sie brauchen.",
       "paulAlt": "Paul Beckers, Mitgründer und CEO",
-      "margueriteAlt": "Marguerite Benoist, Mitgründerin und CTO"
+      "margueriteAlt": "Marguerite Benoist, Mitgründerin und CTO",
+      "timAlt": "Tim Baumeister, Founding Engineer und Leiter Hardware und Betrieb"
     }
   },
   "imprint": {
