@@ -1,4 +1,4 @@
-/* Building types: eight tiles naming the kinds of buildings the system fits. Shown on Home and Real estate
+/* Building types: eight tiles naming the kinds of buildings the system fits. Shown on Real estate only
    (src/partials/building-types.html). Felix, 10 December 2026.
    Desktop: two rows of four. Tablet: four rows of two. */
 .bt-grid { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
@@ -16,5 +16,6 @@ body.has-reveal .bt-tile[data-reveal] { transition: opacity 600ms cubic-bezier(0
 @media (min-width: 1024px) {
   .bt-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 }
-/* On Real estate the section sits between two dark bands and keeps the page's black background. */
-.page-real-estate .bt-section { background: var(--bg-primary); }
+/* On Real estate the section keeps the page's black background. The space under the tiles matches the space above
+   the heading, counted from the end of the section before (its bottom padding plus this one's top). Felix, 10 December 2026. */
+.page-real-estate .bt-section { background: var(--bg-primary); padding-bottom: calc(var(--section) * 2.35); }
