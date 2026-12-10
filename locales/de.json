@@ -304,7 +304,8 @@
     }
   },
   "product": {
-    "h1": "Wir überwachen das Wasser in jedem Gebäude Ihres Portfolios. Erkennen wir ein Leck, erhält Ihr Team einen klaren Ort für die Reparatur.",
+    "h1": "Wissen, wo das Leck ist.",
+    "lead": "Wir überwachen das Wasser in jedem Gebäude Ihres Portfolios. Erkennen wir ein Leck, erhält Ihr Team einen klaren Ort für die Reparatur.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on-Sensor",
