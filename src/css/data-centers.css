@@ -202,3 +202,6 @@ body.has-reveal .pin-on .dc-band-section [data-reveal] { opacity: 1; transform: 
 /* drawing labels stay at least 12px on screen */
 .dc-vis .chart-text, .dc-vis .chart-text-strong { font-size: 13.5px; }
 .vis-bridge .vi-text, .vis-bridge .vi-text-muted { font-size: 14px; }
+
+/* From residential risers to liquid cooling: same grey as the band above (Felix, 10 December 2026). */
+.dc-bridge { background: #111214; border-top: 1px solid rgba(255, 255, 255, 0.06); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
