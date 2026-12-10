@@ -70,6 +70,7 @@ These come from Felix, the team review on 13 November 2026, and the company inst
   - 25+ buildings live
   - 2 minutes per sensor (was 30 seconds until 8 December 2026, changed by Felix and Marguerite)
   - Same day to localize a leak, instead of weeks or months
+  - Leaks detected weeks earlier than the tenant notices them (Felix, 10 December 2026, home proof strip, replaces "Same day" there)
   - $89k to $2k per leak event, in simulations. The German site shows it in euros as 76.000 € to 1.700 € (converted at about 0.86 € per dollar, Felix, 10 December 2026)
   - Market figures with their source, by region (Felix, 2 December 2026, from the KPI files of 25 November). English site, US figures: $89k average US commercial water claim (NAIOP), +55% insurance cost per US apartment 2021 to 2024 (NAA). German site, German figures: 5,18 Mrd. € tap-water claims 2025 and 4.669 € average claim 2025 (GDV). No Swiss figure is used, because no national Swiss statistic exists.
 - **Headline:** "The first leak detection for large portfolios." with "Localize leaks before damage happens." under it. The team chose it.

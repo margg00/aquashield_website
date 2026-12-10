@@ -102,9 +102,9 @@
         "line": "when the leak is caught early"
       },
       {
-        "value": "Same day",
-        "label": "Time to localize a leak",
-        "line": "instead of weeks or months"
+        "value": "Weeks earlier",
+        "label": "Leak detection",
+        "line": "than the tenant notices it"
       },
       {
         "value": "2 min",
@@ -114,7 +114,7 @@
       {
         "value": "200+",
         "label": "Sensors installed",
-        "line": "in Europe and the US",
+        "line": "in Europe and the\u00a0US",
         "count": true
       }
     ]

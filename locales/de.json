@@ -102,9 +102,9 @@
         "line": "wenn das Leck früh erkannt wird"
       },
       {
-        "value": "Am selben Tag",
-        "label": "Zeit bis zur Ortung eines Lecks",
-        "line": "statt Wochen oder Monaten"
+        "value": "Wochen früher",
+        "label": "Leckerkennung",
+        "line": "als der Mieter es bemerkt"
       },
       {
         "value": "2 min",

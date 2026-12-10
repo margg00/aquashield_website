@@ -515,7 +515,7 @@ body.nav-open { overflow: hidden; }
    --e1 to --e4 are each value's width in em (measured).
    Top labels stay on one line and bottom lines take at most two (Felix, 10 December 2026).
    --f3 and --f4 are the narrowest widths at which cells 3 and 4 still do that (measured). */
-.proof-cells { --e1: 5.45; --e2: 4.58; --e3: 2.58; --e4: 2.48; --f3: 116px; --f4: 144px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; }
+.proof-cells { --e1: 5.45; --e2: 6.30; --e3: 2.58; --e4: 2.48; --f3: 116px; --f4: 144px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; }
 .proof-strip > .container { container-type: inline-size; }
 :lang(de) .proof-cells, :lang(fr) .proof-cells { --e1: 9.05; --e2: 6.89; --f3: 142px; --f4: 178px; }
 .proof-cells { --proof-cap: clamp(2.4rem, 1.4rem + 2.6vw, 3.6rem); --proof-size: min(var(--proof-cap), calc(100cqi / var(--e1)), calc(100cqi / var(--e2)), calc((50cqi - 16px) / var(--e3)), calc((50cqi - 16px) / var(--e4))); }

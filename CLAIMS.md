@@ -30,6 +30,8 @@
 
 **10 Dec 2026 (Felix), sensors:** the home proof strip now reads "200+" sensors installed instead of "100+", in English and German. Felix changed the figure in a preview comment. `llms.txt` follows the strip. Four blog posts still say "100+" until Felix says to update them.
 
+**10 Dec 2026 (Felix), detection:** the second cell of the home proof strip now tells "we detect it weeks before the tenant does": "Weeks earlier, than the tenant notices it" (German: "Wochen früher, als der Mieter es bemerkt"). It replaces "Same day to localize a leak". Felix asked for this story in a preview comment. "Same day" stays where it appears elsewhere.
+
 **3 Dec 2026 (Felix):** the premium discount model and all pilot wording are off the site. The Insurance page and the insurer post list four ways to work together (insurer-subsidized hardware, bundled rider, risk data, claims response). Where the post said pilots are running, it now says AquaShield is live in 25+ buildings with owners in Europe and the US. Reason: no premium promise and no pilot language on the site.
 
 **2 Dec 2026 (Felix):** market figures are now regional, taken from the public KPI files of 25 Nov 2026. The French site is removed.
