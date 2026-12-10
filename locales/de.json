@@ -547,7 +547,7 @@
   },
   "dataCenters": {
     "eyebrow": "Leckageerkennung für Flüssigkeitskühlung",
-    "h1": "Das Leck finden, bevor ein Ausfall eintritt.",
+    "h1": "Lecks finden, bevor ein Ausfall passiert.",
     "lead": "Für Betriebsverantwortliche mit Flüssigkeitskühlung, bei denen der Ausfall die eigentlichen Kosten verursacht.",
     "visual": {
       "alt": "Diagramm: eine Reihe flüssigkeitsgekühlter Racks an einem Kühlkreislauf, ein Clamp-on-Durchflusssensor an jedem Rack-Abzweig, ein Abzweig mit einer Durchflussabweichung.",
@@ -773,16 +773,21 @@
       "button": "Stell dich vor"
     },
     "mapLink": "In Google Maps öffnen",
+    "mapShow": "Karte anzeigen",
+    "mapNote": "Lädt Google Maps",
+    "mapTitle": "Karte unseres Büros in",
     "offices": [
       {
         "city": "San Francisco",
         "line": "500 Sansome Street, San Francisco, CA 94111",
-        "map": "https://www.google.com/maps/search/?api=1&query=500+Sansome+Street+San+Francisco+CA+94111"
+        "map": "https://www.google.com/maps/search/?api=1&query=500+Sansome+Street+San+Francisco+CA+94111",
+        "embed": "https://maps.google.com/maps?q=500+Sansome+Street+San+Francisco+CA+94111&z=15&output=embed"
       },
       {
         "city": "Zürich",
         "line": "Technoparkstrasse 1, 8005 Zürich, Schweiz",
-        "map": "https://www.google.com/maps/search/?api=1&query=Technoparkstrasse+1+8005+Zurich"
+        "map": "https://www.google.com/maps/search/?api=1&query=Technoparkstrasse+1+8005+Zurich",
+        "embed": "https://maps.google.com/maps?q=Technoparkstrasse+1+8005+Zurich&z=15&output=embed"
       }
     ],
     "field": {

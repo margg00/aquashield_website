@@ -897,6 +897,22 @@
     }, { rootMargin: "-40% 0px -40% 0px" });
     snapTiles.forEach(function (el) { lo.observe(el); });
   }
+  // ---------- Office maps: load Google Maps only after a click ----------
+  document.querySelectorAll("[data-map]").forEach(function (box) {
+    var btn = box.querySelector(".team-map-load");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = box.getAttribute("data-map");
+      f.title = box.getAttribute("data-map-title") || "Map";
+      f.referrerPolicy = "no-referrer-when-downgrade";
+      box.classList.add("is-map");
+      box.innerHTML = "";
+      box.appendChild(f);
+      f.focus();
+    });
+  });
+
   // ---------- Portfolio video: swap the drawing for the YouTube player (privacy mode) only after a click ----------
   document.querySelectorAll("[data-yt]").forEach(function (box) {
     var btn = box.querySelector(".pf-play");

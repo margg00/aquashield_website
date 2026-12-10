@@ -19,7 +19,7 @@ Responsible for this processing are:
 
 - This website sets no cookies. It runs no analytics and no advertising trackers.
 - We receive personal data only when you give it to us: in the contact form, in the booking calendar, by email, or as a customer.
-- Content from other companies (the booking calendar and the video) loads only after you click it.
+- Content from other companies (the booking calendar, the video and the office maps) loads only after you click it.
 - We do not sell personal data.
 
 ## 3. Which data we handle, and why
@@ -49,6 +49,12 @@ Purpose: to schedule the call you asked for. Legal basis: Art. 6(1)(b) and Art. 
 The video on the home page comes from YouTube and is embedded in privacy-enhanced mode. Nothing is loaded from YouTube until you press play. When you do, YouTube, a service of Google, receives your IP address and technical data and may store data on your device.
 
 Legal basis: your choice to play the video, Art. 6(1)(a) GDPR.
+
+### Map
+
+The Team page can show our office addresses on a map from Google Maps. Nothing is loaded from Google until you click "Show map". When you do, Google receives your IP address and technical data and may store data on your device.
+
+Legal basis: your choice to show the map, Art. 6(1)(a) GDPR.
 
 ### Email and LinkedIn
 
@@ -82,6 +88,7 @@ We use service providers that handle data for us. For this website they are:
 | Contact form | Formspree, Inc., United States ([privacy policy](https://formspree.io/legal/privacy-policy/)) | The content of the form | When you send the form |
 | Booking calendar | Calendly, LLC, United States ([privacy notice](https://calendly.com/legal/privacy-notice)) | IP address, technical data and your booking details | After you click "Pick a time" |
 | Video | Google Ireland Limited, Ireland, and Google LLC, United States ([privacy policy](https://policies.google.com/privacy)) | IP address and technical data | After you press play |
+| Map | Google Ireland Limited, Ireland, and Google LLC, United States ([privacy policy](https://policies.google.com/privacy)) | IP address and technical data | After you click "Show map" |
 
 For our services we also use providers for cloud infrastructure, messaging and email. They may use the data only to do their work for us and are bound by confidentiality and data protection agreements.
 

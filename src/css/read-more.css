@@ -2,7 +2,7 @@
    Rows with thin lines like the sector list on Home. Only the links react to the pointer. */
 .read-more { padding-block: clamp(40px, 5vw, 64px); }
 /* After a plain dark section the row uses that section's bottom space. Before the FAQ it shares the space above the questions. */
-.section:not(.section-alt):not(.anchor-band) + .read-more { padding-top: 0; }
+.section:not(.section-alt):not(.anchor-band):not(.dc-bridge) + .read-more { padding-top: 0; }
 .read-more + .section-faq { padding-top: calc(var(--section) * 0.5); }
 .read-more-title { margin: 0 0 16px; color: var(--text-muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase; }
 .read-more-list { display: grid; list-style: none; margin: 0; padding: 0; }

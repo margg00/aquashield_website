@@ -19,7 +19,7 @@ Verantwortlich für diese Bearbeitung sind:
 
 - Diese Website setzt keine Cookies. Sie nutzt keine Analyse-Tools und keine Werbe-Tracker.
 - Wir erhalten Personendaten nur, wenn Sie sie uns geben: im Kontaktformular, im Buchungskalender, per E-Mail oder als Kunde.
-- Inhalte anderer Unternehmen (der Buchungskalender und das Video) werden erst geladen, wenn Sie sie anklicken.
+- Inhalte anderer Unternehmen (der Buchungskalender, das Video und die Karten unserer Büros) werden erst geladen, wenn Sie sie anklicken.
 - Wir verkaufen keine Personendaten.
 
 ## 3. Welche Daten wir bearbeiten und wozu
@@ -49,6 +49,12 @@ Zweck: den von Ihnen gewünschten Termin zu vereinbaren. Rechtsgrundlage: Art. 6
 Das Video auf der Startseite stammt von YouTube und ist im erweiterten Datenschutzmodus eingebunden. Von YouTube wird nichts geladen, bevor Sie auf Abspielen klicken. Danach erhält YouTube, ein Dienst von Google, Ihre IP-Adresse und technische Daten und kann Daten auf Ihrem Gerät speichern.
 
 Rechtsgrundlage: Ihre Entscheidung, das Video abzuspielen, Art. 6 Abs. 1 lit. a DSGVO.
+
+### Karte
+
+Die Team-Seite kann unsere Büroadressen auf einer Karte von Google Maps zeigen. Von Google wird nichts geladen, bevor Sie auf «Karte anzeigen» klicken. Danach erhält Google Ihre IP-Adresse und technische Daten und kann Daten auf Ihrem Gerät speichern.
+
+Rechtsgrundlage: Ihre Entscheidung, die Karte anzuzeigen, Art. 6 Abs. 1 lit. a DSGVO.
 
 ### E-Mail und LinkedIn
 
@@ -82,6 +88,7 @@ Wir setzen Dienstleister ein, die Daten für uns bearbeiten. Für diese Website 
 | Kontaktformular | Formspree, Inc., USA ([Datenschutzerklärung](https://formspree.io/legal/privacy-policy/)) | Den Inhalt des Formulars | Wenn Sie das Formular absenden |
 | Buchungskalender | Calendly, LLC, USA ([Datenschutzerklärung](https://calendly.com/legal/privacy-notice)) | IP-Adresse, technische Daten und Ihre Buchungsangaben | Nach dem Klick auf «Termin wählen» |
 | Video | Google Ireland Limited, Irland, und Google LLC, USA ([Datenschutzerklärung](https://policies.google.com/privacy)) | IP-Adresse und technische Daten | Nach dem Klick auf Abspielen |
+| Karte | Google Ireland Limited, Irland, und Google LLC, USA ([Datenschutzerklärung](https://policies.google.com/privacy)) | IP-Adresse und technische Daten | Nach dem Klick auf «Karte anzeigen» |
 
 Für unsere Dienste setzen wir ausserdem Anbieter für Cloud-Infrastruktur, Nachrichtenversand und E-Mail ein. Sie dürfen die Daten nur für ihre Arbeit für uns verwenden und sind durch Vertraulichkeits- und Datenschutzvereinbarungen gebunden.
 

@@ -183,7 +183,7 @@
         <p class="cta-line">{{team.final.line}}</p>
         <a class="btn btn-primary btn-lg" href="mailto:{{cta.email}}?subject=Joining%20AquaShield">{{team.final.button}}</a>
         <ul class="team-offices">
-{{#each team.offices}}          <li><strong>{{city}}</strong><span>{{line}}</span><a class="team-map" href="{{map}}" target="_blank" rel="noopener">{{team.mapLink}}</a></li>
+{{#each team.offices}}          <li><strong>{{city}}</strong><span>{{line}}</span><div class="team-mapbox" data-map="{{embed}}" data-map-title="{{team.mapTitle}} {{city}}"><button type="button" class="team-map-load">{{team.mapShow}}</button><span class="team-map-note">{{team.mapNote}}</span></div><a class="team-map" href="{{map}}" target="_blank" rel="noopener">{{team.mapLink}}</a></li>
 {{/each}}        </ul>
       </div>
     </section>

@@ -720,7 +720,7 @@
           "RWTH Aachen",
           "Tsinghua"
         ],
-        "line": "Runs hardware and installs every site we go live on."
+        "line": "Runs hardware and installs every site we go live in."
       },
       {
         "id": "neil-cecchi",
@@ -771,16 +771,21 @@
       "button": "Introduce yourself"
     },
     "mapLink": "Open in Google Maps",
+    "mapShow": "Show map",
+    "mapNote": "Loads Google Maps",
+    "mapTitle": "Map of our office in",
     "offices": [
       {
         "city": "San Francisco",
         "line": "500 Sansome Street, San Francisco, CA 94111",
-        "map": "https://www.google.com/maps/search/?api=1&query=500+Sansome+Street+San+Francisco+CA+94111"
+        "map": "https://www.google.com/maps/search/?api=1&query=500+Sansome+Street+San+Francisco+CA+94111",
+        "embed": "https://maps.google.com/maps?q=500+Sansome+Street+San+Francisco+CA+94111&z=15&output=embed"
       },
       {
         "city": "Zurich",
         "line": "Technoparkstrasse 1, 8005 Zurich, Switzerland",
-        "map": "https://www.google.com/maps/search/?api=1&query=Technoparkstrasse+1+8005+Zurich"
+        "map": "https://www.google.com/maps/search/?api=1&query=Technoparkstrasse+1+8005+Zurich",
+        "embed": "https://maps.google.com/maps?q=Technoparkstrasse+1+8005+Zurich&z=15&output=embed"
       }
     ],
     "field": {
