@@ -4,7 +4,7 @@
         <div class="faq">
 {{#each page.faq}}          <details class="faq-item">
             <summary>{{q}}</summary>
-            <p>{{a}}</p>
+            <p>{{a}}{{#if bookLink}} <a href="{{urls.book-a-call}}">{{bookLink}}</a>{{/if}}</p>
           </details>
 {{/each}}        </div>
       </div>

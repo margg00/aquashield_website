@@ -369,7 +369,8 @@
       },
       {
         "q": "What does it cost?",
-        "a": "Priced per building and measuring point, a fraction of one claim. We quote from your plumbing plan."
+        "a": "Priced per building and measuring point, a fraction of one claim. We quote from your plumbing plan.",
+        "bookLink": "Book a call for a quote."
       }
     ],
     "twinModel": {

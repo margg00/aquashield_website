@@ -370,7 +370,8 @@
       },
       {
         "q": "Was kostet es?",
-        "a": "Preis pro Gebäude und Messstelle, ein Bruchteil eines Schadenfalls. Wir machen ein Angebot anhand Ihres Leitungsplans."
+        "a": "Preis pro Gebäude und Messstelle, ein Bruchteil eines Schadenfalls. Wir machen ein Angebot anhand Ihres Leitungsplans.",
+        "bookLink": "Gespräch für ein Angebot buchen."
       }
     ],
     "twinModel": {
