@@ -136,7 +136,7 @@
     "riser": "Steigleitung B",
     "floor": "3. OG",
     "sensor": "Clamp-on-Sensor",
-    "listening": "Hört ins Rohr hinein",
+    "listening": "Analysiert den Durchfluss im Rohr",
     "located": "Leck geortet: Steigleitung B, 3. OG",
     "monitored": "Jedes überwachte Gebäude",
     "portfolio": "Jedes Gebäude mit erkanntem Leck"

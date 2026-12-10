@@ -136,7 +136,7 @@
     "riser": "Riser B",
     "floor": "floor 3",
     "sensor": "Clamp-on sensor",
-    "listening": "Listening inside the pipe",
+    "listening": "Analyzing the flow of the pipe",
     "located": "Leak located: riser B, floor 3",
     "monitored": "Every monitored building",
     "portfolio": "Every building with a detected leak"
