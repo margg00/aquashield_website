@@ -10,6 +10,6 @@
             <p class="snap-source">{{common.source}}: {{#if sourceUrl}}<a class="source-link" href="{{sourceUrl}}" target="_blank" rel="noopener">{{source}}</a>{{/if}}{{#unless sourceUrl}}{{source}}{{/unless}}</p>
           </li>
 {{/each}}        </ul>
-        <p class="snap-note">{{snapshot.note}}</p>
-      </div>
+{{#if snapshot.note}}        <p class="snap-note">{{snapshot.note}}</p>
+{{/if}}      </div>
     </section>

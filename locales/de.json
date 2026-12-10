@@ -292,7 +292,7 @@
       "line": "Forschung mit den Facility-Teams von MIT und EPFL.",
       "team": {
         "h2": "Gebaut von Forschenden und Ingenieuren.",
-        "line": "Fachleute für Robotik und maschinelles Lernen von MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco bauen.",
+        "line": "Experten für Robotik und maschinelles Lernen von MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco bauen.",
         "link": "Das Team kennenlernen"
       }
     },
@@ -547,7 +547,7 @@
   },
   "dataCenters": {
     "eyebrow": "Leckageerkennung für Flüssigkeitskühlung",
-    "h1": "Das Leck erkennen, bevor der Ausfall eintritt.",
+    "h1": "Das Leck finden, bevor ein Ausfall eintritt.",
     "lead": "Für Betriebsverantwortliche mit Flüssigkeitskühlung, bei denen der Ausfall das eigentliche Risiko ist.",
     "visual": {
       "alt": "Diagramm: eine Reihe flüssigkeitsgekühlter Racks an einem Kühlkreislauf, ein Clamp-on-Durchflusssensor an jedem Rack-Abzweig, ein Abzweig mit einer Durchflussabweichung.",
@@ -899,7 +899,6 @@
         "label": "bis ein Leck im Schnitt entdeckt wird",
         "source": "Schultz et al., 2018"
       }
-    ],
-    "note": "Berechnung: rund 1,07 Mio. Leitungswasserschäden auf 19,2 Mio. Wohngebäudeversicherungsverträge im Jahr 2025 (GDV). Ein Vertrag entspricht einem Gebäude, die Schäden sind als unabhängig angenommen."
+    ]
   }
 }
