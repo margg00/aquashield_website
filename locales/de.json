@@ -209,7 +209,7 @@
         {
           "value": "4.669 €",
           "label": "Durchschnittlicher Leitungswasserschaden in Deutschland 2025",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherungswirtschaft, 2025",
           "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986",
           "confirm": false
         },
@@ -222,7 +222,7 @@
         {
           "value": "5,18 Mrd. €",
           "label": "Leitungswasserschäden in Deutschland 2025",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherungswirtschaft, 2025",
           "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986",
           "confirm": false
         }
@@ -405,13 +405,13 @@
         {
           "value": "4.669 €",
           "label": "Durchschnittlicher Leitungswasserschaden in Deutschland 2025",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherungswirtschaft, 2025",
           "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
         },
         {
           "value": "5,18 Mrd. €",
           "label": "Leitungswasserschäden in Deutschland 2025",
-          "source": "GDV, Gesamtverband der Deutschen Versicherer, 2025",
+          "source": "GDV, Gesamtverband der Deutschen Versicherungswirtschaft, 2025",
           "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
         }
       ],
