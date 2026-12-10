@@ -76,7 +76,7 @@ AquaShield ist durchflussbasierte Leckageerkennung für grosse Portfolios. AquaS
 2. **Erkennen.** Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Das System passt sich an den individuellen Wasserverbrauch Ihres Gebäudes an.
 3. **Orten.** Ein digitaler Zwilling der Rohrinstallation [ortet das Leck bis zur Steigleitung](/de/blog/was-bedeutet-leckortung-bis-zur-steigleitung/) und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
 
-AquaShield ist in 25+ Gebäuden in Europa und den USA im Einsatz. In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $.
+AquaShield ist in 25+ Gebäuden in Europa und den USA im Einsatz. In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €.
 
 ## Was ein grosses Gebäude braucht
 

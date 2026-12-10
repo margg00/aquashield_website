@@ -24,7 +24,7 @@ faq1a: Rechnen Sie zusammen, was Lecks Sie heute pro Jahr kosten: Reparatur, Tro
 faq2q: Zahlt nicht ohnehin die Versicherung den Wasserschaden?
 faq2a: Sie zahlt einen Teil. Der Selbstbehalt, die Arbeitszeit und jedes Ereignis unter dem Selbstbehalt bleiben beim Eigentümer.
 faq3q: Was spart frühe Leckageerkennung pro Leck?
-faq3a: In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $. Was das für Ihr Portfolio heisst, hängt davon ab, wie viele Ereignisse Sie pro Jahr haben und welche Kostenblöcke sie treffen.
+faq3a: In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €. Was das für Ihr Portfolio heisst, hängt davon ab, wie viele Ereignisse Sie pro Jahr haben und welche Kostenblöcke sie treffen.
 faq4q: Welche Gebäude kommen zuerst?
 faq4a: Die Gebäude, in denen Wasserschäden Sie bisher am meisten gekostet haben. Dort sind die Kostenblöcke am grössten, und dort zeigt der erste Alarm, was Ihnen das System wert ist.
 ---
@@ -55,7 +55,7 @@ Ein Leck wird im Schnitt erst nach 29 Tagen entdeckt (Schultz et al., 2018). In 
 
 Frühe Erkennung verkürzt diese Zeit. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
 
-In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $. Wie sich ein einzelner Schaden zusammensetzt, steht in [Was kostet ein Leitungswasserschaden](/de/blog/was-kostet-ein-leitungswasserschaden/).
+In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €. Wie sich ein einzelner Schaden zusammensetzt, steht in [Was kostet ein Leitungswasserschaden](/de/blog/was-kostet-ein-leitungswasserschaden/).
 
 ## Die Zahlen für Ihre eigene Rechnung
 

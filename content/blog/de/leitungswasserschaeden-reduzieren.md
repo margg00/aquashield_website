@@ -73,7 +73,7 @@ Die Schäden, bei denen das Wasser lange läuft, beginnen woanders, als langsame
 
 Sensoren an Steigleitungen und Versorgungsleitungen messen den Durchfluss rund um die Uhr. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den individuellen Wasserverbrauch des Gebäudes an.
 
-Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten. Das ist der Hebel, der auf die Schadendauer wirkt. In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $.
+Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten. Das ist der Hebel, der auf die Schadendauer wirkt. In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €.
 
 ## Was es in den versicherten Gebäuden braucht
 

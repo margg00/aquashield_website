@@ -69,7 +69,7 @@ Ohne Ortsangabe beginnt das Team beim Fleck und verfolgt das Wasser zurück. Was
 
 Die hydraulischen Modelle von AquaShield erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den Stockwerken, die zuerst zu prüfen sind, am selben Tag statt nach Wochen oder Monaten. Schritt 2 beginnt deshalb an einem bekannten Ort. Lesen Sie mehr in [Was bedeutet Leckortung bis zur Steigleitung](/de/blog/was-bedeutet-leckortung-bis-zur-steigleitung/).
 
-In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $.
+In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €.
 
 ## Nach dem Abschluss
 

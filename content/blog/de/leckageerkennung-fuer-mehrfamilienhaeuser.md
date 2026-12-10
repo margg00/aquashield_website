@@ -78,7 +78,7 @@ Ein Gerät, das in die Leitung eingebaut wird, braucht jedes Mal einen Installat
 - **Ihr System.** AquaShield lässt sich in das Gebäude- oder Property-Management-System integrieren, das Sie bereits nutzen, zum Beispiel RealPage. Alarme gehen direkt dorthin.
 - **Heute im Einsatz.** AquaShield läuft in 25+ Gebäuden in Europa und den USA, mit 100+ installierten Sensoren.
 
-In unseren Simulationen sinken die Kosten pro Leckereignis von 89.000 $ auf 2.000 $.
+In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €.
 
 ## So nutzen Sie die Checkliste
 
