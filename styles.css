@@ -511,26 +511,26 @@ body.nav-open { overflow: hidden; }
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
-/* All four numbers share one size (Felix, 10 December 2026): the largest size at which the widest value still fits its column.
-   --e1 to --e4 are each value's width in em (measured), --pad the side padding of the cells. */
-.proof-cells { --e1: 5.45; --e2: 4.58; --e3: 2.58; --e4: 2.48; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; }
+/* All four numbers share one size (Felix, 10 December 2026): the largest size at which every value still fits its column.
+   --e1 to --e4 are each value's width in em (measured).
+   Top labels stay on one line and bottom lines take at most two (Felix, 10 December 2026).
+   --f3 and --f4 are the narrowest widths at which cells 3 and 4 still do that (measured). */
+.proof-cells { --e1: 5.45; --e2: 4.58; --e3: 2.58; --e4: 2.48; --f3: 116px; --f4: 144px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; }
 .proof-strip > .container { container-type: inline-size; }
-:lang(de) .proof-cells, :lang(fr) .proof-cells { --e1: 8.99; --e2: 6.89; }
-.proof-cells { --proof-cap: clamp(2.4rem, 1.4rem + 2.6vw, 3.6rem); --proof-size: min(var(--proof-cap), calc((50cqi - 16px) / var(--e1)), calc((50cqi - 16px) / var(--e2))); }
+:lang(de) .proof-cells, :lang(fr) .proof-cells { --e1: 8.99; --e2: 6.89; --f3: 142px; --f4: 178px; }
+.proof-cells { --proof-cap: clamp(2.4rem, 1.4rem + 2.6vw, 3.6rem); --proof-size: min(var(--proof-cap), calc(100cqi / var(--e1)), calc(100cqi / var(--e2)), calc((50cqi - 16px) / var(--e3)), calc((50cqi - 16px) / var(--e4))); }
 @media (max-width: 639px) { .proof-cells { --proof-cap: clamp(1.7rem, 0.9rem + 3.6vw, 2.4rem); } }
-/* German values are long, so below the desktop row the first two cells take a full row each. */
-@media (max-width: 899px) {
-  :lang(de) .proof-cells, :lang(fr) .proof-cells { --proof-size: min(var(--proof-cap), calc(100cqi / var(--e1)), calc(100cqi / var(--e2))); }
-  :lang(de) .proof-cell:nth-child(-n+2), :lang(fr) .proof-cell:nth-child(-n+2) { grid-column: 1 / -1; padding-left: 0; padding-right: 0; border-left: 0; }
-  :lang(de) .proof-cell:nth-child(2), :lang(fr) .proof-cell:nth-child(2) { border-top: 1px solid rgba(255, 255, 255, 0.08); }
-  :lang(de) .proof-cell:nth-child(3), :lang(fr) .proof-cell:nth-child(3) { padding-left: 0; padding-right: 16px; border-left: 0; }
-  :lang(de) .proof-cell:nth-child(4), :lang(fr) .proof-cell:nth-child(4) { padding-left: 16px; padding-right: 0; border-left: 1px solid rgba(255, 255, 255, 0.08); }
+/* Below the desktop row the first two cells take a full row each and the last two share one.
+   On German phones every cell takes a full row, because "Installierte Sensoren" needs the room. */
+.proof-cell { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; min-width: 0; padding: 24px 0; }
+.proof-cell:nth-child(-n+2) { grid-column: 1 / -1; }
+.proof-cell:nth-child(3) { padding-right: 16px; }
+.proof-cell:nth-child(4) { padding-left: 16px; border-left: 1px solid rgba(255, 255, 255, 0.08); }
+.proof-cell:nth-child(n+2) { border-top: 1px solid rgba(255, 255, 255, 0.08); }
+@media (max-width: 639px) {
+  :lang(de) .proof-cell:nth-child(n), :lang(fr) .proof-cell:nth-child(n) { grid-column: 1 / -1; padding-left: 0; padding-right: 0; border-left: 0; }
 }
-.proof-cell { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; min-width: 0; padding: 24px 0 24px 16px; }
-.proof-cell:nth-child(odd) { padding-left: 0; padding-right: 16px; }
-.proof-cell:nth-child(even) { border-left: 1px solid rgba(255, 255, 255, 0.08); }
-.proof-cell:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, 0.08); }
-.proof-label { align-self: end; margin: 0; color: var(--text-muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase; }
+.proof-label { align-self: end; margin: 0; white-space: nowrap; color: var(--text-muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase; }
 .proof-value { margin-top: 14px; color: #fff; font-size: var(--proof-size); font-weight: 600; letter-spacing: -0.045em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .proof-value .is-counting { color: var(--accent-light); }
 .proof-value { display: flex; align-items: flex-end; min-height: var(--proof-size); }
@@ -598,12 +598,22 @@ body.nav-open { overflow: hidden; }
 .stat:first-child .info::after, .stat:nth-child(2) .info::after { left: 0; transform: none; }
 .stat:last-child .info::after { left: auto; right: 0; transform: none; }
 
-@media (min-width: 900px) {
-  /* Each column is as wide as its value plus padding, the space left over goes evenly between the columns. */
-  .proof-cells, :lang(de) .proof-cells, :lang(fr) .proof-cells { --proof-size: min(var(--proof-cap), calc((100cqi - 168px) / (var(--e1) + var(--e2) + var(--e3) + var(--e4)))); grid-template-columns: calc(var(--e1) * var(--proof-size) + 28px) calc(var(--e2) * var(--proof-size) + 56px) calc(var(--e3) * var(--proof-size) + 56px) calc(var(--e4) * var(--proof-size) + 28px); justify-content: space-between; }
-  .proof-cell:nth-child(n) { padding: 32px 28px; border-top: 0; border-left: 1px solid rgba(255, 255, 255, 0.08); }
-  .proof-cell:first-child { padding-left: 0; border-left: 0; }
-  .proof-cell:last-child { padding-right: 0; }
+/* English fits the desktop row from 1024px, German needs 1200px. */
+@media (min-width: 1024px) {
+  /* Desktop row. Each column is as wide as its value or, for cells 3 and 4, its --f width, plus padding.
+     The size is the largest at which that row still fits, the space left over goes evenly between the columns. */
+  .proof-cells:lang(en) { --w: calc(100cqi - 168px); --proof-size: min(var(--proof-cap), calc(var(--w) / (var(--e1) + var(--e2) + var(--e3) + var(--e4))), calc((var(--w) - var(--f3)) / (var(--e1) + var(--e2) + var(--e4))), calc((var(--w) - var(--f4)) / (var(--e1) + var(--e2) + var(--e3))), calc((var(--w) - var(--f3) - var(--f4)) / (var(--e1) + var(--e2)))); grid-template-columns: calc(var(--e1) * var(--proof-size) + 28px) calc(var(--e2) * var(--proof-size) + 56px) calc(max(var(--e3) * var(--proof-size), var(--f3)) + 56px) calc(max(var(--e4) * var(--proof-size), var(--f4)) + 28px); justify-content: space-between; }
+  .proof-cells:lang(en) .proof-cell:nth-child(n) { grid-column: auto; padding: 32px 28px; border-top: 0; border-left: 1px solid rgba(255, 255, 255, 0.08); }
+  .proof-cells:lang(en) .proof-cell:first-child { padding-left: 0; border-left: 0; }
+  .proof-cells:lang(en) .proof-cell:last-child { padding-right: 0; }
+}
+@media (min-width: 1200px) {
+  /* Desktop row. Each column is as wide as its value or, for cells 3 and 4, its --f width, plus padding.
+     The size is the largest at which that row still fits, the space left over goes evenly between the columns. */
+  .proof-cells:not(:lang(en)) { --w: calc(100cqi - 168px); --proof-size: min(var(--proof-cap), calc(var(--w) / (var(--e1) + var(--e2) + var(--e3) + var(--e4))), calc((var(--w) - var(--f3)) / (var(--e1) + var(--e2) + var(--e4))), calc((var(--w) - var(--f4)) / (var(--e1) + var(--e2) + var(--e3))), calc((var(--w) - var(--f3) - var(--f4)) / (var(--e1) + var(--e2)))); grid-template-columns: calc(var(--e1) * var(--proof-size) + 28px) calc(var(--e2) * var(--proof-size) + 56px) calc(max(var(--e3) * var(--proof-size), var(--f3)) + 56px) calc(max(var(--e4) * var(--proof-size), var(--f4)) + 28px); justify-content: space-between; }
+  .proof-cells:not(:lang(en)) .proof-cell:nth-child(n) { grid-column: auto; padding: 32px 28px; border-top: 0; border-left: 1px solid rgba(255, 255, 255, 0.08); }
+  .proof-cells:not(:lang(en)) .proof-cell:first-child { padding-left: 0; border-left: 0; }
+  .proof-cells:not(:lang(en)) .proof-cell:last-child { padding-right: 0; }
 }
 
 /* ---------- Stat boxes (problem, anchors, facts) ---------- */
@@ -1210,7 +1220,7 @@ body.nav-open { overflow: hidden; }
   body.has-reveal .anchor-stat.is-playing:nth-child(2) .anchor-bar span { transition-delay: 200ms; }
 }
 .anchor-label { color: var(--text-secondary); font-size: 1.05rem; }
-.anchor-stat .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.68rem; }
+.anchor-stat .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.62rem; }
 .anchor-line { margin-top: clamp(28px, 4vw, 40px); max-width: none; font-size: clamp(1.4rem, 0.9rem + 1.75vw, 2.2rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
 /* desktop: the line fills the full width of the two boxes in one line (100cqw = container width, divisor = line length in em per language) */
 @media (min-width: 1024px) { .anchor-band .container { container-type: inline-size; } .anchor-line { font-size: calc(100cqw / 28); } :lang(de) .anchor-line { font-size: calc(100cqw / 39.85); } :lang(fr) .anchor-line { font-size: calc(100cqw / 38.1); } }
@@ -1224,7 +1234,7 @@ body.nav-open { overflow: hidden; }
 .problem-value { margin-top: 18px; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 3.4rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 :lang(de) .problem-value, :lang(fr) .problem-value { font-size: clamp(2rem, 1rem + 2vw, 2.8rem); }
 .problem-label { margin-top: 10px; color: var(--text-secondary); font-size: 1.02rem; }
-.problem-tile .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.68rem; }
+.problem-tile .stat-source { margin-top: 10px; color: var(--text-muted); font-size: 0.62rem; }
 /* A source that links to the original document. Same color as the source line, underlined. */
 .source-link { padding-block: 7px; color: inherit; text-decoration: underline; text-decoration-color: rgb(var(--accent-rgb) / 0.55); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 160ms ease, text-decoration-color 160ms ease; }
 .source-link:hover { color: var(--text-primary); text-decoration-color: currentColor; }
