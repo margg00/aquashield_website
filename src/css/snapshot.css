@@ -1,9 +1,15 @@
 /* The risk in numbers: four equal tiles, each with its source. The first tile is the headline figure. */
 .snap-grid { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
-.snap-tile { display: flex; flex-direction: column; min-width: 0; padding: 26px 22px 22px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); background: var(--bg-card); }
-.snap-feature { border-color: rgb(var(--accent-rgb) / 0.45); background: linear-gradient(180deg, rgb(var(--accent-rgb) / 0.1), var(--bg-card) 70%); }
+.snap-tile { position: relative; isolation: isolate; display: flex; flex-direction: column; min-width: 0; padding: 26px 22px 22px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); background: var(--bg-card); transition: border-color 0.35s ease; }
+/* The blue shade shows on the tile under the pointer, or on touch screens the tile in the middle of the screen (script.js sets is-lit). Felix, 10 December 2026. */
+.snap-tile::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: linear-gradient(180deg, rgb(var(--accent-rgb) / 0.1), transparent 70%); opacity: 0; transition: opacity 0.35s ease; pointer-events: none; }
+.snap-value { transition: color 0.35s ease; }
+body.has-reveal .snap-tile[data-reveal] { transition: opacity 600ms cubic-bezier(0.2, 0.7, 0.2, 1), transform 600ms cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.35s ease; }
+.snap-tile.is-lit { border-color: rgb(var(--accent-rgb) / 0.45); }
+.snap-tile.is-lit::before { opacity: 1; }
+.snap-tile.is-lit .snap-value { color: var(--accent-light); }
+@media (hover: hover) { .snap-tile:hover { border-color: rgb(var(--accent-rgb) / 0.45); } .snap-tile:hover::before { opacity: 1; } .snap-tile:hover .snap-value { color: var(--accent-light); } }
 .snap-value { margin: 0; font-size: clamp(2.2rem, 1.5rem + 2.2vw, 3.4rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; font-variant-numeric: tabular-nums; }
-.snap-feature .snap-value { color: var(--accent-light); }
 .snap-label { margin: 14px 0 0; color: var(--text-secondary); font-size: 1rem; line-height: 1.45; }
 .snap-source { margin: auto 0 0; padding-top: 16px; color: var(--text-muted); font-size: 0.78rem; line-height: 1.4; }
 .snap-note { margin: 18px 0 0; max-width: 78ch; color: var(--text-muted); font-size: 0.78rem; line-height: 1.5; }

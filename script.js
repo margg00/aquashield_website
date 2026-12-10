@@ -889,6 +889,14 @@
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.1 });
     reveals.forEach(function (el) { ro.observe(el); });
   }
+  // ---------- Risk in numbers: on touch screens, the tile in the middle of the screen lights up blue (hover does it on desktop) ----------
+  var snapTiles = document.querySelectorAll(".snap-tile");
+  if (snapTiles.length && "IntersectionObserver" in window && !window.matchMedia("(hover: hover)").matches) {
+    var lo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.classList.toggle("is-lit", en.isIntersecting); });
+    }, { rootMargin: "-40% 0px -40% 0px" });
+    snapTiles.forEach(function (el) { lo.observe(el); });
+  }
   // ---------- Portfolio video: swap the drawing for the YouTube player (privacy mode) only after a click ----------
   document.querySelectorAll("[data-yt]").forEach(function (box) {
     var btn = box.querySelector(".pf-play");
