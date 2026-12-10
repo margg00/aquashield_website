@@ -14,7 +14,7 @@
   :lang(fr) .hero .hero-copy h1 { font-size: 2.6rem; }
 }
 .hero .hero-copy .hero-sub { margin-top: 20px; max-width: 34ch; color: var(--text-secondary); }
-.hero .hero-copy .hero-sub + .hero-actions { margin-top: 32px; }
+.hero .hero-copy .hero-sub + .hero-actions { margin-top: 44px; }
 
 /* ---------- Hero scene ---------- */
 /* One 11.2 s sequence, played once, then it rests on act 3 (timeline in src/hero.js).
