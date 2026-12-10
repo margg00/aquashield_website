@@ -843,21 +843,25 @@
       {
         "title": "AquaShield AI Inc.",
         "lines": [
-          "Delaware, USA",
-          "500 Sansome Street, San Francisco, CA 94111, USA"
+          "Gesellschaft nach dem Recht von Delaware, USA",
+          "500 Sansome Street, San Francisco, CA 94111, USA",
+          "Vertreten durch: Paul Beckers, Marguerite Benoist"
         ]
       },
       {
         "title": "AquaShield AG",
         "lines": [
           "Technoparkstrasse 1",
-          "8005 Zürich, Schweiz"
+          "8005 Zürich, Schweiz",
+          "Vertreten durch: Paul Beckers",
+          "Handelsregister des Kantons Zürich, UID CHE-388.780.232"
         ]
       },
       {
         "title": "Kontakt",
         "lines": [
-          "founders@aquashieldai.com"
+          "founders@aquashieldai.com",
+          "Telefon: +41 76 689 70 43"
         ]
       }
     ],
