@@ -32,6 +32,8 @@
 
 **10 Dec 2026 (Felix), detection:** the second cell of the home proof strip now tells "we detect it weeks before the tenant does": "Weeks earlier, than the tenant notices it" (German: "Wochen früher, als der Mieter es bemerkt"). It replaces "Same day to localize a leak". Felix asked for this story in a preview comment. "Same day" stays where it appears elsewhere.
 
+**10 Dec 2026 (Felix), Y Combinator line:** the Team story card for Y Combinator now opens with one line on what YC is: the startup program behind Airbnb, Stripe and Dropbox, which accepts only a small share of applicants. These are public facts about YC, not company claims. No acceptance rate is given on purpose, since published figures vary.
+
 **3 Dec 2026 (Felix):** the premium discount model and all pilot wording are off the site. The Insurance page and the insurer post list four ways to work together (insurer-subsidized hardware, bundled rider, risk data, claims response). Where the post said pilots are running, it now says AquaShield is live in 25+ buildings with owners in Europe and the US. Reason: no premium promise and no pilot language on the site.
 
 **2 Dec 2026 (Felix):** market figures are now regional, taken from the public KPI files of 25 Nov 2026. The French site is removed.
