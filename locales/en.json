@@ -303,8 +303,7 @@
     }
   },
   "product": {
-    "h1": "What we do",
-    "lead": "We monitor the water in every building of your portfolio. When we detect a leak, your team receives a clear location for the repair.",
+    "h1": "We monitor the water in every building of your portfolio. When we detect a leak, your team receives a clear location for the repair.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on sensor",
