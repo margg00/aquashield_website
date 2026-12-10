@@ -175,6 +175,8 @@
 }
 .page-team .team-offices li { display: flex; flex-direction: column; gap: 2px; color: var(--text-muted); font-size: var(--fs-small); }
 .page-team .team-offices strong { color: var(--text-secondary); font-weight: 600; }
+.page-team .team-offices .team-map { align-self: center; margin-top: 2px; padding: 3px 0; color: var(--accent-light); text-decoration: underline; text-underline-offset: 3px; }
+.page-team .team-offices .team-map:hover { color: var(--accent); }
 @media (min-width: 1024px) and (max-width: 1199px) { .page-team .person-alumni { gap: 5px; } .page-team .person-alumni li { padding-inline: 8px; font-size: 0.72rem; } }
 
 /* Advisors: same cards as the team, shown only when team.advisors has people. */

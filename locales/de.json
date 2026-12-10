@@ -772,14 +772,17 @@
       "line": "Schreiben Sie uns, wenn Ihre Arbeit in echten Gebäuden laufen soll.",
       "button": "Stellen Sie sich vor"
     },
+    "mapLink": "In Google Maps öffnen",
     "offices": [
       {
         "city": "San Francisco",
-        "line": "500 Sansome Street, San Francisco, CA 94111"
+        "line": "500 Sansome Street, San Francisco, CA 94111",
+        "map": "https://www.google.com/maps/search/?api=1&query=500+Sansome+Street+San+Francisco+CA+94111"
       },
       {
         "city": "Zürich",
-        "line": "Technoparkstrasse 1, 8005 Zürich, Schweiz"
+        "line": "Technoparkstrasse 1, 8005 Zürich, Schweiz",
+        "map": "https://www.google.com/maps/search/?api=1&query=Technoparkstrasse+1+8005+Zurich"
       }
     ],
     "field": {
