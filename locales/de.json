@@ -822,7 +822,7 @@
     "pick": "Termin wählen",
     "pickFail": "Der Kalender konnte nicht geladen werden.",
     "pickOpen": "Buchungsseite in neuem Tab öffnen",
-    "or": "Oder schreiben Sie uns ein paar Zeilen und wir antworten mit Terminvorschlägen.",
+    "or": "Oder schreiben Sie uns ein paar Zeilen und wir melden uns innerhalb von 24\u00a0Stunden.",
     "form": {
       "name": "Name",
       "email": "Geschäftliche E-Mail",
