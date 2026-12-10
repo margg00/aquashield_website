@@ -499,27 +499,6 @@
         }
       ]
     },
-    "ways": {
-      "h2": "Four ways to work together",
-      "items": [
-        {
-          "name": "Insurer-subsidized hardware",
-          "text": "The carrier funds sensors in the insured portfolio."
-        },
-        {
-          "name": "Bundled rider",
-          "text": "Monitoring sold with the policy."
-        },
-        {
-          "name": "Risk data",
-          "text": "Live building data feeds risk scoring and renewal."
-        },
-        {
-          "name": "Claims response",
-          "text": "An alert triggers the claims process while the loss is still small."
-        }
-      ]
-    },
     "book": {
       "h2": "Start with one book of business.",
       "steps": [
@@ -529,7 +508,7 @@
         },
         {
           "name": "Pick the model",
-          "text": "We agree on one of the four models together."
+          "text": "We agree on what you need."
         },
         {
           "name": "Go live",

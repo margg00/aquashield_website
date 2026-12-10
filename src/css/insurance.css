@@ -141,11 +141,3 @@
 @keyframes ins-flash { 0% { opacity: 0; } 15% { opacity: 1; } 35% { opacity: 0.25; } 55% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes ins-halo { 0% { transform: scale(1); opacity: 0.6; } 100% { transform: scale(2); opacity: 0; } }
 
-/* ---------- Five ways: one panel, numbered rows split by hairlines, no icons ---------- */
-.ways-list { list-style: none; padding: 8px 28px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); background: #111214; }
-.ways-row { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 2px 16px; padding: 20px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
-.ways-row:last-child { border-bottom: 0; }
-.ways-num { grid-row: 1 / span 2; color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; line-height: 1.7; }
-.ways-row h3 { font-size: 1.1rem; }
-.ways-row p { color: var(--text-secondary); }
-@media (min-width: 900px) { .ways-list { padding: 8px 36px; } .ways-row { grid-template-columns: 48px minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: baseline; } .ways-num { grid-row: auto; } }

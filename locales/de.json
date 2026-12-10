@@ -501,27 +501,6 @@
         }
       ]
     },
-    "ways": {
-      "h2": "Vier Wege der Zusammenarbeit",
-      "items": [
-        {
-          "name": "Vom Versicherer finanzierte Hardware",
-          "text": "Der Versicherer finanziert die Sensoren im versicherten Portfolio."
-        },
-        {
-          "name": "Gebündelter Zusatzbaustein",
-          "text": "Die Überwachung wird mit der Police verkauft."
-        },
-        {
-          "name": "Risikodaten",
-          "text": "Live-Gebäudedaten fliessen in Risikoscoring und Erneuerung ein."
-        },
-        {
-          "name": "Schadenreaktion",
-          "text": "Ein Alarm startet den Schadenprozess, solange der Schaden noch klein ist."
-        }
-      ]
-    },
     "book": {
       "h2": "Beginnen Sie mit einem Bestand.",
       "steps": [
@@ -531,7 +510,7 @@
         },
         {
           "name": "Modell wählen",
-          "text": "Wir einigen uns gemeinsam auf eines der vier Modelle."
+          "text": "Wir einigen uns darauf, was Sie brauchen."
         },
         {
           "name": "Live gehen",
