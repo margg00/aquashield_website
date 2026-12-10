@@ -91,7 +91,11 @@
    act 1 the pipe (0 to 2.8 s), act 2 the building (3.6 to 8.6 s), act 3 the portfolio (from 9.3 s, stays). */
 .hx-status .hs { opacity: 0; }
 .hx-status .hx-s3 { opacity: 1; }
-.hx-status .hx-s2 i, .hx-status .hx-s3 i { background: var(--anomaly); box-shadow: 0 0 0 3px rgb(var(--anomaly-rgb) / 0.2); }
+/* Act 3 shows two items, blue for every monitored building, orange for the one with a leak. It sits in the flow so the line can wrap to two rows on phones. */
+.hx-status { height: auto; min-height: 1.5em; }
+.hx-status .hx-s3 { position: relative; display: flex; flex-wrap: wrap; gap: 6px 22px; white-space: normal; }
+.hx-s3-item { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; }
+.hx-status .hx-s2 i, .hx-status .hx-s3-leak i { background: var(--anomaly); box-shadow: 0 0 0 3px rgb(var(--anomaly-rgb) / 0.2); }
 
 /* The static twin on the Product and Team pages */
 .hx-static .hx-pulse-2 { opacity: 0; }

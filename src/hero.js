@@ -338,7 +338,7 @@ module.exports = function heroBuildingSvg(t, opts) {
   const status = `<p class="hero-status hx-status" aria-hidden="true">` +
     `<span class="hs hx-s1"><i></i>${escapeHtml(b.listening)}</span>` +
     `<span class="hs hx-s2"><i></i>${escapeHtml(b.located)}</span>` +
-    `<span class="hs hx-s3"><i></i>${escapeHtml(b.portfolio)}</span>` +
+    `<span class="hs hx-s3"><span class="hx-s3-item"><i></i>${escapeHtml(b.monitored)}</span><span class="hx-s3-item hx-s3-leak"><i></i>${escapeHtml(b.portfolio)}</span></span>` +
     `</p>`;
 
   return style + svg + status;
