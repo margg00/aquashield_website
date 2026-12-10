@@ -740,27 +740,15 @@
           "University of Texas"
         ],
         "line": "Entwickelt die gesamte AquaShield-Software, von Sensordaten und Cloud-Systemen bis zu KI-gestützten Auswertungen und Alarmen."
-      },
-      {
-        "id": "jacques-raffaeli",
-        "name": "Jacques Raffaeli",
-        "role": "Praktikant Maschinenbau",
-        "alumni": [
-          "EPFL"
-        ],
-        "line": "Baut die hydraulische Testbank."
-      },
-      {
-        "id": "felix-leupold",
-        "name": "Felix Leupold",
-        "role": "Founder's Associate, Praktikant",
-        "alumni": [
-          "Zeppelin Universität",
-          "Peking University"
-        ],
-        "line": "Treibt Go-to-Market und den Vertriebsprozess voran."
       }
     ],
+    "intern": {
+      "name": "Unsere Interns",
+      "role": "Das könntest du sein",
+      "line": "Interns übernehmen ab der ersten Woche echte Aufgaben, in Hardware, Software und Vertrieb.",
+      "apply": "Jetzt bewerben",
+      "subject": "Bewerbung%20Praktikum"
+    },
     "advisorsTitle": "Beirat",
     "advisors": [],
     "backing": {

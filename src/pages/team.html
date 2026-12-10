@@ -60,7 +60,58 @@
       </div>
     </section>
 
-    <section class="section team-spirit" aria-labelledby="spirit-title">
+{{#if media.field}}    <section class="section field-section" aria-labelledby="field-title">
+      <div class="container">
+        <h2 id="field-title" class="field-title">{{team.field.h2}}</h2>
+        <ul class="field-gallery">
+{{#each media.field}}          <li class="field-item" data-reveal>
+            <figure>
+              <img src="{{src}}" alt="{{caption}}" width="{{width}}" height="{{height}}" loading="lazy" decoding="async">
+              <figcaption>{{caption}}</figcaption>
+            </figure>
+          </li>
+{{/each}}        </ul>
+      </div>
+    </section>
+
+{{/if}}    <section class="section team-people" aria-labelledby="people-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="people-title">{{team.peopleTitle}}</h2>
+        </div>
+        <ul class="people">
+{{#each team.people}}          <li class="person" id="{{id}}" data-reveal>
+            {{#if photo}}<span class="person-avatar has-photo"><img src="{{base}}assets/img/team/people/{{id}}.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span>{{/if}}{{#unless photo}}<span class="person-avatar" aria-hidden="true">{{initials}}</span>{{/unless}}
+            <h3>{{name}}</h3>
+            <p class="person-role">{{role}}</p>
+            {{#if alumni}}<ul class="person-alumni">
+{{#each alumni}}              <li>{{this}}</li>
+{{/each}}            </ul>{{/if}}
+            {{#if line}}<p class="person-line">{{line}}</p>{{/if}}
+          </li>
+{{/each}}          <li class="person person-open" id="interns" data-reveal>
+            <span class="person-avatar person-avatar-empty" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="25" r="10"/><path d="M13 56c2.5-10.5 10-16 19-16s16.5 5.5 19 16"/></svg></span>
+            <h3>{{team.intern.name}}</h3>
+            <p class="person-role">{{team.intern.role}}</p>
+            <p class="person-line">{{team.intern.line}}</p>
+            <a class="person-apply" href="mailto:{{cta.email}}?subject={{team.intern.subject}}">{{team.intern.apply}} <span aria-hidden="true">&rarr;</span></a>
+          </li>
+        </ul>
+{{#if team.advisors}}        <div class="section-head advisors-head">
+          <h2 id="advisors-title">{{team.advisorsTitle}}</h2>
+        </div>
+        <ul class="people advisors" aria-labelledby="advisors-title">
+{{#each team.advisors}}          <li class="person" id="{{id}}" data-reveal>
+            {{#if photo}}<span class="person-avatar has-photo"><img src="{{base}}assets/img/team/people/{{id}}.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span>{{/if}}{{#unless photo}}<span class="person-avatar" aria-hidden="true">{{initials}}</span>{{/unless}}
+            <h3>{{name}}</h3>
+            <p class="person-role">{{role}}</p>
+            {{#if line}}<p class="person-line">{{line}}</p>{{/if}}
+          </li>
+{{/each}}        </ul>
+{{/if}}      </div>
+    </section>
+
+    <section class="section section-alt team-spirit" aria-labelledby="spirit-title">
       <div class="container">
         <div class="section-head">
           <h2 id="spirit-title">{{team.spirit.h2}}</h2>
@@ -124,50 +175,6 @@
         </div>
         <p class="work-line" data-reveal>{{team.work.line}}</p>
       </div>
-    </section>
-
-{{#if media.field}}    <section class="section field-section" aria-labelledby="field-title">
-      <div class="container">
-        <h2 id="field-title" class="field-title">{{team.field.h2}}</h2>
-        <ul class="field-gallery">
-{{#each media.field}}          <li class="field-item" data-reveal>
-            <figure>
-              <img src="{{src}}" alt="{{caption}}" width="{{width}}" height="{{height}}" loading="lazy" decoding="async">
-              <figcaption>{{caption}}</figcaption>
-            </figure>
-          </li>
-{{/each}}        </ul>
-      </div>
-    </section>
-
-{{/if}}    <section class="section section-alt team-people" aria-labelledby="people-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="people-title">{{team.peopleTitle}}</h2>
-        </div>
-        <ul class="people">
-{{#each team.people}}          <li class="person" id="{{id}}" data-reveal>
-            {{#if photo}}<span class="person-avatar has-photo"><img src="{{base}}assets/img/team/people/{{id}}.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span>{{/if}}{{#unless photo}}<span class="person-avatar" aria-hidden="true">{{initials}}</span>{{/unless}}
-            <h3>{{name}}</h3>
-            <p class="person-role">{{role}}</p>
-            {{#if alumni}}<ul class="person-alumni">
-{{#each alumni}}              <li>{{this}}</li>
-{{/each}}            </ul>{{/if}}
-            {{#if line}}<p class="person-line">{{line}}</p>{{/if}}
-          </li>
-{{/each}}        </ul>
-{{#if team.advisors}}        <div class="section-head advisors-head">
-          <h2 id="advisors-title">{{team.advisorsTitle}}</h2>
-        </div>
-        <ul class="people advisors" aria-labelledby="advisors-title">
-{{#each team.advisors}}          <li class="person" id="{{id}}" data-reveal>
-            {{#if photo}}<span class="person-avatar has-photo"><img src="{{base}}assets/img/team/people/{{id}}.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span>{{/if}}{{#unless photo}}<span class="person-avatar" aria-hidden="true">{{initials}}</span>{{/unless}}
-            <h3>{{name}}</h3>
-            <p class="person-role">{{role}}</p>
-            {{#if line}}<p class="person-line">{{line}}</p>{{/if}}
-          </li>
-{{/each}}        </ul>
-{{/if}}      </div>
     </section>
 
     <section class="section section-tight team-backing" aria-label="{{logos.backed}}">

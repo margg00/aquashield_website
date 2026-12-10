@@ -738,27 +738,15 @@
           "University of Texas"
         ],
         "line": "Builds AquaShield’s software end to end, from sensor data and cloud systems to AI-powered insights and alerts."
-      },
-      {
-        "id": "jacques-raffaeli",
-        "name": "Jacques Raffaeli",
-        "role": "Mechanical Engineering Intern",
-        "alumni": [
-          "EPFL"
-        ],
-        "line": "Builds the hydraulic test bench."
-      },
-      {
-        "id": "felix-leupold",
-        "name": "Felix Leupold",
-        "role": "Founder's Associate Intern",
-        "alumni": [
-          "Zeppelin University",
-          "Peking University"
-        ],
-        "line": "Drives go-to-market and the sales motion."
       }
     ],
+    "intern": {
+      "name": "Our interns",
+      "role": "This could be you",
+      "line": "Interns own real work from the first week, in hardware, software and sales.",
+      "apply": "Apply now",
+      "subject": "Internship%20application"
+    },
     "advisorsTitle": "Advisors",
     "advisors": [],
     "backing": {
