@@ -1,3 +1,5 @@
 /* Real estate page: the tenant story section and the number band below it both sit on plain black. */
 .page-real-estate .re-black { background: var(--bg-primary); }
 .page-real-estate .re-black .anchor-bg { background: var(--bg-primary); }
+/* "From plan to first alert": more room above and below than a standard section */
+.page-real-estate .re-path { padding-block: calc(var(--section) * 1.35); }
