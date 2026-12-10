@@ -141,3 +141,6 @@
 @keyframes ins-flash { 0% { opacity: 0; } 15% { opacity: 1; } 35% { opacity: 0.25; } 55% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes ins-halo { 0% { transform: scale(1); opacity: 0.6; } 100% { transform: scale(2); opacity: 0; } }
 
+
+/* Start with one book of business: same grey as the claim-timeline band above (Felix, 10 December 2026). */
+.page-insurance .section-alt:has(> .ins-book) { background: #111214; }
