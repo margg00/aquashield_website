@@ -55,7 +55,7 @@ Template syntax: `{{key}}` escaped text, `{{{key}}}` raw HTML, `{{> partial}}`, 
 
 These come from Felix, the team review on 13 November 2026, and the company instructions.
 
-- **English is US English** ("localize", "data centers"). German uses formal "Sie" and Swiss spelling (ss, never ß).
+- **English is US English** ("localize", "data centers"). German uses formal "Sie" and Swiss spelling (ss, never ß). One exception, set by Felix on 10 December 2026: the parts of the Team page that speak to job candidates ("Join us", "What you would work on", the closing block) use the informal "du".
 - **Never an en dash or em dash, never a semicolon** in any language.
 - **Sell first.** No hedging, no self-criticism, no "pilot" or "early stage" language. Less text: two sentences per block at most.
 - **No customer or pilot names.** The only named institutions are MIT and EPFL (research), plus the backer and university logos.

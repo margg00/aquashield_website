@@ -34,13 +34,13 @@
     "sectors": "Branchen"
   },
   "cta": {
-    "label": "30-min Erstgespräch buchen",
+    "label": "30-min-Erstgespräch buchen",
     "bandLabel": "Sprechen Sie mit einem unserer Gründer!",
     "home": "Finden wir gemeinsam Ihre ideale Lösung.",
-    "realEstate": "Ein Setup, zugeschnitten auf die betrieblichen Anforderungen Ihres Portfolios.",
-    "insurance": "Erarbeiten wir gemeinsam, wie sich Leitungswasserschäden senken lassen.",
+    "realEstate": "Eine Lösung, zugeschnitten auf die betrieblichen Anforderungen Ihres Portfolios.",
+    "insurance": "Erarbeiten wir gemeinsam, wie sich Leitungswasserschäden reduzieren lassen.",
     "dataCenters": "Finden wir gemeinsam das richtige Setup für Ihren Kühlkreislauf.",
-    "fallback": "Oder per E-Mail",
+    "fallback": "Oder per E-Mail an",
     "email": "founders@aquashieldai.com",
     "titles": {
       "home": "Das nächste Leck früh erkennen.",
@@ -49,10 +49,10 @@
       "dataCenters": "Das nächste Leck vor dem Ausfall erkennen."
     },
     "closing": {
-      "home": "Dreissig Minuten mit einem Gründer, über Ihre Gebäude.",
-      "realEstate": "Dreissig Minuten mit einem Gründer, über Ihr Portfolio.",
-      "insurance": "Dreissig Minuten mit einem Gründer, über Ihren Bestand.",
-      "dataCenters": "Dreissig Minuten mit einem Gründer, über Ihren Kühlkreislauf."
+      "home": "Dreissig Minuten mit einem Gründer rund um Ihre Gebäude.",
+      "realEstate": "Dreissig Minuten mit einem Gründer rund um Ihr Portfolio.",
+      "insurance": "Dreissig Minuten mit einem Gründer rund um Ihren Bestand.",
+      "dataCenters": "Dreissig Minuten mit einem Gründer rund um Ihren Kühlkreislauf."
     }
   },
   "common": {
@@ -160,15 +160,15 @@
     },
     "home": {
       "title": "AquaShield: KI-Leckageerkennung für Gebäude",
-      "description": "KI-Leckageerkennung für grosse Immobilienportfolios. AquaShield erkennt und ortet Wasserlecks mit Clamp-on-Sensoren, ohne Rohrschnitt, bis zur Steigleitung."
+      "description": "KI-Leckageerkennung für grosse Immobilienportfolios. AquaShield erkennt und ortet Wasserlecks mit Clamp-on-Sensoren ohne Rohrschnitt, bis zur Steigleitung."
     },
     "product": {
       "title": "Was wir tun: nicht-invasive Leckageerkennung | AquaShield",
-      "description": "AquaShield überwacht das Wasser in jedem Gebäude Ihres Portfolios und ortet Lecks bis zum Rohrabschnitt. Clamp-on-Sensoren, ohne Installateur und Rohrschnitt."
+      "description": "AquaShield überwacht das Wasser in jedem Ihrer Gebäude und ortet Lecks bis zum Rohrabschnitt. Clamp-on-Sensoren, ohne Installateur und ohne Rohrschnitt."
     },
     "real-estate": {
       "title": "Leckageerkennung für Immobilienportfolios | AquaShield",
-      "description": "KI-Leckageerkennung für Wohn- und Büroportfolios. Leitungswasserschäden früh erkennen, mit Clamp-on-Sensoren ohne Rohrschnitt und Ortung bis zur Steigleitung."
+      "description": "KI-Leckageerkennung für Wohn- und Büroportfolios. Leitungswasserschäden früh erkennen: Clamp-on-Sensoren ohne Rohrschnitt, Leckortung bis zur Steigleitung."
     },
     "insurance": {
       "title": "Leitungswasserschäden: Schadenhöhe senken | AquaShield",
@@ -180,15 +180,15 @@
     },
     "team": {
       "title": "Team: Forschende und Ingenieure | AquaShield",
-      "description": "Lernen Sie das AquaShield-Team kennen: Robotikforscher und Ingenieure, die in Zürich und San Francisco KI-Leckageerkennung entwickeln."
+      "description": "Das AquaShield-Team: Robotikforscher und Ingenieure, die in Zürich und San Francisco KI-Leckageerkennung entwickeln. Wir suchen Verstärkung."
     },
     "blog": {
       "title": "Blog zur Leckageerkennung | AquaShield",
       "description": "Leckageerkennung, Wasserschäden und Gebäudedaten, geschrieben vom AquaShield-Team. Ein Beitrag alle zwei Wochen."
     },
     "book-a-call": {
-      "title": "30-min Erstgespräch buchen | AquaShield",
-      "description": "Buchen Sie 30 Minuten mit den AquaShield-Gründern. Finden wir gemeinsam Ihre ideale Lösung. Keine Verpflichtung."
+      "title": "30-min-Erstgespräch buchen | AquaShield",
+      "description": "Buchen Sie ein 30-Minuten-Gespräch mit den AquaShield-Gründern. Finden wir gemeinsam Ihre ideale Lösung. Unverbindlich."
     },
     "imprint": {
       "title": "Impressum | AquaShield",
@@ -199,7 +199,7 @@
     "hero": {
       "eyebrow": "Nicht-invasive Leckageerkennung",
       "h1": "Leckagenerkennung für grosse Portfolios.",
-      "visualAlt": "Im Inneren eines Wasserrohrs sendet ein Clamp-on-Sensor Schallwellen durch die Strömung. Die Ansicht zoomt auf ein Glasgebäude, in dem Steigleitung B im 3. OG aufleuchtet, und dann auf einen Häuserblock mit überwachten Gebäuden.",
+      "visualAlt": "Blick in ein Wasserrohr: Ein Clamp-on-Sensor sendet Schallwellen durch die Strömung. Die Ansicht zoomt heraus auf ein gläsernes Gebäude, in dem Steigleitung B im 3. OG aufleuchtet, und dann auf einen Häuserblock mit überwachten Gebäuden.",
       "sub": "Lecks orten, bevor Schaden entsteht."
     },
     "problem": {
@@ -227,7 +227,7 @@
           "confirm": false
         }
       ],
-      "line": "Strom, Gas und HLK haben Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke."
+      "line": "Für Strom, Gas und HLK gibt es Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke."
     },
     "how": {
       "h2": "Vom Rohr zum Alarm in drei Schritten.",
@@ -239,13 +239,13 @@
         },
         {
           "name": "Lernen",
-          "text": "Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Das System passt sich an den spezifischen Wasserverbrauch Ihres Gebäudes an.",
-          "alt": "Eine ruhige Welle bewegt sich in einem weichen Band: der normale Rhythmus des Gebäudes."
+          "text": "Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Das System passt sich an den individuellen Wasserverbrauch Ihres Gebäudes an.",
+          "alt": "Eine ruhige Wellenlinie läuft in einem zarten Band: der normale Rhythmus des Gebäudes."
         },
         {
           "name": "Orten & Integrieren",
-          "text": "Der Defekt wird auf den Rohrabschnitt genau geortet, für eine effiziente Wartung und Reparatur. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.",
-          "alt": "Ein Glasmodell eines Hochhauses mit Steigleitungen und Sensoren. Ein Sensor wird rot, der Abschnitt der Steigleitung darüber leuchtet auf, die Stockwerke daneben werden markiert und eine Markierung fällt darauf."
+          "text": "Der Defekt wird auf den Rohrabschnitt genau geortet, damit Wartung und Reparatur effizient ablaufen. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.",
+          "alt": "Ein Glasmodell eines Hochhauses mit Steigleitungen und Sensoren. Ein Sensor wird rot, der Abschnitt der Steigleitung darüber leuchtet auf, die umliegenden Stockwerke werden markiert und eine Kartennadel setzt sich auf die Stelle."
         }
       ]
     },
@@ -259,7 +259,7 @@
         },
         {
           "name": "Versicherer",
-          "text": "Geringere Schadenhöhe und Live-Risikodaten über alle versicherten Gebäude.",
+          "text": "Geringere Schadenhöhe und Live-Risikodaten aus den versicherten Gebäuden.",
           "key": "insurance"
         },
         {
@@ -270,10 +270,10 @@
       ]
     },
     "portfolio": {
-      "h2": "Ihr ganzes Portfolio, überwacht an einem Ort.",
+      "h2": "Ihr ganzes Portfolio, zentral überwacht.",
       "line": "Starten Sie mit einem Standort und nehmen Sie Gebäude nach und nach dazu.",
       "play": "Video ansehen",
-      "videoTitle": "AquaShield Video",
+      "videoTitle": "AquaShield-Video",
       "videoAlt": "Startet nicht? Auf YouTube ansehen",
       "building": "Gebäude 14",
       "detail": "Steigleitung B · 9. bis 11. OG",
@@ -281,11 +281,11 @@
       "transcriptTitle": "Transkript des Videos lesen",
       "transcriptNote": "Das Video ist auf Englisch. Hier der gesprochene Text auf Deutsch.",
       "transcript": [
-        "Sie wissen es noch nicht, aber irgendwo in einem Ihrer Gebäude entsteht bereits ein Wasserschaden. Er beginnt klein, mit einem Riss, einem winzigen Loch. Wochen vergehen, der Schaden wächst, und wenn er sichtbar wird, ist er bereits ein sechsstelliges Ereignis.",
-        "AquaShield überwacht in Echtzeit jedes Rohr in jedem Gebäude. In dem Moment, in dem etwas zu versagen beginnt, wissen wir, wo es ist, und die Haustechnik ist bereits unterwegs.",
-        "Testen Sie in 10 Gebäuden, skalieren Sie auf Tausende. Jede Anlageklasse, jeder Gebäudetyp, eine Lösung. Schützen Sie jedes Gebäude für einen Bruchteil eines einzigen grossen Schadens."
+        "Sie wissen es noch nicht, aber irgendwo in einem Ihrer Gebäude bahnt sich bereits ein schwerer Wasserschaden an. Es beginnt klein, mit einem Riss, einem winzigen Loch. Wochen vergehen, der Schaden wächst, und wenn er sichtbar wird, ist er längst sechsstellig.",
+        "AquaShield überwacht in Echtzeit jedes Rohr in jedem Gebäude. Sobald etwas zu versagen beginnt, wissen wir, wo es ist, und die Haustechnik ist bereits unterwegs.",
+        "Testen Sie in 10 Gebäuden, skalieren Sie auf Tausende. Jede Assetklasse, jeder Gebäudetyp, eine Lösung. Schützen Sie jedes Gebäude zu einem Bruchteil der Kosten eines einzigen Grossschadens."
       ],
-      "videoDesc": "AquaShield Launch-Video: wie aus einem versteckten Leck ein sechsstelliger Wasserschaden wird und wie AquaShield jedes Gebäude überwacht und der Haustechnik den Ort nennt.",
+      "videoDesc": "AquaShield-Launch-Video: wie aus einem versteckten Leck ein sechsstelliger Wasserschaden wird, wie AquaShield jedes Gebäude überwacht und der Haustechnik den Ort nennt.",
       "videoLink": "Video auf YouTube ansehen"
     },
     "proof": {
@@ -298,26 +298,26 @@
     },
     "final": {
       "h2": "Lassen Sie Ihre ersten Gebäude überwachen.",
-      "line": "Dreissig Minuten mit einem Gründer darüber, wo Wasser Ihnen heute Sorgen macht."
+      "line": "Dreissig Minuten mit einem Gründer zu der Frage, wo Wasser Ihnen heute Sorgen macht."
     },
     "video": {
       "h2": "In zwei Minuten erklärt",
-      "label": "AquaShield Launch-Video"
+      "label": "AquaShield-Launch-Video"
     }
   },
   "product": {
     "h1": "Wir erkennen und finden Ihre Lecks.",
-    "lead": "Wir überwachen das Wasser in jedem Gebäude Ihres Portfolios. Erkennen wir ein Leck, erhält Ihr Team einen klaren Ort für die Reparatur.",
+    "lead": "Wir überwachen das Wasser in jedem Gebäude Ihres Portfolios. Erkennen wir ein Leck, erhält Ihr Team eine klare Ortsangabe für die Reparatur.",
     "hero": {
       "visual": {
         "sensor": "Clamp-on-Sensor",
         "live": "Normaler Durchfluss",
         "baseline": "Normalbereich",
         "twin": "Digitaler Zwilling",
-        "alert": "Alarm: Strang B",
+        "alert": "Alarm: Steigleitung B",
         "legendOk": "Normaler Durchfluss",
         "legendAlert": "Abweichung",
-        "alt": "Diagramm: Ein Clamp-on-Sensor an einem Rohr sendet Messwerte in ein Live-Durchflussdiagramm mit gelernter Baseline, eine Abweichung wird im digitalen Zwilling des Gebäudes verortet und als Alarm gemeldet.",
+        "alt": "Diagramm: Ein Clamp-on-Sensor an einem Rohr sendet Messwerte in ein Live-Durchflussdiagramm mit gelerntem Normalbereich, eine Abweichung wird im digitalen Zwilling des Gebäudes verortet und als Alarm gemeldet.",
         "steps": [
           "Montieren",
           "Erkennen",
@@ -337,7 +337,7 @@
     },
     "data": {
       "h2": "Jedes Gebäude überwacht, rund um die Uhr.",
-      "text": "Wir beobachten das Wasser in jedem Gebäude und lernen, wie normal dort aussieht. Sie sehen Ihr ganzes Portfolio in einer Ansicht.",
+      "text": "Wir beobachten das Wasser in jedem Gebäude und lernen, was dort normal ist. Sie sehen Ihr ganzes Portfolio in einer Ansicht.",
       "chart": {
         "baseline": "Normalbereich",
         "actual": "Live-Durchfluss"
@@ -356,11 +356,11 @@
     "faq": [
       {
         "q": "Unterbricht die Installation die Wasserversorgung?",
-        "a": "Nein. Die Sensoren werden aussen auf das Rohr geklemmt, das Wasser bleibt an."
+        "a": "Nein. Die Sensoren werden aussen an das Rohr geklemmt, das Wasser bleibt an."
       },
       {
         "q": "Wie lange dauert ein Rollout?",
-        "a": "Ein Gebäude ist an einem Tag live. Jeder Sensor ist in zwei Minuten ohne Abschaltung angeklemmt, und Ihr eigenes Team kann ihn montieren. So gehen viele Gebäude parallel live."
+        "a": "Ein Gebäude ist an einem Tag live. Jeder Sensor ist in zwei Minuten ohne Abschaltung angeklemmt, und Ihr eigenes Team kann die Montage übernehmen, sodass viele Gebäude parallel live gehen."
       },
       {
         "q": "Wer sieht die Daten?",
@@ -371,19 +371,19 @@
         "a": "Ja. AquaShield lässt sich in das Gebäude- oder Property-Management-System integrieren, das Sie bereits nutzen, zum Beispiel RealPage. Alarme gehen direkt dorthin."
       },
       {
-        "q": "Was kostet es?",
-        "a": "Preis pro Gebäude und Messstelle, ein Bruchteil eines Schadenfalls. Wir machen ein Angebot anhand Ihres Leitungsplans.",
+        "q": "Was kostet das?",
+        "a": "Abgerechnet wird pro Gebäude und Messstelle, zu einem Bruchteil eines Schadenfalls. Ihr Angebot erstellen wir anhand des Leitungsplans.",
         "bookLink": "Gespräch für ein Angebot buchen."
       }
     ],
     "twinModel": {
-      "h2": "Ein klarer Ort für jedes Leck.",
-      "caption": "Beginnt ein Leck, orten wir es auf den Rohrabschnitt genau. Ihr Team weiss am selben Tag, wo zu reparieren ist, statt wochen- oder monatelang zu suchen.",
-      "alt": "3D-Zeichnung eines gläsernen Hochhauses mit seinen Steigleitungen, den Abzweigen auf jedem Stockwerk und Clamp-on-Sensoren an den Steigleitungen. Ein Abschnitt einer Steigleitung und die Stockwerke darum sind rot markiert."
+      "h2": "Jedes Leck klar geortet.",
+      "caption": "Tritt ein Leck auf, orten wir es auf den Rohrabschnitt genau. Ihr Team weiss noch am selben Tag, wo es reparieren muss, statt wochen- oder monatelang zu suchen.",
+      "alt": "3D-Zeichnung eines gläsernen Hochhauses mit seinen Steigleitungen, den Abzweigen auf jedem Stockwerk und Clamp-on-Sensoren an den Steigleitungen. Ein Abschnitt einer Steigleitung und die umliegenden Stockwerke sind rot markiert."
     },
     "integrate": {
       "h2": "Alarme in den Systemen, die Sie schon nutzen.",
-      "text": "Alarme gehen direkt in Ihr Gebäude- oder Property-Management-System. Jeder nennt das Gebäude und den Rohrabschnitt, damit Ihr Team sofort handeln kann."
+      "text": "Alarme gehen direkt in Ihr Gebäude- oder Property-Management-System. Jeder Alarm nennt das Gebäude und den Rohrabschnitt, damit Ihr Team sofort handeln kann."
     }
   },
   "realEstate": {
@@ -391,13 +391,13 @@
     "h1": "Das Leck finden, bevor der Schaden entsteht.",
     "lead": "Für Portfolios jeder Grösse, mit eigener Haustechnik.",
     "visual": {
-      "alt": "Sechs Gebäude eines Portfolios, jedes über einen Steigleitungssensor überwacht. Ein Gebäude zeigt eine Abweichung an Steigleitung B, ein Alarm nennt die zuerst zu prüfenden Stockwerke.",
+      "alt": "Sechs Gebäude eines Portfolios, jedes von einem Sensor an der Steigleitung überwacht. Ein Gebäude zeigt eine Abweichung an Steigleitung B, ein Alarm nennt die zuerst zu prüfenden Stockwerke.",
       "legendOk": "Überwacht",
       "legendAlert": "Alarm"
     },
     "story": {
       "h2": "Die meisten Lecks findet ein Mieter oder man sieht sie Monate später in der Wasserrechnung.",
-      "text": "Meist Tage oder Wochen nach Beginn. AquaShield überwacht jede Steigleitung und schickt Ihrem Team einen Alarm wie diesen."
+      "text": "Meist Tage oder Wochen nach Beginn des Lecks. AquaShield überwacht jede Steigleitung und schickt Ihrem Team einen Alarm wie diesen."
     },
     "anchor": {
       "h2": "Ein Schadenfall bezahlt die Überwachung.",
@@ -415,15 +415,15 @@
           "sourceUrl": "https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986"
         }
       ],
-      "line": "AquaShield wird pro Gebäude bepreist, zu einem Bruchteil eines einzigen Schadens.",
+      "line": "AquaShield wird pro Gebäude abgerechnet, zu einem Bruchteil eines einzigen Schadenfalls.",
       "confirm": ""
     },
     "path": {
       "h2": "Vom Plan zum ersten Alarm.",
       "steps": [
         {
-          "name": "Kartieren",
-          "text": "Senden Sie uns den Leitungsplan. Wir platzieren die Sensoren und bauen den Zwilling."
+          "name": "Erfassen",
+          "text": "Senden Sie uns den Leitungsplan. Wir platzieren die Sensoren und erstellen den Zwilling."
         },
         {
           "name": "Installieren",
@@ -435,7 +435,7 @@
         },
         {
           "name": "Erkennen",
-          "text": "Alarme werden nach Schwere geordnet und nennen die Steigleitung."
+          "text": "Alarme werden nach Schweregrad geordnet und nennen die Steigleitung."
         }
       ]
     },
@@ -447,15 +447,15 @@
       },
       {
         "q": "Müssen wir Wände öffnen?",
-        "a": "Nein. Die Sensoren werden auf zugängliche Rohre in Steigleitungen und Kellern geklemmt."
+        "a": "Nein. Die Sensoren werden an zugängliche Rohre in Schächten und Kellern geklemmt."
       },
       {
         "q": "Was muss unsere Haustechnik tun?",
-        "a": "Die Sensoren anklemmen, oder wir übernehmen das. Dann auf die Alarme reagieren, jeder nennt eine Steigleitung und die Stockwerke."
+        "a": "Die Sensoren anklemmen, oder wir übernehmen das. Dann auf die Alarme reagieren: Jeder nennt eine Steigleitung und die Stockwerke."
       },
       {
         "q": "Mit wie vielen Gebäuden beginnen wir?",
-        "a": "Mit einem. Ausrollen, wenn Sie gesehen haben, dass es funktioniert."
+        "a": "Mit einem. Weitere folgen, sobald Sie gesehen haben, dass es funktioniert."
       },
       {
         "q": "Wie lange dauert die Installation?",
@@ -475,14 +475,14 @@
   "insurance": {
     "eyebrow": "Leckageerkennung für Versicherer",
     "h1": "Kürzere Schadendauer. Geringere Schadenhöhe.",
-    "lead": "Für Underwriter und Schadenteams in der Sachversicherung, die kürzere Schäden und bessere Risikodaten wollen.",
+    "lead": "Für Underwriter und Schadenteams in der Sachversicherung, die eine kürzere Schadendauer und bessere Risikodaten wollen.",
     "story": {
       "h2": "Die Schadenhöhe hängt von der Zeit ab.",
-      "lead": "Ein verdecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.",
+      "lead": "Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.",
       "timeline": {
-        "alt": "Zeitachse. Ohne Überwachung läuft ein verdecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau, die Nachbarwohnung und den Betrieb, bevor ein Mieter es entdeckt. Mit AquaShield wird eine Durchflussabweichung früh gemeldet, die Steigleitung lokalisiert und der restliche Schaden vermieden.",
+        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Nachbarwohnung und unterbricht den Betrieb, bevor ein Mieter es entdeckt. Mit AquaShield wird eine Durchflussabweichung früh gemeldet, die Steigleitung lokalisiert und der restliche Schaden vermieden.",
         "ticks": [
-          "Leck beginnt",
+          "Leckbeginn",
           "Tage",
           "Wochen"
         ],
@@ -495,7 +495,7 @@
       "levers": [
         {
           "name": "Hebel 1: kürzere Schadendauer",
-          "text": "Weniger Tage mit Wasser bedeuten weniger Folgeschäden und einen kleineren Schadenfall."
+          "text": "Weniger Tage mit austretendem Wasser bedeuten weniger Folgeschäden und einen kleineren Schadenfall."
         },
         {
           "name": "Hebel 2: ein Live-Risikosignal",
@@ -512,7 +512,7 @@
         },
         {
           "name": "Modell wählen",
-          "text": "Wir einigen uns darauf, was Sie brauchen."
+          "text": "Wir legen gemeinsam fest, was Sie brauchen."
         },
         {
           "name": "Live gehen",
@@ -521,7 +521,7 @@
       ],
       "line": "Heute live bei Eigentümern in Europa und den USA.",
       "visual": {
-        "alt": "Ein Bestand als 40 Gebäude. Ein Block von 12 wird ausgewählt und die Gebäude werden nacheinander überwacht. Eines zeigt ein Leck, das früh erkannt wird.",
+        "alt": "Ein Bestand, dargestellt als 40 Gebäude. Ein Block von 12 wird ausgewählt, die Gebäude gehen nacheinander in die Überwachung. Eines zeigt ein Leck, das früh erkannt wird.",
         "book": "Ein Bestand",
         "selected": "Ausgewählte Gebäude",
         "legendMonitored": "Überwacht",
@@ -529,18 +529,18 @@
       }
     },
     "visual": {
-      "title": "Schadenhöhe über die Schadendauer",
-      "axis": "Tage, die das Leck läuft",
+      "title": "Schadenhöhe nach Schadendauer",
+      "axis": "Dauer des Lecks in Tagen",
       "severity": "Schadenhöhe",
-      "detected": "Durch Durchflussabweichung erkannt",
-      "discovered": "Durch einen Mieter entdeckt",
+      "detected": "Per Durchflussabweichung erkannt",
+      "discovered": "Von einem Mieter entdeckt",
       "milestones": [
         "Unterboden",
         "Trockenbau",
         "Nachbarwohnung",
         "Betriebsunterbrechung"
       ],
-      "alt": "Diagramm: Die Schadenhöhe steigt steil, je länger ein Leck läuft. Ein früh durch eine Durchflussabweichung erkanntes Leck bleibt bei geringer Schadenhöhe. Ein Wochen später von einem Mieter entdecktes Leck hat Unterboden, Trockenbau, die Nachbarwohnung und den Betrieb erreicht.",
+      "alt": "Diagramm: Die Schadenhöhe steigt steil an, je länger ein Leck läuft. Ein früh über die Durchflussabweichung erkanntes Leck bleibt bei geringer Schadenhöhe. Ein Wochen später von einem Mieter entdecktes Leck hat Unterboden, Trockenbau und die Nachbarwohnung erreicht und den Betrieb unterbrochen.",
       "legendGood": "Früh erkannt",
       "legendBad": "Spät entdeckt"
     }
@@ -548,7 +548,7 @@
   "dataCenters": {
     "eyebrow": "Leckageerkennung für Flüssigkeitskühlung",
     "h1": "Das Leck finden, bevor ein Ausfall eintritt.",
-    "lead": "Für Betriebsverantwortliche mit Flüssigkeitskühlung, bei denen der Ausfall das eigentliche Risiko ist.",
+    "lead": "Für Betriebsverantwortliche mit Flüssigkeitskühlung, bei denen der Ausfall die eigentlichen Kosten verursacht.",
     "visual": {
       "alt": "Diagramm: eine Reihe flüssigkeitsgekühlter Racks an einem Kühlkreislauf, ein Clamp-on-Durchflusssensor an jedem Rack-Abzweig, ein Abzweig mit einer Durchflussabweichung.",
       "supply": "Vorlauf",
@@ -563,7 +563,7 @@
         "title": "Leckagekabel",
         "tag": "Erst hinterher",
         "steps": [
-          "Im Kreislauf beginnt ein Leck.",
+          "Im Kreislauf entsteht ein Leck.",
           "Kühlmittel tritt unbemerkt aus.",
           "Wasser erreicht den Boden. Das Kabel schlägt an.",
           "Das Rack hat seine Kühlung schon verloren."
@@ -573,8 +573,8 @@
         "title": "AquaShield",
         "tag": "Im Kreislauf",
         "steps": [
-          "Im Kreislauf beginnt ein Leck.",
-          "Der Durchfluss eines Abzweigs passt nicht mehr zu seinen Nachbarn.",
+          "Im Kreislauf entsteht ein Leck.",
+          "Der Durchfluss eines Abzweigs passt nicht mehr zu dem der Nachbarn.",
           "Der Alarm nennt das Rack und den Abzweig.",
           "Sie handeln, bevor das Rack seine Kühlung verliert."
         ]
@@ -589,7 +589,7 @@
         },
         {
           "name": "Den Kreislauf lernen",
-          "text": "Das Modell lernt, wie jeder Abzweig fliesst, für sich und neben seinen Nachbarn."
+          "text": "Das Modell lernt den Durchfluss jedes Abzweigs, einzeln und im Vergleich zu den Nachbarn."
         },
         {
           "name": "Den Abzweig melden",
@@ -601,8 +601,8 @@
       }
     },
     "status": {
-      "h2": "Von der Steigleitung zur Flüssigkühlung.",
-      "text": "Die Sensoren und Modelle, die heute Steigleitungen in Wohngebäuden überwachen, kommen auf Ihren Kühlkreislauf. Erste Standorte in der Schweiz.",
+      "h2": "Von der Steigleitung zur Flüssigkeitskühlung.",
+      "text": "Die Sensoren und Modelle, die heute Steigleitungen in Wohngebäuden überwachen, kommen an Ihren Kühlkreislauf. Erste Standorte in der Schweiz.",
       "live": "Live in über 25 Gebäuden in Europa und den USA.",
       "visual": {
         "alt": "Diagramm: ein Wohngebäude mit Durchflusssensoren an den Steigleitungen und eine Rack-Reihe an einem Kühlkreislauf, beide speisen ein gemeinsames Modell.",
@@ -615,11 +615,11 @@
   "team": {
     "eyebrow": "Team",
     "h1": "Forschende und Ingenieure, die Deep Tech für Wasser bauen.",
-    "lead": "Wir bringen Forschung in Robotik und maschinellem Lernen zum am wenigsten überwachten System jedes Gebäudes, von Zürich und San Francisco aus.",
+    "lead": "Von Zürich und San Francisco aus bringen wir Forschung aus Robotik und maschinellem Lernen in das am wenigsten überwachte System jedes Gebäudes.",
     "join": {
-      "title": "Kommen Sie zu uns",
-      "line": "Wir suchen immer talentierte Forschende und Ingenieure. Möchten Sie Teil unseres Teams werden?",
-      "button": "Kontaktieren Sie uns hier"
+      "title": "Komm zu uns",
+      "line": "Wir suchen immer talentierte Forschende und Ingenieure. Möchtest du Teil unseres Teams werden?",
+      "button": "Melde dich bei uns"
     },
     "story": {
       "h2": "Unser Weg hierher",
@@ -627,19 +627,19 @@
         {
           "place": "Cambridge, Massachusetts",
           "title": "Start am MIT",
-          "text": "AquaShield beginnt am MIT, aus der Robotikforschung und der Arbeit mit MIT Facilities. Paul und Marguerite klemmen in einem Campusgebäude die ersten Sensoren an Rohre.",
+          "text": "AquaShield entsteht am MIT, aus der Robotikforschung und der Zusammenarbeit mit MIT Facilities. Paul und Marguerite klemmen in einem Campusgebäude die ersten Sensoren an Rohre.",
           "alt": "Paul Beckers und Marguerite Benoist vor dem Great Dome am MIT."
         },
         {
           "place": "San Francisco",
           "title": "Y Combinator",
-          "text": "Frühjahr 2026, Monate mit voller Geschwindigkeit, umgeben von Menschen, die dasselbe tun. Dieses Tempo ist geblieben, und ein Teil von uns lebt bis heute in San Francisco.",
+          "text": "Frühjahr 2026: Monate, in denen wir mit vollem Tempo bauen, umgeben von Menschen, die dasselbe tun. Dieses Tempo ist uns geblieben, und ein Teil von uns lebt bis heute in San Francisco.",
           "alt": "Marguerite Benoist und Paul Beckers hinter dem Y-Combinator-Schild in San Francisco."
         },
         {
           "place": "Zürich",
           "title": "Das Team",
-          "text": "Heute bauen wir von Zürich aus, einem der stärksten Zentren Europas für Robotik und maschinelles Lernen. Unsere Modelle werden mit jedem Gebäude schärfer, und das Team wächst mit Menschen, die mitbauen wollen.",
+          "text": "Heute arbeiten wir von Zürich aus, einem der stärksten Zentren Europas für Robotik und maschinelles Lernen. Unsere Modelle werden mit jedem Gebäude präziser, und das Team wächst um Menschen, die mitbauen wollen.",
           "alt": "Das AquaShield-Team an einem Tisch mit Laptops im Zürcher Büro."
         }
       ]
@@ -648,7 +648,7 @@
       "h2": "Wie wir arbeiten",
       "items": [
         {
-          "name": "Angetrieben",
+          "name": "Ehrgeizig",
           "text": "Wir arbeiten schneller als die meisten Teams, und das mit Absicht."
         },
         {
@@ -669,12 +669,12 @@
         },
         {
           "name": "Raus aus dem Labor",
-          "text": "Wir gehen früh in den Einsatz, in echte Keller und Technikräume, neben den Menschen, die das Gebäude betreiben."
+          "text": "Wir gehen früh in den Einsatz, in echte Keller und Technikräume, Seite an Seite mit den Menschen, die das Gebäude betreiben."
         }
       ]
     },
     "work": {
-      "h2": "Woran Sie arbeiten würden",
+      "h2": "Woran du arbeiten würdest",
       "items": [
         {
           "name": "Hardware im Feld",
@@ -686,10 +686,10 @@
         },
         {
           "name": "Digitale Zwillinge echter Gebäude",
-          "text": "Ein lebendes Modell der Leitungen, das aus einer Abweichung einen Ort macht."
+          "text": "Ein Live-Modell der Rohrinstallation, das aus einer Abweichung einen Ort macht."
         }
       ],
-      "line": "Sie verantworten Ihre Arbeit vom ersten Commit bis zu Live-Daten aus einem echten Gebäude."
+      "line": "Du verantwortest deine Arbeit vom ersten Commit bis zu den Live-Daten aus einem echten Gebäude."
     },
     "peopleTitle": "Das Team",
     "people": [
@@ -722,7 +722,7 @@
           "RWTH Aachen",
           "Tsinghua"
         ],
-        "line": "Verantwortet die Hardware und installiert jeden Standort, den wir live schalten."
+        "line": "Verantwortet die Hardware und übernimmt die Installation an jedem Standort, der live geht."
       },
       {
         "id": "neil-cecchi",
@@ -740,7 +740,7 @@
         "alumni": [
           "University of Texas"
         ],
-        "line": "Baut die Software von AquaShield von Anfang bis Ende, von Sensordaten und Cloud-Systemen bis zu KI-gestützten Erkenntnissen und Alarmen."
+        "line": "Entwickelt die gesamte AquaShield-Software, von Sensordaten und Cloud-Systemen bis zu KI-gestützten Auswertungen und Alarmen."
       },
       {
         "id": "jacques-raffaeli",
@@ -768,9 +768,9 @@
       "line": "Forschungskooperation mit der EPFL. Entwickelt mit MIT Facilities."
     },
     "final": {
-      "h2": "Bauen Sie es mit uns.",
-      "line": "Schreiben Sie uns, wenn Ihre Arbeit in echten Gebäuden laufen soll.",
-      "button": "Stellen Sie sich vor"
+      "h2": "Bau mit uns.",
+      "line": "Schreib uns, wenn deine Arbeit in echten Gebäuden laufen soll.",
+      "button": "Stell dich vor"
     },
     "mapLink": "In Google Maps öffnen",
     "offices": [
@@ -786,7 +786,7 @@
       }
     ],
     "field": {
-      "h2": "Aus dem Labor und vom Einsatz"
+      "h2": "Aus Labor und Praxis"
     }
   },
   "blog": {
@@ -806,7 +806,7 @@
     "readMoreTitle": "Mehr zum Thema"
   },
   "book": {
-    "h1": "30-min Erstgespräch buchen",
+    "h1": "30-min-Erstgespräch buchen",
     "lead": "Erzählen Sie uns, wo Wasser Ihnen heute Sorgen macht.",
     "outcomesIntro": "Das nehmen Sie mit",
     "outcomes": [
@@ -873,7 +873,7 @@
   },
   "notFound": {
     "h1": "Diese Seite gibt es hier nicht.",
-    "line": "Der Link ist möglicherweise veraltet. Versuchen Sie die Startseite oder schreiben Sie an founders@aquashieldai.com."
+    "line": "Der Link ist möglicherweise veraltet. Versuchen Sie es über die Startseite oder schreiben Sie an founders@aquashieldai.com."
   },
   "snapshot": {
     "h2": "Das Risiko in Zahlen.",
