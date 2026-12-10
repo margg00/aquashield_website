@@ -908,6 +908,10 @@
         "text": "Offices and retail, where one leak reaches several tenants."
       },
       {
+        "name": "Hotels",
+        "text": "Guest floors where one leak takes several rooms out of service."
+      },
+      {
         "name": "Hospitals",
         "text": "Wards and operating rooms that have to stay open."
       },

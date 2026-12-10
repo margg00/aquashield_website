@@ -909,6 +909,10 @@
         "text": "Büros und Handel, wo ein Leck mehrere Mieter trifft."
       },
       {
+        "name": "Hotels",
+        "text": "Gästeetagen, auf denen ein Leck mehrere Zimmer ausser Betrieb setzt."
+      },
+      {
         "name": "Spitäler und Kliniken",
         "text": "Stationen und Operationssäle, die geöffnet bleiben müssen."
       },
