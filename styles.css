@@ -1232,6 +1232,7 @@ body.nav-open { overflow: hidden; }
 :lang(de) .problem-line { font-size: clamp(1.3rem, 0.55rem + 1.3vw, 1.7rem); }
 /* the German heading is longer: give it room so it stays on two lines and the pinned band still fits a 720px screen */
 :lang(de) .problem-band .section-head, :lang(de) .problem-band h2 { max-width: 900px; }
+:lang(de) .pf-section .section-head { max-width: 900px; }
 .pb-line { fill: none; stroke: var(--anomaly); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
 .pb-area { fill: rgb(var(--anomaly-rgb) / 0.12); }
 .pb-dot { fill: var(--anomaly); }

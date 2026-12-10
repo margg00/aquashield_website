@@ -148,7 +148,7 @@
     "mit": "MIT",
     "harvard": "Harvard",
     "epfl": "EPFL",
-    "researchers": "Entwickelt von Forschenden aus",
+    "researchers": "Entwickelt von Forschenden",
     "rwth": "RWTH Aachen",
     "tsinghua": "Tsinghua",
     "nvidia": "NVIDIA"
@@ -270,7 +270,7 @@
       ]
     },
     "portfolio": {
-      "h2": "Ihr ganzes Portfolio, zentral überwacht.",
+      "h2": "Ihr ganzes Portfolio zentral überwacht.",
       "line": "Starten Sie mit einem Standort und nehmen Sie Gebäude nach und nach dazu.",
       "play": "Video ansehen",
       "videoTitle": "AquaShield-Video",
@@ -292,7 +292,7 @@
       "line": "Forschung mit den Facility-Teams von MIT und EPFL.",
       "team": {
         "h2": "Gebaut von Forschenden und Ingenieuren.",
-        "line": "Experten für Robotik und maschinelles Lernen von MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco bauen.",
+        "line": "Experten für Robotik und maschinelles Lernen vom MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco bauen.",
         "link": "Das Team kennenlernen"
       }
     },
