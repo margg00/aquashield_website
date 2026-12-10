@@ -3,7 +3,7 @@ id: digital-twin
 slug: what-is-a-digital-twin-of-a-buildings-plumbing
 title: What is a digital twin of a building's plumbing?
 description: A model of a building's plumbing that turns a leak alert into a place to look, so the maintenance team knows which riser and floors to check first.
-date: 2026-11-06
+date: 2026-11-25
 updated: 2026-12-09
 order: 7
 author: Marguerite Benoist

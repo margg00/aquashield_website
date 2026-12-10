@@ -4,8 +4,8 @@ slug: business-case-for-water-leak-detection
 title: What is the business case for water leak detection?
 description: A leak costs more than the repair. Six cost blocks, who carries each one, what early detection changes, and the figures you need to build your own case.
 metaDescription: The business case for water leak detection in six cost blocks. Who carries each one, what early detection changes, and how to build your own case.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 4
 author: Paul Beckers
 authorId: paul-beckers

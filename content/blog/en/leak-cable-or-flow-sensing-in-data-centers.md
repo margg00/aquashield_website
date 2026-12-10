@@ -5,8 +5,8 @@ title: Leak cable or flow sensing: which one protects a liquid-cooled data cente
 description: A leak cable confirms liquid on the floor. Flow sensing per rack branch sees the loop. The two methods side by side for liquid-cooled data centers.
 metaTitle: Leak cable or flow sensing in a liquid-cooled data center
 metaDescription: A leak cable confirms liquid on the floor. Flow sensing per rack branch sees the cooling loop. Both methods compared side by side.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 3
 author: Tim Baumeister
 authorId: tim-baumeister

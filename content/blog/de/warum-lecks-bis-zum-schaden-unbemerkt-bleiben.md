@@ -5,7 +5,7 @@ title: Warum bleiben die meisten Lecks unbemerkt, bis ein Schaden entsteht?
 description: Lecks verstecken sich im Rauschen des normalen Verbrauchs und laufen in den Teilen eines Gebäudes, auf die niemand schaut. Was eine Live-Ansicht der Steigleitungen ändert.
 metaTitle: Warum bleiben die meisten Lecks lange unbemerkt?
 metaDescription: Lecks verstecken sich im Rauschen des normalen Verbrauchs, in Teilen des Gebäudes, auf die niemand schaut. Was eine Live-Ansicht der Steigleitungen ändert.
-date: 2026-11-06
+date: 2026-11-27
 updated: 2026-12-09
 order: 6
 author: Tim Baumeister

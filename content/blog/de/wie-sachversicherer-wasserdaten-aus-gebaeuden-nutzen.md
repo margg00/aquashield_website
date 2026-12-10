@@ -5,7 +5,7 @@ title: Wie können Sachversicherer Live-Wasserdaten aus Gebäuden nutzen?
 description: Vier Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, von subventionierter Hardware bis zum Auslöser für die Schadenreaktion, und wofür die Daten genutzt werden können und wofür nicht.
 metaTitle: Wie Sachversicherer Live-Wasserdaten aus Gebäuden nutzen
 metaDescription: Vier Wege, wie ein Versicherer mit Leckageerkennung arbeiten kann, und wofür die Daten genutzt werden können und wofür nicht.
-date: 2026-11-06
+date: 2026-12-02
 updated: 2026-12-09
 order: 4
 author: Paul Beckers

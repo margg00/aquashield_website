@@ -5,7 +5,7 @@ title: Was ist eine Durchfluss-Baseline?
 description: Jede Steigleitung hat einen Rhythmus, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Warum Schwellenwerte und Durchschnitte es übersehen, und was die Haustechnik von einem Alarm hat.
 metaTitle: Was ist eine Durchfluss-Baseline im Gebäude?
 metaDescription: Jede Steigleitung hat einen Rhythmus, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Warum Schwellenwerte und Durchschnitte verdeckte Lecks übersehen.
-date: 2026-11-06
+date: 2026-11-20
 updated: 2026-12-09
 order: 9
 author: Marguerite Benoist

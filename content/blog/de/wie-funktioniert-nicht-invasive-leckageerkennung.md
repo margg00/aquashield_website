@@ -5,7 +5,7 @@ title: Was ist nicht-invasive Leckageerkennung?
 description: Ein verdecktes Leck läuft, bis es jemand bemerkt. Nicht-invasive Sensoren werden aussen an die Rohre geklemmt, das Wasser bleibt an, und die Haustechnik erhält die Steigleitung und die zuerst zu prüfenden Stockwerke.
 metaTitle: Was ist nicht-invasive Leckageerkennung im Gebäude?
 metaDescription: Ein verdecktes Leck läuft, bis es jemand bemerkt. Sensoren werden aussen an Rohre geklemmt, ohne Rohrschnitt, und die Haustechnik weiss, wo sie zuerst prüft.
-date: 2026-11-06
+date: 2026-11-12
 updated: 2026-12-09
 order: 12
 author: Marguerite Benoist

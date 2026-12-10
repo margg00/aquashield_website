@@ -1,0 +1,3 @@
+/* Privacy policy and terms: the text column of a blog post, aligned with the page title */
+.post-body.legal { width: min(100%, 760px); margin-inline: 0; }
+.post-body.legal .prose h2:first-child { margin-top: 0; }

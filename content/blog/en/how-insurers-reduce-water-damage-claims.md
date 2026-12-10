@@ -4,8 +4,8 @@ slug: how-insurers-reduce-water-damage-claims
 title: How do property insurers reduce water damage claims?
 description: Deductibles, risk surveys, shutoff valves, spot sensors and flow-based detection compared. Which lever shortens the time a leak runs, and with it the claim.
 metaDescription: Five levers to reduce water damage claims, compared. What each one changes, what it leaves open, and which one shortens the time a leak runs.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 2
 author: Paul Beckers
 authorId: paul-beckers
@@ -25,7 +25,7 @@ faq2a: It reduces what the insurer pays per claim and takes small claims out of 
 faq3q: What is the difference between spot sensors and flow-based leak detection?
 faq3a: A spot sensor reports water that has reached it on the floor. Flow-based detection reads the flow on the pipe, so it sees a leak inside a wall or a shaft while the water is still hidden.
 faq4q: How can an insurer bring leak detection into insured buildings?
-faq4a: AquaShield works with insurers in four ways: insurer-subsidized hardware, a bundled rider, risk data and claims response. The start is one book of business.
+faq4a: The start is one book of business. We select the buildings with you, agree on what you need, and the sensors go on.
 ---
 ## Frequency, severity and time
 
@@ -89,6 +89,6 @@ Alerts go directly into the Building or Property Management System the owner alr
 
 ## One book of business to start
 
-AquaShield works with insurers in four ways: insurer-subsidized hardware, a bundled rider, risk data and claims response. The start is one book of business. We select the buildings with you, agree on one of the four models, and the sensors go on.
+The start is one book of business. We select the buildings with you, agree on what you need, and the sensors go on.
 
 AquaShield is live in 25+ buildings in Europe and the US, with 100+ sensors installed. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).

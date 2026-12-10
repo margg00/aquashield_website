@@ -5,7 +5,7 @@ title: What is a flow baseline?
 description: Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages miss it, and what a maintenance team gets from an alert.
 metaTitle: What is a flow baseline in a building?
 metaDescription: Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages miss hidden leaks in a building.
-date: 2026-11-06
+date: 2026-11-20
 updated: 2026-12-09
 order: 9
 author: Marguerite Benoist

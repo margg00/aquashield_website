@@ -5,7 +5,7 @@ title: Intelligenter Wasserzähler oder Leckageerkennung: Was ist der Unterschie
 description: Zähler zählen den Verbrauch pro Einheit. Leckageerkennung beobachtet den Durchfluss an der Steigleitung und lernt den Normalverlauf. Warum sich ein Leck vor jedem Zähler im Gebäude verstecken kann.
 metaTitle: Intelligenter Wasserzähler oder Leckageerkennung?
 metaDescription: Zähler zählen den Verbrauch pro Einheit. Leckageerkennung beobachtet den Durchfluss an der Steigleitung. Warum sich ein Leck vor jedem Zähler verstecken kann.
-date: 2026-11-06
+date: 2026-11-16
 updated: 2026-12-09
 order: 11
 author: Tim Baumeister

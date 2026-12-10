@@ -4,7 +4,7 @@ slug: how-does-non-invasive-leak-detection-work
 title: What is non-invasive leak detection?
 description: A hidden leak runs until someone notices. Non-invasive sensors clamp onto the outside of the pipes, the water stays on, and the maintenance team gets the riser and the floors to check first.
 metaDescription: Non-invasive sensors clamp onto the outside of the pipes. The water stays on, and the team gets the riser and the floors to check first.
-date: 2026-11-06
+date: 2026-11-12
 updated: 2026-12-09
 order: 12
 author: Marguerite Benoist

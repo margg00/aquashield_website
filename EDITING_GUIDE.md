@@ -100,3 +100,7 @@ Look at the page at phone width (390px) and laptop width (1440px). No sideways s
 - Legal text: `privacy-policy.html` and `terms.html` are not touched by the build. Marguerite owns them.
 - The contact form posts to Formspree, the booking button opens Calendly. Both links are in `src/pages/book-a-call.html`. Change them only when Felix confirms the founders' link.
 - Analytics: a commented slot in `src/layout.html`. Off until agreed.
+
+## Privacy policy and terms
+
+The texts are in `content/legal/en/` and `content/legal/de/` (`privacy.md`, `terms.md`), written like a blog post. Change the date in `updatedLabel` with every change. The English pages keep the addresses `/privacy-policy.html` and `/terms.html`, because they are registered with the SMS provider. Do not change the SMS sections without checking with whoever handles that registration. Legal text needs a review by a lawyer before it goes live.

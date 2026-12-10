@@ -5,8 +5,8 @@ title: Leckageerkennung für Mehrfamilienhäuser: eine Checkliste für die Wohnu
 description: Acht Fragen, die Sie jedem Anbieter von Leckageerkennung für Mehrfamilienhäuser stellen sollten, und warum jede davon für ein Wohnportfolio zählt.
 metaTitle: Leckageerkennung für Mehrfamilienhäuser: die Checkliste
 metaDescription: Acht Fragen an jeden Anbieter von Leckageerkennung für Mehrfamilienhäuser, und warum jede davon für die Wohnungswirtschaft zählt.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 1
 author: Paul Beckers
 authorId: paul-beckers

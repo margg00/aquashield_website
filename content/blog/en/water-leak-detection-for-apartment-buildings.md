@@ -5,8 +5,8 @@ title: Water leak detection for apartment buildings: a buyer's checklist
 description: Eight questions to ask any vendor of water leak detection for apartment buildings, and why each one matters for a multifamily portfolio.
 metaTitle: Water leak detection for apartment buildings: a checklist
 metaDescription: Eight questions to ask a vendor of water leak detection for apartment buildings, and why each one matters for a multifamily portfolio.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 1
 author: Paul Beckers
 authorId: paul-beckers

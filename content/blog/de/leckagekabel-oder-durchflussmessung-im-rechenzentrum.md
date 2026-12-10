@@ -5,8 +5,8 @@ title: Leckagekabel oder Durchflussmessung: Was schützt ein flüssigkeitsgeküh
 description: Das Leckagekabel bestätigt Flüssigkeit am Boden. Die Durchflussmessung pro Rack-Abzweig sieht den Kreislauf. Beide Methoden im direkten Vergleich.
 metaTitle: Leckagekabel oder Durchflussmessung im Rechenzentrum
 metaDescription: Das Leckagekabel bestätigt Flüssigkeit am Boden. Die Durchflussmessung pro Rack-Abzweig sieht den Kühlkreislauf. Beide Methoden im direkten Vergleich.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 3
 author: Tim Baumeister
 authorId: tim-baumeister

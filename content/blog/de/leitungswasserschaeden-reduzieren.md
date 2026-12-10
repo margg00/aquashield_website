@@ -4,8 +4,8 @@ slug: leitungswasserschaeden-reduzieren
 title: Wie reduzieren Versicherer Leitungswasserschäden?
 description: Selbstbehalte, Besichtigungen, Absperrventile, Punktsensoren und durchflussbasierte Erkennung im Vergleich. Welcher Hebel die Zeit verkürzt, die ein Leck läuft, und damit den Schaden.
 metaDescription: Fünf Hebel, um Leitungswasserschäden zu reduzieren, im Vergleich. Was jeder verändert, was er offen lässt und welcher die Schadendauer verkürzt.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 2
 author: Paul Beckers
 authorId: paul-beckers
@@ -25,7 +25,7 @@ faq2a: Er senkt, was der Versicherer pro Schaden zahlt, und nimmt kleine Schäde
 faq3q: Was unterscheidet Punktsensoren von durchflussbasierter Leckageerkennung?
 faq3a: Ein Punktsensor meldet Wasser, das ihn am Boden erreicht hat. Durchflussbasierte Erkennung misst den Durchfluss am Rohr und sieht deshalb ein Leck in einer Wand oder einem Schacht, solange das Wasser noch verborgen ist.
 faq4q: Wie bringt ein Versicherer Leckageerkennung in die versicherten Gebäude?
-faq4a: AquaShield arbeitet mit Versicherern auf vier Wegen zusammen: vom Versicherer finanzierte Hardware, gebündelter Zusatzbaustein, Risikodaten und Schadenreaktion. Der Einstieg ist ein Bestand.
+faq4a: Der Einstieg ist ein Bestand. Wir wählen die Gebäude mit Ihnen aus, einigen uns darauf, was Sie brauchen, und die Sensoren kommen an die Rohre.
 ---
 ## Häufigkeit, Schadenhöhe und Zeit
 
@@ -89,6 +89,6 @@ Alarme gehen direkt in das Gebäude- oder Property-Management-System, das der Ei
 
 ## Ein Bestand zum Einstieg
 
-AquaShield arbeitet mit Versicherern auf vier Wegen zusammen: vom Versicherer finanzierte Hardware, gebündelter Zusatzbaustein, Risikodaten und Schadenreaktion. Der Einstieg ist ein Bestand. Wir wählen die Gebäude mit Ihnen aus, einigen uns auf eines der vier Modelle, und die Sensoren kommen an die Rohre.
+Der Einstieg ist ein Bestand. Wir wählen die Gebäude mit Ihnen aus, einigen uns darauf, was Sie brauchen, und die Sensoren kommen an die Rohre.
 
 AquaShield ist in 25+ Gebäuden in Europa und den USA live, mit 100+ installierten Sensoren. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).

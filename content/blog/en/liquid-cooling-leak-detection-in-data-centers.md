@@ -5,7 +5,7 @@ title: How do you detect a leak in a liquid-cooled data center before the outage
 description: Floor leak cables fire after the water is on the floor. Clamp-on flow sensing per rack sees the deviation in the loop itself.
 metaTitle: How to detect a leak in a liquid-cooled data center
 metaDescription: Floor leak cables fire after the water is on the floor. Clamp-on flow sensing per rack sees the deviation in the cooling loop itself.
-date: 2026-11-06
+date: 2026-12-04
 updated: 2026-12-09
 order: 3
 author: Paul Beckers

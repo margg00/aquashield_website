@@ -39,8 +39,13 @@ const ROUTES = {
   blog: { en: "blog", de: "blog" },
   "book-a-call": { en: "book-a-call", de: "gespraech-buchen" },
   imprint: { en: "imprint", de: "impressum" },
+  // Legal pages keep their .html addresses. The English ones are registered with the SMS provider under exactly these addresses.
+  privacy: { en: "privacy-policy.html", de: "datenschutz.html" },
+  terms: { en: "terms.html", de: "nutzungsbedingungen.html" },
   "404": { en: "404", de: "404" }
 };
+
+const LEGAL_PAGES = ["privacy", "terms"];
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const exists = (p) => fs.existsSync(path.join(ROOT, p));
@@ -302,7 +307,7 @@ const LINKEDIN = "https://www.linkedin.com/company/aquashieldai";
 const isFounder = (p) => /co-founder|mitgründer/i.test(p.role || "");
 const personPhoto = (id) => (exists(`assets/img/team/people/${id}.webp`) ? `${SITE_URL}/assets/img/team/people/${id}.webp` : "");
 // Breadcrumbs carry the menu label of a page, not its long title.
-const CRUMB_LABEL = { product: (t) => t.nav.product, "real-estate": (t) => t.nav.realEstate, insurance: (t) => t.nav.insurance, "data-centers": (t) => t.nav.dataCenters, team: (t) => t.nav.team, blog: (t) => t.nav.blog, "book-a-call": (t) => t.nav.cta, imprint: (t) => t.footer.imprint };
+const CRUMB_LABEL = { privacy: (t) => t.footer.privacy, terms: (t) => t.footer.terms, product: (t) => t.nav.product, "real-estate": (t) => t.nav.realEstate, insurance: (t) => t.nav.insurance, "data-centers": (t) => t.nav.dataCenters, team: (t) => t.nav.team, blog: (t) => t.nav.blog, "book-a-call": (t) => t.nav.cta, imprint: (t) => t.footer.imprint };
 
 function organizationLd(t, lang) {
   const teamUrl = SITE_URL + urlFor("team", lang);
@@ -395,6 +400,7 @@ function urlFor(pageKey, lang, slugOverride) {
   const slug = slugOverride !== undefined ? slugOverride : ROUTES[pageKey][lang];
   const prefix = lang === DEFAULT_LANG ? "" : `${lang}/`;
   if (pageKey === "404") return `/${prefix}404.html`;
+  if (/\.html$/.test(slug)) return `/${prefix}${slug}`;
   return `/${prefix}${slug ? slug + "/" : ""}`;
 }
 
@@ -425,11 +431,13 @@ function relativize(html, outRel) {
   };
   return html
     .replace(/(href|src|poster)="\/(?!\/)([^"]*)"/g, (_, attr, p) => `${attr}="${rel(p)}"`)
+    // font files named in the inlined CSS
+    .replace(/url\("\/(?!\/)([^"]*)"\)/g, (_, p) => `url("${rel(p)}")`)
     .replace(/srcset="([^"]*)"/g, (_, list) => `srcset="${list.split(",").map((c) => c.trim().replace(/^\/(?!\/)/, (m) => rel("").replace("index.html", ""))).join(", ")}"`);
 }
 
 function copyStatic() {
-  const items = ["theme.css", "styles.css", "script.js", "favicon.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "privacy-policy.html", "terms.html", "robots.txt", "assets/img", "assets/video", "logos", "animations"];
+  const items = ["theme.css", "styles.css", "script.js", "favicon.png", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "robots.txt", "assets/img", "assets/video", "assets/fonts", "logos", "animations"];
   items.forEach((item) => {
     const from = path.join(ROOT, item);
     if (!fs.existsSync(from)) return;
@@ -592,6 +600,7 @@ function partialsOf(file, seen = new Set()) {
 function pageLastmod(pageKey, lang) {
   const files = [...partialsOf(`src/pages/${pageKey}.html`), ...partialsOf("src/layout.html"), `locales/${lang}.json`];
   if (pageKey === "blog" || READ_MORE[pageKey]) files.push(`content/blog/${lang}`);
+  if (LEGAL_PAGES.includes(pageKey)) files.push(`content/legal/${lang}/${pageKey}.md`);
   const key = files.join("|");
   if (!(key in lastmodCache)) {
     try {
@@ -712,7 +721,13 @@ function build() {
       if (t[camel(key)] && t[camel(key)].faq) { extra.faq = t[camel(key)].faq; extra.faqName = t[camel(key)].faqTitle; }
       if (key === "team") extra.people = t.team.people;
       if (key === "blog") extra.blogPosts = base.posts.map((p) => ({ title: p.title, description: p.description, url: SITE_URL + p.url, date: p.dateIso, updated: p.updatedIso, author: p.author, authorUrl: SITE_URL + urlFor("team", lang) + "#" + p.authorId, image: p.cover ? SITE_URL + p.cover.og : "" }));
-      renderPage(key, key, {}, extra);
+      // Legal pages: the text lives in content/legal/<lang>/<key>.md
+      const vars = {};
+      if (LEGAL_PAGES.includes(key)) {
+        const { meta, body } = parseFrontMatter(read(`content/legal/${lang}/${key}.md`));
+        Object.assign(vars, { title: meta.metaTitle, description: meta.description, legalTitle: meta.title, legalUpdated: meta.updatedLabel, legalHtml: markdownToHtml(body) });
+      }
+      renderPage(key, key, vars, extra);
     });
 
     // blog posts

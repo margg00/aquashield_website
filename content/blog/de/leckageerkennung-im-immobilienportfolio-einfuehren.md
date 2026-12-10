@@ -5,7 +5,7 @@ title: Wie führen Sie Leckageerkennung in einem ganzen Immobilienportfolio ein?
 description: Erfassen, installieren, lernen, erkennen. Die vier Schritte vom Leitungsplan bis zum ersten Alarm, und warum der Start mit einem Gebäude schneller ist als die Planung für alle.
 metaTitle: Leckageerkennung im Immobilienportfolio einführen
 metaDescription: Erfassen, installieren, lernen, erkennen. Die vier Schritte vom Leitungsplan bis zum ersten Alarm, und warum der Start mit einem Gebäude schneller ist.
-date: 2026-11-06
+date: 2026-12-07
 updated: 2026-12-09
 order: 2
 author: Tim Baumeister

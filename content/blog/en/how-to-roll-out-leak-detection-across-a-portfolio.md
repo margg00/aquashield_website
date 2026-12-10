@@ -5,7 +5,7 @@ title: How do you roll out leak detection across a real estate portfolio?
 description: Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all of them.
 metaTitle: How to roll out leak detection across a portfolio
 metaDescription: Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all.
-date: 2026-11-06
+date: 2026-12-07
 updated: 2026-12-09
 order: 2
 author: Tim Baumeister

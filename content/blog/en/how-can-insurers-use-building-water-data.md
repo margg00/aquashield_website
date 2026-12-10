@@ -3,7 +3,7 @@ id: insurer-data
 slug: how-can-insurers-use-building-water-data
 title: How can property insurers use live building water data?
 description: Four ways a carrier can work with leak detection, from subsidized hardware to a claims-response trigger, and what the data can and cannot be used for.
-date: 2026-11-06
+date: 2026-12-02
 updated: 2026-12-09
 order: 4
 author: Paul Beckers

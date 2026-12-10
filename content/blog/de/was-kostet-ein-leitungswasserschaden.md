@@ -4,7 +4,7 @@ slug: was-kostet-ein-leitungswasserschaden
 title: Was kostet ein Leitungswasserschaden in einem Wohngebäude?
 description: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Was die Summe treibt, warum die Zeit am meisten zählt und was das für die Überwachung bedeutet.
 metaDescription: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV 2025). Was die Summe treibt und warum die Zeit der Hebel ist.
-date: 2026-11-06
+date: 2026-11-18
 updated: 2026-12-09
 order: 10
 author: Paul Beckers

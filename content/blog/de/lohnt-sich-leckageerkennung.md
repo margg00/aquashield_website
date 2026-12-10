@@ -4,8 +4,8 @@ slug: lohnt-sich-leckageerkennung
 title: Lohnt sich Leckageerkennung für ein Immobilienportfolio?
 description: Ein Leck kostet mehr als die Reparatur. Sechs Kostenblöcke, wer sie trägt, was frühe Erkennung verändert und welche Zahlen Sie für Ihre eigene Rechnung brauchen.
 metaDescription: Lohnt sich Leckageerkennung? Sechs Kostenblöcke eines Lecks, wer sie trägt, was frühe Erkennung verändert und wie Sie selbst rechnen.
-date: 2026-12-09
-updated: 2026-12-09
+date: 2026-12-10
+updated: 2026-12-10
 order: 4
 author: Paul Beckers
 authorId: paul-beckers
