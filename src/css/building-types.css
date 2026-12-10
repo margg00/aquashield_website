@@ -1,0 +1,30 @@
+/* Building types: seven tiles naming the kinds of buildings the system fits. Shown on Home and Real estate
+   (src/partials/building-types.html). Felix, 10 December 2026.
+   Desktop: four tiles in the first row, three wider ones in the second, so no tile is left alone. */
+.bt-grid { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.bt-tile { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: start; min-width: 0; padding: 18px 18px 20px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-md); background: var(--bg-card); transition: border-color 0.35s ease; }
+body.has-reveal .bt-tile[data-reveal] { transition: opacity 600ms cubic-bezier(0.2, 0.7, 0.2, 1), transform 600ms cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.35s ease; }
+@media (hover: hover) { .bt-tile:hover { border-color: rgb(var(--accent-rgb) / 0.45); } }
+.bt-icon { grid-row: 1 / span 2; width: 30px; height: 30px; margin-top: 2px; fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.bt-name { margin: 0; font-size: 1.12rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+.bt-line { margin: 4px 0 0; color: var(--text-secondary); font-size: 0.97rem; line-height: 1.45; }
+.bt-link { color: inherit; text-decoration: none; }
+/* The whole tile is the link target, so it is easy to hit on a phone. */
+.bt-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.bt-arrow { display: inline-block; margin-left: 8px; color: var(--accent); transition: transform 200ms ease; }
+.bt-tile:hover .bt-arrow { transform: translateX(4px); }
+.bt-link:focus-visible { outline: none; }
+.bt-link:focus-visible::after { outline: 2px solid rgb(var(--accent-rgb) / 0.8); outline-offset: 2px; }
+@media (min-width: 640px) {
+  .bt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .bt-tile { display: flex; flex-direction: column; padding: 24px 22px 24px; }
+  .bt-icon { width: 34px; height: 34px; margin: 0 0 18px; }
+  .bt-tile:last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .bt-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; }
+  .bt-tile { grid-column: span 3; }
+  .bt-tile:nth-child(n + 5), .bt-tile:last-child { grid-column: span 4; }
+}
+/* On Real estate the section sits between two dark bands and keeps the page's black background. */
+.page-real-estate .bt-section { background: var(--bg-primary); }

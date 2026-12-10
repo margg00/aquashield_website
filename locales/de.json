@@ -895,5 +895,39 @@
         "source": "Schultz et al., 2018"
       }
     ]
+  },
+  "buildingTypes": {
+    "h2": "Ein System für jeden Gebäudetyp.",
+    "line": "Die Sensoren werden an die bestehenden Rohre geklemmt. Kein Rohrschnitt, das Wasser bleibt an.",
+    "items": [
+      {
+        "name": "Wohnen",
+        "text": "Mehrfamilienhäuser mit vielen Wohnungen an gemeinsamen Steigleitungen."
+      },
+      {
+        "name": "Gewerbe",
+        "text": "Büros und Handel, wo ein Leck mehrere Mieter trifft."
+      },
+      {
+        "name": "Spitäler und Kliniken",
+        "text": "Stationen und Operationssäle, die geöffnet bleiben müssen."
+      },
+      {
+        "name": "Logistik",
+        "text": "Grosse Hallen, in denen ein Leck unbemerkt über der Ware läuft."
+      },
+      {
+        "name": "Produktion",
+        "text": "Werke, in denen ein Leck die Produktionslinie stoppt."
+      },
+      {
+        "name": "Rechenzentren",
+        "text": "Kühlkreisläufe der Flüssigkeitskühlung, überwacht pro Rack."
+      },
+      {
+        "name": "Pharma",
+        "text": "Reinräume und Labore, in denen ein Wasserschaden eine Charge stoppt."
+      }
+    ]
   }
 }

@@ -894,5 +894,39 @@
       }
     ],
     "note": "Survey figures come from the NMHC survey of 160 US apartment firms, published in 2023."
+  },
+  "buildingTypes": {
+    "h2": "One system for every building type.",
+    "line": "The sensors clamp onto the pipes you already have. No pipe cutting, the water stays on.",
+    "items": [
+      {
+        "name": "Residential",
+        "text": "Apartment buildings with many homes on shared risers."
+      },
+      {
+        "name": "Commercial",
+        "text": "Offices and retail, where one leak reaches several tenants."
+      },
+      {
+        "name": "Hospitals",
+        "text": "Wards and operating rooms that have to stay open."
+      },
+      {
+        "name": "Logistics",
+        "text": "Large halls where a leak runs unseen above stored goods."
+      },
+      {
+        "name": "Manufacturing",
+        "text": "Plants where a leak stops the production line."
+      },
+      {
+        "name": "Data centers",
+        "text": "Liquid cooling loops, monitored per rack."
+      },
+      {
+        "name": "Pharmaceuticals",
+        "text": "Clean rooms and labs where water damage halts a batch."
+      }
+    ]
   }
 }
