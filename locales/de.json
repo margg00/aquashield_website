@@ -717,7 +717,7 @@
       {
         "id": "tim-baumeister",
         "name": "Tim Baumeister",
-        "role": "Founding Engineer, Head of Hardware und Operations",
+        "role": "Founding Engineer, Head of Hardware\u00a0&\u00a0Operations",
         "alumni": [
           "RWTH Aachen",
           "Tsinghua"
@@ -837,7 +837,7 @@
       "line": "Sie sprechen eine halbe Stunde mit Paul, Marguerite oder Tim darüber, was Sie brauchen und wie wir Ihnen helfen können.",
       "paulAlt": "Paul Beckers, Mitgründer und CEO",
       "margueriteAlt": "Marguerite Benoist, Mitgründerin und CTO",
-      "timAlt": "Tim Baumeister, Founding Engineer und Head of Hardware und Operations"
+      "timAlt": "Tim Baumeister, Founding Engineer und Head of Hardware & Operations"
     }
   },
   "imprint": {
