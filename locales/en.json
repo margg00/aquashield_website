@@ -810,7 +810,6 @@
       "A clear next step"
     ],
     "pick": "Pick a time",
-    "pickNote": "Opens the calendar. Loads a scheduling widget from Calendly.",
     "pickFail": "The calendar did not load.",
     "pickOpen": "Open the booking page in a new tab",
     "or": "Or send us a few lines and we reply with times.",
