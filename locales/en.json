@@ -138,8 +138,8 @@
     "sensor": "Clamp-on sensor",
     "listening": "Analyzing the flow of the pipe",
     "located": "Leak located: riser B, floor 3",
-    "monitored": "Every monitored building",
-    "portfolio": "Every building with a detected leak"
+    "monitored": "Monitored building",
+    "portfolio": "Building with a leak"
   },
   "logos": {
     "backed": "Backed by",

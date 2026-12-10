@@ -138,8 +138,8 @@
     "sensor": "Clamp-on-Sensor",
     "listening": "Analysiert den Durchfluss im Rohr",
     "located": "Leck geortet: Steigleitung B, 3. OG",
-    "monitored": "Jedes überwachte Gebäude",
-    "portfolio": "Jedes Gebäude mit erkanntem Leck"
+    "monitored": "Überwachtes Gebäude",
+    "portfolio": "Gebäude mit Leck"
   },
   "logos": {
     "backed": "Unterstützt von",
