@@ -45,7 +45,7 @@
     "titles": {
       "home": "Das nächste Leck früh erkennen.",
       "realEstate": "Lassen Sie Ihre ersten Gebäude überwachen.",
-      "insurance": "Den nächsten Schaden klein halten.",
+      "insurance": "Schadendauer verkürzen und Schadenhöhe senken.",
       "dataCenters": "Das nächste Leck vor dem Ausfall erkennen."
     },
     "closing": {
@@ -479,7 +479,7 @@
       "h2": "Die Schadenhöhe hängt von der Zeit ab.",
       "lead": "Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.",
       "timeline": {
-        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Nachbarwohnung und unterbricht den Betrieb, bevor ein Mieter es entdeckt. Mit AquaShield wird eine Durchflussabweichung früh gemeldet, die Steigleitung lokalisiert und der restliche Schaden vermieden.",
+        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Nachbarwohnung und unterbricht den Betrieb, bevor ein Mieter es entdeckt. Mit AquaShield wird eine Durchflussabweichung früh gemeldet, das Leck behoben und der restliche Schaden vermieden.",
         "ticks": [
           "Leckbeginn",
           "Tage",
@@ -488,7 +488,7 @@
         "without": "Ohne Überwachung",
         "with": "Mit AquaShield",
         "flagged": "Durchflussabweichung gemeldet",
-        "located": "Steigleitung lokalisiert",
+        "located": "Leck behoben",
         "avoided": "Vermiedener Schaden"
       },
       "levers": [
