@@ -4,7 +4,7 @@
 
 AquaShield is AI water leak detection for large building portfolios. Sensors clamp onto the outside of existing pipes in two minutes each, without a plumber or pipe cutting, and the water stays on. AquaShield's hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to each building's specific water usage. A leak is localized to the pipe section, so the maintenance team knows where to repair the same day. Alerts go directly into the Building or Property Management System the customer already uses.
 
-AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, San Francisco, CA 94111, and Technoparkstrasse 1, 8005 Zurich. Founded by Paul Beckers (CEO) and Marguerite Benoist (CTO). Tim Baumeister is Founding Engineer, Head of Hardware and Operations. Backed by Y Combinator (spring 2026) and OpenAI. Research with MIT and EPFL facilities. Live in 25+ buildings, with 100+ sensors installed, in Europe and the US.
+AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, San Francisco, CA 94111, and Technoparkstrasse 1, 8005 Zurich. Founded by Paul Beckers (CEO) and Marguerite Benoist (CTO). Tim Baumeister is Founding Engineer, Head of Hardware and Operations. Backed by Y Combinator (spring 2026) and OpenAI. Research with MIT and EPFL facilities. Live in 25+ buildings, with 200+ sensors installed, in Europe and the US.
 
 ## Who it is for
 
@@ -16,7 +16,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 
 - Product: non-invasive clamp-on sensors, proprietary hydraulic models and AquaShield's own trained machine learning models
 - Install: two minutes per sensor, no plumber, no pipe cutting, the water stays on
-- Sensors installed: 100+ in Europe and the US
+- Sensors installed: 200+ in Europe and the US
 - Buildings live: 25+ in Europe and the US
 - Time to localize a leak: same day, instead of weeks or months
 - Localization: to the pipe section

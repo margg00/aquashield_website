@@ -112,7 +112,7 @@
         "line": "clamp-on install, no pipe cutting"
       },
       {
-        "value": "100+",
+        "value": "200+",
         "label": "Sensors installed",
         "line": "in Europe and the US",
         "count": true

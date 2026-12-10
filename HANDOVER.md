@@ -64,7 +64,7 @@ These come from Felix, the team review on 13 November 2026, and the company inst
 - **Do not reveal how the sensor works inside.** No transducer diagrams, measurement intervals or model counts on the main pages.
 - **Currency with symbols:** `$89k`, `€4.91bn` in English, `4.669 €`, `5,18 Mrd. €` in German.
 - **Only these company numbers may appear** (see `CLAIMS.md` for the basis of each):
-  - 100+ sensors installed, in Europe and the US (Felix, 3 December 2026, home proof strip)
+  - 200+ sensors installed, in Europe and the US (Felix, 10 December 2026, home proof strip. Was 100+ since 3 December 2026. Four blog posts still say 100+)
   - An average leak is detected after 29 days, source Schultz et al., 2018 (Felix, 8 December 2026, home problem tile)
   - "The risk in numbers" tiles (Felix, 9 December 2026). English: 70% of US apartment firms filed a water damage claim in one year and 61% raised deductibles (NMHC survey of 160 firms, 2023), $250k highest deductible per occurrence lenders allow (Fannie Mae Multifamily Guide). German: 68 % chance of at least one tap-water claim per year in a 20-building portfolio and 1 in 18 insured buildings per year (own calculation from GDV 2025: 1.07 m claims on 19.2 m contracts), 49 % of residential building claims cost is tap water (GDV, 2005 to 2024). Calculated figures must always be labelled as own calculation.
   - 25+ buildings live
