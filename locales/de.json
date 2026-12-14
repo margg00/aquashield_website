@@ -13,7 +13,7 @@
       "Leckageerkennung",
       "Leckageortung",
       "nicht-invasive Leckageerkennung",
-      "Clamp-on-Ultraschall-Durchflusssensoren",
+      "Clamp-on-Sensoren für Wasserleitungen",
       "Leitungswasserschäden",
       "digitaler Zwilling der Rohrinstallation",
       "Leckageerkennung für Flüssigkühlung"
@@ -104,7 +104,7 @@
       {
         "value": "Wochen früher",
         "label": "Leckerkennung",
-        "line": "als der Mieter es bemerkt"
+        "line": "als es jemand bemerkt"
       },
       {
         "value": "2 min",
@@ -125,7 +125,7 @@
     "riser": "Steigleitung B",
     "severityLabel": "Schweregrad",
     "severity": "Hoch",
-    "line": "Durchfluss seit 6 Stunden 38 Prozent über dem nächtlichen Normalverlauf.",
+    "line": "Seit 6 Stunden 38 Prozent über dem nächtlichen Normalverlauf.",
     "checkLabel": "Zuerst prüfen",
     "check": "Steigleitung B, 3. bis 5. OG. Absperrventil im 3. OG.",
     "statusLabel": "Status",
@@ -136,7 +136,7 @@
     "riser": "Steigleitung B",
     "floor": "3. OG",
     "sensor": "Clamp-on-Sensor",
-    "listening": "Analysiert den Durchfluss im Rohr",
+    "listening": "Analysiert die Live-Wasserdaten",
     "located": "Leck geortet: Steigleitung B, 3. OG",
     "monitored": "Überwachtes Gebäude",
     "portfolio": "Gebäude mit Leck"
@@ -199,7 +199,7 @@
     "hero": {
       "eyebrow": "Nicht-invasive Leckageerkennung",
       "h1": "Leckagenerkennung für grosse Portfolios.",
-      "visualAlt": "Blick in ein Wasserrohr: Ein Clamp-on-Sensor sendet Schallwellen durch die Strömung. Die Ansicht zoomt heraus auf ein gläsernes Gebäude, in dem Steigleitung B im 3. OG aufleuchtet, und dann auf einen Häuserblock mit überwachten Gebäuden.",
+      "visualAlt": "Ein Wasserrohr mit einem Clamp-on-Sensor an der Aussenseite. Die Ansicht zoomt heraus auf ein gläsernes Gebäude, in dem Steigleitung B im 3. OG aufleuchtet, und dann auf einen Häuserblock mit überwachten Gebäuden.",
       "sub": "Lecks orten, bevor Schaden entsteht."
     },
     "problem": {
@@ -228,7 +228,7 @@
           "confirm": false
         }
       ],
-      "line": "Für Strom, Gas und HLK gibt es Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke."
+      "line": "Für Strom, Gas und HLK gibt es Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, einen verärgerten Anruf oder einen Fleck an der Decke."
     },
     "how": {
       "h2": "Vom Rohr zum Alarm in drei Schritten.",
@@ -312,13 +312,13 @@
     "hero": {
       "visual": {
         "sensor": "Clamp-on-Sensor",
-        "live": "Normaler Durchfluss",
+        "live": "Live-Daten",
         "baseline": "Normalbereich",
         "twin": "Digitaler Zwilling",
         "alert": "Alarm: Steigleitung B",
-        "legendOk": "Normaler Durchfluss",
+        "legendOk": "Normal",
         "legendAlert": "Abweichung",
-        "alt": "Diagramm: Ein Clamp-on-Sensor an einem Rohr sendet Messwerte in ein Live-Durchflussdiagramm mit gelerntem Normalbereich, eine Abweichung wird im digitalen Zwilling des Gebäudes verortet und als Alarm gemeldet.",
+        "alt": "Diagramm: Ein Clamp-on-Sensor an einem Rohr sendet Messwerte in ein Live-Diagramm mit gelerntem Normalbereich, eine Abweichung wird im digitalen Zwilling des Gebäudes verortet und als Alarm gemeldet.",
         "steps": [
           "Montieren",
           "Erkennen",
@@ -341,12 +341,12 @@
       "text": "Wir beobachten das Wasser in jedem Gebäude und lernen, was dort normal ist. Sie sehen Ihr ganzes Portfolio in einer Ansicht.",
       "chart": {
         "baseline": "Normalbereich",
-        "actual": "Live-Durchfluss"
+        "actual": "Live-Daten"
       }
     },
     "ml": {
       "h2": "Live-Wasserdaten",
-      "visualAlt": "Sechs Gebäude, jedes mit seinem Normalbereich und dem Live-Durchfluss. Eines verlässt seinen Normalbereich und wird gemeldet.",
+      "visualAlt": "Sechs Gebäude, jedes mit seinem Normalbereich und seinen Live-Wasserdaten. Eines verlässt seinen Normalbereich und wird gemeldet.",
       "tile": "Gebäude"
     },
     "twin": {
@@ -431,7 +431,7 @@
         },
         {
           "name": "Lernen",
-          "text": "Das Modell lernt den normalen Durchfluss des Gebäudes."
+          "text": "Das Modell lernt den Normalverlauf des Gebäudes."
         },
         {
           "name": "Erkennen",
@@ -443,7 +443,7 @@
     "faq": [
       {
         "q": "Wir haben intelligente Wasserzähler. Ist das dasselbe?",
-        "a": "Nein. Zähler messen den Verbrauch pro Einheit, während AquaShield den normalen Durchfluss an der Steigleitung lernt und Lecks sieht, die kein einzelner Zähler bemerkt."
+        "a": "Nein. Zähler messen den Verbrauch pro Einheit, während AquaShield lernt, was an der Steigleitung normal ist, und Lecks sieht, die kein einzelner Zähler bemerkt."
       },
       {
         "q": "Müssen wir Wände öffnen?",
@@ -480,7 +480,7 @@
       "h2": "Die Schadenhöhe hängt von der Zeit ab.",
       "lead": "Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.",
       "timeline": {
-        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Nachbarwohnung und unterbricht den Betrieb, bevor ein Mieter es entdeckt. Mit AquaShield wird eine Durchflussabweichung früh gemeldet, das Leck behoben und der restliche Schaden vermieden.",
+        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Nachbarwohnung und unterbricht den Betrieb, bevor es jemand entdeckt. Mit AquaShield wird eine Abweichung früh gemeldet, das Leck behoben und der restliche Schaden vermieden.",
         "ticks": [
           "Leckbeginn",
           "Tage",
@@ -488,7 +488,7 @@
         ],
         "without": "Ohne Überwachung",
         "with": "Mit AquaShield",
-        "flagged": "Durchflussabweichung gemeldet",
+        "flagged": "Abweichung gemeldet",
         "located": "Leck behoben",
         "avoided": "Vermiedener Schaden"
       },
@@ -499,7 +499,7 @@
         },
         {
           "name": "Hebel 2: ein Live-Risikosignal",
-          "text": "Durchflussdaten pro Steigleitung geben dem Underwriting ein Signal, das ihm heute fehlt."
+          "text": "Wasserdaten pro Steigleitung geben dem Underwriting ein Signal, das ihm heute fehlt."
         }
       ]
     },
@@ -532,15 +532,15 @@
       "title": "Schadenhöhe nach Schadendauer",
       "axis": "Dauer des Lecks in Tagen",
       "severity": "Schadenhöhe",
-      "detected": "Per Durchflussabweichung erkannt",
-      "discovered": "Von einem Mieter entdeckt",
+      "detected": "Von AquaShield erkannt",
+      "discovered": "Wochen später entdeckt",
       "milestones": [
         "Unterboden",
         "Trockenbau",
         "Nachbarwohnung",
         "Betriebsunterbrechung"
       ],
-      "alt": "Diagramm: Die Schadenhöhe steigt steil an, je länger ein Leck läuft. Ein früh über die Durchflussabweichung erkanntes Leck bleibt bei geringer Schadenhöhe. Ein Wochen später von einem Mieter entdecktes Leck hat Unterboden, Trockenbau und die Nachbarwohnung erreicht und den Betrieb unterbrochen.",
+      "alt": "Diagramm: Die Schadenhöhe steigt steil an, je länger ein Leck läuft. Ein früh erkanntes Leck bleibt bei geringer Schadenhöhe. Ein erst Wochen später entdecktes Leck hat Unterboden, Trockenbau und die Nachbarwohnung erreicht und den Betrieb unterbrochen.",
       "legendGood": "Früh erkannt",
       "legendBad": "Spät entdeckt"
     }
@@ -682,7 +682,7 @@
         },
         {
           "name": "Maschinelles Lernen auf physikalischen Signalen",
-          "text": "Modelle, die den normalen Durchfluss jedes Gebäudes lernen."
+          "text": "Modelle, die den Normalverlauf jedes Gebäudes lernen."
         },
         {
           "name": "Digitale Zwillinge echter Gebäude",
@@ -904,7 +904,7 @@
       },
       {
         "name": "Gewerbe",
-        "text": "Büros und Handel, wo ein Leck mehrere Mieter trifft."
+        "text": "Büros und Handel, wo ein Leck mehrere Stockwerke trifft."
       },
       {
         "name": "Hotels",

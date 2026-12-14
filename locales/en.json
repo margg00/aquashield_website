@@ -13,7 +13,7 @@
       "water leak detection",
       "leak localization",
       "non-invasive leak detection",
-      "clamp-on ultrasonic flow sensors",
+      "clamp-on sensors for water pipes",
       "water damage in buildings",
       "digital twin of building plumbing",
       "liquid cooling leak detection"
@@ -104,7 +104,7 @@
       {
         "value": "Weeks earlier",
         "label": "Leak detection",
-        "line": "than the tenant notices it"
+        "line": "than anyone notices it"
       },
       {
         "value": "2 min",
@@ -125,7 +125,7 @@
     "riser": "Riser B",
     "severityLabel": "Severity",
     "severity": "High",
-    "line": "Flow 38 percent above the night baseline for 6 hours.",
+    "line": "38 percent above the night baseline for 6 hours.",
     "checkLabel": "Check first",
     "check": "Riser B, floors 3 to 5. Shut-off valve on floor 3.",
     "statusLabel": "Status",
@@ -136,7 +136,7 @@
     "riser": "Riser B",
     "floor": "floor 3",
     "sensor": "Clamp-on sensor",
-    "listening": "Analyzing the flow of the pipe",
+    "listening": "Analyzing the live water data",
     "located": "Leak located: riser B, floor 3",
     "monitored": "Monitored building",
     "portfolio": "Building with a leak"
@@ -199,7 +199,7 @@
     "hero": {
       "eyebrow": "Non-invasive water leak detection",
       "h1": "Leak detection for large portfolios.",
-      "visualAlt": "Inside a water pipe, a clamp-on sensor sends sound waves across the flow. The view pulls back to a glass building where riser B lights up at floor 3, then to a city block of monitored buildings.",
+      "visualAlt": "A water pipe with a clamp-on sensor on the outside. The view pulls back to a glass building where riser B lights up at floor 3, then to a city block of monitored buildings.",
       "sub": "Localize leaks before damage happens."
     },
     "problem": {
@@ -228,7 +228,7 @@
           "confirm": false
         }
       ],
-      "line": "Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry tenant call or a ceiling stain."
+      "line": "Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry call or a ceiling stain."
     },
     "how": {
       "h2": "From pipe to alert in three steps.",
@@ -312,13 +312,13 @@
     "hero": {
       "visual": {
         "sensor": "Clamp-on sensor",
-        "live": "Normal flow",
+        "live": "Live data",
         "baseline": "Normal range",
         "twin": "Digital twin",
         "alert": "Alert: riser B",
-        "legendOk": "Normal flow",
+        "legendOk": "Normal",
         "legendAlert": "Deviation",
-        "alt": "Diagram: a clamp-on sensor on a pipe sends readings into a live-flow chart with its learned baseline, a deviation is placed on the building's digital twin and raised as an alert.",
+        "alt": "Diagram: a clamp-on sensor on a pipe sends readings into a live chart with its learned baseline, a deviation is placed on the building's digital twin and raised as an alert.",
         "steps": [
           "Install",
           "Detect",
@@ -341,12 +341,12 @@
       "text": "We watch the water in each building and learn what normal looks like there. You see your whole portfolio in one view.",
       "chart": {
         "baseline": "Normal range",
-        "actual": "Live flow"
+        "actual": "Live data"
       }
     },
     "ml": {
       "h2": "Live water data",
-      "visualAlt": "Six buildings, each with its normal range and its live water flow. One leaves its normal range and is flagged.",
+      "visualAlt": "Six buildings, each with its normal range and its live water data. One leaves its normal range and is flagged.",
       "tile": "Building"
     },
     "twin": {
@@ -431,7 +431,7 @@
         },
         {
           "name": "Learn",
-          "text": "The model learns the building's normal flow."
+          "text": "The model learns the building's normal pattern."
         },
         {
           "name": "Detect",
@@ -443,7 +443,7 @@
     "faq": [
       {
         "q": "We have smart water meters. Is this the same?",
-        "a": "No. Meters count use per unit, while AquaShield learns normal flow at the riser and catches leaks no single meter sees."
+        "a": "No. Meters count use per unit, while AquaShield learns what is normal at the riser and catches leaks no single meter sees."
       },
       {
         "q": "Do we need to open walls?",
@@ -480,7 +480,7 @@
       "h2": "Severity is driven by time.",
       "lead": "A hidden leak runs until someone notices, and every extra day adds secondary damage.",
       "timeline": {
-        "alt": "Timeline. Without monitoring, a hidden leak runs for weeks. It reaches the subfloor, the drywall, the neighboring unit and business interruption before a tenant discovers it. With AquaShield, a flow deviation is flagged early, the leak is fixed and the rest of the loss is avoided.",
+        "alt": "Timeline. Without monitoring, a hidden leak runs for weeks. It reaches the subfloor, the drywall, the neighboring unit and business interruption before anyone discovers it. With AquaShield, a deviation is flagged early, the leak is fixed and the rest of the loss is avoided.",
         "ticks": [
           "Leak starts",
           "Days",
@@ -488,7 +488,7 @@
         ],
         "without": "Without monitoring",
         "with": "With AquaShield",
-        "flagged": "Flow deviation flagged",
+        "flagged": "Deviation flagged",
         "located": "Leak fixed",
         "avoided": "Loss avoided"
       },
@@ -499,7 +499,7 @@
         },
         {
           "name": "Lever 2: a live risk signal",
-          "text": "Flow data per riser gives underwriting a signal it does not have today."
+          "text": "Water data per riser gives underwriting a signal it does not have today."
         }
       ]
     },
@@ -532,15 +532,15 @@
       "title": "Claim severity over loss duration",
       "axis": "Days the leak runs",
       "severity": "Severity",
-      "detected": "Detected by flow deviation",
-      "discovered": "Discovered by a tenant",
+      "detected": "Detected by AquaShield",
+      "discovered": "Discovered weeks later",
       "milestones": [
         "Subfloor",
         "Drywall",
         "Neighboring unit",
         "Business interruption"
       ],
-      "alt": "Chart: claim severity rises steeply the longer a leak runs. A leak detected early by flow deviation stops at a low severity. One discovered by a tenant weeks later has reached subfloor, drywall, the neighboring unit and business interruption.",
+      "alt": "Chart: claim severity rises steeply the longer a leak runs. A leak detected early stops at a low severity. One discovered weeks later has reached subfloor, drywall, the neighboring unit and business interruption.",
       "legendGood": "Detected early",
       "legendBad": "Discovered late"
     }
@@ -682,7 +682,7 @@
         },
         {
           "name": "Machine learning on physical signals",
-          "text": "Models that learn each building's normal flow."
+          "text": "Models that learn each building's normal pattern."
         },
         {
           "name": "Digital twins of real buildings",
@@ -905,7 +905,7 @@
       },
       {
         "name": "Commercial",
-        "text": "Offices and retail, where one leak reaches several tenants."
+        "text": "Offices and retail, where one leak reaches several floors."
       },
       {
         "name": "Hotels",

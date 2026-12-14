@@ -156,3 +156,12 @@ The Data centers page and the two data center blog posts are hidden: kept in the
 - The switch is at the top of `build.js`: `HIDDEN_PAGES` and `HIDDEN_SEGMENTS`. To publish again, empty both lists and run `node build.js`. Menu, footer, Home list, sitemap and the cross-links in other posts come back on their own.
 - Sentences in other posts that point to the hidden posts are wrapped in `<!--only:data-centers-->` and `<!--/only-->`. They are left out while the page is hidden.
 - Still visible: the "Data centers" tile in the building types section on Real estate (a building type, no link).
+
+## Wording: flow and tenants (14 December 2026)
+
+Paul's comment, passed on by Felix on 14 December 2026: the site should not show that we measure flow, and tenants should be mentioned less.
+
+- Main pages, chart labels, alt texts and the structured data no longer say "flow" or "Durchfluss". Use "live water data", "normal range", "normal pattern" or "deviation" instead.
+- Tenants: one mention is left on the main pages, the headline of the story section on Real estate. Do not add new ones.
+- The "Read more" row on What we do links the riser-level post instead of "What is a flow baseline?".
+- Not changed: the blog posts. They still explain flow-based detection in many places.
