@@ -34,6 +34,8 @@
 
 **10 Dec 2026 (Felix), Y Combinator line:** the Team story card for Y Combinator now opens with one line on what YC is: the startup program behind Airbnb, Stripe and Dropbox, which accepts only a small share of applicants. These are public facts about YC, not company claims. No acceptance rate is given on purpose, since published figures vary.
 
+**14 Dec 2026 (Felix, after Paul), San Francisco:** AquaShield has no office of its own in San Francisco (the address is a friend's office the team can work from). San Francisco is named once, in the footer, with no street address. The Team office list, the "Zurich and San Francisco" lines, the structured data and llms.txt now name Zurich only. The registered address of AquaShield AI Inc. in the imprint, privacy policy and terms is unchanged: that is legal text and needs Marguerite.
+
 **10 Dec 2026 (Felix), building types:** Real estate carries (Home had it too until Felix moved it off the same day) a new section "One system for every building type." with eight tiles: residential, commercial, hotels, hospitals, logistics, manufacturing, data centers, pharmaceuticals (hotels added the same day so the grid is two rows of four). Felix asked for the sectors "we could serve". The tiles name building types the system fits and say what a leak means there. They do not say AquaShield has customers or sites in each of them, and must not be reworded that way. The heading follows the launch video ("every building type, one solution").
 
 **14 Dec 2026, legal-risk review of the blog (Felix asked, no lawyer involved):** all 20 public English posts were read against this file and every cited source was opened. Changes made in English and in the German twins:

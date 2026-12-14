@@ -348,7 +348,6 @@ function organizationLd(t, lang) {
     contactPoint: { "@type": "ContactPoint", contactType: "sales", email: "founders@aquashieldai.com", availableLanguage: ["English", "German"] },
     sameAs: [LINKEDIN],
     address: [
-      { "@type": "PostalAddress", streetAddress: "500 Sansome Street", postalCode: "94111", addressLocality: "San Francisco", addressRegion: "CA", addressCountry: "US" },
       { "@type": "PostalAddress", streetAddress: "Technoparkstrasse 1", postalCode: "8005", addressLocality: lang === "de" ? "Zürich" : "Zurich", addressCountry: "CH" }
     ],
     areaServed: AREA_SERVED,

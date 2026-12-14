@@ -75,7 +75,7 @@
     "locations": [
       {
         "city": "San Francisco",
-        "address": "500 Sansome Street, San Francisco, CA 94111, USA"
+        "address": ""
       },
       {
         "city": "Zürich",
@@ -180,7 +180,7 @@
     },
     "team": {
       "title": "Team: Forschende und Ingenieure | AquaShield",
-      "description": "Das AquaShield-Team: Robotikforscher und Ingenieure, die in Zürich und San Francisco KI-Leckageerkennung entwickeln. Wir suchen Verstärkung."
+      "description": "Das AquaShield-Team: Robotikforscher und Ingenieure, die in Zürich KI-Leckageerkennung entwickeln. Wir suchen Verstärkung."
     },
     "blog": {
       "title": "Blog zur Leckageerkennung | AquaShield",
@@ -293,7 +293,7 @@
       "line": "Forschung mit den Facility-Teams von MIT und EPFL.",
       "team": {
         "h2": "Gebaut von Forschenden und Ingenieuren.",
-        "line": "Experten für Robotik und maschinelles Lernen vom MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich und San Francisco bauen.",
+        "line": "Experten für Robotik und maschinelles Lernen vom MIT, Harvard, EPFL, RWTH Aachen und Tsinghua, die in Zürich bauen.",
         "link": "Das Team kennenlernen"
       }
     },
@@ -615,7 +615,7 @@
   "team": {
     "eyebrow": "Team",
     "h1": "Forschende und Ingenieure, die Deep Tech für Wasser bauen.",
-    "lead": "Von Zürich und San Francisco aus bringen wir Forschung aus Robotik und maschinellem Lernen in das am wenigsten überwachte System jedes Gebäudes.",
+    "lead": "Von Zürich aus bringen wir Forschung aus Robotik und maschinellem Lernen in das am wenigsten überwachte System jedes Gebäudes.",
     "join": {
       "title": "Komm zu uns",
       "line": "Wir suchen immer talentierte Forschende und Ingenieure. Möchtest du Teil unseres Teams werden?",
@@ -765,12 +765,6 @@
     "mapNote": "Lädt Google Maps",
     "mapTitle": "Karte unseres Büros in",
     "offices": [
-      {
-        "city": "San Francisco",
-        "line": "500 Sansome Street, San Francisco, CA 94111",
-        "map": "https://www.google.com/maps/search/?api=1&query=500+Sansome+Street+San+Francisco+CA+94111",
-        "embed": "https://maps.google.com/maps?q=500+Sansome+Street+San+Francisco+CA+94111&z=15&output=embed"
-      },
       {
         "city": "Zürich",
         "line": "Technoparkstrasse 1, 8005 Zürich, Schweiz",
