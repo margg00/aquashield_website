@@ -31,7 +31,7 @@ Viele Systeme können Ihnen sagen, dass ein Gebäude mehr Wasser verbraucht, als
 
 ## Warum die Steigleitung die richtige Ebene ist
 
-Eine Steigleitung versorgt die übereinanderliegenden Wohnungen eines Strangs. Ein Leck auf eine Steigleitung und wenige Stockwerke einzugrenzen, kann aus einer Suche im ganzen Gebäude einen Gang zu einem einzigen Schacht machen. Die Haustechnik öffnet die richtige Revisionsklappe statt der falschen Wand. Die Reparatur selbst bleibt, wie sie immer war: ein Installateur und ein Ersatzteil. Was sich ändert, ist die Zeit, bis der Installateur an der richtigen Stelle ist.
+Eine Steigleitung versorgt die übereinanderliegenden Einheiten eines Strangs. Ein Leck auf eine Steigleitung und wenige Stockwerke einzugrenzen, kann aus einer Suche im ganzen Gebäude einen Gang zu einem einzigen Schacht machen. Die Haustechnik öffnet die richtige Revisionsklappe statt der falschen Wand. Die Reparatur selbst bleibt, wie sie immer war: ein Installateur und ein Ersatzteil. Was sich ändert, ist die Zeit, bis der Installateur an der richtigen Stelle ist.
 
 ## Was der Alarm sagt
 
@@ -42,6 +42,6 @@ Der Alarm nennt das Gebäude, die Steigleitung und die zuerst zu prüfenden Stoc
 Ohne Ortung löst ein Alarm mit der Meldung "das Gebäude verbraucht zu viel Wasser" einen Ablauf aus, den die Haustechnik gut kennt: den Keller abgehen, die naheliegenden Verbindungen prüfen, auf einen Fleck warten. Mit Ortung bis zur Steigleitung sieht die erste Stunde anders aus.
 
 1. Angenommen, der Alarm nennt Steigleitung B und das 3. bis 5. OG. Die Haustechnik öffnet den Schachtzugang im 3. OG, nicht die Decke unter dem ersten Fleck.
-2. Angenommen, die Zeile "Zuerst prüfen" verweist auf das 3. OG. Ist die Verbindung dort gefunden, kann die Haustechnik diesen Abschnitt der Steigleitung absperren und die Unterbrechung für die Wohnungen darüber kurz halten.
+2. Angenommen, die Zeile "Zuerst prüfen" verweist auf das 3. OG. Ist die Verbindung dort gefunden, kann die Haustechnik diesen Abschnitt der Steigleitung absperren und die Unterbrechung für die Stockwerke darüber kurz halten.
 
 Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).

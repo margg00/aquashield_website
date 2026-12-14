@@ -49,17 +49,17 @@ Both are among the six methods in our [guide to water leak detection for buildin
 
 ## Where a valve is the right tool
 
-A burst pipe releases a lot of water fast. A valve that closes on its own stops it right away, also when nobody is home. An alert alone cannot do that.
+A burst pipe releases a lot of water fast. A valve that closes on its own stops it right away, also when nobody is on site. An alert alone cannot do that.
 
-The valve fits wherever one line serves one user. In a single home, a closed line affects one household, and that household would rather have no water than a flooded floor. The same holds for a single supply line to one shop or one piece of equipment.
+The valve fits wherever one line serves one user. Take a single supply line to one shop. A closed line affects one user, and that user would rather have no water than a flooded floor. The same holds for a single supply line to one piece of equipment.
 
 ## What changes in a large building
 
 A large building shares its pipes. That changes three things for a valve.
 
-- **The shared line.** A riser feeds a column of apartments. A valve that closes on it cuts the water for every unit behind it, in the middle of the morning shower as well.
+- **The shared line.** A riser feeds a column of units. A valve that closes on it cuts the water for every unit behind it, in the middle of the working day as well.
 - **The install.** As a rule, each valve needs a plumber, a cut pipe and a water shutdown. That is manageable in one building and slow across a hundred.
-- **The setting.** A shared line carries many showers at once, so a valve on it has to let large flows pass. Mainly a burst stands out.
+- **The setting.** A shared line serves many users at once, so a valve on it has to let large flows pass. Mainly a burst stands out.
 
 ## The leak a valve typically misses
 
@@ -86,6 +86,6 @@ The two tools catch different leaks, so the line decides.
 - **A single supply line with one user.** A valve fits, because closing it affects nobody else.
 - **Risers and supply lines that many units share.** Leak detection fits, because a slow leak there typically stays below the valve's setting, and a closed valve there cuts off the whole column.
 
-A building can have both. For a large building, the answer is leak detection on the shared network, with valves where a single line makes them useful. For residential portfolios, the [checklist for water leak detection in apartment buildings](/blog/water-leak-detection-for-apartment-buildings/) goes into more detail.
+A building can have both. For a large building, the answer is leak detection on the shared network, with valves where a single line makes them useful. The [checklist for water leak detection in commercial buildings](/blog/water-leak-detection-for-commercial-buildings/) goes into more detail.
 
 See how the system works on the [product page](/product/), or [book a 30-minute call](/book-a-call/?for=real-estate).

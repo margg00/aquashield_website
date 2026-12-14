@@ -52,7 +52,7 @@ In der Praxis kosten drei Dinge zusätzliche Zeit, und zwei Dinge, von denen man
 
 **Was Zeit kostet:** eine Steigleitung ohne Revisionsöffnung (die Öffnung muss einmalig in die Schachtwand geschnitten werden), ein Technikraum ohne Verbindung (ein Repeater wird gesetzt) und ein Plan, der nicht zum Gebäude passt (der Zwilling wird vor Ort korrigiert).
 
-**Was keine Zeit kostet:** die Anzahl der Wohnungen und ob sie bewohnt sind. Die Sensoren passen an die meisten zugänglichen Rohre, und das Wasser wird nie abgestellt, also gibt es keine Wasserabstellung anzukündigen. Wo eine Steigleitung nur über eine Mietwohnung erreichbar ist, gilt die übliche Ankündigung für den Zutritt.
+**Was keine Zeit kostet:** die Anzahl der Einheiten und ob sie belegt sind. Die Sensoren passen an die meisten zugänglichen Rohre, und das Wasser wird nie abgestellt, also gibt es keine Wasserabstellung anzukündigen. Wo eine Steigleitung nur über eine Mietwohnung erreichbar ist, gilt die übliche Ankündigung für den Zutritt.
 
 Planen Sie einen Tag pro Gebäude ein und dazu die ersten Wochen bis zum ersten Alarm.
 

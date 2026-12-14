@@ -19,14 +19,14 @@ statSource: GDV
 statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
 definition: Leckageerkennung heisst zu bemerken, dass Wasser dort aus einem Rohrnetz austritt, wo es nicht austreten soll. Ein System erkennt entweder das Wasser, nachdem es ausgetreten ist, oder die Veränderung im Rohr, während es austritt.
-faq1q: Welche Leckageerkennung ist die beste für ein Gewerbe- oder Wohngebäude?
+faq1q: Welche Leckageerkennung ist die beste für eine Gewerbeimmobilie?
 faq1a: Das hängt davon ab, wo das Risiko liegt. Für einen einzelnen Raum genügt ein Punktsensor. In einem ganzen Gebäude oder einem Portfolio sind versteckte Lecks in Steigleitungen und Versorgungsleitungen ein Risiko, das ein Punktsensor nicht abdeckt, und die kontinuierliche Leitungsüberwachung ist die Methode, die diese Leitungen überwacht.
 faq2q: Lässt sich Leckageerkennung ohne Rohrschnitt installieren?
 faq2a: Ja. Clamp-on-Sensoren sitzen aussen auf dem Rohr. Ein Sensor von AquaShield ist in zwei Minuten angeklemmt, und das Wasser bleibt an.
 faq3q: Sagt die Leckageerkennung, wo das Leck ist?
 faq3a: Die meisten Methoden melden, dass Wasser einen Sensor erreicht hat. Kontinuierliche Leitungsüberwachung mit einem digitalen Zwilling ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
 faq4q: Erkennen intelligente Wasserzähler Lecks?
-faq4a: Sie erkennen Verschwendung innerhalb einer Einheit, zum Beispiel eine laufende Toilettenspülung. Ein Leck in einer Steigleitung oder Versorgungsleitung gehört zu keiner Einheit und wird deshalb von keinem Wohnungszähler erfasst.
+faq4a: Sie erkennen Verschwendung innerhalb einer Einheit, zum Beispiel eine laufende Toilettenspülung. Ein Leck in einer Steigleitung oder Versorgungsleitung gehört zu keiner Einheit und wird deshalb von keinem Unterzähler erfasst.
 ---
 ## Was Leckageerkennung leisten muss
 
@@ -44,7 +44,7 @@ Die sechs Methoden im Überblick:
 | --- | --- | --- | --- |
 | Punktsensoren | Wasser an genau einer Stelle | Lecks in Wänden und Schächten, solange das Wasser den Sensor nicht erreicht | Einzelnen Räumen und Technikräumen |
 | Leckagekabel | Flüssigkeit auf dem Boden entlang des Kabels | Das Leck selbst, bis das Wasser den Boden erreicht hat | Serverräumen und Archiven |
-| Intelligente Wasserzähler | Verbrauch und Verschwendung in jeder Einheit | Wohnungszähler übersehen Lecks im gemeinsamen Netz | Der Abrechnung |
+| Intelligente Wasserzähler | Verbrauch und Verschwendung in jeder Einheit | Unterzähler übersehen Lecks im gemeinsamen Netz | Der Abrechnung |
 | Automatische Absperrventile | Vor allem Rohrbrüche und grosse Durchflüsse, die sie auch stoppen | In der Regel einen Installateur, einen Rohrschnitt und eine Wasserabstellung pro Ventil | Einfamilienhäusern und einzelnen Versorgungsleitungen |
 | Akustische Ortung | Die genaue Position eines vermuteten Lecks | Jedes Leck, das noch niemand bemerkt hat | Dem letzten Schritt, bevor eine Wand geöffnet wird |
 | Kontinuierliche Leitungsüberwachung | Versteckte Lecks im gemeinsamen Netz | Lecks an Rohren ohne Sensor. Braucht einen Sensor an jeder Steigleitung und Versorgungsleitung | Ganzen Gebäuden und grossen Portfolios |
@@ -70,7 +70,7 @@ Ein Sensorkabel, das auf dem Boden oder unter einem Doppelboden liegt. Es schlä
 Ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst.
 
 - **Sieht:** wie viel jede Einheit verbraucht, und Verschwendung innerhalb einer Einheit.
-- **Übersieht:** Lecks im gemeinsamen Netz vor den Wohnungszählern. Wasser, das aus einer Steigleitung austritt, läuft durch keinen Wohnungszähler.
+- **Übersieht:** Lecks im gemeinsamen Netz vor den Unterzählern. Wasser, das aus einer Steigleitung austritt, läuft durch keinen Unterzähler.
 - **Passt zu:** der Abrechnung. Mehr dazu in [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
 
 ### 4. Automatische Absperrventile
@@ -100,7 +100,7 @@ Sensoren an Steigleitungen und Versorgungsleitungen erfassen rund um die Uhr Mes
 
 ## Warum das versteckte Leck entscheidet
 
-Angenommen, eine Verbindung an einer Steigleitung zwischen zwei Stockwerken beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es berührt weder Punktsensor noch Leckagekabel, weil im Schacht weder das eine noch das andere liegt. Es läuft durch keinen Wohnungszähler, weil es nie eine Wohnung erreicht. Ein Ventil an einer gemeinsamen Leitung schliesst in der Regel nicht, weil das Leck unter seiner Einstellung bleibt. Niemand ruft eine Fachperson, weil niemand von dem Leck weiss.
+Angenommen, eine Verbindung an einer Steigleitung zwischen zwei Stockwerken beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es berührt weder Punktsensor noch Leckagekabel, weil im Schacht weder das eine noch das andere liegt. Es läuft durch keinen Unterzähler, weil es nie eine Einheit erreicht. Ein Ventil an einer gemeinsamen Leitung schliesst in der Regel nicht, weil das Leck unter seiner Einstellung bleibt. Niemand ruft eine Fachperson, weil niemand von dem Leck weiss.
 
 In diesem Fall sehen fünf der sechs Methoden das Leck nicht. Die kontinuierliche Leitungsüberwachung beobachtet das Rohr, aus dem das Wasser austritt.
 

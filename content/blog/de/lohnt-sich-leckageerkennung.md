@@ -35,8 +35,8 @@ Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV, 
 | Kostenblock | Wer ihn trägt | Was frühe Erkennung verändert |
 | --- | --- | --- |
 | Reparatur des Rohrs | Der Eigentümer oder der Versicherer, je nach Vertrag | Wenig. Die Verbindung muss so oder so repariert werden. |
-| Trocknung und Wiederherstellung | In der Regel der Versicherer über dem Selbstbehalt und der Eigentümer darunter, je nach Vertrag | Am meisten. Weniger Tage mit austretendem Wasser bedeuten weniger nasse Unterböden, Wände und Nachbarwohnungen. |
-| Leerstand und Mietausfall | Der Eigentümer, sofern Mietausfall nicht versichert ist | Wohnungen bleiben nutzbar, wenn das Leck gestoppt wird, bevor sich das Wasser ausbreitet. |
+| Trocknung und Wiederherstellung | In der Regel der Versicherer über dem Selbstbehalt und der Eigentümer darunter, je nach Vertrag | Am meisten. Weniger Tage mit austretendem Wasser bedeuten weniger nasse Unterböden, Wände und Nachbareinheiten. |
+| Leerstand und Mietausfall | Der Eigentümer, sofern Mietausfall nicht versichert ist | Einheiten bleiben nutzbar, wenn das Leck gestoppt wird, bevor sich das Wasser ausbreitet. |
 | Selbstbehalt | Der Eigentümer, in der Regel bei jedem Schadenfall | Ein früh gefundenes Leck kann darunter bleiben, als kleine Reparaturrechnung. |
 | Arbeitszeit für die Suche | Der Eigentümer | Der Alarm nennt eine Steigleitung und die zuerst zu prüfenden Stockwerke. |
 | Höhere Versicherungskosten | Der Eigentümer | Direkt nichts. Den Preis legt der Versicherer fest. Die Erkennung kann die Höhe Ihrer Schäden verändern. |
@@ -51,7 +51,7 @@ Auf Leitungswasser entfallen 49 % der Schadenkosten in der Wohngebäudeversicher
 
 ## Die Zeit als Kostentreiber
 
-In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). In dieser Zeit wandert das Wasser vom Rohr in den Unterboden, in die Wand und in die Wohnung nebenan. [Warum versteckte Lecks so lange unentdeckt bleiben](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/) beschreibt die Suche, die dann folgt.
+In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). In dieser Zeit wandert das Wasser vom Rohr in den Unterboden, in die Wand und in die Einheit nebenan. [Warum versteckte Lecks so lange unentdeckt bleiben](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/) beschreibt die Suche, die dann folgt.
 
 Frühe Erkennung verkürzt diese Zeit. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
 
@@ -77,7 +77,7 @@ Zur Rechnung gehört auch die Arbeit, das System einzubauen und zu betreiben. Di
 
 Alarme gehen direkt in das Gebäude- oder Property-Management-System, das Sie bereits nutzen, zum Beispiel RealPage. Ihre Haustechnik arbeitet in dem Werkzeug weiter, das sie kennt.
 
-Die Schritte vom ersten Gebäude zum ganzen Portfolio stehen in [Leckageerkennung im Immobilienportfolio einführen](/de/blog/leckageerkennung-im-immobilienportfolio-einfuehren/). Worauf es in einem Wohngebäude ankommt, steht in [Leckageerkennung für Mehrfamilienhäuser](/de/blog/leckageerkennung-fuer-mehrfamilienhaeuser/).
+Die Schritte vom ersten Gebäude zum ganzen Portfolio stehen in [Leckageerkennung im Immobilienportfolio einführen](/de/blog/leckageerkennung-im-immobilienportfolio-einfuehren/). Worauf es in einer Gewerbeimmobilie ankommt, steht in [Leckageerkennung für Gewerbeimmobilien](/de/blog/leckageerkennung-fuer-gewerbeimmobilien/).
 
 ## Womit Sie beginnen
 

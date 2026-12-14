@@ -38,8 +38,8 @@ Localizing takes the same day instead of weeks or months, and alerts go directly
 
 ## What it takes from the building
 
-A portfolio sends the plumbing plan, or walks us through the risers once. Sensors clamp onto your pipes without a plumber or pipe cutting, and the water stays on. As a rule, a building needs far fewer sensors than it has apartments.
+A portfolio sends the plumbing plan, or walks us through the risers once. Sensors clamp onto your pipes without a plumber or pipe cutting, and the water stays on. As a rule, a building needs far fewer sensors than it has units.
 
 ## Where this goes next
 
-<!--only:data-centers-->The same twin that models a residential riser models [a cooling loop in a data center](/blog/liquid-cooling-leak-detection-in-data-centers/): supply, return, branches per rack, sensors per branch.<!--/only--> See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).
+<!--only:data-centers-->The same twin that models a riser in an office building models [a cooling loop in a data center](/blog/liquid-cooling-leak-detection-in-data-centers/): supply, return, branches per rack, sensors per branch.<!--/only--> See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).

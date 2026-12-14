@@ -68,7 +68,7 @@ Die meisten dieser Anzeichen setzen voraus, dass Wasser eine Oberfläche erreich
 
 Der Fleck liegt deshalb selten unter der Quelle, und er erscheint, nachdem der Schaden begonnen hat. So wird aus einem Leck ein versteckter Wasserschaden. Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV, 2025). Die Kosten eines versteckten Lecks wachsen mit jedem Tag, an dem das Wasser läuft. Mehr dazu im Beitrag [Warum es so lange dauert, ein verstecktes Leck zu finden](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/).
 
-Auch die frühen Anzeichen haben ihre Grenzen. Der Zählertest funktioniert im Einfamilienhaus, wo Sie jeden Hahn schliessen können. Im Mehrfamilienhaus verbraucht immer jemand Wasser, und [ein Leck versteckt sich im Rauschen des normalen Verbrauchs](/de/blog/warum-lecks-bis-zum-schaden-unbemerkt-bleiben/).
+Auch die frühen Anzeichen haben ihre Grenzen. Der Zählertest funktioniert im Einfamilienhaus, wo Sie jeden Hahn schliessen können. In einem grossen Gebäude verbraucht immer jemand Wasser, und [ein Leck versteckt sich im Rauschen des normalen Verbrauchs](/de/blog/warum-lecks-bis-zum-schaden-unbemerkt-bleiben/).
 
 ## Ein früheres Anzeichen liegt im Rohr
 

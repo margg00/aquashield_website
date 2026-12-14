@@ -77,7 +77,7 @@ A business case also counts the work of installing and running the system. AquaS
 
 Alerts go directly into the Building or Property Management System you already use, for example RealPage. Your maintenance team keeps working in the tool it knows.
 
-The steps from the first building to the whole portfolio are in [how to roll out leak detection across a portfolio](/blog/how-to-roll-out-leak-detection-across-a-portfolio/). What to look for in a residential building is in [water leak detection for apartment buildings](/blog/water-leak-detection-for-apartment-buildings/).
+The steps from the first building to the whole portfolio are in [how to roll out leak detection across a portfolio](/blog/how-to-roll-out-leak-detection-across-a-portfolio/). What to look for in a commercial building is in [water leak detection for commercial buildings](/blog/water-leak-detection-for-commercial-buildings/).
 
 ## Where to start
 

@@ -1,7 +1,7 @@
 ---
 id: hidden-leaks
 slug: warum-versteckte-lecks-so-lange-unentdeckt-bleiben
-title: Warum dauert es so lange, ein verstecktes Leck in einem Mehrfamilienhaus zu finden?
+title: Warum dauert es so lange, ein verstecktes Leck in einem grossen Gebäude zu finden?
 description: Weil niemand das Wasser beobachtet. Was eine Live-Ansicht der Steigleitungen für die Haustechnik ändert, und was nicht.
 metaTitle: Warum versteckte Lecks so lange unentdeckt bleiben
 date: 2026-11-05
@@ -20,7 +20,7 @@ statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versic
 statDate: 2025
 definition: Die Leckortung ist der Schritt nach der Erkennung. Sie grenzt die Quelle einer Abweichung auf eine Steigleitung oder einen Gebäudeabschnitt ein, damit die Haustechnik weiss, wo sie zuerst suchen muss.
 faq1q: Reicht ein intelligenter Wasserzähler?
-faq1a: Allein meist nicht. Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein Leck in einer Steigleitung oder einer Versorgungsleitung zeigt sich an keinem Wohnungszähler, und am Gebäudezähler ist es oft nur ein kleiner Anstieg, der wie normaler Verbrauch aussieht.
+faq1a: Allein meist nicht. Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein Leck in einer Steigleitung oder einer Versorgungsleitung zeigt sich an keinem Unterzähler, und am Gebäudezähler ist es oft nur ein kleiner Anstieg, der wie normaler Verbrauch aussieht.
 faq2q: Muss man Wände öffnen, um ein Leck zu finden?
 faq2a: Heute oft. Mit einer Live-Ansicht pro Steigleitung beginnt die Suche an der genannten Steigleitung, also werden weniger Wände geöffnet.
 faq3q: Wie schnell kommt ein Alarm?
@@ -30,7 +30,7 @@ faq3a: Das Modell arbeitet rund um die Uhr, und Alarme gehen direkt an Ihr integ
 
 Fragen Sie einen Leiter Haustechnik, wie der letzte Wasserschaden gefunden wurde. Die Antwort lautet fast nie "das System hat es uns gemeldet". Es ist jemand am Telefon, ein Fleck, der sich über die Decke ausbreitet, eine Pfütze auf dem Kellerboden am Montagmorgen. Das Leck wurde entdeckt, nicht erkannt. Als es jemand bemerkte, lief es schon seit Tagen, manchmal seit Wochen.
 
-Diese Verzögerung macht Wasserschäden teuer. Das Wasser selbst ist nicht teuer, aber jeder zusätzliche Tag durchnässt Unterböden, Trockenbau und die Wohnung darunter.
+Diese Verzögerung macht Wasserschäden teuer. Das Wasser selbst ist nicht teuer, aber jeder zusätzliche Tag durchnässt Unterböden, Trockenbau und die Einheit darunter.
 
 ## Das Fünf-Termine-Problem
 
@@ -40,7 +40,7 @@ Der Grund ist, dass Wasser wandert. Der Fleck liegt deshalb selten unter der Que
 
 ## Warum Zähler das Leck oft nicht sehen
 
-Die meisten Gebäude haben bereits [Wasserzähler, manche davon intelligent](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/). Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein verstecktes Leck in einer Steigleitung oder einer Versorgungsleitung gehört zu keiner Einheit, also zeigt es sich an keinem Wohnungszähler. In der Summe für das ganze Gebäude versteckt es sich im normalen Verbrauch, der von Tag zu Tag weit stärker schwankt, als ein Leck ausmacht.
+Die meisten Gebäude haben bereits [Wasserzähler, manche davon intelligent](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/). Ein Zähler zählt den Verbrauch pro Einheit oder pro Gebäude. Ein verstecktes Leck in einer Steigleitung oder einer Versorgungsleitung gehört zu keiner Einheit, also zeigt es sich an keinem Unterzähler. In der Summe für das ganze Gebäude versteckt es sich im normalen Verbrauch, der von Tag zu Tag weit stärker schwankt, als ein Leck ausmacht.
 
 [Lecks verstecken sich im Rauschen des normalen Verbrauchs](/de/blog/warum-lecks-bis-zum-schaden-unbemerkt-bleiben/), deshalb ist Wasser zählen nicht dasselbe wie Wasser beobachten.
 

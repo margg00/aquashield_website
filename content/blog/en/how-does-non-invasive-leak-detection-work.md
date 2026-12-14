@@ -29,7 +29,7 @@ faq3a: The sensors clamp onto most accessible pipes, old or new. The pipe materi
 
 Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry call or a ceiling stain. A hidden leak runs until someone notices, and every extra day adds secondary damage.
 
-The readings on a residential riser at 3 a.m. are low. A night reading that no longer returns to its usual level is what a hidden leak looks like.
+The readings on an office riser at 3 a.m. are low. A night reading that no longer returns to its usual level is what a hidden leak looks like.
 
 ## Measuring without opening the pipe
 

@@ -18,11 +18,11 @@ statValue: 25+ Gebäude
 statLabel: überwacht AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
 statDate: 2026
-definition: Eine Messstelle ist eine Sensorposition an der gemeinsamen Rohrinstallation, meist an einer Steigleitung oder einer Versorgungsleitung. Ein Gebäude braucht in der Regel weit weniger Messstellen, als es Wohnungen hat.
+definition: Eine Messstelle ist eine Sensorposition an der gemeinsamen Rohrinstallation, meist an einer Steigleitung oder einer Versorgungsleitung. Ein Gebäude braucht in der Regel weit weniger Messstellen, als es Einheiten hat.
 faq1q: Welches Gebäude zuerst?
 faq1a: Das Gebäude, in dem Wasserschäden Sie bisher am meisten gekostet haben, oder das mit den meisten Einheiten an den wenigsten Steigleitungen. Beide zeigen am schnellsten, wie das System arbeitet.
 faq2q: Wie viele Messstellen braucht ein Gebäude?
-faq2a: Das hängt von der Zahl der Steigleitungen und Versorgungsleitungen ab, nicht von der Zahl der Wohnungen.
+faq2a: Das hängt von der Zahl der Steigleitungen und Versorgungsleitungen ab, nicht von der Zahl der Einheiten.
 faq3q: Was muss unser Team während der Einführung tun?
 faq3a: Den Plan senden, Zugang zu den Steigleitungen geben und auf die Alarme reagieren. Nach dem ersten Gebäude kann das Team die Sensoren selbst anklemmen.
 ---
@@ -32,7 +32,7 @@ Einführungen im Portfolio stocken oft, wenn sie mit einem Plan für das ganze P
 
 ## Schritt 1: Erfassen
 
-Senden Sie uns den Leitungsplan, oder führen Sie uns einmal an den Steigleitungen entlang. Anhand des Plans legt AquaShield die Messstellen fest und erstellt den [digitalen Zwilling der Rohrinstallation](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/). Ein Gebäude braucht in der Regel weit weniger Messstellen, als es Wohnungen hat.
+Senden Sie uns den Leitungsplan, oder führen Sie uns einmal an den Steigleitungen entlang. Anhand des Plans legt AquaShield die Messstellen fest und erstellt den [digitalen Zwilling der Rohrinstallation](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/). Ein Gebäude braucht in der Regel weit weniger Messstellen, als es Einheiten hat.
 
 ## Schritt 2: Installieren
 

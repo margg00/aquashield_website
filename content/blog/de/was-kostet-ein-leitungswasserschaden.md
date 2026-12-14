@@ -1,7 +1,7 @@
 ---
 id: claim-cost
 slug: was-kostet-ein-leitungswasserschaden
-title: Was kostet ein Leitungswasserschaden in einem Wohngebäude?
+title: Was kostet ein Leitungswasserschaden?
 description: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. €. Was die Summe in die Höhe treibt, warum die Zeit am meisten zählt und was das für die Überwachung bedeutet.
 metaDescription: Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV 2025). Was die Summe in die Höhe treibt und warum die Zeit der Hebel ist.
 date: 2026-11-18
@@ -57,7 +57,7 @@ Ein Eigentümer vergleicht die Überwachung eines Gebäudes mit einem Bruchteil 
 Nehmen Sie ein Gebäude, in dem an einem Montag eine Verbindung an einer Steigleitung zu tropfen beginnt. Das ist ein Beispiel zur Veranschaulichung, kein gemessener Fall.
 
 - **Gefunden an Tag 3** durch eine nächtliche Abweichung: ein Installateur, ein Ersatzteil, ein getrocknetes Stück Unterboden hinter einer Revisionsöffnung.
-- **Gefunden an Tag 24** durch einen Fleck in der Wohnung darunter: zwei Wohnungen mit nassem Trockenbau, ein Unterboden, der ersetzt werden muss, eine Decke, die geöffnet und wieder geschlossen wird, ein Haushalt, der für die Arbeiten ausziehen muss, und drei Vor-Ort-Termine, um die Quelle zu finden, bevor irgendetwas davon beginnt.
+- **Gefunden an Tag 24** durch einen Fleck auf der Etage darunter: zwei Etagen mit nassem Trockenbau, ein Unterboden, der ersetzt werden muss, eine Decke, die geöffnet und wieder geschlossen wird, eine Etage, die für die Arbeiten gesperrt wird, und drei Vor-Ort-Termine, um die Quelle zu finden, bevor irgendetwas davon beginnt.
 
 Dieselbe Verbindung, dasselbe Rinnsal. Überwachung macht Rohre nicht robuster. Der Unterschied zwischen den beiden Rechnungen ist die Zeit, die das Wasser lief, und das ist die einzige Variable, die Überwachung verändert.
 

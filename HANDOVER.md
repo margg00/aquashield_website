@@ -169,3 +169,13 @@ Paul's comment, passed on by Felix on 14 December 2026: the site should not show
 - Tenants in the posts: kept for tenant data and privacy, safety and notice sentences, and what a property management system holds. Not as the person who finds the leak or complains.
 - Not reworded: the two hidden data center posts. They still say "flow sensing" throughout and must be reworded before the page is published again.
 - The rule in section 3 that the product is clamp-on ultrasonic flow sensors is an internal fact. It is not said on the site.
+
+## Target customer: commercial, not residential (14 December 2026)
+
+Paul's comment, passed on by Felix on 14 December 2026: the site was far too focused on residential real estate. Customers are mostly commercial, so apartments and residential should be mentioned much less.
+
+- Examples and framing are commercial or neutral: commercial building, large building, office, hotel, units, floors. German: Gewerbeimmobilie, Einheit, Etage, Unterzähler (not Wohnungszähler).
+- The checklist post is now "Water leak detection for commercial buildings: a buyer's checklist" at `/blog/water-leak-detection-for-commercial-buildings/` and `/de/blog/leckageerkennung-fuer-gewerbeimmobilien/`. Its `id` is still `apartment-checklist` (internal only).
+- Building types on Real estate: Commercial is first, Residential is last.
+- Figures from residential sources keep their true labels and must never be relabelled as commercial: NAA (cost per apartment), NMHC (apartment firms), Fannie Mae Multifamily Guide, Schultz et al. (homes with smart meters), GDV Wohngebäudeversicherung. Replacing them with commercial figures needs verified sources and Felix's yes.
+- Do not claim that AquaShield runs in a specific kind of building (hotel, hospital, office) unless Felix confirms it.

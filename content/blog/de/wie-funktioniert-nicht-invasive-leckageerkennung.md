@@ -30,7 +30,7 @@ faq3a: Die Sensoren lassen sich an die meisten zugänglichen Rohre klemmen, ob a
 
 Strom, Gas und HLK haben Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, einen verärgerten Anruf oder einen Fleck an der Decke. Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.
 
-Die Messwerte an einer Steigleitung im Wohnhaus sind um 3 Uhr nachts niedrig. Geht der Nachtwert nicht mehr auf sein übliches Niveau zurück, erkennt man daran ein verstecktes Leck.
+Die Messwerte an einer Steigleitung im Bürogebäude sind um 3 Uhr nachts niedrig. Geht der Nachtwert nicht mehr auf sein übliches Niveau zurück, erkennt man daran ein verstecktes Leck.
 
 ## Messen, ohne das Rohr zu öffnen
 

@@ -29,7 +29,7 @@ faq3a: Mit einem einzelnen Bestand. AquaShield ist bei Eigentümern in über 25 
 ---
 ## Ein Datensatz mit doppeltem Nutzen
 
-[Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab](/de/blog/was-kostet-ein-leitungswasserschaden/). Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbarwohnungen kommen Tag für Tag hinzu. Der erste Nutzen von Live-Gebäudedaten für einen Versicherer ist deshalb, dass die Schäden, die eintreten, kürzer dauern können.
+[Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab](/de/blog/was-kostet-ein-leitungswasserschaden/). Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbareinheiten kommen Tag für Tag hinzu. Der erste Nutzen von Live-Gebäudedaten für einen Versicherer ist deshalb, dass die Schäden, die eintreten, kürzer dauern können.
 
 Der zweite Nutzen ist neuer. Heute wird das Wasserrisiko in der Regel nach Baujahr, Bauweise und Schadenhistorie des Gebäudes gezeichnet. Live-Wasserdaten pro Steigleitung sind ein Signal, das in dieser Akte nicht vorkommt: wie oft ein Gebäude von seinem Normalverlauf abweicht und wie lange es dauert, bis die Ursache behoben ist. Für überwachte Gebäude ist dieses Signal heute verfügbar.
 

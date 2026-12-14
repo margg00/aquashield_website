@@ -168,7 +168,7 @@
     },
     "real-estate": {
       "title": "Leckageerkennung für Immobilienportfolios | AquaShield",
-      "description": "KI-Leckageerkennung für Wohn- und Büroportfolios. Leitungswasserschäden früh erkennen: Clamp-on-Sensoren ohne Rohrschnitt, Leckortung bis zur Steigleitung."
+      "description": "KI-Leckageerkennung für gewerbliche Immobilienportfolios. Leitungswasserschäden früh erkennen: Clamp-on-Sensoren ohne Rohrschnitt, Leckortung bis zur Steigleitung."
     },
     "insurance": {
       "title": "Leitungswasserschäden: Schadenhöhe senken | AquaShield",
@@ -462,7 +462,7 @@
         "a": "Etwa zwei Minuten pro Sensor, ohne Installateur und ohne Rohrschnitt. Das Wasser bleibt an."
       },
       {
-        "q": "Geht das auch in bewohnten Gebäuden?",
+        "q": "Geht das auch im laufenden Betrieb?",
         "a": "Ja. Die Sensoren werden montiert, ohne das Wasser abzustellen."
       },
       {
@@ -480,7 +480,7 @@
       "h2": "Die Schadenhöhe hängt von der Zeit ab.",
       "lead": "Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.",
       "timeline": {
-        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Nachbarwohnung und unterbricht den Betrieb, bevor es jemand entdeckt. Mit AquaShield wird eine Abweichung früh gemeldet, das Leck behoben und der restliche Schaden vermieden.",
+        "alt": "Zeitachse. Ohne Überwachung läuft ein verstecktes Leck wochenlang. Es erreicht Unterboden, Trockenbau und die Etage darunter und unterbricht den Betrieb, bevor es jemand entdeckt. Mit AquaShield wird eine Abweichung früh gemeldet, das Leck behoben und der restliche Schaden vermieden.",
         "ticks": [
           "Leckbeginn",
           "Tage",
@@ -537,10 +537,10 @@
       "milestones": [
         "Unterboden",
         "Trockenbau",
-        "Nachbarwohnung",
+        "Etage darunter",
         "Betriebsunterbrechung"
       ],
-      "alt": "Diagramm: Die Schadenhöhe steigt steil an, je länger ein Leck läuft. Ein früh erkanntes Leck bleibt bei geringer Schadenhöhe. Ein erst Wochen später entdecktes Leck hat Unterboden, Trockenbau und die Nachbarwohnung erreicht und den Betrieb unterbrochen.",
+      "alt": "Diagramm: Die Schadenhöhe steigt steil an, je länger ein Leck läuft. Ein früh erkanntes Leck bleibt bei geringer Schadenhöhe. Ein erst Wochen später entdecktes Leck hat Unterboden, Trockenbau und die Etage darunter erreicht und den Betrieb unterbrochen.",
       "legendGood": "Früh erkannt",
       "legendBad": "Spät entdeckt"
     }
@@ -899,10 +899,6 @@
     "line": "Die Sensoren werden an die bestehenden Rohre geklemmt. Kein Rohrschnitt, das Wasser bleibt an.",
     "items": [
       {
-        "name": "Wohnen",
-        "text": "Mehrfamilienhäuser mit vielen Wohnungen an gemeinsamen Steigleitungen."
-      },
-      {
         "name": "Gewerbe",
         "text": "Büros und Handel, wo ein Leck mehrere Stockwerke trifft."
       },
@@ -929,6 +925,10 @@
       {
         "name": "Pharma",
         "text": "Reinräume und Labore, in denen ein Wasserschaden eine Charge stoppt."
+      },
+      {
+        "name": "Wohnen",
+        "text": "Mehrfamilienhäuser mit vielen Wohnungen an gemeinsamen Steigleitungen."
       }
     ]
   }

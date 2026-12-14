@@ -18,11 +18,11 @@ statValue: 25+ buildings
 statLabel: live with AquaShield in Europe and the US.
 statSource: AquaShield sites
 statDate: 2026
-definition: A measuring point is a sensor position on the shared plumbing, usually a riser or a supply line. A building typically needs far fewer measuring points than it has apartments.
+definition: A measuring point is a sensor position on the shared plumbing, usually a riser or a supply line. A building typically needs far fewer measuring points than it has units.
 faq1q: Which building first?
 faq1a: The one that has cost you the most in water damage, or the one with the most units on the fewest risers. Both are the quickest way to see the system at work.
 faq2q: How many measuring points does a building need?
-faq2a: It depends on the number of risers and supply lines, not the number of apartments.
+faq2a: It depends on the number of risers and supply lines, not the number of units.
 faq3q: What does our team have to do during rollout?
 faq3a: Send the plan, give access to the risers, and act on the alerts. After the first building, the team can clamp on the sensors itself.
 ---
@@ -32,7 +32,7 @@ Portfolio rollouts often stall when they start with a portfolio-wide plan. Procu
 
 ## Step 1: Map
 
-Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points and builds the [digital twin of the plumbing](/blog/what-is-a-digital-twin-of-a-buildings-plumbing/). A building typically needs far fewer measuring points than it has apartments.
+Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points and builds the [digital twin of the plumbing](/blog/what-is-a-digital-twin-of-a-buildings-plumbing/). A building typically needs far fewer measuring points than it has units.
 
 ## Step 2: Install
 

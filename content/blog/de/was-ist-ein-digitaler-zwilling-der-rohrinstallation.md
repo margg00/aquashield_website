@@ -40,8 +40,8 @@ Die Ortung gelingt am selben Tag statt nach Wochen oder Monaten, und Alarme gehe
 
 ## Was der Zwilling vom Gebäude braucht
 
-Sie schicken uns den Leitungsplan oder führen uns einmal an den Steigleitungen entlang. Die Sensoren werden ohne Installateur und ohne Rohrschnitt an Ihre Rohre geklemmt, und das Wasser bleibt an. In der Regel braucht ein Gebäude weit weniger Sensoren, als es Wohnungen hat.
+Sie schicken uns den Leitungsplan oder führen uns einmal an den Steigleitungen entlang. Die Sensoren werden ohne Installateur und ohne Rohrschnitt an Ihre Rohre geklemmt, und das Wasser bleibt an. In der Regel braucht ein Gebäude weit weniger Sensoren, als es Einheiten hat.
 
 ## Wie es weitergeht
 
-<!--only:data-centers-->Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, modelliert [einen Kühlkreislauf im Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/): Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig.<!--/only--> Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
+<!--only:data-centers-->Derselbe Zwilling, der eine Steigleitung in einem Bürogebäude abbildet, modelliert [einen Kühlkreislauf im Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/): Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig.<!--/only--> Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).

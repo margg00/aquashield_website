@@ -65,7 +65,7 @@ Eine Versorgungsleitung ist ein Rohr, das Wasser vom Hausanschluss zu den Steigl
 
 ### Gemeinsames Netz
 
-Das gemeinsame Netz ist der Teil der Rohrinstallation, der mehr als eine Einheit versorgt, also die Versorgungsleitungen und die Steigleitungen vor den Wohnungszählern. Ein Leck dort gehört zu keiner Einheit und wird deshalb von keinem Wohnungszähler erfasst. Siehe [Leckageerkennung für Mehrfamilienhäuser](/de/blog/leckageerkennung-fuer-mehrfamilienhaeuser/).
+Das gemeinsame Netz ist der Teil der Rohrinstallation, der mehr als eine Einheit versorgt, also die Versorgungsleitungen und die Steigleitungen vor den Unterzählern. Ein Leck dort gehört zu keiner Einheit und wird deshalb von keinem Unterzähler erfasst. Siehe [Leckageerkennung für Gewerbeimmobilien](/de/blog/leckageerkennung-fuer-gewerbeimmobilien/).
 
 ## Die Methoden
 
@@ -103,7 +103,7 @@ Ein Leckagekabel ist ein Sensorkabel am Boden, das einen Stromkreis schliesst, s
 
 ### Intelligenter Wasserzähler
 
-Ein intelligenter Wasserzähler ist in diesem Glossar ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst. Ein Wohnungszähler sieht Verschwendung innerhalb einer Einheit und übersieht Lecks im gemeinsamen Netz. Siehe [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
+Ein intelligenter Wasserzähler ist in diesem Glossar ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst. Ein Unterzähler sieht Verschwendung innerhalb einer Einheit und übersieht Lecks im gemeinsamen Netz. Siehe [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
 
 ### Automatisches Absperrventil
 

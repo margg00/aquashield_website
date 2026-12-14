@@ -57,7 +57,7 @@ An owner compares the monitoring of a building with a fraction of one claim at t
 Take a building where a riser joint begins to weep on a Monday. This is an illustration, not a measured case.
 
 - **Found on day 3** by a deviation at night: a plumber, a part, one dried subfloor section behind an access panel.
-- **Found on day 24** by a stain in the apartment below: two apartments with wet drywall, a subfloor to replace, a ceiling to open and close, a household moved out for the works, and three site visits to find the source before any of it.
+- **Found on day 24** by a stain one floor below: two floors with wet drywall, a subfloor to replace, a ceiling to open and close, a floor closed for the works, and three site visits to find the source before any of it.
 
 Same joint, same trickle. Monitoring does not make pipes stronger. The difference between the two bills is the time the water ran, and that is the only variable monitoring changes.
 

@@ -69,7 +69,7 @@ Most of these signs need water to reach a surface. Water follows gravity and the
 
 So the stain is rarely under the source, and it appears after the damage has started. Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020). The cost of a hidden leak grows with every day the water runs. More on this in [why a hidden leak takes so long to find](/blog/why-hidden-leaks-take-so-long/).
 
-The early signs have their own limits. The meter test works in a single home, where you can close every tap. In an apartment building someone is always using water, and [a leak hides in the noise of normal use](/blog/why-do-most-leaks-go-unnoticed/).
+The early signs have their own limits. The meter test works in a single home, where you can close every tap. In a large building someone is always using water, and [a leak hides in the noise of normal use](/blog/why-do-most-leaks-go-unnoticed/).
 
 ## An earlier sign is in the pipe
 

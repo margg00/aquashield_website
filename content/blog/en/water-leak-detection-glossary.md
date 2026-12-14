@@ -65,7 +65,7 @@ A supply line is a pipe that carries water from the building's main connection t
 
 ### Shared network
 
-The shared network is the part of the plumbing that serves more than one unit, which means the supply lines and the risers upstream of the unit meters. A leak there belongs to no unit, so it shows up in no unit meter. See [water leak detection for apartment buildings](/blog/water-leak-detection-for-apartment-buildings/).
+The shared network is the part of the plumbing that serves more than one unit, which means the supply lines and the risers upstream of the unit meters. A leak there belongs to no unit, so it shows up in no unit meter. See [water leak detection for commercial buildings](/blog/water-leak-detection-for-commercial-buildings/).
 
 ## The methods
 

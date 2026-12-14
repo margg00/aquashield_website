@@ -49,17 +49,17 @@ Beide gehören zu den sechs Methoden in unserem [Vergleich der Leckageerkennung 
 
 ## Wo das Ventil das richtige Werkzeug ist
 
-Ein Rohrbruch setzt schnell viel Wasser frei. Ein Ventil, das von selbst schliesst, stoppt ihn sofort, auch wenn niemand zu Hause ist. Ein Alarm allein kann das nicht.
+Ein Rohrbruch setzt schnell viel Wasser frei. Ein Ventil, das von selbst schliesst, stoppt ihn sofort, auch wenn niemand vor Ort ist. Ein Alarm allein kann das nicht.
 
-Das Ventil passt überall dort, wo eine Leitung nur einen Nutzer versorgt. Im Einfamilienhaus trifft die abgesperrte Leitung nur einen Haushalt, und der hat lieber kein Wasser als einen überfluteten Boden. Dasselbe gilt für eine einzelne Versorgungsleitung zu einem Laden oder einer einzelnen Anlage.
+Das Ventil passt überall dort, wo eine Leitung nur einen Nutzer versorgt. Nehmen Sie eine einzelne Versorgungsleitung zu einem Laden. Die abgesperrte Leitung trifft nur einen Nutzer, und der hat lieber kein Wasser als einen überfluteten Boden. Dasselbe gilt für eine einzelne Versorgungsleitung zu einer einzelnen Anlage.
 
 ## Was sich im grossen Gebäude ändert
 
 In einem grossen Gebäude werden die Leitungen gemeinsam genutzt. Für ein Ventil ändert das drei Dinge.
 
-- **Die gemeinsame Leitung.** Eine Steigleitung versorgt die übereinanderliegenden Wohnungen eines Strangs. Ein Ventil, das dort schliesst, stellt jeder Einheit dahinter das Wasser ab, auch mitten in der Morgendusche.
+- **Die gemeinsame Leitung.** Eine Steigleitung versorgt die übereinanderliegenden Einheiten eines Strangs. Ein Ventil, das dort schliesst, stellt jeder Einheit dahinter das Wasser ab, auch mitten im Arbeitstag.
 - **Der Einbau.** In der Regel braucht jedes Ventil einen Installateur, einen Rohrschnitt und eine Wasserabstellung. In einem Gebäude geht das, bei hundert Gebäuden wird es langsam.
-- **Die Einstellung.** An einer gemeinsamen Leitung laufen viele Duschen gleichzeitig, also muss ein Ventil dort grosse Durchflüsse durchlassen. Vor allem ein Rohrbruch fällt auf.
+- **Die Einstellung.** Eine gemeinsame Leitung versorgt viele Nutzer gleichzeitig, also muss ein Ventil dort grosse Durchflüsse durchlassen. Vor allem ein Rohrbruch fällt auf.
 
 ## Das Leck, das ein Ventil meist nicht erfasst
 
@@ -86,6 +86,6 @@ Die beiden Werkzeuge erfassen verschiedene Lecks, also entscheidet die Leitung.
 - **Eine einzelne Versorgungsleitung mit einem Nutzer.** Ein Ventil passt, weil das Schliessen sonst niemanden trifft.
 - **Steigleitungen und Versorgungsleitungen, die sich viele Einheiten teilen.** Leckageerkennung passt, weil ein langsames Leck dort in der Regel unter der Einstellung des Ventils bleibt und ein geschlossenes Ventil dort dem ganzen Strang das Wasser abstellt.
 
-Ein Gebäude kann beides haben. Für ein grosses Gebäude lautet die Antwort: Leckageerkennung am gemeinsamen Netz, mit Ventilen dort, wo sie an einer einzelnen Leitung sinnvoll sind. Für Wohnportfolios geht die [Checkliste zur Leckageerkennung für Mehrfamilienhäuser](/de/blog/leckageerkennung-fuer-mehrfamilienhaeuser/) weiter ins Detail.
+Ein Gebäude kann beides haben. Für ein grosses Gebäude lautet die Antwort: Leckageerkennung am gemeinsamen Netz, mit Ventilen dort, wo sie an einer einzelnen Leitung sinnvoll sind. Die [Checkliste zur Leckageerkennung für Gewerbeimmobilien](/de/blog/leckageerkennung-fuer-gewerbeimmobilien/) geht weiter ins Detail.
 
 Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

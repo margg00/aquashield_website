@@ -34,7 +34,7 @@ The confusion is understandable. Both involve water, sensors and a dashboard. Bu
 
 ## Why a leak hides from meters
 
-Picture a riser feeding ten apartments. A joint on the riser between floors 3 and 4 starts weeping. The water runs down inside the shaft. It passes no unit meter, because it never reaches an apartment. The building's main meter sees a small increase, but the main meter sees everything, and everything swings by far more from day to day than a weeping joint adds. The leak is inside the noise.
+Picture a riser feeding ten floors. A joint on the riser between floors 3 and 4 starts weeping. The water runs down inside the shaft. It passes no unit meter, because it never reaches a unit. The building's main meter sees a small increase, but the main meter sees everything, and everything swings by far more from day to day than a weeping joint adds. The leak is inside the noise.
 
 A slow leak like this can run for weeks before anyone sees a stain. Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020). More in [how much a water damage claim costs](/blog/how-much-does-a-water-damage-claim-cost/).
 

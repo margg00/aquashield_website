@@ -52,7 +52,7 @@ In practice three things add time, and two things people expect to add time do n
 
 **What adds time:** a riser with no access panel (one has to be cut into the shaft wall, a one-off), a plant room with no connectivity (a repeater is placed), and a plan that does not match the building (the twin is corrected on site).
 
-**What does not:** the number of apartments and whether they are occupied. The sensors clamp onto most accessible pipes, and the water never goes off, so there is no shutdown to announce. Where a riser is reached through a tenant's unit, the usual notice for access applies.
+**What does not:** the number of units and whether they are occupied. The sensors clamp onto most accessible pipes, and the water never goes off, so there is no shutdown to announce. Where a riser is reached through a tenant's unit, the usual notice for access applies.
 
 Plan for a day per building, and for the first weeks before the first alert.
 

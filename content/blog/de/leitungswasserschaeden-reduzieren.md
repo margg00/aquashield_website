@@ -32,7 +32,7 @@ faq4a: Am Anfang steht ein einzelner Bestand. Wir wählen die Gebäude mit Ihnen
 
 Ein Leitungswasserbestand lässt sich auf zwei Zahlen reduzieren: wie oft ein Schaden gemeldet wird und wie gross er wird. Rund 1 von 18 versicherten Wohngebäuden meldet pro Jahr einen Leitungswasserschaden (eigene Berechnung aus GDV-Zahlen 2025). Der durchschnittliche Schaden lag 2025 bei 4.669 €, in der Summe waren es 5,18 Mrd. € (GDV, 2025). Auf Leitungswasser entfallen 49 % der Schadenkosten in der Wohngebäudeversicherung (GDV, 2005 bis 2024).
 
-Die zweite Zahl ist vor allem eine Frage der Zeit. In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). Jeder Tag, den ein Leck läuft, kann einen Unterboden, eine Wand oder eine Nachbarwohnung auf die Rechnung setzen, wie in [Was kostet ein Leitungswasserschaden](/de/blog/was-kostet-ein-leitungswasserschaden/) beschrieben.
+Die zweite Zahl ist vor allem eine Frage der Zeit. In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). Jeder Tag, den ein Leck läuft, kann einen Unterboden, eine Wand oder eine benachbarte Einheit auf die Rechnung setzen, wie in [Was kostet ein Leitungswasserschaden](/de/blog/was-kostet-ein-leitungswasserschaden/) beschrieben.
 
 Daraus ergibt sich eine Prüffrage für jede Massnahme der Schadenprävention bei Leitungswasser. Verkürzt sie die Zeit, die ein Leck läuft?
 

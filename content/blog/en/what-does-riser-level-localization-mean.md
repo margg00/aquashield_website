@@ -30,7 +30,7 @@ Many systems can tell you that a building is using more water than it should. Th
 
 ## Why riser-level is the right level
 
-A riser serves a column of apartments. Narrowing a leak to a riser and a few floors can turn a building-wide search into a visit to one shaft. The team opens the right access panel instead of the wrong wall. The repair itself is the same as it ever was, a plumber and a part. What changes is how long it takes to get the plumber to the right spot.
+A riser serves a column of units. Narrowing a leak to a riser and a few floors can turn a building-wide search into a visit to one shaft. The team opens the right access panel instead of the wrong wall. The repair itself is the same as it ever was, a plumber and a part. What changes is how long it takes to get the plumber to the right spot.
 
 ## What the alert says
 
@@ -41,6 +41,6 @@ The alert names the building, the riser and the floors to check first. The build
 Without localization, an alert that says "the building is using too much water" starts a process the maintenance team knows well: walk the basement, check the obvious joints, wait for a stain. With riser-level localization, the first hour looks different.
 
 1. Say the alert names riser B and floors 3 to 5. The team opens the shaft access on floor 3, not the ceiling under the first stain.
-2. Say the check-first line points to floor 3. If the joint is found there, the team can isolate that riser section and keep the outage for the apartments above short.
+2. Say the check-first line points to floor 3. If the joint is found there, the team can isolate that riser section and keep the outage for the floors above short.
 
 See [how AquaShield works](/product/), or [book a 30-minute call](/book-a-call/).
