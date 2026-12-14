@@ -6,7 +6,7 @@ description: Erfassen, installieren, lernen, erkennen. Die vier Schritte vom Lei
 metaTitle: Leckageerkennung im Immobilienportfolio einführen
 metaDescription: Erfassen, installieren, lernen, erkennen. Die vier Schritte vom Leitungsplan bis zum ersten Alarm, und warum der Start mit einem Gebäude schneller ist.
 date: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-14
 order: 2
 author: Tim Baumeister
 authorId: tim-baumeister
@@ -18,9 +18,9 @@ statValue: 25+ Gebäude
 statLabel: überwacht AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
 statDate: 2026
-definition: Eine Messstelle ist eine Sensorposition an der gemeinsamen Rohrinstallation, meist an einer Steigleitung oder einer Versorgungsleitung. Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
+definition: Eine Messstelle ist eine Sensorposition an der gemeinsamen Rohrinstallation, meist an einer Steigleitung oder einer Versorgungsleitung. Ein Gebäude braucht in der Regel weit weniger Messstellen, als es Wohnungen hat.
 faq1q: Welches Gebäude zuerst?
-faq1a: Das Gebäude, in dem Wasserschäden Sie bisher am meisten gekostet haben, oder das mit den meisten Einheiten an den wenigsten Steigleitungen. Beide liefern am schnellsten den Nachweis.
+faq1a: Das Gebäude, in dem Wasserschäden Sie bisher am meisten gekostet haben, oder das mit den meisten Einheiten an den wenigsten Steigleitungen. Beide zeigen am schnellsten, wie das System arbeitet.
 faq2q: Wie viele Messstellen braucht ein Gebäude?
 faq2a: Das hängt von der Zahl der Steigleitungen und Versorgungsleitungen ab, nicht von der Zahl der Wohnungen.
 faq3q: Was muss unser Team während der Einführung tun?
@@ -28,15 +28,15 @@ faq3a: Den Plan senden, Zugang zu den Steigleitungen geben und auf die Alarme re
 ---
 ## Warum zuerst ein Gebäude
 
-Einführungen im Portfolio scheitern, wenn sie mit einem Plan für das ganze Portfolio beginnen. Dann sind Einkauf, Rechtsabteilung und IT beteiligt, bevor jemand einen Alarm gesehen hat. Schneller geht es mit einem Gebäude, das als Nachweis ausgewählt wird. Alles andere wird entschieden, nachdem der erste Alarm auf dem Bildschirm eines Leiters Haustechnik gelandet ist.
+Einführungen im Portfolio stocken oft, wenn sie mit einem Plan für das ganze Portfolio beginnen. Dann sind Einkauf, Rechtsabteilung und IT beteiligt, bevor jemand einen Alarm gesehen hat. Schneller geht es mit einem Gebäude, das als Nachweis ausgewählt wird. Alles andere wird entschieden, nachdem der erste Alarm auf dem Bildschirm eines Leiters Haustechnik gelandet ist.
 
 ## Schritt 1: Erfassen
 
-Senden Sie uns den Leitungsplan, oder führen Sie uns einmal an den Steigleitungen entlang. Anhand des Plans legt AquaShield die Messstellen fest und erstellt den [digitalen Zwilling der Rohrinstallation](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/). Ein Gebäude braucht weit weniger Messstellen, als es Wohnungen hat.
+Senden Sie uns den Leitungsplan, oder führen Sie uns einmal an den Steigleitungen entlang. Anhand des Plans legt AquaShield die Messstellen fest und erstellt den [digitalen Zwilling der Rohrinstallation](/de/blog/was-ist-ein-digitaler-zwilling-der-rohrinstallation/). Ein Gebäude braucht in der Regel weit weniger Messstellen, als es Wohnungen hat.
 
 ## Schritt 2: Installieren
 
-Zwei Minuten pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Wasserabstellung. Ein Gebäude dauert einen Tag. Die Mieter merken nichts davon.
+Zwei Minuten pro Sensor. Die Sensoren werden aussen an bestehende Rohre geklemmt, es gibt also keinen Rohrschnitt und keine Wasserabstellung. Ein typisches Gebäude dauert einen Tag. Die Mieter merken in der Regel nichts davon.
 
 ## Schritt 3: Lernen
 
@@ -64,6 +64,6 @@ Nach dem ersten Alarm:
 - Ob ab dem zweiten Gebäude Ihr eigenes Team installiert oder AquaShield.
 - Ob [der Versicherer aggregierte Daten sehen soll](/de/blog/wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen/). Das entscheidet der Eigentümer.
 
-Nichts auf dieser Liste setzt voraus, dass der Einkauf abgeschlossen ist, bevor das erste Gebäude startet.
+Nichts auf dieser Liste setzt voraus, dass ein Einkaufsprozess für das ganze Portfolio abgeschlossen ist, bevor das erste Gebäude startet. Der Vertrag und die Datenvereinbarung für dieses eine Gebäude kommen zuerst.
 
 AquaShield ist in über 25 Gebäuden in Europa und den USA im Einsatz. Mehr erfahren Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

@@ -6,7 +6,7 @@ description: Acht Fragen, die Sie jedem Anbieter von Leckageerkennung für Mehrf
 metaTitle: Leckageerkennung für Mehrfamilienhäuser: die Checkliste
 metaDescription: Acht Fragen an jeden Anbieter von Leckageerkennung für Mehrfamilienhäuser, und warum jede davon für die Wohnungswirtschaft zählt.
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-14
 order: 1
 author: Paul Beckers
 authorId: paul-beckers
@@ -21,7 +21,7 @@ statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versic
 statDate: 2025
 definition: Leckageerkennung in der Wohnungswirtschaft ist Leckageerkennung für Gebäude mit vielen Wohnungen an einem gemeinsamen Rohrnetz. Sie überwacht die Steigleitungen und Versorgungsleitungen, die alle Wohnungen versorgen und in denen ein Leck zu keiner einzelnen Wohnung gehört.
 faq1q: Welche Leckageerkennung ist die beste für ein Mehrfamilienhaus?
-faq1a: Eine, die Steigleitungen und Versorgungsleitungen überwacht, langsame Lecks findet und den Ort nennt, an dem zu prüfen ist. Punktsensoren und Wohnungszähler decken die Wohnungen ab, die grossen Schäden beginnen aber im gemeinsamen Netz.
+faq1a: Das hängt davon ab, wo Ihr Risiko liegt. Achten Sie für das gemeinsame Netz auf ein System, das Steigleitungen und Versorgungsleitungen überwacht, nach langsamen Lecks sucht und den Ort nennt, an dem zu prüfen ist. Punktsensoren und Wohnungszähler decken die Wohnungen ab.
 faq2q: Lässt sich Leckageerkennung in einem bewohnten Mehrfamilienhaus einbauen?
 faq2a: Ja. Die Sensoren von AquaShield werden in je zwei Minuten aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohr wird aufgetrennt, und das Wasser bleibt für alle Mieter an.
 faq3q: Ersetzen intelligente Wasserzähler die Leckageerkennung in der Wohnungswirtschaft?
@@ -33,7 +33,7 @@ faq4a: Mit AquaShield ortet ein digitaler Zwilling der Rohrinstallation das Leck
 
 Ein Mehrfamilienhaus hat ein einziges Rohrnetz und viele Haushalte. Die Steigleitungen und Versorgungsleitungen gehören zu keiner Wohnung, und sie verlaufen in Schächten und Wänden, in die niemand schaut.
 
-Dort beginnen die teuren Lecks. Laut GDV entfallen 49 % der Schadenkosten in der Wohngebäudeversicherung auf Leitungswasser (2005 bis 2024). 2025 zahlten die deutschen Versicherer 5,18 Mrd. € für Leitungswasserschäden, im Durchschnitt 4.669 € pro Schaden.
+Leitungswasserschäden sind in der Wohngebäudeversicherung ein grosser Posten. Laut GDV entfallen 49 % der Schadenkosten in der Wohngebäudeversicherung auf Leitungswasser (2005 bis 2024). 2025 zahlten die deutschen Versicherer 5,18 Mrd. € für Leitungswasserschäden, im Durchschnitt 4.669 € pro Schaden.
 
 Leckageerkennung für Mehrfamilienhäuser muss deshalb mehr leisten als ein Sensor unter der Küchenspüle. Die folgende Checkliste würden wir als Käufer selbst verwenden.
 
@@ -44,12 +44,12 @@ Nehmen Sie diese Fragen in jedes Anbietergespräch mit. Auf jede gibt es eine An
 | Frage an den Anbieter | Warum sie zählt |
 | --- | --- |
 | Überwacht das System die Steigleitungen und Versorgungsleitungen oder nur die Wohnungen? | Das gemeinsame Netz gehört zu keiner Wohnung. Ein Leck dort läuft durch keinen Wohnungszähler und erreicht keinen Sensor auf dem Küchenboden. |
-| Findet es ein langsames Leck oder nur einen Rohrbruch? | Ein Rohrbruch ist laut und wird schnell repariert. Das langsame Leck in der Wand läuft wochenlang und verursacht den grossen Schaden. |
+| Findet es ein langsames Leck oder nur einen Rohrbruch? | Ein Rohrbruch wird meist schnell bemerkt. Das langsame Leck in der Wand kann wochenlang laufen, bevor es jemand sieht. |
 | Nennt der Alarm einen Ort? | "Leck in Haus 4" löst eine Suche aus. Eine Steigleitung und die zuerst zu prüfenden Stockwerke lösen eine Reparatur aus. |
-| Müssen Rohre aufgetrennt oder muss das Wasser abgestellt werden? | Jede Wasserabstellung braucht eine Ankündigung an die Mieter und einen Installateur. In einem Haus geht das, bei hundert Häusern bleibt es stecken. |
-| Wie lange dauert der Einbau eines Sensors? | Die Zeit pro Sensor, multipliziert mit der Zahl der Steigleitungen in allen Gebäuden, ergibt die Dauer Ihrer Einführung. |
-| Passt sich das System an jedes Gebäude an? | Ein Haus voller Familien verbraucht Wasser anders als ein Studentenwohnheim. Feste Schwellenwerte übersehen Lecks oder überhäufen das Team mit Fehlalarmen. |
-| Wo kommen die Alarme an? | Ein Alarm in einer separaten App geht unter. Er gehört in das Property-Management-System, in dem Ihr Team seine Aufträge ohnehin bearbeitet. |
+| Müssen Rohre aufgetrennt oder muss das Wasser abgestellt werden? | Eine geplante Wasserabstellung braucht in der Regel eine Ankündigung an die Mieter und einen Installateur. In einem Haus geht das, bei hundert Häusern wird es langsam. |
+| Wie lange dauert der Einbau eines Sensors? | Die Zeit pro Sensor, multipliziert mit der Zahl der Steigleitungen in allen Gebäuden, macht einen grossen Teil Ihrer Einführung aus. |
+| Passt sich das System an jedes Gebäude an? | Ein Haus voller Familien verbraucht Wasser anders als ein Studentenwohnheim. Feste Schwellenwerte können Lecks übersehen oder Fehlalarme auslösen. |
+| Wo kommen die Alarme an? | Ein Alarm in einer separaten App kann untergehen. Er gehört in das Property-Management-System, in dem Ihr Team seine Aufträge ohnehin bearbeitet. |
 | Kann der Anbieter Gebäude zeigen, in denen das System heute läuft? | Ein System, das in bewohnten Gebäuden im Einsatz ist, hat bereits an echten Leitungen und mit echten Haustechnik-Teams gearbeitet. |
 
 ## Wo sich die Anbieter am stärksten unterscheiden

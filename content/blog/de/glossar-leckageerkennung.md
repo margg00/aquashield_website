@@ -5,7 +5,7 @@ title: Glossar Leckageerkennung: die Begriffe erklärt
 description: Achtzehn Begriffe der Leckageerkennung in einfachen Worten, von Steigleitung und Clamp-on-Sensor bis Schadendauer und Leitungswasserschaden, jeder in ein oder zwei Sätzen.
 metaDescription: Achtzehn Begriffe der Leckageerkennung in einfachen Worten, von Steigleitung und Clamp-on-Sensor bis Schadendauer und Leitungswasserschaden.
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-14
 order: 9
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -20,13 +20,13 @@ statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versic
 statDate: 2025
 definition: Leckageerkennung heisst zu bemerken, dass Wasser dort aus einem Rohrnetz austritt, wo es nicht austreten soll. Ein System erkennt entweder das Wasser, nachdem es ausgetreten ist, oder die Veränderung des Durchflusses im Rohr, während es austritt.
 faq1q: Was ist der Unterschied zwischen Leckageerkennung und Leckortung?
-faq1a: Die Leckageerkennung sagt, dass Wasser dorthin fliesst, wo es nicht hingehört. Die Leckortung ist der Schritt danach. Sie grenzt die Quelle auf eine Steigleitung oder einen Gebäudeabschnitt ein, damit die Haustechnik weiss, wo sie zuerst suchen muss.
+faq1a: Die Leckageerkennung sagt, dass Wasser dorthin fliesst, wo es nicht hingehört. Die Leckortung ist der Schritt danach. Sie grenzt die Quelle auf eine Steigleitung oder einen Gebäudeabschnitt ein, zum Beispiel auf eine Steigleitung und die zuerst zu prüfenden Stockwerke, damit die Haustechnik weiss, wo sie beginnen muss.
 faq2q: Was ist der Unterschied zwischen einem Clamp-on-Sensor und einem intelligenten Wasserzähler?
-faq2a: Ein intelligenter Wasserzähler erfasst den Verbrauch einer Einheit für die Abrechnung. Ein Clamp-on-Sensor wird aussen an einer Steigleitung oder Versorgungsleitung befestigt und misst den Durchfluss im gemeinsamen Netz, dort, wo versteckte Lecks entstehen.
+faq2a: Ein intelligenter Wasserzähler im Sinne dieses Glossars erfasst den Verbrauch einer Einheit für die Abrechnung. Ein Clamp-on-Sensor wird aussen an einer Steigleitung oder Versorgungsleitung befestigt und misst den Durchfluss im gemeinsamen Netz, dort, wo viele versteckte Lecks entstehen.
 faq3q: Was heisst nicht-invasiv bei der Leckageerkennung?
-faq3a: Nicht-invasiv heisst, dass nichts in das Rohr eindringt. Der Sensor wird aussen angeklemmt, und das Rohr wird nie geöffnet.
+faq3a: Nicht-invasiv heisst, dass nichts in das Rohr eindringt. Der Sensor wird aussen angeklemmt, und das Rohr wird nicht aufgetrennt.
 faq4q: Was ist ein Leitungswasserschaden?
-faq4a: Ein Leitungswasserschaden ist in der deutschen Versicherungssprache ein Schaden durch Wasser, das bestimmungswidrig aus den Leitungen eines Gebäudes oder aus damit verbundenen Anlagen austritt. In der Wohngebäudeversicherung ist Leitungswasser eine eigene Gefahr neben Feuer und Sturm.
+faq4a: Ein Leitungswasserschaden ist in der deutschen Versicherungssprache ein Schaden durch Wasser, das bestimmungswidrig aus den Leitungen eines Gebäudes oder aus damit verbundenen Anlagen austritt. In der Wohngebäudeversicherung ist Leitungswasser in der Regel eine eigene Gefahr neben Feuer und Sturm. Was eine Police deckt, hängt von ihren Bedingungen ab.
 ---
 ## Die Begriffe im Überblick
 
@@ -45,7 +45,7 @@ Diese 18 Begriffe beschreiben, wie Wasserlecks in Gebäuden erkannt, geortet und
 | Digitaler Zwilling | Ein Softwaremodell des Rohrnetzes eines Gebäudes |
 | Punktsensor | Ein Gerät, das Wasser an genau einer Stelle meldet |
 | Leckagekabel | Ein Sensorkabel, das Flüssigkeit auf dem Boden meldet |
-| Intelligenter Wasserzähler | Ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst |
+| Intelligenter Wasserzähler | Hier ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst |
 | Automatisches Absperrventil | Ein Ventil, das schliesst, wenn der Durchfluss auffällig ist |
 | Akustische Ortung | Eine Fachperson, die nach einem vermuteten Leck horcht |
 | Verstecktes Leck | Ein Leck in Wand, Schacht, Decke oder Boden, das niemand sieht |
@@ -71,11 +71,11 @@ Das gemeinsame Netz ist der Teil der Rohrinstallation, der mehr als eine Einheit
 
 ### Clamp-on-Sensor
 
-Ein Clamp-on-Sensor ist ein Durchflusssensor, der mit einer Halterung aussen am Rohr befestigt wird. Das Rohr wird nie geöffnet, also braucht es pro Sensor keinen Installateur, keine neue Rohrverbindung und keine Ausfallzeit. Siehe [wie lange die Installation dauert](/de/blog/wie-lange-dauert-installation-leckageerkennung/).
+Ein Clamp-on-Sensor ist ein Durchflusssensor, der mit einer Halterung aussen am Rohr befestigt wird. Das Rohr wird nicht geöffnet, also bleibt das Wasser an, und es entsteht keine neue Rohrverbindung. Siehe [wie lange die Installation dauert](/de/blog/wie-lange-dauert-installation-leckageerkennung/).
 
 ### Nicht-invasiv
 
-Nicht-invasiv heisst, dass nichts in das Rohr eindringt. Der Sensor wird aussen angeklemmt, und das Rohr wird nie geöffnet. Siehe [nicht-invasive Leckageerkennung](/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/).
+Nicht-invasiv heisst, dass nichts in das Rohr eindringt. Der Sensor wird aussen angeklemmt, und das Rohr wird nicht aufgetrennt. Siehe [nicht-invasive Leckageerkennung](/de/blog/wie-funktioniert-nicht-invasive-leckageerkennung/).
 
 ### Durchfluss-Baseline
 
@@ -87,7 +87,7 @@ Eine Anomalie, auch Abweichung genannt, ist ein Durchfluss, den die Baseline nic
 
 ### Leckortung
 
-Die Leckortung ist der Schritt nach der Erkennung. Sie grenzt die Quelle einer Durchflussabweichung auf eine Steigleitung oder einen Gebäudeabschnitt ein, damit die Haustechnik weiss, wo sie zuerst suchen muss. Siehe [warum die Suche nach einem versteckten Leck so lange dauert](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/).
+Die Leckortung ist der Schritt nach der Erkennung. Sie grenzt die Quelle einer Durchflussabweichung auf eine Steigleitung oder einen Gebäudeabschnitt ein, zum Beispiel auf eine Steigleitung und die zuerst zu prüfenden Stockwerke, damit die Haustechnik weiss, wo sie beginnen muss. Siehe [warum die Suche nach einem versteckten Leck so lange dauert](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/).
 
 ### Digitaler Zwilling
 
@@ -95,7 +95,7 @@ Ein digitaler Zwilling ist ein Softwaremodell eines physischen Systems, das lauf
 
 ### Punktsensor
 
-Ein Punktsensor ist ein kleines Gerät auf dem Boden, unter einem Waschbecken oder neben einem Boiler, das anschlägt, sobald Wasser es berührt. Er sieht Wasser genau an dieser Stelle und nichts in Wänden und Schächten.
+Ein Punktsensor ist ein kleines Gerät auf dem Boden, unter einem Waschbecken oder neben einem Boiler, das anschlägt, sobald Wasser es berührt. Er sieht Wasser genau an dieser Stelle und kein Leck, dessen Wasser ihn nicht erreicht.
 
 ### Leckagekabel
 
@@ -103,11 +103,11 @@ Ein Leckagekabel ist ein Sensorkabel am Boden, das einen Stromkreis schliesst, s
 
 ### Intelligenter Wasserzähler
 
-Ein intelligenter Wasserzähler ist ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst. Er sieht Verschwendung innerhalb einer Einheit und übersieht Lecks im gemeinsamen Netz. Siehe [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
+Ein intelligenter Wasserzähler ist in diesem Glossar ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst. Ein Wohnungszähler sieht Verschwendung innerhalb einer Einheit und übersieht Lecks im gemeinsamen Netz. Siehe [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
 
 ### Automatisches Absperrventil
 
-Ein automatisches Absperrventil ist ein Ventil, das in die Versorgungsleitung eingebaut wird und schliesst, wenn der Durchfluss auffällig ist. Es stoppt einen Rohrbruch, und an einer gemeinsamen Leitung stellt es allen Mietern dahinter das Wasser ab. Siehe [Absperrventil oder Leckageerkennung](/de/blog/absperrventil-oder-leckageerkennung/).
+Ein automatisches Absperrventil ist ein Ventil, das meist in die Versorgungsleitung eingebaut wird und schliesst, wenn der Durchfluss auffällig ist. Es stoppt einen Rohrbruch, und an einer gemeinsamen Leitung stellt es allen Mietern dahinter das Wasser ab. Siehe [Absperrventil oder Leckageerkennung](/de/blog/absperrventil-oder-leckageerkennung/).
 
 ### Akustische Ortung
 
@@ -121,7 +121,7 @@ Ein verstecktes Leck ist Wasser, das in einer Wand, einem Schacht, einer Decke o
 
 ### Schadendauer
 
-Die Schadendauer ist die Zeit zwischen dem Beginn eines Lecks und dem Moment, in dem es gestoppt wird. Bei Wasserschäden ist die Schadendauer der wichtigste einzelne Faktor für die Schadenhöhe, weil der Schaden wächst, solange das Wasser läuft. Siehe [was ein Leitungswasserschaden kostet](/de/blog/was-kostet-ein-leitungswasserschaden/).
+Die Schadendauer ist die Zeit zwischen dem Beginn eines Lecks und dem Moment, in dem es gestoppt wird. Eine kürzere Schadendauer senkt die Schadenhöhe, weil weniger Folgeschäden entstehen. Siehe [was ein Leitungswasserschaden kostet](/de/blog/was-kostet-ein-leitungswasserschaden/).
 
 ### Schadenhöhe
 
@@ -129,7 +129,7 @@ Die Schadenhöhe ist der Betrag, den ein einzelner Schaden kostet, im Unterschie
 
 ### Leitungswasserschaden
 
-Ein Leitungswasserschaden ist in der deutschen Versicherungssprache ein Schaden durch Wasser, das bestimmungswidrig aus den Leitungen eines Gebäudes oder aus damit verbundenen Anlagen austritt. In der Wohngebäudeversicherung ist Leitungswasser eine eigene Gefahr neben Feuer und Sturm, und die deutschen Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. € (GDV). Siehe [wie Versicherer Leitungswasserschäden reduzieren](/de/blog/leitungswasserschaeden-reduzieren/).
+Ein Leitungswasserschaden ist in der deutschen Versicherungssprache ein Schaden durch Wasser, das bestimmungswidrig aus den Leitungen eines Gebäudes oder aus damit verbundenen Anlagen austritt. In der Wohngebäudeversicherung ist Leitungswasser in der Regel eine eigene Gefahr neben Feuer und Sturm, und die deutschen Versicherer zahlten dafür 2025 insgesamt 5,18 Mrd. € (GDV). Was eine Police deckt, hängt von ihren Bedingungen ab. Siehe [wie Versicherer Leitungswasserschäden reduzieren](/de/blog/leitungswasserschaeden-reduzieren/).
 
 ## Die Begriffe bei AquaShield
 

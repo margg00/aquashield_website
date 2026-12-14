@@ -5,14 +5,14 @@ title: Leckageerkennung für Gebäude: sechs Methoden im Vergleich
 description: Punktsensoren, Leckagekabel, intelligente Wasserzähler, Absperrventile, akustische Ortung und durchflussbasierte Erkennung. Was jede Methode sieht, was sie übersieht und welche zu einem grossen Portfolio passt.
 metaDescription: Punktsensoren, Leckagekabel, intelligente Zähler, Absperrventile, akustische Ortung und Durchflussmessung im Vergleich. Was zu einem grossen Portfolio passt.
 date: 2026-12-01
-updated: 2026-12-10
+updated: 2026-12-14
 order: 1
 author: Paul Beckers
 authorId: paul-beckers
 segment: product
 segmentLabel: Produkt
 coverAlt: Sechs senkrechte Rohre nebeneinander im Dunkeln, fünf davon matt und das sechste erleuchtet mit einem hellen Punkt auf halber Höhe.
-answer: Leckageerkennung ist jedes System, das bemerkt, wenn Wasser aus den Leitungen eines Gebäudes austritt. Sechs Methoden sind im Einsatz: Punktsensoren, Leckagekabel, intelligente Wasserzähler, automatische Absperrventile, akustische Ortung und durchflussbasierte Erkennung. In einem grossen Portfolio findet die durchflussbasierte Erkennung an Steigleitungen und Versorgungsleitungen die versteckten Lecks und nennt den Ort, an dem zu prüfen ist.
+answer: Leckageerkennung ist jedes System, das bemerkt, wenn Wasser aus den Leitungen eines Gebäudes austritt. Sechs Methoden sind verbreitet: Punktsensoren, Leckagekabel, intelligente Wasserzähler, automatische Absperrventile, akustische Ortung und durchflussbasierte Erkennung. In einem grossen Portfolio überwacht die durchflussbasierte Erkennung Steigleitungen und Versorgungsleitungen auf versteckte Lecks und nennt den Ort, an dem zu prüfen ist.
 statValue: 4.669 €
 statLabel: kostet ein Leitungswasserschaden in Deutschland im Durchschnitt.
 statSource: GDV
@@ -20,7 +20,7 @@ statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versic
 statDate: 2025
 definition: Leckageerkennung heisst zu bemerken, dass Wasser dort aus einem Rohrnetz austritt, wo es nicht austreten soll. Ein System erkennt entweder das Wasser, nachdem es ausgetreten ist, oder die Veränderung des Durchflusses im Rohr, während es austritt.
 faq1q: Welche Leckageerkennung ist die beste für ein Gewerbe- oder Wohngebäude?
-faq1a: Das hängt davon ab, wo das Risiko liegt. Für einen einzelnen Raum genügt ein Punktsensor. In einem ganzen Gebäude oder einem Portfolio entstehen die grossen Schäden durch versteckte Lecks in Steigleitungen und Versorgungsleitungen, und die durchflussbasierte Erkennung ist die Methode, die diese Leitungen überwacht.
+faq1a: Das hängt davon ab, wo das Risiko liegt. Für einen einzelnen Raum genügt ein Punktsensor. In einem ganzen Gebäude oder einem Portfolio sind versteckte Lecks in Steigleitungen und Versorgungsleitungen ein Risiko, das ein Punktsensor nicht abdeckt, und die durchflussbasierte Erkennung ist die Methode, die diese Leitungen überwacht.
 faq2q: Lässt sich Leckageerkennung ohne Rohrschnitt installieren?
 faq2a: Ja. Clamp-on-Sensoren sitzen aussen auf dem Rohr. Ein Sensor von AquaShield ist in zwei Minuten angeklemmt, und das Wasser bleibt an.
 faq3q: Sagt die Leckageerkennung, wo das Leck ist?
@@ -32,7 +32,7 @@ faq4a: Sie erkennen Verschwendung innerhalb einer Einheit, zum Beispiel eine lau
 
 Ein System zur Leckageerkennung hat drei Aufgaben. Es muss das Leck bemerken. Es muss sagen, wo das Leck ist. Und es muss beides in jedem Ihrer Gebäude leisten, ohne Installateur und Wasserabstellung in jedem einzelnen.
 
-Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten 2025 für Leitungswasserschäden insgesamt 5,18 Mrd. €. Der grösste Teil dieser Kosten geht auf die Zeit zurück. Ein geplatztes Rohr ist laut und wird schnell repariert. Teuer ist das langsame Leck in der Wand, das wochenlang läuft, bevor jemand einen Fleck sieht.
+Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 €, und die Versicherer zahlten 2025 für Leitungswasserschäden insgesamt 5,18 Mrd. €. Die Kosten eines versteckten Lecks wachsen mit jedem Tag, an dem das Wasser läuft. Ein geplatztes Rohr wird meist schnell bemerkt. Ein langsames Leck in der Wand kann wochenlang laufen, bevor jemand einen Fleck sieht.
 
 Die richtige Frage lautet deshalb, welche Methode das langsame, versteckte Leck früh sieht und Ihrem Team sagt, wohin es gehen soll. Die Begriffe dazu erklärt das [Glossar Leckageerkennung](/de/blog/glossar-leckageerkennung/).
 
@@ -42,19 +42,19 @@ Die sechs Methoden im Überblick:
 
 | Methode | Was sie sieht | Was sie übersieht oder kostet | Passt zu |
 | --- | --- | --- | --- |
-| Punktsensoren | Wasser an genau einer Stelle | Alles in Wänden und Schächten | Einzelnen Räumen und Technikräumen |
+| Punktsensoren | Wasser an genau einer Stelle | Lecks in Wänden und Schächten, solange das Wasser den Sensor nicht erreicht | Einzelnen Räumen und Technikräumen |
 | Leckagekabel | Flüssigkeit auf dem Boden entlang des Kabels | Das Leck selbst, bis das Wasser den Boden erreicht hat | Serverräumen und Archiven |
-| Intelligente Wasserzähler | Verbrauch und Verschwendung in jeder Einheit | Lecks im gemeinsamen Netz | Der Abrechnung |
-| Automatische Absperrventile | Einen Rohrbruch, den sie auch stoppen | Einen Installateur, einen Rohrschnitt und eine Wasserabstellung pro Ventil | Einfamilienhäusern und einzelnen Versorgungsleitungen |
+| Intelligente Wasserzähler | Verbrauch und Verschwendung in jeder Einheit | Wohnungszähler übersehen Lecks im gemeinsamen Netz | Der Abrechnung |
+| Automatische Absperrventile | Vor allem Rohrbrüche und grosse Durchflüsse, die sie auch stoppen | In der Regel einen Installateur, einen Rohrschnitt und eine Wasserabstellung pro Ventil | Einfamilienhäusern und einzelnen Versorgungsleitungen |
 | Akustische Ortung | Die genaue Position eines vermuteten Lecks | Jedes Leck, das noch niemand bemerkt hat | Dem letzten Schritt, bevor eine Wand geöffnet wird |
-| Durchflussbasierte Erkennung | Versteckte Lecks im gemeinsamen Netz, solange sie noch klein sind | Braucht einen Sensor an jeder Steigleitung und Versorgungsleitung | Ganzen Gebäuden und grossen Portfolios |
+| Durchflussbasierte Erkennung | Versteckte Lecks im gemeinsamen Netz | Lecks an Rohren ohne Sensor. Braucht einen Sensor an jeder Steigleitung und Versorgungsleitung | Ganzen Gebäuden und grossen Portfolios |
 
 ### 1. Punktsensoren
 
 Ein kleines Gerät auf dem Boden, unter einem Waschbecken oder neben einem Boiler. Es schlägt an, sobald Wasser es berührt.
 
 - **Sieht:** Wasser genau an dieser Stelle.
-- **Übersieht:** alles in Wänden und Schächten und jedes Leck, dessen Wasser den Sensor nie erreicht.
+- **Übersieht:** Lecks in Wänden und Schächten und jedes Leck, dessen Wasser den Sensor nie erreicht.
 - **Passt zu:** einzelnen Räumen und Technikräumen.
 
 ### 2. Leckagekabel
@@ -70,15 +70,15 @@ Ein Sensorkabel, das auf dem Boden oder unter einem Doppelboden liegt. Es schlä
 Ein Zähler pro Einheit, der den Verbrauch für die Abrechnung erfasst.
 
 - **Sieht:** wie viel jede Einheit verbraucht, und Verschwendung innerhalb einer Einheit.
-- **Übersieht:** Lecks im gemeinsamen Netz. Wasser, das aus einer Steigleitung austritt, läuft durch keinen Wohnungszähler.
+- **Übersieht:** Lecks im gemeinsamen Netz vor den Wohnungszählern. Wasser, das aus einer Steigleitung austritt, läuft durch keinen Wohnungszähler.
 - **Passt zu:** der Abrechnung. Mehr dazu in [Intelligenter Wasserzähler oder Leckageerkennung](/de/blog/intelligenter-wasserzaehler-oder-leckageerkennung/).
 
 ### 4. Automatische Absperrventile
 
-Ein Ventil, das in die Versorgungsleitung eingebaut wird und schliesst, wenn der Durchfluss auffällig ist.
+Ein Ventil, das meist in die Versorgungsleitung eingebaut wird und schliesst, wenn der Durchfluss auffällig ist.
 
-- **Sieht:** einen Rohrbruch und stoppt ihn.
-- **Kostet:** Jedes Ventil braucht einen Installateur, einen Rohrschnitt und eine Wasserabstellung. An einer gemeinsamen Leitung stellt das geschlossene Ventil allen Mietern dahinter das Wasser ab.
+- **Sieht:** vor allem Rohrbrüche und grosse Durchflüsse und stoppt sie.
+- **Kostet:** In der Regel braucht jedes Ventil einen Installateur, einen Rohrschnitt und eine Wasserabstellung. An einer gemeinsamen Leitung stellt das geschlossene Ventil allen Mietern dahinter das Wasser ab.
 - **Passt zu:** Einfamilienhäusern und einzelnen Versorgungsleitungen. Mehr dazu in [Absperrventil oder Leckageerkennung](/de/blog/absperrventil-oder-leckageerkennung/).
 
 ### 5. Akustische Ortung
@@ -93,15 +93,16 @@ Eine Fachperson kommt ins Gebäude und horcht mit speziellen Mikrofonen nach dem
 
 Sensoren an Steigleitungen und Versorgungsleitungen messen den Durchfluss rund um die Uhr. Modelle lernen, was für jedes Gebäude normal ist. Ein Leck zeigt sich als Durchfluss, den der Normalverlauf nicht erklärt.
 
-- **Sieht:** versteckte Lecks im gemeinsamen Netz, solange sie noch klein sind, auch um 3 Uhr nachts, wenn jeder Hahn geschlossen ist.
+- **Sieht:** versteckte Lecks im gemeinsamen Netz, auch nachts, wenn wenig Wasser verbraucht wird.
+- **Übersieht:** Lecks an Rohren ohne Sensor.
 - **Braucht:** einen Sensor an jeder Steigleitung und Versorgungsleitung, die Sie überwachen wollen.
 - **Passt zu:** ganzen Gebäuden und grossen Portfolios.
 
 ## Warum das versteckte Leck entscheidet
 
-Angenommen, eine Verbindung an einer Steigleitung zwischen zwei Stockwerken beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es berührt weder Punktsensor noch Leckagekabel, weil im Schacht weder das eine noch das andere liegt. Es läuft durch keinen Wohnungszähler, weil es nie eine Wohnung erreicht. Kein Ventil schliesst, weil der Durchfluss viel zu klein ist, um wie ein Rohrbruch auszusehen. Niemand ruft eine Fachperson, weil niemand von dem Leck weiss.
+Angenommen, eine Verbindung an einer Steigleitung zwischen zwei Stockwerken beginnt zu tropfen. Das Wasser läuft im Schacht nach unten. Es berührt weder Punktsensor noch Leckagekabel, weil im Schacht weder das eine noch das andere liegt. Es läuft durch keinen Wohnungszähler, weil es nie eine Wohnung erreicht. Ein Ventil an einer gemeinsamen Leitung schliesst in der Regel nicht, weil der Durchfluss unter seiner Einstellung bleibt. Niemand ruft eine Fachperson, weil niemand von dem Leck weiss.
 
-Fünf der sechs Methoden sehen dieses Leck nie. Die durchflussbasierte Erkennung überwacht das Rohr, aus dem das Wasser austritt.
+In diesem Fall sehen fünf der sechs Methoden das Leck nicht. Die durchflussbasierte Erkennung überwacht das Rohr, aus dem das Wasser austritt.
 
 ## So macht es AquaShield
 
@@ -116,7 +117,7 @@ AquaShield ist in 25+ Gebäuden in Europa und den USA im Einsatz. In unseren Sim
 ## Drei Fragen vor der Entscheidung
 
 1. **Woher kommen Ihre grossen Schäden?** Wenn die Antwort versteckte Lecks in Steigleitungen und Versorgungsleitungen lautet, kommt eine Methode, die auf Wasser am Boden wartet, zu spät.
-2. **Lässt sich die Methode in jedem Gebäude ohne Wasserabstellung einbauen?** Eine Methode, die pro Sensor einen Installateur braucht, funktioniert in einem Gebäude und bleibt bei hundert Gebäuden stecken.
+2. **Lässt sich die Methode in jedem Gebäude ohne Wasserabstellung einbauen?** Eine Methode, die pro Sensor einen Installateur braucht, funktioniert in einem Gebäude und wird bei hundert Gebäuden langsam.
 3. **Nennt der Alarm einen Ort?** Ein Team, das eine Steigleitung und ein Stockwerk bekommt, kann am selben Tag handeln. Ein Team, das eine Zahl bekommt, muss erst suchen.
 
 Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), sehen Sie auf der [Seite für Immobilien](/de/immobilien/), wie Portfolios das umsetzen, oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

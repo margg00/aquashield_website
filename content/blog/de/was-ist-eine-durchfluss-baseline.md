@@ -2,11 +2,11 @@
 id: flow-baseline
 slug: was-ist-eine-durchfluss-baseline
 title: Was ist eine Durchfluss-Baseline?
-description: Jede Steigleitung hat einen Rhythmus, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Warum Schwellenwerte und Durchschnittswerte es übersehen und was die Haustechnik von einem Alarm hat.
+description: Jede Steigleitung hat einen Rhythmus, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Warum Schwellenwerte und Durchschnittswerte es übersehen können und was die Haustechnik von einem Alarm hat.
 metaTitle: Was ist eine Durchfluss-Baseline im Gebäude?
-metaDescription: Jede Steigleitung hat einen Rhythmus, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Warum Schwellenwerte und Durchschnittswerte versteckte Lecks übersehen.
+metaDescription: Jede Steigleitung hat einen Rhythmus, und ein Leck ist das, was dieser Rhythmus nicht erklärt. Warum Schwellenwerte und Durchschnittswerte versteckte Lecks übersehen können.
 date: 2026-11-20
-updated: 2026-12-10
+updated: 2026-12-14
 order: 9
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -20,7 +20,7 @@ statSource: AquaShield-Standorte
 statDate: 2026
 definition: Eine Baseline ist keine einzelne Zahl. Sie ist der normale Rhythmus des Durchflusses einer Steigleitung über den Tag und die Woche. Durchfluss, den dieser Rhythmus nicht erklärt und der lange genug anhält, ist eine Abweichung.
 faq1q: Warum nicht eine Baseline für das ganze Gebäude?
-faq1a: Weil jede Steigleitung ihren eigenen Rhythmus hat. Eine Steigleitung für Familienwohnungen hat ihre Spitzen zu anderen Zeiten als eine für Büros. Eine Baseline für das ganze Gebäude würde beides vermischen und die kleinen, langsamen Abweichungen übersehen, auf die es ankommt.
+faq1a: Weil jede Steigleitung ihren eigenen Rhythmus hat. Eine Steigleitung für Familienwohnungen hat ihre Spitzen zu anderen Zeiten als eine für Büros. Eine Baseline für das ganze Gebäude würde beides vermischen und könnte die kleinen, langsamen Abweichungen übersehen, auf die es ankommt.
 faq2q: Was erhält die Haustechnik mit einem Alarm?
 faq2a: Die Steigleitung und die zuerst zu prüfenden Stockwerke, am selben Tag statt nach Wochen oder Monaten. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 faq3q: Ändert sich die Baseline mit der Zeit?
@@ -44,10 +44,10 @@ Eine Abweichung ist ein Durchfluss, den die Baseline nicht erklärt und der lang
 
 Zwei Dinge werden oft mit einer Baseline verwechselt.
 
-- **Ein Schwellenwert.** Eine Regel wie "Alarm über 500 Liter pro Stunde" ignoriert die Tageszeit. Um 7 Uhr morgens ist das normal, um 3 Uhr nachts ist es ein Leck. Eine Baseline ist ein Schwellenwert, der sich mit dem Rhythmus bewegt.
+- **Ein Schwellenwert.** Eine Regel wie "Alarm über 500 Liter pro Stunde" ignoriert die Tageszeit. Um 7 Uhr morgens kann das normal sein, um 3 Uhr nachts deutet es auf ein Leck hin. Eine Baseline ist ein Schwellenwert, der sich mit dem Rhythmus bewegt.
 - **Ein Durchschnitt.** Der durchschnittliche Durchfluss einer Steigleitung ist eine einzelne Zahl, und genau diesen Wert zeigt die Steigleitung fast nie. Die Baseline folgt dem Rhythmus der Woche, damit ein ruhiger Sonntagmorgen nicht für ein klemmendes Ventil gehalten wird.
 
-Genau deshalb lernt das System in den ersten Wochen, statt Alarme auszulösen. Ein System, das vom ersten Tag an Alarme auslöst, arbeitet mit einem Schwellenwert, egal wie es ihn nennt.
+Genau deshalb lernt das System in den ersten Wochen, statt Alarme auszulösen. Ein System, das vom ersten Tag an Alarme auslöst, arbeitet in der Regel mit einem Schwellenwert.
 
 ## Was die Haustechnik von einem Alarm hat
 

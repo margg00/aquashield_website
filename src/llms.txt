@@ -22,8 +22,8 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - Localization: to the pipe section
 - Integration: alerts go directly into the customer's Building or Property Management System, for example RealPage
 - Estimated cost per leak event: $89k down to $2k when the leak is caught early, in AquaShield's simulations
-- Without monitoring: finding one hidden leak takes up to 5 site visits, a wall opened each time. On average a leak is only detected after 29 days (Schultz et al., 2018).
-- Market context, US: the average commercial water damage claim is $89k (NAIOP). Insurance cost per apartment rose 55% from 2021 to 2024 (NAA).
+- Without monitoring: finding one hidden leak takes up to 5 site visits, a wall opened each time. In a US study of homes with smart meters, a leak lasted 29 days on average (Schultz et al., 2018).
+- Market context, US: Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020). In NAA's national sample, insurance cost per apartment rose 55% from 2021 to 2024 (NAA).
 - Risk in numbers, US: 70% of US apartment firms filed a water damage claim in a single year, and 61% raised their deductibles to keep cover affordable (NMHC survey of 160 apartment firms, 2023). $250k is the highest deductible per occurrence that lenders allow (Fannie Mae Multifamily Guide).
 - Market context, Germany: insurers paid €5.18bn for tap-water damage in residential buildings in 2025, at €4,669 per claim on average (GDV).
 - Risk in numbers, Germany: a portfolio of 20 buildings has a 68% chance of at least one tap-water claim in a year, and 1 in 18 insured residential buildings reports one per year (AquaShield's own calculation from GDV figures for 2025). Tap water accounts for 49% of claims cost in residential building insurance (GDV, 2005 to 2024).

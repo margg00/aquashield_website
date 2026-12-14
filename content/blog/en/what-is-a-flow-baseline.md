@@ -2,11 +2,11 @@
 id: flow-baseline
 slug: what-is-a-flow-baseline
 title: What is a flow baseline?
-description: Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages miss it, and what a maintenance team gets from an alert.
+description: Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages can miss it, and what a maintenance team gets from an alert.
 metaTitle: What is a flow baseline in a building?
-metaDescription: Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages miss hidden leaks in a building.
+metaDescription: Every riser has a rhythm, and a leak is what that rhythm does not explain. Why thresholds and averages can miss hidden leaks in a building.
 date: 2026-11-20
-updated: 2026-12-09
+updated: 2026-12-14
 order: 9
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -20,7 +20,7 @@ statSource: AquaShield sites
 statDate: 2026
 definition: A baseline is not a single number. It is the normal rhythm of a riser's flow across the day and the week. Flow that this rhythm does not explain, for long enough, is a deviation.
 faq1q: Why not one baseline for the whole building?
-faq1a: Because every riser has its own rhythm. A riser serving family apartments peaks at different times from one serving offices. One baseline for the whole building would blur them together and miss the small, slow deviations that matter.
+faq1a: Because every riser has its own rhythm. A riser serving family apartments peaks at different times from one serving offices. One baseline for the whole building would blur them together and could miss the small, slow deviations that matter.
 faq2q: What does the maintenance team get from an alert?
 faq2a: The riser and the floors to check first, the same day instead of weeks or months. Alerts go directly to your integrated Building or Property Management System.
 faq3q: Does the baseline change over time?
@@ -44,10 +44,10 @@ A deviation is flow that the baseline does not explain, for long enough to matte
 
 Two things are often mistaken for a baseline.
 
-- **A threshold.** A rule like "alert above 500 liters an hour" ignores the time of day. At 7 a.m. that is normal, at 3 a.m. it is a leak. A baseline is a threshold that moves with the rhythm.
+- **A threshold.** A rule like "alert above 500 liters an hour" ignores the time of day. At 7 a.m. that can be normal, at 3 a.m. it points to a leak. A baseline is a threshold that moves with the rhythm.
 - **An average.** The average flow of a riser is a single number that it almost never shows. The baseline follows the rhythm of the week, so a quiet Sunday morning is not mistaken for a stuck valve.
 
-Getting this right is why the first weeks are spent learning rather than alerting. A system that alerts from day one is using a threshold, whatever it calls it.
+Getting this right is why the first weeks are spent learning rather than alerting. A system that alerts from day one is, as a rule, working with a threshold.
 
 ## What the team gets from an alert
 

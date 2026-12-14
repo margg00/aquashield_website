@@ -6,7 +6,7 @@ description: What a building management system and a property management system 
 metaTitle: Leak detection and building management systems
 metaDescription: Why a leak alert in a separate dashboard gets missed, and how leak detection reaches the building or property management system you already use.
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-14
 order: 7
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -35,11 +35,11 @@ Most large buildings run on two kinds of software, used by different people.
 - **A building management system** watches and controls the technical equipment of a building, such as heating, ventilation, cooling and lighting. The facility or engineering team uses it.
 - **A property management system** runs the business side. It holds the tenants, the leases, the rent and the maintenance requests, and the property manager and the maintenance team work in it every day.
 
-Water is usually in neither. Heating and ventilation show up in the building management system, while the pipes behind the walls have no sensor at all. [Water leak detection](/blog/water-leak-detection-for-buildings/) adds that view, and then the question is where its alerts go.
+Water is usually in neither. Heating and ventilation show up in the building management system, while the pipes behind the walls usually have no sensor. [Water leak detection](/blog/water-leak-detection-for-buildings/) adds that view, and then the question is where its alerts go.
 
 ## Why an alert in a separate dashboard gets missed
 
-A leak costs more the longer it runs. An average leak is detected after 29 days (Schultz et al., 2018). Detection shortens that time only when someone acts on the alert.
+A leak costs more the longer it runs. In a US study of homes with smart meters, a leak lasted 29 days on average (Schultz et al., 2018). Detection shortens that time only when someone acts on the alert.
 
 A system that shows its alerts only in its own dashboard asks the team to open one more tool. A dashboard works while somebody looks at it. On a busy day nobody does, and at night nobody is there.
 

@@ -6,7 +6,7 @@ description: Was Gebäudeleittechnik und Verwaltungssoftware jeweils leisten, wa
 metaTitle: Leckageerkennung und Gebäudeleittechnik verbinden
 metaDescription: Warum ein Leckalarm im separaten Dashboard untergeht und wie Leckageerkennung die Gebäudeleittechnik oder Verwaltungssoftware erreicht, die Sie nutzen.
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-14
 order: 7
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -35,11 +35,11 @@ In den meisten grossen Gebäuden laufen zwei Arten von Software, und verschieden
 - **Die Gebäudeleittechnik**, auch Gebäudeautomation genannt, überwacht und steuert die technischen Anlagen eines Gebäudes, zum Beispiel Heizung, Lüftung, Kühlung und Beleuchtung. Das Facility Management arbeitet damit.
 - **Die Verwaltungssoftware**, auch Property-Management-System genannt, bildet die kaufmännische Seite ab. Darin sind Mieter, Mietverträge, Mieten und Reparaturmeldungen erfasst, und Verwaltung und Haustechnik arbeiten jeden Tag damit.
 
-Das Wasser fehlt meist in beiden. Heizung und Lüftung erscheinen in der Gebäudeleittechnik, während an den Rohren in der Wand kein einziger Sensor sitzt. [Leckageerkennung](/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/) ergänzt diese Sicht, und dann stellt sich die Frage, wohin ihre Alarme gehen.
+Das Wasser fehlt meist in beiden. Heizung und Lüftung erscheinen in der Gebäudeleittechnik, während an den Rohren in der Wand meist kein Sensor sitzt. [Leckageerkennung](/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/) ergänzt diese Sicht, und dann stellt sich die Frage, wohin ihre Alarme gehen.
 
 ## Warum ein Alarm in einem separaten Dashboard untergeht
 
-Ein Leck wird teurer, je länger es läuft. Im Schnitt wird ein Leck erst nach 29 Tagen entdeckt (Schultz et al., 2018). Die Erkennung verkürzt diese Zeit nur, wenn jemand auf den Alarm reagiert.
+Ein Leck wird teurer, je länger es läuft. In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). Die Erkennung verkürzt diese Zeit nur, wenn jemand auf den Alarm reagiert.
 
 Ein System, das seine Alarme nur im eigenen Dashboard zeigt, verlangt vom Team, ein weiteres Werkzeug zu öffnen. Ein Dashboard hilft, solange jemand hinschaut. An einem vollen Tag schaut niemand hin, und nachts ist niemand da.
 

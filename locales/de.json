@@ -215,8 +215,9 @@
         },
         {
           "value": "Bis zu 5",
-          "label": "Vor-Ort-Termine, um ein verstecktes Leck zu finden, jedes Mal mit einer geöffneten Wand. Im Schnitt wird ein Leck erst nach 29 Tagen entdeckt.",
-          "source": "Schultz et al., 2018",
+          "label": "Vor-Ort-Termine, um ein verstecktes Leck zu finden, jedes Mal mit einer geöffneten Wand. In einer US-Haushaltsstudie dauerte ein Leck im Schnitt 29 Tage.",
+          "source": "29 Tage: Schultz et al., 2018",
+          "sourceUrl": "https://doi.org/10.1002/awwa.1124",
           "confirm": false
         },
         {
@@ -810,6 +811,8 @@
     "pickFail": "Der Kalender konnte nicht geladen werden.",
     "pickOpen": "Buchungsseite in neuem Tab öffnen",
     "or": "Oder schreiben Sie uns ein paar Zeilen und wir melden uns innerhalb von 24\u00a0Stunden.",
+    "privacyNote": "Der Kalender kommt von Calendly, das Formular von Formspree. Wie wir mit Ihren Angaben umgehen:",
+    "privacyLink": "Datenschutzerklärung",
     "form": {
       "name": "Name",
       "email": "Geschäftliche E-Mail",
@@ -891,8 +894,9 @@
       },
       {
         "value": "29 Tage",
-        "label": "bis ein Leck im Schnitt entdeckt wird",
-        "source": "Schultz et al., 2018"
+        "label": "dauerte ein Leck in Haushalten im Schnitt, laut einer US-Studie",
+        "source": "Schultz et al., 2018",
+        "sourceUrl": "https://doi.org/10.1002/awwa.1124"
       }
     ]
   },

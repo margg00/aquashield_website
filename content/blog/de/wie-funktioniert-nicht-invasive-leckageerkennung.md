@@ -6,7 +6,7 @@ description: Ein verstecktes Leck läuft, bis es jemand bemerkt. Nicht-invasive 
 metaTitle: Was ist nicht-invasive Leckageerkennung im Gebäude?
 metaDescription: Ein verstecktes Leck läuft, bis es jemand bemerkt. Sensoren werden aussen an Rohre geklemmt, ohne Rohrschnitt, und die Haustechnik weiss, wo sie zuerst prüft.
 date: 2026-11-12
-updated: 2026-12-10
+updated: 2026-12-14
 order: 12
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -22,9 +22,9 @@ definition: Nicht-invasiv heisst, dass nichts in das Rohr eindringt. Der Sensor 
 faq1q: Berührt der Sensor das Wasser?
 faq1a: Nein. Er wird aussen an das Rohr geklemmt. Es gibt keinen Kontakt mit dem Wasser und keine Änderung an der Rohrinstallation.
 faq2q: Funktioniert das an gedämmten Rohren?
-faq2a: Ja. An der Sensorposition wird ein kurzes Stück Dämmung geöffnet und danach um den Sensor herum wieder geschlossen. Der Rest bleibt, wie er ist.
+faq2a: Ja. An der Sensorposition wird ein kurzes Stück Dämmung geöffnet und danach um den Sensor herum wieder geschlossen. In älteren Gebäuden lassen Sie die Dämmung vorher auf Schadstoffe prüfen. Der Rest bleibt, wie er ist.
 faq3q: Was, wenn das Rohr alt ist?
-faq3a: Die Sensoren lassen sich an jedes zugängliche Rohr klemmen, ob alt oder neu. Der digitale Zwilling wird aus den Sensorpositionen und dem Leitungsplan erstellt, das Alter des Gebäudes spielt also keine Rolle.
+faq3a: Die Sensoren lassen sich an die meisten zugänglichen Rohre klemmen, ob alt oder neu. Das Rohrmaterial wird vor der Installation geprüft. Der digitale Zwilling wird aus den Sensorpositionen und dem Leitungsplan erstellt.
 ---
 ## Wasser ist das einzige Gebäudesystem, das Sie nicht sehen können
 
@@ -36,7 +36,7 @@ Der Durchfluss in einer Steigleitung im Wohnhaus ist um 3 Uhr nachts niedrig. Ge
 
 Die älteste Methode, Durchfluss zu messen, besteht darin, das Rohr aufzuschneiden und einen Zähler einzusetzen. Das bedeutet einen Installateur, eine Abschaltung der Wasserversorgung und eine Verbindung, die eines Tages selbst undicht werden kann. Die nicht-invasive Messung vermeidet all das.
 
-Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in zwei Minuten angeklemmt. Das Wasser bleibt die ganze Zeit an, und die Mieter merken nichts.
+Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in zwei Minuten angeklemmt. Das Wasser bleibt die ganze Zeit an, und die Mieter merken in der Regel nichts.
 
 ## Vom Alarm zum richtigen Ort
 
@@ -46,14 +46,14 @@ Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-Syste
 
 ## Was das für ein Portfolio bedeutet
 
-Nicht-invasive Messung verändert die Wirtschaftlichkeit der Überwachung. Kein Rohrschnitt heisst: kein Installateur pro Sensor und keine Abschaltung pro Gebäude. [Ein Gebäude ist an einem Tag ausgerüstet](/de/blog/wie-lange-dauert-installation-leckageerkennung/). Nach dem ersten Gebäude kann Ihr eigenes Team die Sensoren anklemmen.
+Nicht-invasive Messung verändert die Wirtschaftlichkeit der Überwachung. Kein Rohrschnitt heisst: kein Installateur pro Sensor und keine Abschaltung pro Gebäude. [Ein typisches Gebäude ist an einem Tag ausgerüstet](/de/blog/wie-lange-dauert-installation-leckageerkennung/). Nach dem ersten Gebäude kann Ihr eigenes Team die Sensoren anklemmen.
 
 ## Was vor einer Installation zu prüfen ist
 
 Mit vier Fragen lassen sich die meisten Installationen im Voraus klären.
 
 1. **Wo sind die Steigleitungen zugänglich?** Hinter einer Schachttür, an einer Kellerdecke, in einem Technikraum.
-2. **Aus welchem Material ist das Rohr?** Stahl, Kupfer und Kunststoff eignen sich alle.
+2. **Aus welchem Material ist das Rohr?** Stahl, Kupfer und Kunststoff sind die üblichen Fälle.
 3. **Gibt es einen Plan?** Der Leitungsplan hilft bei der Vorbereitung der Installation und des digitalen Zwillings. Fehlt ein Plan, erfüllt ein Rundgang entlang der Steigleitungen denselben Zweck.
 4. **Wo gibt es Strom und Signal?** Die Sensoren senden rund um die Uhr Daten. Der Monteur prüft die Verbindung im Schacht, bevor die Halterung montiert wird.
 

@@ -4,7 +4,7 @@ slug: what-is-a-digital-twin-of-a-buildings-plumbing
 title: What is a digital twin of a building's plumbing?
 description: A model of a building's plumbing that turns a leak alert into a place to look, so the maintenance team knows which riser and floors to check first.
 date: 2026-11-25
-updated: 2026-12-09
+updated: 2026-12-14
 order: 7
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -13,12 +13,12 @@ segmentLabel: Product
 coverAlt: Isometric wireframe of a multi-story building with three glowing water risers and one highlighted measuring point.
 answer: A digital twin of a building's plumbing is a software model of its risers and branches. Its job is to turn a leak alert into the riser and the floors to check first, so the search starts in the right place.
 statValue: 25+ buildings
-statLabel: live with AquaShield in Europe and the US, each with its own digital twin.
+statLabel: live with AquaShield in Europe and the US.
 statSource: AquaShield sites
 statDate: 2026
 definition: A digital twin is a software model of a physical system that is kept in step with it. For plumbing, that system is the building's network of pipes.
 faq1q: Do you need the original plumbing drawings?
-faq1a: They help, and most buildings have them. Where drawings are missing, a single walk through the risers does the same job.
+faq1a: They help. Where drawings are missing, a walk through the risers with the maintenance team can replace them.
 faq2q: How precise is the localization?
 faq2a: To the riser or the building section. The twin tells the team which riser and which floors to check first, so the search starts in the right place.
 faq3q: Does the twin change when the building changes?
@@ -38,7 +38,7 @@ Localizing takes the same day instead of weeks or months, and alerts go directly
 
 ## What it takes from the building
 
-A portfolio sends the plumbing plan, or walks us through the risers once. Sensors clamp onto your pipes without a plumber or pipe cutting, and the water stays on. A building needs far fewer sensors than it has apartments.
+A portfolio sends the plumbing plan, or walks us through the risers once. Sensors clamp onto your pipes without a plumber or pipe cutting, and the water stays on. As a rule, a building needs far fewer sensors than it has apartments.
 
 ## Where this goes next
 

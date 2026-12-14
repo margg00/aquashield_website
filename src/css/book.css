@@ -7,3 +7,7 @@
 .page-book-a-call .page-hero .lead { margin-top: 12px; }
 .page-book-a-call .book-founders { margin-top: 20px; }
 .page-book-a-call .page-hero + .section { padding-top: clamp(24px, 3.75vw, 48px); }
+/* One line under both cards: who provides the calendar and the form, with a link to the privacy policy.
+   People have to be told at the point where they give their details (14 December 2026). */
+.book-privacy { grid-column: 1 / -1; max-width: none; margin: 0; color: var(--text-muted); font-size: 0.8rem; line-height: 1.5; }
+.book-privacy a { display: inline-block; padding: 5px 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; }

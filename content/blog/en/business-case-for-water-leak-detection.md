@@ -5,7 +5,7 @@ title: What is the business case for water leak detection?
 description: A leak costs more than the repair. Six cost blocks, who carries each one, what early detection changes, and the figures you need to build your own case.
 metaDescription: The business case for water leak detection in six cost blocks. Who carries each one, what early detection changes, and how to build your own case.
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-14
 order: 4
 author: Paul Beckers
 authorId: paul-beckers
@@ -14,43 +14,44 @@ segmentLabel: Real estate
 coverAlt: Two stacks of blocks side by side in the dark, a tall dim orange one and a short bright blue one.
 answer: The business case for water leak detection is the yearly cost of the leaks you have today, set against what early detection changes. That cost sits in six blocks: repair, drying, vacancy and rent loss, the deductible, staff time for the search, and higher insurance cost. Almost all of it depends on how long a leak runs.
 statValue: $89k
-statLabel: average US commercial water damage claim.
-statSource: NAIOP
-statDate: 2024
+statLabel: mean commercial water damage loss in Chubb's claims data.
+statSource: Chubb, Preventing Water Damage
+statSourceUrl: https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf
+statDate: 2020
 definition: The cost per leak event is everything one leak costs from the first drop to the finished repair. It includes the repair, the drying, the lost rent, the deductible and the staff time for the search.
 faq1q: How do you calculate the business case for water leak detection?
 faq1a: Add up what leaks cost you per year today: repair, drying, rent loss, deductibles and staff time, for every event of the last three years. Then set that sum next to an offer for the same buildings.
 faq2q: Does insurance not cover water damage anyway?
-faq2a: It covers part of it. The deductible, the staff time and every event below the deductible stay with the owner.
+faq2a: That depends on the policy. Where it pays, the deductible, the staff time and every event below the deductible usually stay with the owner.
 faq3q: What does early leak detection save per leak?
-faq3a: In our simulations, the cost per leak event falls from $89k to $2k. What that means for your portfolio depends on how many events you have per year and which cost blocks they hit.
+faq3a: In our simulations, the cost per leak event falls from $89k to $2k. That is a simulation, not a measured result. What that means for your portfolio depends on how many events you have per year and which cost blocks they hit.
 faq4q: Which buildings should go first?
 faq4a: The ones that have cost you the most in water damage. That is where the cost blocks are largest, and where the first alert shows what the system is worth to you.
 ---
 ## Six cost blocks of one leak
 
-The average US commercial water damage claim is $89k (NAIOP, 2024). The claim is only the insured part. The full cost of a leak sits in six blocks, and the owner carries more of them than the claim file shows.
+Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020). A claim is only the insured part. The full cost of a leak sits in six blocks, and the owner carries more of them than the claim file shows.
 
 | Cost block | Who carries it | What early detection changes |
 | --- | --- | --- |
 | Repair of the pipe | The owner or the insurer, depending on the policy | Little. The joint has to be fixed either way. |
-| Drying and rebuilding | The insurer above the deductible, the owner below it | The most. Fewer days of water mean fewer wet subfloors, walls and neighboring units. |
+| Drying and rebuilding | As a rule the insurer above the deductible and the owner below it, depending on the policy | The most. Fewer days of water mean fewer wet subfloors, walls and neighboring units. |
 | Vacancy and rent loss | The owner, unless loss of rent is insured | Units stay in use when the leak is stopped before it spreads. |
-| Deductible | The owner, on every occurrence | A leak found early can stay below it, as a small repair bill. |
+| Deductible | The owner, as a rule on every occurrence | A leak found early can stay below it, as a small repair bill. |
 | Staff time for the search | The owner | The alert names a riser and the floors to check first. |
-| Higher insurance cost | The owner | None directly. The insurer sets the price, and detection changes the size of your claims. |
+| Higher insurance cost | The owner | None directly. The insurer sets the price. Detection can change the size of your claims. |
 
 The pipe repair is a plumber and a part, whenever the leak is found. Every other block depends on how long the water ran.
 
 ## The market figures behind the case
 
-Two developments move more of that cost to the owner. Insurance cost per US apartment rose 55% from 2021 to 2024 (NAA). In an NMHC survey of 160 US apartment firms (2023), 70% filed a water damage claim in a single year and 61% raised their deductibles.
+Two developments move more of that cost to the owner. In NAA's national sample, insurance cost per apartment rose 55% from 2021 to 2024 (NAA, 2026). In an NMHC survey of 160 US apartment firms (published 2023), 70% had filed a water damage claim in the year before and 61% had raised their deductibles. The survey counts all water damage, not only pipe leaks.
 
-A higher deductible means a larger part of each leak never reaches the insurer. $250k is the highest deductible per occurrence that lenders allow (Fannie Mae Multifamily Guide), so one leak can stay fully with the owner.
+A higher deductible means a larger part of each leak never reaches the insurer. On loans under the Fannie Mae Multifamily Guide, the highest deductible per occurrence is $250k, and that applies to blanket policies. So one leak can stay fully with the owner.
 
 ## Time as the driver
 
-An average leak is detected after 29 days (Schultz et al., 2018). In that time the water moves from the pipe into the subfloor, the wall and the unit next door. [Why hidden leaks take so long to find](/blog/why-hidden-leaks-take-so-long/) describes the search that follows.
+In a US study of homes with smart meters, a leak lasted 29 days on average (Schultz et al., 2018). In that time the water moves from the pipe into the subfloor, the wall and the unit next door. [Why hidden leaks take so long to find](/blog/why-hidden-leaks-take-so-long/) describes the search that follows.
 
 Early detection shortens that time. Hydraulic models detect leaks and other anomalies in the live water data. A digital twin of the plumbing localizes the leak to a riser and the floors to check first, the same day instead of weeks or months.
 

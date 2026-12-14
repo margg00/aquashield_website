@@ -5,7 +5,7 @@ title: What is non-invasive leak detection?
 description: A hidden leak runs until someone notices. Non-invasive sensors clamp onto the outside of the pipes, the water stays on, and the maintenance team gets the riser and the floors to check first.
 metaDescription: Non-invasive sensors clamp onto the outside of the pipes. The water stays on, and the team gets the riser and the floors to check first.
 date: 2026-11-12
-updated: 2026-12-09
+updated: 2026-12-14
 order: 12
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -21,9 +21,9 @@ definition: Non-invasive means nothing enters the pipe. The sensor clamps onto t
 faq1q: Does the sensor touch the water?
 faq1a: No. It clamps onto the outside of the pipe. There is no contact with the water and no change to the plumbing.
 faq2q: Does it work on insulated pipes?
-faq2a: Yes. A short section of insulation is opened at the sensor position and closed again around it. The rest stays as it is.
+faq2a: Yes. A short section of insulation is opened at the sensor position and closed again around it. In older buildings, have the insulation checked for hazardous materials first. The rest stays as it is.
 faq3q: What if the pipe is old?
-faq3a: The sensors clamp onto any accessible pipe, old or new. The digital twin is built from the sensor positions and the plumbing plan, so the age of the building does not matter.
+faq3a: The sensors clamp onto most accessible pipes, old or new. The pipe material is checked before the install. The digital twin is built from the sensor positions and the plumbing plan.
 ---
 ## Water is the only building system you cannot see
 
@@ -35,7 +35,7 @@ Flow in a residential riser at 3 a.m. is low. A night flow that no longer return
 
 The oldest way to measure flow is to cut the pipe and put a meter in it. That means a plumber, a shutdown, and a joint that can itself leak one day. Non-invasive sensing avoids all of that.
 
-The sensor is strapped to the pipe with a bracket. Each sensor clamps on in two minutes. The water stays on the whole time, and the tenants never notice.
+The sensor is strapped to the pipe with a bracket. Each sensor clamps on in two minutes. The water stays on the whole time, and tenants typically do not notice.
 
 ## From an alert to a place to look
 
@@ -45,14 +45,14 @@ Alerts go directly to your integrated Building or Property Management System. Th
 
 ## What this means for a portfolio
 
-Non-invasive sensing changes the economics of monitoring. No pipe cutting means no plumber per sensor and no shutdown per building. [A day of installs covers a building](/blog/how-long-does-it-take-to-install-leak-sensors/). After the first building, a portfolio's own team can clamp on the sensors.
+Non-invasive sensing changes the economics of monitoring. No pipe cutting means no plumber per sensor and no shutdown per building. [A day of installs covers a typical building](/blog/how-long-does-it-take-to-install-leak-sensors/). After the first building, a portfolio's own team can clamp on the sensors.
 
 ## What to check before an install
 
 Four questions settle most installs in advance.
 
 1. **Where are the risers accessible?** A shaft door, a basement ceiling, a plant room.
-2. **What is the pipe made of?** Steel, copper and plastic all work.
+2. **What is the pipe made of?** Steel, copper and plastic are the usual cases.
 3. **Is there a plan?** The plumbing plan helps prepare the install and the digital twin. Where a plan is missing, one walk through the risers does the same job.
 4. **Where is power and signal?** The sensors report around the clock. The installer confirms connectivity in the shaft before the bracket goes on.
 

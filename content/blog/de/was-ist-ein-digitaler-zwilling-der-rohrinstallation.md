@@ -6,7 +6,7 @@ description: Ein Modell der Rohrinstallation eines Gebäudes, das zu einem Lecka
 metaTitle: Was ist ein digitaler Zwilling der Rohrinstallation?
 metaDescription: Ein Modell der Rohrinstallation, das zu einem Leckalarm den Ort liefert. Wofür der digitale Zwilling da ist und was er der Haustechnik bringt.
 date: 2026-11-25
-updated: 2026-12-10
+updated: 2026-12-14
 order: 7
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -15,12 +15,12 @@ segmentLabel: Produkt
 coverAlt: Isometrisches Drahtgittermodell eines mehrstöckigen Gebäudes mit drei leuchtenden Steigleitungen und einer hervorgehobenen Messstelle.
 answer: Ein digitaler Zwilling der Rohrinstallation ist ein Softwaremodell der Steigleitungen und Abzweige eines Gebäudes. Seine Aufgabe ist es, zu einem Leckalarm die Steigleitung und die Stockwerke zu nennen, die zuerst zu prüfen sind, damit die Suche am richtigen Ort beginnt.
 statValue: 25+ Gebäude
-statLabel: überwacht AquaShield in Europa und den USA, jedes mit eigenem digitalem Zwilling.
+statLabel: überwacht AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
 statDate: 2026
 definition: Ein digitaler Zwilling ist ein Softwaremodell eines physischen Systems, das laufend auf dessen Stand gehalten wird. Bei der Rohrinstallation ist dieses System das Rohrnetz des Gebäudes.
 faq1q: Braucht es die originalen Leitungspläne?
-faq1a: Sie helfen, und für die meisten Gebäude gibt es sie. Wo Pläne fehlen, erfüllt ein einziger Rundgang entlang der Steigleitungen denselben Zweck.
+faq1a: Sie helfen. Wo Pläne fehlen, kann ein Rundgang entlang der Steigleitungen mit der Haustechnik sie ersetzen.
 faq2q: Wie genau ist die Ortung?
 faq2a: Bis zur Steigleitung oder zum Gebäudeabschnitt. Der Zwilling sagt der Haustechnik, welche Steigleitung und welche Stockwerke zuerst zu prüfen sind, damit die Suche am richtigen Ort beginnt.
 faq3q: Ändert sich der Zwilling, wenn sich das Gebäude ändert?
@@ -40,7 +40,7 @@ Die Ortung gelingt am selben Tag statt nach Wochen oder Monaten, und Alarme gehe
 
 ## Was der Zwilling vom Gebäude braucht
 
-Sie schicken uns den Leitungsplan oder führen uns einmal an den Steigleitungen entlang. Die Sensoren werden ohne Installateur und ohne Rohrschnitt an Ihre Rohre geklemmt, und das Wasser bleibt an. Ein Gebäude braucht weit weniger Sensoren, als es Wohnungen hat.
+Sie schicken uns den Leitungsplan oder führen uns einmal an den Steigleitungen entlang. Die Sensoren werden ohne Installateur und ohne Rohrschnitt an Ihre Rohre geklemmt, und das Wasser bleibt an. In der Regel braucht ein Gebäude weit weniger Sensoren, als es Wohnungen hat.
 
 ## Wie es weitergeht
 

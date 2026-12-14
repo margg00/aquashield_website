@@ -5,7 +5,7 @@ title: Water leak detection glossary: the terms explained
 description: Eighteen terms of water leak detection in plain words, from riser and clamp-on sensor to loss duration and tap-water damage, each defined in one or two sentences.
 metaDescription: Eighteen terms of water leak detection in plain words, from riser and clamp-on sensor to loss duration and tap-water damage.
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-14
 order: 9
 author: Marguerite Benoist
 authorId: marguerite-benoist
@@ -14,18 +14,19 @@ segmentLabel: Product
 coverAlt: A grid of small outlined tiles in the dark, each holding a simple plumbing symbol, with one tile lit.
 answer: This water leak detection glossary defines 18 terms in plain words. They cover the building (riser, supply line, shared network), the methods (clamp-on sensor, flow baseline, digital twin, spot sensor, leak cable, shutoff valve) and the damage (hidden leak, loss duration, claim severity, tap-water damage).
 statValue: $89k
-statLabel: average US commercial water damage claim.
-statSource: NAIOP
-statDate: 2024
+statLabel: mean commercial water damage loss in Chubb's claims data.
+statSource: Chubb, Preventing Water Damage
+statSourceUrl: https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf
+statDate: 2020
 definition: Water leak detection means noticing water that leaves a pipe network where it should not. A system either senses the water after it has escaped, or senses the change in flow inside the pipe while it escapes.
 faq1q: What is the difference between leak detection and leak localization?
-faq1a: Leak detection says that water is going where it should not. Leak localization is the step after it. It narrows the source to a riser or a building section, so the maintenance team knows where to look first.
+faq1a: Leak detection says that water is going where it should not. Leak localization is the step after it. It narrows the source to a riser or a building section, for example a riser and the floors to check first, so the maintenance team knows where to start.
 faq2q: What is the difference between a clamp-on sensor and a smart water meter?
-faq2a: A smart water meter counts the consumption of one unit for billing. A clamp-on sensor is clamped onto the outside of a riser or a supply line and reads the flow in the shared network, where hidden leaks start.
+faq2a: As used here, a smart water meter counts the consumption of one unit for billing. A clamp-on sensor is clamped onto the outside of a riser or a supply line and reads the flow in the shared network, where many hidden leaks start.
 faq3q: What does non-invasive mean in leak detection?
-faq3a: Non-invasive means nothing enters the pipe. The sensor clamps onto the outside, and the pipe is never opened.
+faq3a: Non-invasive means nothing enters the pipe. The sensor clamps onto the outside, and the pipe is not cut.
 faq4q: What is tap-water damage?
-faq4a: Tap-water damage is the English name for the German insurance term Leitungswasserschaden. It means damage from water that escapes, where it should not, from a building's pipes or from equipment connected to them.
+faq4a: Tap-water damage is a common English translation of the German insurance term Leitungswasserschaden. It means damage from water that escapes, where it should not, from a building's pipes or from equipment connected to them. What a policy covers depends on its terms.
 ---
 ## The terms at a glance
 
@@ -44,7 +45,7 @@ These 18 terms describe how water leaks in buildings are detected, located and p
 | Digital twin | A software model of the building's pipe network |
 | Spot sensor | A device that reports water at one exact spot |
 | Leak cable | A sensing rope that reports liquid on the floor |
-| Smart water meter | A meter per unit that counts consumption for billing |
+| Smart water meter | As used here, a meter per unit that counts consumption for billing |
 | Automatic shutoff valve | A valve that closes when the flow looks abnormal |
 | Acoustic search | A technician listening for a suspected leak |
 | Hidden leak | A leak inside a wall, shaft, ceiling or floor that nobody sees |
@@ -70,11 +71,11 @@ The shared network is the part of the plumbing that serves more than one unit, w
 
 ### Clamp-on sensor
 
-A clamp-on sensor is a flow sensor that is clamped onto the outside of a pipe with a bracket. The pipe is never opened, so there is no plumber, no joint and no downtime per sensor. See [how long an install takes](/blog/how-long-does-it-take-to-install-leak-sensors/).
+A clamp-on sensor is a flow sensor that is clamped onto the outside of a pipe with a bracket. The pipe is not opened, so the water stays on and no new joint is made. See [how long an install takes](/blog/how-long-does-it-take-to-install-leak-sensors/).
 
 ### Non-invasive
 
-Non-invasive means nothing enters the pipe. The sensor clamps onto the outside, and the pipe is never opened. See [non-invasive leak detection](/blog/how-does-non-invasive-leak-detection-work/).
+Non-invasive means nothing enters the pipe. The sensor clamps onto the outside, and the pipe is not cut. See [non-invasive leak detection](/blog/how-does-non-invasive-leak-detection-work/).
 
 ### Flow baseline
 
@@ -86,7 +87,7 @@ An anomaly, also called a deviation, is flow that the baseline does not explain,
 
 ### Leak localization
 
-Leak localization is the step after detection. It narrows the source of a flow deviation to a riser or a building section, so the maintenance team knows where to look first. See [why a hidden leak takes so long to find](/blog/why-hidden-leaks-take-so-long/).
+Leak localization is the step after detection. It narrows the source of a flow deviation to a riser or a building section, for example a riser and the floors to check first, so the maintenance team knows where to start. See [why a hidden leak takes so long to find](/blog/why-hidden-leaks-take-so-long/).
 
 ### Digital twin
 
@@ -94,7 +95,7 @@ A digital twin is a software model of a physical system that is kept in step wit
 
 ### Spot sensor
 
-A spot sensor is a small device on the floor, under a sink or next to a water heater, that reports when water touches it. It sees water at that exact spot and nothing inside walls and shafts.
+A spot sensor is a small device on the floor, under a sink or next to a water heater, that reports when water touches it. It sees water at that exact spot and no leak whose water does not reach it.
 
 ### Leak cable
 
@@ -102,11 +103,11 @@ A leak cable is a sensing rope laid on the floor that closes a circuit when liqu
 
 ### Smart water meter
 
-A smart water meter is a meter per unit that counts consumption for billing. It sees waste inside a unit and misses leaks in the shared network. See [smart water meters or leak detection](/blog/smart-water-meters-vs-leak-detection/).
+As used here, a smart water meter is a meter per unit that counts consumption for billing. A unit meter sees waste inside a unit and misses leaks in the shared network. See [smart water meters or leak detection](/blog/smart-water-meters-vs-leak-detection/).
 
 ### Automatic shutoff valve
 
-An automatic shutoff valve is a valve cut into the supply line that closes when the flow looks abnormal. It stops a burst, and on a shared line it cuts the water for every tenant behind it. See [shutoff valves or leak detection](/blog/shutoff-valves-or-leak-detection/).
+An automatic shutoff valve is a valve, usually cut into the supply line, that closes when the flow looks abnormal. It stops a burst, and on a shared line it cuts the water for every tenant behind it. See [shutoff valves or leak detection](/blog/shutoff-valves-or-leak-detection/).
 
 ### Acoustic search
 
@@ -120,15 +121,15 @@ A hidden leak is water that escapes from a pipe inside a wall, shaft, ceiling or
 
 ### Loss duration
 
-Loss duration is the time between the start of a leak and the moment it is stopped. In water damage, loss duration is the single biggest driver of claim severity, because damage compounds while the water runs. See [what a water damage claim costs](/blog/how-much-does-a-water-damage-claim-cost/).
+Loss duration is the time between the start of a leak and the moment it is stopped. A shorter loss duration lowers claim severity, because there is less secondary damage. See [what a water damage claim costs](/blog/how-much-does-a-water-damage-claim-cost/).
 
 ### Claim severity
 
-Claim severity is the cost of a single claim, as opposed to claim frequency, which is how often claims happen. The average US commercial water damage claim is $89k (NAIOP, 2024).
+Claim severity is the cost of a single claim, as opposed to claim frequency, which is how often claims happen. Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020).
 
 ### Tap-water damage
 
-Tap-water damage is the English name for the German insurance term Leitungswasserschaden. It means damage from water that escapes, where it should not, from a building's pipes or from equipment connected to them, and German residential building insurance treats it as its own peril next to fire and storm. See [how insurers reduce water damage claims](/blog/how-insurers-reduce-water-damage-claims/).
+Tap-water damage is a common English translation of the German insurance term Leitungswasserschaden. It means damage from water that escapes, where it should not, from a building's pipes or from equipment connected to them, and German residential building insurance usually lists it as its own peril next to fire and storm. What a policy covers depends on its terms. See [how insurers reduce water damage claims](/blog/how-insurers-reduce-water-damage-claims/).
 
 ## The terms at AquaShield
 

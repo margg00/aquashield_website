@@ -5,7 +5,7 @@ title: Lohnt sich Leckageerkennung für ein Immobilienportfolio?
 description: Ein Leck kostet mehr als die Reparatur. Sechs Kostenblöcke, wer sie trägt, was frühe Erkennung verändert und welche Zahlen Sie für Ihre eigene Rechnung brauchen.
 metaDescription: Lohnt sich Leckageerkennung? Sechs Kostenblöcke eines Lecks, wer sie trägt, was frühe Erkennung verändert und wie Sie selbst rechnen.
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-14
 order: 4
 author: Paul Beckers
 authorId: paul-beckers
@@ -22,9 +22,9 @@ definition: Die Kosten pro Leckereignis umfassen alles, was ein Leck vom ersten 
 faq1q: Wie berechnet man, ob sich Leckageerkennung lohnt?
 faq1a: Rechnen Sie zusammen, was Lecks Sie heute pro Jahr kosten: Reparatur, Trocknung, Mietausfall, Selbstbehalte und Arbeitszeit, für jedes Ereignis der letzten drei Jahre. Stellen Sie diese Summe dann einem Angebot für dieselben Gebäude gegenüber.
 faq2q: Zahlt nicht ohnehin die Versicherung den Wasserschaden?
-faq2a: Sie zahlt einen Teil. Der Selbstbehalt, die Arbeitszeit und jedes Ereignis unter dem Selbstbehalt bleiben beim Eigentümer.
+faq2a: Das hängt vom Vertrag ab. Wo sie zahlt, bleiben der Selbstbehalt, die Arbeitszeit und jedes Ereignis unter dem Selbstbehalt in der Regel beim Eigentümer.
 faq3q: Was spart frühe Leckageerkennung pro Leck?
-faq3a: In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €. Was das für Ihr Portfolio heisst, hängt davon ab, wie viele Ereignisse Sie pro Jahr haben und welche Kostenblöcke sie treffen.
+faq3a: In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €. Das ist eine Simulation, kein gemessenes Ergebnis. Was das für Ihr Portfolio heisst, hängt davon ab, wie viele Ereignisse Sie pro Jahr haben und welche Kostenblöcke sie treffen.
 faq4q: Welche Gebäude kommen zuerst?
 faq4a: Die Gebäude, in denen Wasserschäden Sie bisher am meisten gekostet haben. Dort sind die Kostenblöcke am grössten, und dort zeigt der erste Alarm, was Ihnen das System wert ist.
 ---
@@ -35,11 +35,11 @@ Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV, 
 | Kostenblock | Wer ihn trägt | Was frühe Erkennung verändert |
 | --- | --- | --- |
 | Reparatur des Rohrs | Der Eigentümer oder der Versicherer, je nach Vertrag | Wenig. Die Verbindung muss so oder so repariert werden. |
-| Trocknung und Wiederherstellung | Der Versicherer über dem Selbstbehalt, der Eigentümer darunter | Am meisten. Weniger Tage mit austretendem Wasser bedeuten weniger nasse Unterböden, Wände und Nachbarwohnungen. |
+| Trocknung und Wiederherstellung | In der Regel der Versicherer über dem Selbstbehalt und der Eigentümer darunter, je nach Vertrag | Am meisten. Weniger Tage mit austretendem Wasser bedeuten weniger nasse Unterböden, Wände und Nachbarwohnungen. |
 | Leerstand und Mietausfall | Der Eigentümer, sofern Mietausfall nicht versichert ist | Wohnungen bleiben nutzbar, wenn das Leck gestoppt wird, bevor sich das Wasser ausbreitet. |
-| Selbstbehalt | Der Eigentümer, bei jedem Schadenfall | Ein früh gefundenes Leck kann darunter bleiben, als kleine Reparaturrechnung. |
+| Selbstbehalt | Der Eigentümer, in der Regel bei jedem Schadenfall | Ein früh gefundenes Leck kann darunter bleiben, als kleine Reparaturrechnung. |
 | Arbeitszeit für die Suche | Der Eigentümer | Der Alarm nennt eine Steigleitung und die zuerst zu prüfenden Stockwerke. |
-| Höhere Versicherungskosten | Der Eigentümer | Direkt nichts. Den Preis legt der Versicherer fest, und die Erkennung verändert die Höhe Ihrer Schäden. |
+| Höhere Versicherungskosten | Der Eigentümer | Direkt nichts. Den Preis legt der Versicherer fest. Die Erkennung kann die Höhe Ihrer Schäden verändern. |
 
 Für die Reparatur des Rohrs braucht es einen Installateur und ein Ersatzteil, egal wann das Leck gefunden wird. Jeder andere Block hängt davon ab, wie lange das Wasser lief.
 
@@ -51,7 +51,7 @@ Auf Leitungswasser entfallen 49 % der Schadenkosten in der Wohngebäudeversicher
 
 ## Die Zeit als Kostentreiber
 
-Ein Leck wird im Schnitt erst nach 29 Tagen entdeckt (Schultz et al., 2018). In dieser Zeit wandert das Wasser vom Rohr in den Unterboden, in die Wand und in die Wohnung nebenan. [Warum versteckte Lecks so lange unentdeckt bleiben](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/) beschreibt die Suche, die dann folgt.
+In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). In dieser Zeit wandert das Wasser vom Rohr in den Unterboden, in die Wand und in die Wohnung nebenan. [Warum versteckte Lecks so lange unentdeckt bleiben](/de/blog/warum-versteckte-lecks-so-lange-unentdeckt-bleiben/) beschreibt die Suche, die dann folgt.
 
 Frühe Erkennung verkürzt diese Zeit. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten. Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten.
 
