@@ -913,33 +913,58 @@
     });
   });
 
-  // ---------- Portfolio video: swap the drawing for the YouTube player (privacy mode) only after a click ----------
+  // ---------- Portfolio video: the YouTube player (privacy mode) loads as the visitor scrolls near it and plays
+  // without sound while it is on screen. The privacy policy describes this (Felix, 14 December 2026).
+  // Visitors who ask for reduced motion get the player without autoplay. The play button stays as a fallback.
   document.querySelectorAll("[data-yt]").forEach(function (box) {
-    var btn = box.querySelector(".pf-play");
-    if (!btn) return;
-    btn.addEventListener("click", function () {
-      var f = document.createElement("iframe");
-      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(box.getAttribute("data-yt")) + "?autoplay=1&rel=0";
-      f.title = box.getAttribute("data-yt-title") || "Video";
-      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-      f.allowFullscreen = true;
+    var id = box.getAttribute("data-yt");
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var frame = null;
+    var inView = false;
+    function send(func) {
+      if (frame && frame.contentWindow) frame.contentWindow.postMessage(JSON.stringify({ event: "command", func: func, args: [] }), "*");
+    }
+    function load(withSound) {
+      if (frame) return;
+      var auto = withSound || !reduce;
+      var q = "rel=0&playsinline=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + (auto ? "&autoplay=1" : "") + (withSound ? "" : "&mute=1");
+      frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?" + q;
+      frame.title = box.getAttribute("data-yt-title") || "Video";
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
       // YouTube refuses to play (error 153) when the page sends no referrer, so send the site address
-      f.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      // once the player is ready, pause it if the visitor has already scrolled past
+      frame.addEventListener("load", function () { if (!inView && !withSound) send("pauseVideo"); });
       box.classList.add("is-video");
       box.innerHTML = "";
-      box.appendChild(f);
+      box.appendChild(frame);
       // a plain link under the player, for browsers or previews that block the YouTube player
       var alt = box.getAttribute("data-yt-alt");
       if (alt) {
         var a = document.createElement("a");
         a.className = "pf-yt-link";
-        a.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(box.getAttribute("data-yt"));
+        a.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(id);
         a.target = "_blank";
         a.rel = "noopener";
         a.textContent = alt;
         box.insertAdjacentElement("afterend", a);
       }
-      f.focus();
-    });
+    }
+    var btn = box.querySelector(".pf-play");
+    if (btn) btn.addEventListener("click", function () { load(true); if (frame) frame.focus(); });
+    if (!("IntersectionObserver" in window)) return;
+    // load a little before the video comes into view, so the drawing is rarely seen
+    new IntersectionObserver(function (entries, obs) {
+      if (entries[0].isIntersecting) { load(false); obs.disconnect(); }
+    }, { rootMargin: "400px 0px" }).observe(box);
+    // play while at least half of it is on screen, pause when it leaves
+    if (!reduce) {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0].isIntersecting;
+        send(inView ? "playVideo" : "pauseVideo");
+      }, { threshold: 0.5 }).observe(box);
+    }
   });
 })();

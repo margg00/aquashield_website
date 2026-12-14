@@ -2,7 +2,7 @@
 title: Privacy Policy
 metaTitle: Privacy Policy | AquaShield
 description: How AquaShield handles personal data on this website, in the contact form, in the booking calendar and in SMS alerts, and which rights you have.
-updatedLabel: Last updated: December 10, 2026
+updatedLabel: Last updated: December 14, 2026
 ---
 ## 1. Who we are
 
@@ -19,7 +19,7 @@ Responsible for this processing are:
 
 - This website sets no cookies. It runs no analytics and no advertising trackers.
 - We receive personal data only when you give it to us: in the contact form, in the booking calendar, by email, or as a customer.
-- Content from other companies (the booking calendar, the video and the office maps) loads only after you click it.
+- Content from other companies (the booking calendar and the office map) loads only after you click it. The video on the home page loads from YouTube when you scroll to it.
 - We do not sell personal data.
 
 ## 3. Which data we handle, and why
@@ -46,9 +46,9 @@ Purpose: to schedule the call you asked for. Legal basis: Art. 6(1)(b) and Art. 
 
 ### Video
 
-The video on the home page comes from YouTube and is embedded in privacy-enhanced mode. Nothing is loaded from YouTube until you press play. When you do, YouTube, a service of Google, receives your IP address and technical data and may store data on your device.
+The video on the home page comes from YouTube and is embedded in privacy-enhanced mode. It loads when you scroll to it and starts playing without sound. From that moment YouTube, a service of Google, receives your IP address and technical data and may store data on your device.
 
-Legal basis: your choice to play the video, Art. 6(1)(a) GDPR.
+Legal basis: our legitimate interest in showing our product video, Art. 6(1)(f) GDPR.
 
 ### Map
 
@@ -87,7 +87,7 @@ We use service providers that handle data for us. For this website they are:
 | Website hosting | GitHub, Inc., United States ([privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)) | IP address and technical data | On every page view |
 | Contact form | Formspree, Inc., United States ([privacy policy](https://formspree.io/legal/privacy-policy/)) | The content of the form | When you send the form |
 | Booking calendar | Calendly, LLC, United States ([privacy notice](https://calendly.com/legal/privacy-notice)) | IP address, technical data and your booking details | After you click "Pick a time" |
-| Video | Google Ireland Limited, Ireland, and Google LLC, United States ([privacy policy](https://policies.google.com/privacy)) | IP address and technical data | After you press play |
+| Video | Google Ireland Limited, Ireland, and Google LLC, United States ([privacy policy](https://policies.google.com/privacy)) | IP address and technical data | When you scroll to the video |
 | Map | Google Ireland Limited, Ireland, and Google LLC, United States ([privacy policy](https://policies.google.com/privacy)) | IP address and technical data | After you click "Show map" |
 
 For our services we also use providers for cloud infrastructure, messaging and email. They may use the data only to do their work for us and are bound by confidentiality and data protection agreements.

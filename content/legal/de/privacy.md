@@ -2,7 +2,7 @@
 title: Datenschutzerklärung
 metaTitle: Datenschutzerklärung | AquaShield
 description: Wie AquaShield Personendaten auf dieser Website, im Kontaktformular, im Buchungskalender und bei SMS-Alarmen bearbeitet und welche Rechte Sie haben.
-updatedLabel: Stand: 10. Dezember 2026
+updatedLabel: Stand: 14. Dezember 2026
 ---
 ## 1. Wer wir sind
 
@@ -19,7 +19,7 @@ Verantwortlich für diese Bearbeitung sind:
 
 - Diese Website setzt keine Cookies. Sie nutzt keine Analyse-Tools und keine Werbe-Tracker.
 - Wir erhalten Personendaten nur, wenn Sie sie uns geben: im Kontaktformular, im Buchungskalender, per E-Mail oder als Kunde.
-- Inhalte anderer Unternehmen (der Buchungskalender, das Video und die Karten unserer Büros) werden erst geladen, wenn Sie sie anklicken.
+- Inhalte anderer Unternehmen (der Buchungskalender und die Karte unseres Büros) werden erst geladen, wenn Sie sie anklicken. Das Video auf der Startseite wird von YouTube geladen, sobald Sie zu ihm scrollen.
 - Wir verkaufen keine Personendaten.
 
 ## 3. Welche Daten wir bearbeiten und wozu
@@ -46,9 +46,9 @@ Zweck: den von Ihnen gewünschten Termin zu vereinbaren. Rechtsgrundlage: Art. 6
 
 ### Video
 
-Das Video auf der Startseite stammt von YouTube und ist im erweiterten Datenschutzmodus eingebunden. Von YouTube wird nichts geladen, bevor Sie auf Abspielen klicken. Danach erhält YouTube, ein Dienst von Google, Ihre IP-Adresse und technische Daten und kann Daten auf Ihrem Gerät speichern.
+Das Video auf der Startseite stammt von YouTube und ist im erweiterten Datenschutzmodus eingebunden. Es wird geladen, sobald Sie zu ihm scrollen, und startet ohne Ton. Ab dann erhält YouTube, ein Dienst von Google, Ihre IP-Adresse und technische Daten und kann Daten auf Ihrem Gerät speichern.
 
-Rechtsgrundlage: Ihre Entscheidung, das Video abzuspielen, Art. 6 Abs. 1 lit. a DSGVO.
+Rechtsgrundlage: unser berechtigtes Interesse, unser Produktvideo zu zeigen, Art. 6 Abs. 1 lit. f DSGVO.
 
 ### Karte
 
@@ -87,7 +87,7 @@ Wir setzen Dienstleister ein, die Daten für uns bearbeiten. Für diese Website 
 | Hosting der Website | GitHub, Inc., USA ([Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)) | IP-Adresse und technische Daten | Bei jedem Seitenaufruf |
 | Kontaktformular | Formspree, Inc., USA ([Datenschutzerklärung](https://formspree.io/legal/privacy-policy/)) | Den Inhalt des Formulars | Wenn Sie das Formular absenden |
 | Buchungskalender | Calendly, LLC, USA ([Datenschutzerklärung](https://calendly.com/legal/privacy-notice)) | IP-Adresse, technische Daten und Ihre Buchungsangaben | Nach dem Klick auf «Termin wählen» |
-| Video | Google Ireland Limited, Irland, und Google LLC, USA ([Datenschutzerklärung](https://policies.google.com/privacy)) | IP-Adresse und technische Daten | Nach dem Klick auf Abspielen |
+| Video | Google Ireland Limited, Irland, und Google LLC, USA ([Datenschutzerklärung](https://policies.google.com/privacy)) | IP-Adresse und technische Daten | Sobald Sie zum Video scrollen |
 | Karte | Google Ireland Limited, Irland, und Google LLC, USA ([Datenschutzerklärung](https://policies.google.com/privacy)) | IP-Adresse und technische Daten | Nach dem Klick auf «Karte anzeigen» |
 
 Für unsere Dienste setzen wir ausserdem Anbieter für Cloud-Infrastruktur, Nachrichtenversand und E-Mail ein. Sie dürfen die Daten nur für ihre Arbeit für uns verwenden und sind durch Vertraulichkeits- und Datenschutzvereinbarungen gebunden.
