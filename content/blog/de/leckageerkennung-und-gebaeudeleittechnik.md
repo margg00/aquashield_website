@@ -43,7 +43,7 @@ Ein Leck wird teurer, je länger es läuft. In einer US-Studie mit Haushalten mi
 
 Ein System, das seine Alarme nur im eigenen Dashboard zeigt, verlangt vom Team, ein weiteres Werkzeug zu öffnen. Ein Dashboard hilft, solange jemand hinschaut. An einem vollen Tag schaut niemand hin, und nachts ist niemand da.
 
-Nehmen Sie einen erfundenen Fall. An einem Freitagabend geht der nächtliche Durchfluss an einer Steigleitung nicht mehr auf sein übliches Niveau zurück, und der Alarm erscheint in einem Dashboard, das vor Montag niemand öffnet. Die Erkennung hat funktioniert, und das Leck lief trotzdem das ganze Wochenende.
+Nehmen Sie einen erfundenen Fall. An einem Freitagabend geht der Nachtwert an einer Steigleitung nicht mehr auf sein übliches Niveau zurück, und der Alarm erscheint in einem Dashboard, das vor Montag niemand öffnet. Die Erkennung hat funktioniert, und das Leck lief trotzdem das ganze Wochenende.
 
 Das zweite Problem ist die Zuständigkeit. Die Instandhaltung eines Gebäudes wird in dem System geplant, in dem Meldungen eingehen und Aufträge vergeben werden. Für einen Alarm, der dieses System nie erreicht, ist niemand zuständig, und er hat keine Frist, also steht er auf keiner Liste.
 

@@ -13,18 +13,18 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Eine dunkle, stille Wasseroberfläche, auf der sich von einem Punkt aus eine einzelne Welle ausbreitet.
-answer: Weil ein verstecktes Leck kein Geräusch, keinen Fleck und keine Rechnung verursacht, bis es eine Weile gelaufen ist. Es beginnt in einem Schacht oder einer Decke, im gemeinsam genutzten Teil des Netzes, und sein kleiner zusätzlicher Durchfluss verschwindet in den normalen Schwankungen des Gebäudeverbrauchs. Niemand beobachtet das Wasser, also sieht es niemand.
+answer: Weil ein verstecktes Leck kein Geräusch, keinen Fleck und keine Rechnung verursacht, bis es eine Weile gelaufen ist. Es beginnt in einem Schacht oder einer Decke, im gemeinsam genutzten Teil des Netzes, und das wenige Wasser, das es verliert, verschwindet in den normalen Schwankungen des Gebäudeverbrauchs. Niemand beobachtet das Wasser, also sieht es niemand.
 statValue: 25+ Gebäude
 statLabel: überwacht AquaShield in Europa und den USA.
 statSource: AquaShield-Standorte
 statDate: 2026
-definition: Der nächtliche Normalverlauf ist der Durchfluss, der sich in einer Steigleitung einstellt, wenn jeder Wasserhahn im Gebäude geschlossen ist. Eine intakte Steigleitung kehrt Nacht für Nacht auf diesen Wert zurück. Eine undichte meist nicht.
-faq1q: Würde ein Mieter es nicht früher bemerken?
-faq1a: Erst wenn das Wasser eine Oberfläche erreicht, die er sehen kann. Ein Leck in einem Schacht oder über einer Decke kann wochenlang laufen, bevor das passiert.
+definition: Der nächtliche Normalverlauf ist der Messwert, der sich an einer Steigleitung einstellt, wenn jeder Wasserhahn im Gebäude geschlossen ist. Eine intakte Steigleitung kehrt Nacht für Nacht auf diesen Wert zurück. Eine undichte meist nicht.
+faq1q: Würde jemand im Gebäude es nicht früher bemerken?
+faq1a: Erst wenn das Wasser eine Oberfläche erreicht, die man sehen kann. Ein Leck in einem Schacht oder über einer Decke kann wochenlang laufen, bevor das passiert.
 faq2q: Finden regelmässige Inspektionen Lecks?
-faq2a: Inspektionen zeigen, was am jeweiligen Tag sichtbar ist. Eine Live-Ansicht zeigt den Durchfluss rund um die Uhr, auch um 3 Uhr nachts, wenn der Unterschied zwischen Normalverlauf und Leck am deutlichsten ist.
+faq2a: Inspektionen zeigen, was am jeweiligen Tag sichtbar ist. Eine Live-Ansicht überwacht die Steigleitungen rund um die Uhr, auch um 3 Uhr nachts, wenn der Unterschied zwischen Normalverlauf und Leck am deutlichsten ist.
 faq3q: Was ist das erste Anzeichen in den Daten?
-faq3a: Meist der nächtliche Normalverlauf. Wenn die Hähne geschlossen sind und der Durchfluss trotzdem nicht auf sein übliches Niveau zurückgeht, fliesst Wasser dorthin, wo es nicht hingehört.
+faq3a: Meist der nächtliche Normalverlauf. Wenn die Hähne geschlossen sind und die Messwerte trotzdem nicht auf ihr übliches Niveau zurückgehen, fliesst Wasser dorthin, wo es nicht hingehört.
 ---
 ## Drei Gründe, warum Lecks verborgen bleiben
 
@@ -56,6 +56,6 @@ Solange ein Gebäude keine Live-Ansicht hat, bringen drei Gewohnheiten mehr als 
 2. **Gehen Sie die Schächte ab, nicht die Flure.** Lecks beginnen dort, wo die Steigleitungen sind. Hinter einer Schachttür, die immer geschlossen ist, bleibt ein Fleck am längsten unbemerkt. Schächte zu prüfen ist Sache von geschultem Personal.
 3. **Dokumentieren Sie die Flecken.** Kommt ein Fleck nach dem Streichen wieder, ist die Quelle noch aktiv. Wer festhält, wo und wann, macht aus drei scheinbar unabhängigen Beschwerden eine Steigleitung.
 
-Eine Live-Ansicht beobachtet den nächtlichen Durchfluss an jeder überwachten Steigleitung, rund um die Uhr.
+Eine Live-Ansicht beobachtet die Nachtwerte an jeder überwachten Steigleitung, rund um die Uhr.
 
 Wie das für ein Portfolio aussieht, sehen Sie auf der [Seite für Immobilien](/de/immobilien/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=real-estate).

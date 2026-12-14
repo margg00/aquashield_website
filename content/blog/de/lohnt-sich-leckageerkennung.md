@@ -63,7 +63,7 @@ Die Zahl aus der Simulation stammt von uns. Ihre Rechnung sollte auf Ihren eigen
 
 1. **Leckereignisse pro Jahr.** Jedes Ereignis der letzten drei Jahre, auch jene, die nie ein Versicherungsfall wurden.
 2. **Kosten pro Ereignis, nach Kostenblock.** Reparatur, Trocknung und Wiederherstellung, Mietausfall. Entnehmen Sie sie den Rechnungen.
-3. **Arbeitsstunden pro Ereignis.** Vor-Ort-Termine, Telefonate mit Mietern und Handwerkern und die Suche nach der Quelle.
+3. **Arbeitsstunden pro Ereignis.** Vor-Ort-Termine, Telefonate, die Abstimmung mit Handwerkern und die Suche nach der Quelle.
 4. **Tage, bis jedes Leck gefunden war.** Soweit die Akten es hergeben. Das ist die Zahl, die frühe Erkennung verändert.
 5. **Die Aufteilung zwischen Ihnen und dem Versicherer.** Was der Versicherer zahlte, wie hoch Ihr Selbstbehalt war und welche Ereignisse darunter blieben.
 6. **Versicherungskosten pro Einheit.** Über dieselben drei Jahre, mit der Änderung bei jeder Vertragserneuerung.
@@ -73,7 +73,7 @@ Die Zahlen 1 bis 6 ergeben, was Lecks Sie heute pro Jahr kosten. Zahl 7 ergibt d
 
 ## Der Aufwand auf Ihrer Seite
 
-Zur Rechnung gehört auch die Arbeit, das System einzubauen und zu betreiben. Die Sensoren von AquaShield werden in je zwei Minuten aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohr wird geschnitten, und das Wasser bleibt an. Es braucht also keinen Installateur pro Sensor und keine Wasserabstellung, die Sie den Mietern ankündigen müssen.
+Zur Rechnung gehört auch die Arbeit, das System einzubauen und zu betreiben. Die Sensoren von AquaShield werden in je zwei Minuten aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohr wird geschnitten, und das Wasser bleibt an. Es braucht also keinen Installateur pro Sensor und keine Wasserabstellung, die Sie ankündigen müssen.
 
 Alarme gehen direkt in das Gebäude- oder Property-Management-System, das Sie bereits nutzen, zum Beispiel RealPage. Ihre Haustechnik arbeitet in dem Werkzeug weiter, das sie kennt.
 

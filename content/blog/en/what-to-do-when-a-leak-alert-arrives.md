@@ -32,7 +32,7 @@ faq4a: It names the riser and the floors to check first. A digital twin of the p
 
 A leak alert saves money only when someone acts on it. Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020). The cost of a hidden leak grows with every day the water runs.
 
-Picture an alert on a Saturday morning that names a riser and three floors. Whether someone stands in that shaft the same day, or a tenant finds the water on Monday, depends on what the team agreed beforehand.
+Picture an alert on a Saturday morning that names a riser and three floors. Whether someone stands in that shaft the same day, or the water is found by chance on Monday, depends on what the team agreed beforehand.
 
 The plan below is written for an in-house maintenance team. It fits on one page. It does not replace your building's emergency procedures. If water is pouring out or has reached electrical equipment, follow those first.
 
@@ -49,7 +49,7 @@ Settle these points before any alert arrives.
 
 1. **Take the alert.** The person on duty for the building takes the job and says so, so that nobody else starts the same one.
 2. **Check the named riser and floors.** An AquaShield alert names the riser and the floors to check first. Go there before anywhere else. Open the shaft access panels, and look at the rooms next to the riser and the ceiling below. If a room is inside a tenant's home, give notice and get consent first, as your lease and local law require, unless it is an emergency.
-3. **Confirm the source.** Look for wet material and listen for running water. Do not touch wet surfaces near electrical equipment. If water has reached wiring, sockets or a distribution board, stay clear and call an electrician. Then decide what you have found. It is either a leaking pipe or joint, or another cause of unusual flow, such as a fixture that runs without pause.
+3. **Confirm the source.** Look for wet material and listen for running water. Do not touch wet surfaces near electrical equipment. If water has reached wiring, sockets or a distribution board, stay clear and call an electrician. Then decide what you have found. It is either a leaking pipe or joint, or another cause of the deviation, such as a fixture that runs without pause.
 4. **Repair.** If water is escaping, a trained person closes the valve for that section. Check first that it does not feed fire protection or heating. Tell the tenants behind it before the water goes off, or right after if there is no time. Then the plumber fixes the pipe or the joint.
 5. **Close.** Write down what was found, where it was and what was done. Close the job in your management system so that the record is complete.
 

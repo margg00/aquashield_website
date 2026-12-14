@@ -23,7 +23,7 @@ faq1a: Steigleitung und Stockwerke reichen, damit die Haustechnik zum richtigen 
 faq2q: Bedeuten mehr Sensoren eine bessere Ortung?
 faq2a: Ja. Mehr Messstellen grenzen die Suche auf einen kleineren Teil des Gebäudes ein.
 faq3q: Was bekommt die Haustechnik?
-faq3a: Das Gebäude, die Steigleitung, wie stark und wie lange der Durchfluss vom Normalverlauf abweicht, und was zuerst zu prüfen ist.
+faq3a: Das Gebäude, die Steigleitung, wie stark und wie lange die Messwerte vom Normalverlauf abweichen, und was zuerst zu prüfen ist.
 ---
 ## Erkennung ist nicht Ortung
 
@@ -35,7 +35,7 @@ Eine Steigleitung versorgt die übereinanderliegenden Wohnungen eines Strangs. E
 
 ## Was der Alarm sagt
 
-Der Alarm nennt das Gebäude, die Steigleitung und die zuerst zu prüfenden Stockwerke. Gebäude und Steigleitung sagen, wo. [Wie stark und wie lange der Durchfluss vom Normalverlauf abweicht](/de/blog/was-ist-eine-durchfluss-baseline/), sagt, wie ernst es ist. Die Zeile "Zuerst prüfen" sagt, was in den ersten zehn Minuten vor Ort zu tun ist. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
+Der Alarm nennt das Gebäude, die Steigleitung und die zuerst zu prüfenden Stockwerke. Gebäude und Steigleitung sagen, wo. [Wie stark und wie lange die Messwerte vom Normalverlauf abweichen](/de/blog/was-ist-eine-baseline-in-der-leckageerkennung/), sagt, wie ernst es ist. Die Zeile "Zuerst prüfen" sagt, was in den ersten zehn Minuten vor Ort zu tun ist. Alarme gehen direkt an Ihr integriertes Gebäude- oder Property-Management-System.
 
 ## Was sich am Tag eines Alarms ändert
 

@@ -22,7 +22,7 @@ faq1a: The riser and the floors are enough to send the team to the right shaft i
 faq2q: Does more sensors mean better localization?
 faq2a: Yes. More measuring points narrow the search to a smaller section of the building.
 faq3q: What does the maintenance team receive?
-faq3a: The building, the riser, how far the flow is from normal and for how long, and what to check first.
+faq3a: The building, the riser, how far the readings are from normal and for how long, and what to check first.
 ---
 ## Detection is not localization
 
@@ -34,7 +34,7 @@ A riser serves a column of apartments. Narrowing a leak to a riser and a few flo
 
 ## What the alert says
 
-The alert names the building, the riser and the floors to check first. The building and riser say where. [How far the flow is from normal](/blog/what-is-a-flow-baseline/), and for how long, says how serious. The check-first line says what to do in the first ten minutes on site. Alerts go directly to your integrated Building or Property Management System.
+The alert names the building, the riser and the floors to check first. The building and riser say where. [How far the readings are from normal](/blog/what-is-a-baseline-in-leak-detection/), and for how long, says how serious. The check-first line says what to do in the first ten minutes on site. Alerts go directly to your integrated Building or Property Management System.
 
 ## What changes on the day of an alert
 

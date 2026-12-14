@@ -17,9 +17,9 @@ statLabel: mean commercial water damage loss in Chubb's claims data.
 statSource: Chubb, Preventing Water Damage
 statSourceUrl: https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf
 statDate: 2020
-definition: A risk signal is a measurement that correlates with the likelihood or severity of a loss. For water damage, a building's live flow deviations and their duration can be such a signal, available today for monitored buildings only.
+definition: A risk signal is a measurement that correlates with the likelihood or severity of a loss. For water damage, the deviations in a building's live water data and their duration can be such a signal, available today for monitored buildings only.
 faq1q: Can the insurer see tenant data?
-faq1a: Not from AquaShield. With the owner's consent, AquaShield can share data aggregated at building level: flow deviations, alert counts and durations, and data coverage. AquaShield does not pass unit-level or tenant data to an insurer.
+faq1a: Not from AquaShield. With the owner's consent, AquaShield can share data aggregated at building level: deviations, alert counts and durations, and data coverage. AquaShield does not pass unit-level or tenant data to an insurer.
 faq2q: Which of the four models fits best?
 faq2a: It depends on the book. A claims-response trigger acts most directly on loss duration. The 30-minute call is where this gets worked out.
 faq3q: How does an insurer start with AquaShield?
@@ -29,7 +29,7 @@ faq3a: With one book of business. AquaShield is live in 25+ buildings with owner
 
 [Water damage severity is driven by time](/blog/how-much-does-a-water-damage-claim-cost/). A leak that runs for three weeks costs more than the same leak stopped in three days, because subfloors, drywall and neighboring units are added day by day. So the first value of live building data to an insurer is that the claims that happen can get shorter.
 
-The second value is newer. Today, water risk is typically underwritten from the building's age, construction and claims history. Live flow data per riser is a signal that does not exist in that file: how often a building deviates from its normal, and for how long before it is fixed. For monitored buildings, that signal is available now.
+The second value is newer. Today, water risk is typically underwritten from the building's age, construction and claims history. Live water data per riser is a signal that does not exist in that file: how often a building deviates from its normal, and for how long before it is fixed. For monitored buildings, that signal is available now.
 
 ## Four ways to work together
 
@@ -42,7 +42,7 @@ Which one fits depends on the book, the portfolio and the market. Most conversat
 
 ## What the data is, and is not
 
-With the owner's consent, AquaShield can share aggregated flow deviations per building, alert counts and durations, and data coverage. AquaShield does not pass unit-level data, tenant data or anything the owner has not released to an insurer. The owner stays in control of their data.
+With the owner's consent, AquaShield can share aggregated deviations per building, alert counts and durations, and data coverage. AquaShield does not pass unit-level data, tenant data or anything the owner has not released to an insurer. The owner stays in control of their data.
 
 ## Questions a carrier usually asks first
 

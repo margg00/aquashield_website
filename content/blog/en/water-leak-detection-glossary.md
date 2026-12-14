@@ -12,17 +12,17 @@ authorId: marguerite-benoist
 segment: product
 segmentLabel: Product
 coverAlt: A grid of small outlined tiles in the dark, each holding a simple plumbing symbol, with one tile lit.
-answer: This water leak detection glossary defines 18 terms in plain words. They cover the building (riser, supply line, shared network), the methods (clamp-on sensor, flow baseline, digital twin, spot sensor, leak cable, shutoff valve) and the damage (hidden leak, loss duration, claim severity, tap-water damage).
+answer: This water leak detection glossary defines 18 terms in plain words. They cover the building (riser, supply line, shared network), the methods (clamp-on sensor, baseline, digital twin, spot sensor, leak cable, shutoff valve) and the damage (hidden leak, loss duration, claim severity, tap-water damage).
 statValue: $89k
 statLabel: mean commercial water damage loss in Chubb's claims data.
 statSource: Chubb, Preventing Water Damage
 statSourceUrl: https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf
 statDate: 2020
-definition: Water leak detection means noticing water that leaves a pipe network where it should not. A system either senses the water after it has escaped, or senses the change in flow inside the pipe while it escapes.
+definition: Water leak detection means noticing water that leaves a pipe network where it should not. A system either senses the water after it has escaped, or senses the change inside the pipe while it escapes.
 faq1q: What is the difference between leak detection and leak localization?
 faq1a: Leak detection says that water is going where it should not. Leak localization is the step after it. It narrows the source to a riser or a building section, for example a riser and the floors to check first, so the maintenance team knows where to start.
 faq2q: What is the difference between a clamp-on sensor and a smart water meter?
-faq2a: As used here, a smart water meter counts the consumption of one unit for billing. A clamp-on sensor is clamped onto the outside of a riser or a supply line and reads the flow in the shared network, where many hidden leaks start.
+faq2a: As used here, a smart water meter counts the consumption of one unit for billing. A clamp-on sensor is clamped onto the outside of a riser or a supply line and takes readings in the shared network, where many hidden leaks start.
 faq3q: What does non-invasive mean in leak detection?
 faq3a: Non-invasive means nothing enters the pipe. The sensor clamps onto the outside, and the pipe is not cut.
 faq4q: What is tap-water damage?
@@ -37,10 +37,10 @@ These 18 terms describe how water leaks in buildings are detected, located and p
 | Riser | The vertical pipe that carries water up through a building |
 | Supply line | The pipe that brings water from the main connection to the risers |
 | Shared network | The pipes that serve more than one unit |
-| Clamp-on sensor | A flow sensor clamped onto the outside of a pipe |
+| Clamp-on sensor | A sensor clamped onto the outside of a pipe |
 | Non-invasive | Nothing enters the pipe |
-| Flow baseline | The normal rhythm of flow across the day and the week |
-| Anomaly | Flow that the baseline does not explain |
+| Baseline | The normal rhythm of the readings across the day and the week |
+| Anomaly | A reading that the baseline does not explain |
 | Leak localization | Narrowing a leak to a riser or a building section |
 | Digital twin | A software model of the building's pipe network |
 | Spot sensor | A device that reports water at one exact spot |
@@ -71,23 +71,23 @@ The shared network is the part of the plumbing that serves more than one unit, w
 
 ### Clamp-on sensor
 
-A clamp-on sensor is a flow sensor that is clamped onto the outside of a pipe with a bracket. The pipe is not opened, so the water stays on and no new joint is made. See [how long an install takes](/blog/how-long-does-it-take-to-install-leak-sensors/).
+A clamp-on sensor is a sensor that is clamped onto the outside of a pipe with a bracket. The pipe is not opened, so the water stays on and no new joint is made. See [how long an install takes](/blog/how-long-does-it-take-to-install-leak-sensors/).
 
 ### Non-invasive
 
 Non-invasive means nothing enters the pipe. The sensor clamps onto the outside, and the pipe is not cut. See [non-invasive leak detection](/blog/how-does-non-invasive-leak-detection-work/).
 
-### Flow baseline
+### Baseline
 
-A flow baseline is the normal rhythm of a riser's flow across the day and the week. It is not a single number, and flow that this rhythm does not explain, for long enough, is a deviation. See [what a flow baseline is](/blog/what-is-a-flow-baseline/).
+A baseline is the normal rhythm of a riser's readings across the day and the week. It is not a single number, and a reading that this rhythm does not explain, for long enough, is a deviation. See [what a baseline is](/blog/what-is-a-baseline-in-leak-detection/).
 
 ### Anomaly
 
-An anomaly, also called a deviation, is flow that the baseline does not explain, for long enough to matter. A leak is one kind of anomaly, and its typical sign is a night flow that stays elevated. See [why most leaks go unnoticed](/blog/why-do-most-leaks-go-unnoticed/).
+An anomaly, also called a deviation, is a reading that the baseline does not explain, for long enough to matter. A leak is one kind of anomaly, and its typical sign is a night reading that stays elevated. See [why most leaks go unnoticed](/blog/why-do-most-leaks-go-unnoticed/).
 
 ### Leak localization
 
-Leak localization is the step after detection. It narrows the source of a flow deviation to a riser or a building section, for example a riser and the floors to check first, so the maintenance team knows where to start. See [why a hidden leak takes so long to find](/blog/why-hidden-leaks-take-so-long/).
+Leak localization is the step after detection. It narrows the source of a deviation to a riser or a building section, for example a riser and the floors to check first, so the maintenance team knows where to start. See [why a hidden leak takes so long to find](/blog/why-hidden-leaks-take-so-long/).
 
 ### Digital twin
 
@@ -107,7 +107,7 @@ As used here, a smart water meter is a meter per unit that counts consumption fo
 
 ### Automatic shutoff valve
 
-An automatic shutoff valve is a valve, usually cut into the supply line, that closes when the flow looks abnormal. It stops a burst, and on a shared line it cuts the water for every tenant behind it. See [shutoff valves or leak detection](/blog/shutoff-valves-or-leak-detection/).
+An automatic shutoff valve is a valve, usually cut into the supply line, that closes when the flow looks abnormal. It stops a burst, and on a shared line it cuts the water for every unit behind it. See [shutoff valves or leak detection](/blog/shutoff-valves-or-leak-detection/).
 
 ### Acoustic search
 
@@ -133,7 +133,7 @@ Tap-water damage is a common English translation of the German insurance term Le
 
 ## The terms at AquaShield
 
-AquaShield is flow-based water leak detection for large portfolios. Most of the terms above meet in its three steps.
+AquaShield is non-invasive water leak detection for large portfolios. Most of the terms above meet in its three steps.
 
 - **Clamp on.** Clamp-on sensors go onto the outside of risers and supply lines in two minutes each. No pipe cutting, and the water stays on.
 - **Detect.** Our hydraulic models detect leaks and other anomalies in the live water data. The system adapts to your building's specific water usage.

@@ -27,13 +27,13 @@ faq3a: The sensors clamp onto most accessible pipes, old or new. The pipe materi
 ---
 ## Water is the only building system you cannot see
 
-Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry tenant call or a ceiling stain. A hidden leak runs until someone notices, and every extra day adds secondary damage.
+Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry call or a ceiling stain. A hidden leak runs until someone notices, and every extra day adds secondary damage.
 
-Flow in a residential riser at 3 a.m. is low. A night flow that no longer returns to its usual level is what a hidden leak looks like.
+The readings on a residential riser at 3 a.m. are low. A night reading that no longer returns to its usual level is what a hidden leak looks like.
 
 ## Measuring without opening the pipe
 
-The oldest way to measure flow is to cut the pipe and put a meter in it. That means a plumber, a shutdown, and a joint that can itself leak one day. Non-invasive sensing avoids all of that.
+The oldest way to monitor a pipe is to cut it and put a meter in it. That means a plumber, a shutdown, and a joint that can itself leak one day. Non-invasive sensing avoids all of that.
 
 The sensor is strapped to the pipe with a bracket. Each sensor clamps on in two minutes. The water stays on the whole time, and tenants typically do not notice.
 

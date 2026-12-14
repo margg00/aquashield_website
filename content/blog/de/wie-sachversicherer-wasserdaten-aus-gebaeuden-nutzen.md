@@ -19,9 +19,9 @@ statLabel: zahlten deutsche Versicherer 2025 für Leitungswasserschäden.
 statSource: GDV
 statSourceUrl: https://www.gdv.de/gdv/statistik/statistiken-zur-deutschen-versicherungswirtschaft-uebersicht/schaden-und-unfallversicherung/einzelgefahren-verbundenen-wohngebaeudeversicherung-schadenentwicklung-151986
 statDate: 2025
-definition: Ein Risikosignal ist ein Messwert, der mit der Wahrscheinlichkeit oder der Höhe eines Schadens zusammenhängt. Bei Wasserschäden können die Live-Durchflussabweichungen eines Gebäudes und ihre Dauer ein solches Signal sein, und es ist heute nur für überwachte Gebäude verfügbar.
+definition: Ein Risikosignal ist ein Messwert, der mit der Wahrscheinlichkeit oder der Höhe eines Schadens zusammenhängt. Bei Wasserschäden können die Abweichungen in den Live-Wasserdaten eines Gebäudes und ihre Dauer ein solches Signal sein, und es ist heute nur für überwachte Gebäude verfügbar.
 faq1q: Kann der Versicherer Mieterdaten sehen?
-faq1a: Nicht von AquaShield. Mit Zustimmung des Eigentümers kann AquaShield Daten teilen, die auf Gebäudeebene aggregiert sind: Durchflussabweichungen, Anzahl und Dauer der Alarme und die Datenabdeckung. Daten zu einzelnen Einheiten und Mieterdaten gibt AquaShield nicht an einen Versicherer weiter.
+faq1a: Nicht von AquaShield. Mit Zustimmung des Eigentümers kann AquaShield Daten teilen, die auf Gebäudeebene aggregiert sind: Abweichungen, Anzahl und Dauer der Alarme und die Datenabdeckung. Daten zu einzelnen Einheiten und Mieterdaten gibt AquaShield nicht an einen Versicherer weiter.
 faq2q: Welches der vier Modelle passt am besten?
 faq2a: Das hängt vom Bestand ab. Ein Auslöser für die Schadenreaktion wirkt am direktesten auf die Schadendauer. Das klärt sich im 30-minütigen Gespräch.
 faq3q: Wie beginnt ein Versicherer mit AquaShield?
@@ -31,7 +31,7 @@ faq3a: Mit einem einzelnen Bestand. AquaShield ist bei Eigentümern in über 25 
 
 [Die Schadenhöhe bei Wasserschäden hängt von der Zeit ab](/de/blog/was-kostet-ein-leitungswasserschaden/). Ein Leck, das drei Wochen läuft, kostet mehr als dasselbe Leck, das nach drei Tagen gestoppt wird, denn Unterböden, Trockenbau und Nachbarwohnungen kommen Tag für Tag hinzu. Der erste Nutzen von Live-Gebäudedaten für einen Versicherer ist deshalb, dass die Schäden, die eintreten, kürzer dauern können.
 
-Der zweite Nutzen ist neuer. Heute wird das Wasserrisiko in der Regel nach Baujahr, Bauweise und Schadenhistorie des Gebäudes gezeichnet. Live-Durchflussdaten pro Steigleitung sind ein Signal, das in dieser Akte nicht vorkommt: wie oft ein Gebäude von seinem Normalverlauf abweicht und wie lange es dauert, bis die Ursache behoben ist. Für überwachte Gebäude ist dieses Signal heute verfügbar.
+Der zweite Nutzen ist neuer. Heute wird das Wasserrisiko in der Regel nach Baujahr, Bauweise und Schadenhistorie des Gebäudes gezeichnet. Live-Wasserdaten pro Steigleitung sind ein Signal, das in dieser Akte nicht vorkommt: wie oft ein Gebäude von seinem Normalverlauf abweicht und wie lange es dauert, bis die Ursache behoben ist. Für überwachte Gebäude ist dieses Signal heute verfügbar.
 
 ## Vier Wege der Zusammenarbeit
 
@@ -44,7 +44,7 @@ Welches Modell passt, hängt vom Bestand, vom Portfolio und vom Markt ab. Die me
 
 ## Was die Daten sind und was nicht
 
-Mit Zustimmung des Eigentümers kann AquaShield aggregierte Durchflussabweichungen pro Gebäude, Anzahl und Dauer der Alarme sowie die Datenabdeckung teilen. Den Verbrauch einzelner Einheiten, Mieterdaten und alles, was der Eigentümer nicht freigegeben hat, gibt AquaShield nicht an einen Versicherer weiter. Der Eigentümer behält die Kontrolle über seine Daten.
+Mit Zustimmung des Eigentümers kann AquaShield aggregierte Abweichungen pro Gebäude, Anzahl und Dauer der Alarme sowie die Datenabdeckung teilen. Den Verbrauch einzelner Einheiten, Mieterdaten und alles, was der Eigentümer nicht freigegeben hat, gibt AquaShield nicht an einen Versicherer weiter. Der Eigentümer behält die Kontrolle über seine Daten.
 
 ## Fragen, die ein Versicherer meist zuerst stellt
 

@@ -164,4 +164,8 @@ Paul's comment, passed on by Felix on 14 December 2026: the site should not show
 - Main pages, chart labels, alt texts and the structured data no longer say "flow" or "Durchfluss". Use "live water data", "normal range", "normal pattern" or "deviation" instead.
 - Tenants: one mention is left on the main pages, the headline of the story section on Real estate. Do not add new ones.
 - The "Read more" row on What we do links the riser-level post instead of "What is a flow baseline?".
-- Not changed: the blog posts. They still explain flow-based detection in many places.
+- Blog posts (reworked the same day, Felix said yes): our method is called "continuous pipe monitoring" (German "kontinuierliche Leitungsüberwachung"), never "flow-based detection". Sensors "take readings", a leak is "a deviation that normal use does not explain", the term is "baseline", not "flow baseline". "Flow" is left only where a post describes how a shutoff valve works.
+- The baseline post has a new address: `/blog/what-is-a-baseline-in-leak-detection/` and `/de/blog/was-ist-eine-baseline-in-der-leckageerkennung/`. Its `id` is still `flow-baseline` (internal only, used by `build.js` and `tools/blog-covers.js`).
+- Tenants in the posts: kept for tenant data and privacy, safety and notice sentences, and what a property management system holds. Not as the person who finds the leak or complains.
+- Not reworded: the two hidden data center posts. They still say "flow sensing" throughout and must be reworded before the page is published again.
+- The rule in section 3 that the product is clamp-on ultrasonic flow sensors is an internal fact. It is not said on the site.

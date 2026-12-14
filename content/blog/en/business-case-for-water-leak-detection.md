@@ -63,7 +63,7 @@ The simulation figure is ours. Your case should rest on your own numbers, so col
 
 1. **Leak events per year.** Every event of the last three years, including those that never became a claim.
 2. **Cost per event, by block.** Repair, drying and rebuilding, rent loss. Take them from the invoices.
-3. **Staff hours per event.** Site visits, calls with tenants and contractors, and the search for the source.
+3. **Staff hours per event.** Site visits, phone calls, coordination with contractors, and the search for the source.
 4. **Days until each leak was found.** As far as the files show. This is the figure early detection changes.
 5. **The split with the insurer.** What the insurer paid, what your deductible was, and which events stayed below it.
 6. **Insurance cost per unit.** Over the same three years, with the change at each renewal.
@@ -73,7 +73,7 @@ Figures 1 to 6 add up to what leaks cost you per year today. Figure 7 gives the 
 
 ## The effort on your side
 
-A business case also counts the work of installing and running the system. AquaShield's sensors clamp onto the outside of risers and supply lines in two minutes each. No pipe is cut and the water stays on, so there is no plumber per sensor and no shutdown to announce to tenants.
+A business case also counts the work of installing and running the system. AquaShield's sensors clamp onto the outside of risers and supply lines in two minutes each. No pipe is cut and the water stays on, so there is no plumber per sensor and no shutdown to announce.
 
 Alerts go directly into the Building or Property Management System you already use, for example RealPage. Your maintenance team keeps working in the tool it knows.
 

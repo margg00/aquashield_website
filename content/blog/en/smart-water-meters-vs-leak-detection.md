@@ -2,7 +2,7 @@
 id: meters-vs-detection
 slug: smart-water-meters-vs-leak-detection
 title: Smart water meters or leak detection: what is the difference?
-description: Meters count consumption per unit. Leak detection watches flow at the riser and learns normal. Why a leak can hide from every meter in the building.
+description: Meters count consumption per unit. Leak detection watches the riser and learns normal. Why a leak can hide from every meter in the building.
 metaTitle: Smart water meters vs leak detection: the difference
 date: 2026-11-16
 updated: 2026-12-14
@@ -11,14 +11,14 @@ author: Tim Baumeister
 authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
-coverAlt: A still water meter dial on the left and a living flow waveform moving out of it to the right.
-answer: A smart meter counts how much water a unit used, for billing. Leak detection watches how water flows through the risers and supply lines, around the clock, and learns what normal looks like. A leak in a riser or a supply line belongs to no unit, so it shows up in no unit meter.
+coverAlt: A still water meter dial on the left and a living waveform moving out of it to the right.
+answer: A smart meter counts how much water a unit used, for billing. Leak detection watches the risers and supply lines, around the clock, and learns what normal looks like. A leak in a riser or a supply line belongs to no unit, so it shows up in no unit meter.
 statValue: $89k
 statLabel: mean commercial water damage loss in Chubb's claims data.
 statSource: Chubb, Preventing Water Damage
 statSourceUrl: https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf
 statDate: 2020
-definition: A measuring point is a position on the plumbing where a clamp-on sensor reads flow. Unlike a meter, it sits on the shared network, upstream of the units, where many hidden leaks start.
+definition: A measuring point is a position on the plumbing where a clamp-on sensor takes readings. Unlike a meter, it sits on the shared network, upstream of the units, where many hidden leaks start.
 faq1q: We already have smart meters. Do we still need this?
 faq1a: Meters answer who used how much. Leak detection answers whether water is going where it should not. They do different jobs, and a hidden leak in the shared network is not visible to unit meters.
 faq2q: Can you use our meter data?
@@ -40,7 +40,7 @@ A slow leak like this can run for weeks before anyone sees a stain. Chubb puts t
 
 ## What leak detection does differently
 
-AquaShield's sensors clamp onto the riser and the supply lines, in two minutes each, with no pipe cutting. They read flow around the clock. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to your building's specific water usage. A leak on the riser raises the night baseline, because water keeps moving when the taps are closed. AquaShield looks for this pattern on the riser, where a unit meter does not see it.
+AquaShield's sensors clamp onto the riser and the supply lines, in two minutes each, with no pipe cutting. They take readings around the clock. Our hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to your building's specific water usage. A leak on the riser raises the night baseline, because it keeps running when the taps are closed. AquaShield looks for this pattern on the riser, where a unit meter does not see it.
 
 Then the digital twin places it. The alert names the riser and the floors to check.
 
@@ -53,7 +53,7 @@ Nothing about this replaces the meters. Billing stays where it is. What a portfo
 If a portfolio is deciding between adding meters and adding detection, three questions make the difference clear.
 
 1. **Does it read the risers, or the units?** Unit meters read units. A leak in the shared network sits upstream of every unit.
-2. **How often is the flow read?** Monthly or daily totals [cannot show a night baseline](/blog/what-is-a-flow-baseline/). Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
+2. **How often does it read?** Monthly or daily totals [cannot show a night baseline](/blog/what-is-a-baseline-in-leak-detection/). Detection reads around the clock, because the difference between normal and leak is clearest at 3 a.m.
 3. **Does it learn?** A meter is built to report consumption. Detection learns each building's normal and ranks deviations by severity, so the team gets a place to check rather than a number to interpret.
 
 The answers usually show that the two tools are not competing, because one bills and the other watches.

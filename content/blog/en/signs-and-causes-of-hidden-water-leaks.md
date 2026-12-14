@@ -13,7 +13,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
 coverAlt: A pipe joint in the dark with a single bright drop forming below it and a faint stain spreading underneath.
-answer: A hidden water leak is caused by corrosion, failed joints, worn seals, water hammer, movement, frost or construction damage. The signs of a water leak in a building are stains, peeling paint, a musty smell, the sound of running water and a higher water bill. Most of them appear late. The flow in the pipe can show a leak earlier.
+answer: A hidden water leak is caused by corrosion, failed joints, worn seals, water hammer, movement, frost or construction damage. The signs of a water leak in a building are stains, peeling paint, a musty smell, the sound of running water and a higher water bill. Most of them appear late. Continuous pipe monitoring can show a leak earlier.
 statValue: 29 days
 statLabel: average length of a household leak in a US study.
 statSource: Schultz et al., Journal AWWA
@@ -23,7 +23,7 @@ definition: A hidden water leak is water that escapes from a pipe inside a wall,
 faq1q: What causes a hidden water leak?
 faq1a: Corrosion, failed joints and fittings, worn seals, water hammer, movement from heat and settling, frost and damage from construction work. All of them start small, inside a wall or a shaft.
 faq2q: How do you know if there is a water leak inside a wall?
-faq2a: Look for a stain, peeling paint, a musty smell or a warm spot, and listen for running water when no tap is open. These signs mean the material is already wet. Flow monitoring on the pipe can show a leak before these signs appear. If you find one of these signs, follow your building's emergency procedures and call a licensed plumber.
+faq2a: Look for a stain, peeling paint, a musty smell or a warm spot, and listen for running water when no tap is open. These signs mean the material is already wet. Continuous pipe monitoring can show a leak before these signs appear. If you find one of these signs, follow your building's emergency procedures and call a licensed plumber.
 faq3q: How long does a hidden leak go unnoticed?
 faq3a: No general figure exists for hidden leaks. In a US study of homes with smart meters, a leak lasted 29 days on average (Schultz et al., 2018). A hidden leak is found when its effects reach a surface or a person.
 faq4q: How do you find where a hidden leak is?
@@ -61,7 +61,7 @@ Picture a joint on a hot water riser between two floors. It heats up and cools d
 | Sound of running water when no tap is open | Water is moving through a pipe close by. | Early, if someone is there to hear it. |
 | Water meter that runs when every tap is closed | Water leaves the network behind the meter. | Early, but only where every tap can be closed. |
 | Water bill higher than expected | More water enters the building than its users take. | Late. The billing period has ended. |
-| Flow in a riser that normal use does not explain | Water is leaving that pipe now. | Early, once the leak is large enough to show in the flow. |
+| A deviation on a riser that normal use does not explain | Water is leaving that pipe now. | Early, once the leak is large enough to show in the readings. |
 
 ## Why most signs come late
 
@@ -73,7 +73,7 @@ The early signs have their own limits. The meter test works in a single home, wh
 
 ## An earlier sign is in the pipe
 
-A leak changes the flow in the pipe that feeds it. That change can be there before the stain.
+A leak changes the readings on the pipe that feeds it. That change can be there before the stain.
 
 AquaShield looks for that change. Sensors clamp onto the outside of risers and supply lines in two minutes each, with no pipe cutting, and the water stays on. Hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to the building's specific water usage.
 
@@ -83,7 +83,7 @@ A digital twin of the plumbing then localizes the leak to a riser and the floors
 
 1. **Walk the basements and the feet of the shafts.** Look for puddles, rust trails and white crust on joints.
 2. **Sort past water damage by riser.** Pipes of the same age and material in the same building wear the same way. A riser that has leaked once is the first one to watch.
-3. **Give tenants one place to report.** A stain, a smell or the sound of water at night reaches your team faster when tenants know where to send it.
+3. **Set up one place to report.** A stain, a smell or the sound of water at night reaches your team faster when everyone in the building knows where to send it.
 
 If you find one of these signs, follow your building's emergency procedures and call a licensed plumber.
 

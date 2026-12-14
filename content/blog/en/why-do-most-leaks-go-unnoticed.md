@@ -11,18 +11,18 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Real estate
 coverAlt: A dark, still water surface with a single ripple spreading out from one point.
-answer: Because a hidden leak makes no sound, no stain and no bill until it has run for a while. It starts in a shaft or a ceiling, in the shared part of the network, and its small extra flow disappears inside the normal swings of a building's consumption. Nobody is watching the water, so nobody sees it.
+answer: Because a hidden leak makes no sound, no stain and no bill until it has run for a while. It starts in a shaft or a ceiling, in the shared part of the network, and the little water it loses disappears inside the normal swings of a building's consumption. Nobody is watching the water, so nobody sees it.
 statValue: 25+ buildings
 statLabel: live with AquaShield in Europe and the US.
 statSource: AquaShield sites
 statDate: 2026
-definition: A night baseline is the flow a riser settles to when every tap in the building is closed. A healthy riser returns to it night after night. A riser with a leak usually does not.
-faq1q: Would a tenant not notice sooner?
+definition: A night baseline is the reading a riser settles to when every tap in the building is closed. A healthy riser returns to it night after night. A riser with a leak usually does not.
+faq1q: Would someone in the building not notice sooner?
 faq1a: Only once the water reaches a surface they can see. A leak in a shaft or above a ceiling can run for weeks before it does.
 faq2q: Do regular inspections catch leaks?
-faq2a: Inspections see what is visible on the day. A live view sees the flow around the clock, including at 3 a.m. when the difference between normal and leak is clearest.
+faq2a: Inspections see what is visible on the day. A live view watches the risers around the clock, including at 3 a.m. when the difference between normal and leak is clearest.
 faq3q: What is the first sign in the data?
-faq3a: Usually the night baseline. When taps are closed and flow still does not return to its usual level, water is moving where it should not.
+faq3a: Usually the night baseline. When taps are closed and the readings still do not return to their usual level, water is moving where it should not.
 ---
 ## Three reasons leaks stay hidden
 
@@ -54,6 +54,6 @@ Until a building has a live view, three habits catch more than random inspection
 2. **Walk the shafts, not the corridors.** Leaks start where the risers are. A shaft door that is always closed is where a stain goes unseen longest. Checking shafts is a job for trained staff.
 3. **Log the stains.** A stain that reappears after painting means the source is still active. Logging where and when turns three unrelated complaints into one riser.
 
-A live view watches the night flow on every monitored riser, around the clock.
+A live view watches the night readings on every monitored riser, around the clock.
 
 See what this looks like for a portfolio on the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

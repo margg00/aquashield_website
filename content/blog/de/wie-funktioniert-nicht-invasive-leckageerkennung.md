@@ -28,13 +28,13 @@ faq3a: Die Sensoren lassen sich an die meisten zugänglichen Rohre klemmen, ob a
 ---
 ## Wasser ist das einzige Gebäudesystem, das Sie nicht sehen können
 
-Strom, Gas und HLK haben Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke. Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.
+Strom, Gas und HLK haben Dashboards. Beim Wasser sehen Sie nur die höhere Wasserrechnung, einen verärgerten Anruf oder einen Fleck an der Decke. Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.
 
-Der Durchfluss in einer Steigleitung im Wohnhaus ist um 3 Uhr nachts niedrig. Geht der nächtliche Durchfluss nicht mehr auf sein übliches Niveau zurück, erkennt man daran ein verstecktes Leck.
+Die Messwerte an einer Steigleitung im Wohnhaus sind um 3 Uhr nachts niedrig. Geht der Nachtwert nicht mehr auf sein übliches Niveau zurück, erkennt man daran ein verstecktes Leck.
 
 ## Messen, ohne das Rohr zu öffnen
 
-Die älteste Methode, Durchfluss zu messen, besteht darin, das Rohr aufzuschneiden und einen Zähler einzusetzen. Das bedeutet einen Installateur, eine Abschaltung der Wasserversorgung und eine Verbindung, die eines Tages selbst undicht werden kann. Die nicht-invasive Messung vermeidet all das.
+Die älteste Methode, eine Leitung zu überwachen, besteht darin, das Rohr aufzuschneiden und einen Zähler einzusetzen. Das bedeutet einen Installateur, eine Abschaltung der Wasserversorgung und eine Verbindung, die eines Tages selbst undicht werden kann. Die nicht-invasive Messung vermeidet all das.
 
 Der Sensor wird mit einer Halterung am Rohr befestigt. Jeder Sensor ist in zwei Minuten angeklemmt. Das Wasser bleibt die ganze Zeit an, und die Mieter merken in der Regel nichts.
 

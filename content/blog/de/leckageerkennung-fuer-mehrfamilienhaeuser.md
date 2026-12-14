@@ -23,7 +23,7 @@ definition: Leckageerkennung in der Wohnungswirtschaft ist Leckageerkennung für
 faq1q: Welche Leckageerkennung ist die beste für ein Mehrfamilienhaus?
 faq1a: Das hängt davon ab, wo Ihr Risiko liegt. Achten Sie für das gemeinsame Netz auf ein System, das Steigleitungen und Versorgungsleitungen überwacht, nach langsamen Lecks sucht und den Ort nennt, an dem zu prüfen ist. Punktsensoren und Wohnungszähler decken die Wohnungen ab.
 faq2q: Lässt sich Leckageerkennung in einem bewohnten Mehrfamilienhaus einbauen?
-faq2a: Ja. Die Sensoren von AquaShield werden in je zwei Minuten aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohr wird aufgetrennt, und das Wasser bleibt für alle Mieter an.
+faq2a: Ja. Die Sensoren von AquaShield werden in je zwei Minuten aussen an Steigleitungen und Versorgungsleitungen geklemmt. Kein Rohr wird aufgetrennt, und das Wasser bleibt für jede Wohnung an.
 faq3q: Ersetzen intelligente Wasserzähler die Leckageerkennung in der Wohnungswirtschaft?
 faq3a: Nein. Ein Wohnungszähler erfasst, was eine Wohnung verbraucht. Wasser, das aus einer Steigleitung austritt, läuft durch keinen Wohnungszähler.
 faq4q: Wie schnell weiss die Haustechnik, wo das Leck ist?

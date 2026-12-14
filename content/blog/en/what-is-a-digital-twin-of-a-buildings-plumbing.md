@@ -26,7 +26,7 @@ faq3a: Yes. A renovation, a new branch or a moved sensor is updated in the twin,
 ---
 ## Why the search takes so long
 
-With water, you only see the increase in the water bill, an angry tenant call or a ceiling stain. A stain shows where the water ends up, which is often not where the leak is. The maintenance team works backwards from it, and each wrong guess means another site visit and another opened wall.
+With water, you only see the increase in the water bill, an angry call or a ceiling stain. A stain shows where the water ends up, which is often not where the leak is. The maintenance team works backwards from it, and each wrong guess means another site visit and another opened wall.
 
 A hidden leak runs until someone notices, and every extra day adds secondary damage.
 

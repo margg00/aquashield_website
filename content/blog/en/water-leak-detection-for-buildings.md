@@ -2,8 +2,8 @@
 id: methods-compared
 slug: water-leak-detection-for-buildings
 title: Water leak detection for buildings: six methods compared
-description: Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection. What each method sees, what it misses, and which one fits a large portfolio.
-metaDescription: Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection compared. Which one fits a large portfolio.
+description: Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and continuous pipe monitoring. What each method sees, what it misses, and which one fits a large portfolio.
+metaDescription: Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and continuous pipe monitoring compared. Which one fits a large portfolio.
 date: 2026-12-01
 updated: 2026-12-14
 order: 1
@@ -12,19 +12,19 @@ authorId: paul-beckers
 segment: product
 segmentLabel: Product
 coverAlt: Six vertical pipes side by side in the dark, five of them dim and the sixth lit with a bright point halfway up.
-answer: Water leak detection is any system that notices water escaping from a building's pipes. Six methods are common: spot sensors, leak cables, smart meters, automatic shutoff valves, acoustic search and flow-based detection. For a large portfolio, flow-based detection on the risers and supply lines watches for hidden leaks and names the place to check.
+answer: Water leak detection is any system that notices water escaping from a building's pipes. Six methods are common: spot sensors, leak cables, smart meters, automatic shutoff valves, acoustic search and continuous pipe monitoring. For a large portfolio, continuous pipe monitoring on the risers and supply lines watches for hidden leaks and names the place to check.
 statValue: $89k
 statLabel: mean commercial water damage loss in Chubb's claims data.
 statSource: Chubb, Preventing Water Damage
 statSourceUrl: https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf
 statDate: 2020
-definition: Water leak detection means noticing water that leaves a pipe network where it should not. A system either senses the water after it has escaped, or senses the change in flow inside the pipe while it escapes.
+definition: Water leak detection means noticing water that leaves a pipe network where it should not. A system either senses the water after it has escaped, or senses the change inside the pipe while it escapes.
 faq1q: What is the best water leak detection system for a commercial building?
-faq1a: It depends on where the risk sits. A spot sensor is enough for one room. In a whole building or a portfolio, hidden leaks in risers and supply lines are a risk that a spot sensor does not cover, and flow-based detection is the method that watches them.
+faq1a: It depends on where the risk sits. A spot sensor is enough for one room. In a whole building or a portfolio, hidden leaks in risers and supply lines are a risk that a spot sensor does not cover, and continuous pipe monitoring is the method that watches them.
 faq2q: Can water leak detection be installed without cutting pipes?
-faq2a: Yes. Clamp-on flow sensors sit on the outside of the pipe. AquaShield's sensors take two minutes each, and the water stays on.
+faq2a: Yes. Clamp-on sensors sit on the outside of the pipe. AquaShield's sensors take two minutes each, and the water stays on.
 faq3q: Does water leak detection tell you where the leak is?
-faq3a: Most methods tell you that water has reached a sensor. Flow-based detection with a digital twin localizes the leak to a riser and the floors to check first, the same day instead of weeks or months.
+faq3a: Most methods tell you that water has reached a sensor. Continuous pipe monitoring with a digital twin localizes the leak to a riser and the floors to check first, the same day instead of weeks or months.
 faq4q: Do smart water meters detect leaks?
 faq4a: They detect waste inside a unit, such as a running toilet. A leak in a riser or a supply line belongs to no unit, so it shows up in no unit meter.
 ---
@@ -47,7 +47,7 @@ The six methods at a glance:
 | Smart water meters | Use and waste inside each unit | Unit meters miss leaks in the shared network | Billing |
 | Automatic shutoff valves | Mainly bursts and large flows, and stops them | As a rule a plumber, a cut pipe and a shutdown for each valve | Single homes and single supply lines |
 | Acoustic search | The exact position of a suspected leak | Every leak nobody has noticed yet | The last step before a wall is opened |
-| Flow-based detection | Hidden leaks in the shared network | Leaks on pipes that carry no sensor. Needs a sensor on each riser and supply line | Whole buildings and large portfolios |
+| Continuous pipe monitoring | Hidden leaks in the shared network | Leaks on pipes that carry no sensor. Needs a sensor on each riser and supply line | Whole buildings and large portfolios |
 
 ### 1. Spot sensors
 
@@ -78,7 +78,7 @@ A meter per unit that counts consumption for billing.
 A valve, usually cut into the supply line, that closes when the flow looks abnormal.
 
 - **Sees:** mainly bursts and large flows, and stops them.
-- **Costs:** as a rule, every valve needs a plumber, a cut pipe and a water shutdown. On a shared line, closing the valve cuts the water for every tenant behind it.
+- **Costs:** as a rule, every valve needs a plumber, a cut pipe and a water shutdown. On a shared line, closing the valve cuts the water for every unit behind it.
 - **Fits:** single homes and single supply lines. More in [shutoff valves or leak detection](/blog/shutoff-valves-or-leak-detection/).
 
 ### 5. Acoustic search
@@ -89,9 +89,9 @@ A technician comes to the building and listens for the leak with special microph
 - **Misses:** every leak nobody has noticed yet. It is a visit, not a watch.
 - **Fits:** the last step before a wall is opened.
 
-### 6. Flow-based detection
+### 6. Continuous pipe monitoring
 
-Sensors on the risers and supply lines read the flow around the clock. Models learn what normal looks like for each building. A leak shows up as flow that normal does not explain.
+Sensors on the risers and supply lines take readings around the clock. Models learn what normal looks like for each building. A leak shows up as a deviation that normal use does not explain.
 
 - **Sees:** hidden leaks in the shared network, including at night when little water is used.
 - **Misses:** leaks on pipes that carry no sensor.
@@ -100,13 +100,13 @@ Sensors on the risers and supply lines read the flow around the clock. Models le
 
 ## Why the hidden leak decides
 
-Picture a joint on a riser between two floors that starts to weep. The water runs down inside the shaft. It touches no spot sensor and no leak cable, because there is none in the shaft. It passes no unit meter, because it never reaches a unit. A valve on a shared line typically does not close, because the flow stays below its setting. Nobody calls a technician, because nobody knows.
+Picture a joint on a riser between two floors that starts to weep. The water runs down inside the shaft. It touches no spot sensor and no leak cable, because there is none in the shaft. It passes no unit meter, because it never reaches a unit. A valve on a shared line typically does not close, because the leak stays below its setting. Nobody calls a technician, because nobody knows.
 
-In this case, five of the six methods do not see the leak. Flow-based detection watches the pipe the water leaves from.
+In this case, five of the six methods do not see the leak. Continuous pipe monitoring watches the pipe the water leaves from.
 
 ## How AquaShield does it
 
-AquaShield is flow-based water leak detection built for large portfolios.
+AquaShield is non-invasive water leak detection built for large portfolios.
 
 - **Clamp on.** Sensors clamp onto the outside of risers and supply lines in two minutes each. No pipe cutting, and the water stays on. More in [how non-invasive leak detection works](/blog/how-does-non-invasive-leak-detection-work/).
 - **Detect.** Our hydraulic models detect leaks and other anomalies in the live water data. The system adapts to your building's specific water usage.

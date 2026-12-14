@@ -12,7 +12,7 @@ authorId: tim-baumeister
 segment: real-estate
 segmentLabel: Immobilien
 coverAlt: Eine Rohrverbindung im Dunkeln, unter der sich ein heller Tropfen bildet und ein schwacher Fleck ausbreitet.
-answer: Ein verstecktes Wasserleck entsteht durch Korrosion, undichte Verbindungen, gealterte Dichtungen, Druckschläge, Bewegung, Frost oder Schäden bei Bauarbeiten. Ein Wasserleck erkennen Sie an Flecken, abblätternder Farbe, modrigem Geruch, Fliessgeräuschen und einer höheren Wasserrechnung. Die meisten Anzeichen erscheinen spät. Der Durchfluss im Rohr kann ein Leck früher zeigen.
+answer: Ein verstecktes Wasserleck entsteht durch Korrosion, undichte Verbindungen, gealterte Dichtungen, Druckschläge, Bewegung, Frost oder Schäden bei Bauarbeiten. Ein Wasserleck erkennen Sie an Flecken, abblätternder Farbe, modrigem Geruch, Fliessgeräuschen und einer höheren Wasserrechnung. Die meisten Anzeichen erscheinen spät. Kontinuierliche Leitungsüberwachung kann ein Leck früher zeigen.
 statValue: 29 Tage
 statLabel: dauerte ein Leck in Haushalten im Schnitt, laut einer US-Studie.
 statSource: Schultz et al., Journal AWWA
@@ -22,7 +22,7 @@ definition: Ein verstecktes Wasserleck ist eine Stelle in einer Wand, einem Scha
 faq1q: Wodurch entsteht ein verstecktes Wasserleck?
 faq1a: Durch Korrosion, undichte Verbindungen und Fittings, gealterte Dichtungen, Druckschläge, Bewegung durch Wärme und Setzung, Frost und Schäden bei Bauarbeiten. Alle beginnen klein, in einer Wand oder einem Schacht.
 faq2q: Woran lässt sich ein Wasserleck in der Wand erkennen?
-faq2a: Achten Sie auf einen Fleck, abblätternde Farbe, modrigen Geruch oder eine warme Stelle, und hören Sie auf Fliessgeräusche, wenn kein Hahn offen ist. Diese Anzeichen bedeuten, dass das Material bereits nass ist. Die Durchflussmessung am Rohr kann ein Leck zeigen, bevor diese Anzeichen erscheinen. Wenn Sie eines dieser Anzeichen finden, folgen Sie den Notfallabläufen Ihres Gebäudes und rufen Sie einen Sanitärfachbetrieb.
+faq2a: Achten Sie auf einen Fleck, abblätternde Farbe, modrigen Geruch oder eine warme Stelle, und hören Sie auf Fliessgeräusche, wenn kein Hahn offen ist. Diese Anzeichen bedeuten, dass das Material bereits nass ist. Kontinuierliche Leitungsüberwachung kann ein Leck zeigen, bevor diese Anzeichen erscheinen. Wenn Sie eines dieser Anzeichen finden, folgen Sie den Notfallabläufen Ihres Gebäudes und rufen Sie einen Sanitärfachbetrieb.
 faq3q: Wie lange bleibt ein verstecktes Leck unbemerkt?
 faq3a: Für versteckte Lecks gibt es keine allgemeine Zahl. In einer US-Studie mit Haushalten mit intelligenten Wasserzählern dauerte ein Leck im Schnitt 29 Tage (Schultz et al., 2018). Ein verstecktes Leck wird gefunden, wenn seine Folgen eine Oberfläche oder einen Menschen erreichen.
 faq4q: Wie findet man die Stelle eines versteckten Lecks?
@@ -60,7 +60,7 @@ Angenommen, eine Verbindung an einer Warmwasser-Steigleitung zwischen zwei Stock
 | Fliessgeräusch, obwohl kein Hahn offen ist | Wasser bewegt sich durch ein Rohr in der Nähe. | Früh, wenn jemand da ist, der es hört. |
 | Wasserzähler läuft, obwohl jeder Hahn geschlossen ist | Wasser verlässt das Netz hinter dem Zähler. | Früh, aber nur dort, wo sich jeder Hahn schliessen lässt. |
 | Wasserrechnung höher als erwartet | Ins Gebäude fliesst mehr Wasser, als seine Nutzer entnehmen. | Spät. Die Abrechnungsperiode ist vorbei. |
-| Durchfluss in einer Steigleitung, den der normale Verbrauch nicht erklärt | Wasser verlässt dieses Rohr in diesem Moment. | Früh, sobald das Leck gross genug ist, um sich im Durchfluss zu zeigen. |
+| Abweichung an einer Steigleitung, die der normale Verbrauch nicht erklärt | Wasser verlässt dieses Rohr in diesem Moment. | Früh, sobald das Leck gross genug ist, um sich in den Messwerten zu zeigen. |
 
 ## Warum die meisten Anzeichen spät kommen
 
@@ -72,7 +72,7 @@ Auch die frühen Anzeichen haben ihre Grenzen. Der Zählertest funktioniert im E
 
 ## Ein früheres Anzeichen liegt im Rohr
 
-Ein Leck verändert den Durchfluss in dem Rohr, das es speist. Diese Veränderung kann schon vor dem Fleck da sein.
+Ein Leck verändert die Messwerte an dem Rohr, das es speist. Diese Veränderung kann schon vor dem Fleck da sein.
 
 AquaShield sucht nach dieser Veränderung. Sensoren werden in je zwei Minuten aussen an Steigleitungen und Versorgungsleitungen geklemmt, ohne Rohrschnitt, und das Wasser bleibt an. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den individuellen Wasserverbrauch des Gebäudes an.
 
@@ -82,7 +82,7 @@ Ein digitaler Zwilling der Rohrinstallation ortet das Leck dann bis zur Steiglei
 
 1. **Gehen Sie durch die Keller und zu den Schachtfüssen.** Achten Sie auf Pfützen, Rostspuren und weisse Krusten an Verbindungen.
 2. **Ordnen Sie frühere Wasserschäden nach Steigleitung.** Rohre gleichen Alters und Materials im selben Gebäude altern auf dieselbe Weise. Eine Steigleitung, die einmal undicht war, ist die erste, die Sie beobachten sollten.
-3. **Geben Sie den Mietern eine zentrale Meldestelle.** Ein Fleck, ein Geruch oder Wassergeräusche in der Nacht erreichen Ihr Team schneller, wenn die Mieter wissen, wo sie das melden können.
+3. **Richten Sie eine zentrale Meldestelle ein.** Ein Fleck, ein Geruch oder Wassergeräusche in der Nacht erreichen Ihr Team schneller, wenn alle im Gebäude wissen, wo sie das melden können.
 
 Wenn Sie eines dieser Anzeichen finden, folgen Sie den Notfallabläufen Ihres Gebäudes und rufen Sie einen Sanitärfachbetrieb.
 

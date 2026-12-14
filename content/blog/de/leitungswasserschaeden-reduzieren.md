@@ -2,7 +2,7 @@
 id: reduce-claims
 slug: leitungswasserschaeden-reduzieren
 title: Wie reduzieren Versicherer Leitungswasserschäden?
-description: Selbstbehalte, Besichtigungen, Absperrventile, Punktsensoren und durchflussbasierte Erkennung im Vergleich. Welcher Hebel die Zeit verkürzt, die ein Leck läuft, und damit den Schaden verkleinert.
+description: Selbstbehalte, Besichtigungen, Absperrventile, Punktsensoren und kontinuierliche Leitungsüberwachung im Vergleich. Welcher Hebel die Zeit verkürzt, die ein Leck läuft, und damit den Schaden verkleinert.
 metaDescription: Fünf Hebel, um Leitungswasserschäden zu reduzieren, im Vergleich. Was jeder verändert, was er offen lässt und welcher die Schadendauer verkürzt.
 date: 2026-12-10
 updated: 2026-12-14
@@ -12,7 +12,7 @@ authorId: paul-beckers
 segment: insurance
 segmentLabel: Versicherungen
 coverAlt: Ringe, die sich im Dunkeln von einem Punkt ausbreiten und an einer hellen senkrechten Linie enden.
-answer: Versicherer reduzieren Leitungswasserschäden mit fünf Hebeln: Selbstbehalte, Besichtigungen, Absperrventile, Punktsensoren und durchflussbasierte Erkennung in den versicherten Gebäuden. Bei versteckten Lecks hängt die Schadenhöhe vor allem davon ab, wie lange das Leck läuft. Durchflussbasierte Erkennung an Steigleitungen und Versorgungsleitungen ist ein Hebel, der die Schadendauer bei versteckten Lecks verkürzt.
+answer: Versicherer reduzieren Leitungswasserschäden mit fünf Hebeln: Selbstbehalte, Besichtigungen, Absperrventile, Punktsensoren und kontinuierliche Leitungsüberwachung in den versicherten Gebäuden. Bei versteckten Lecks hängt die Schadenhöhe vor allem davon ab, wie lange das Leck läuft. Kontinuierliche Leitungsüberwachung an Steigleitungen und Versorgungsleitungen ist ein Hebel, der die Schadendauer bei versteckten Lecks verkürzt.
 statValue: 29 Tage
 statLabel: dauerte ein Leck in Haushalten im Schnitt, laut einer US-Studie.
 statSource: Schultz et al., Journal AWWA
@@ -20,11 +20,11 @@ statSourceUrl: https://doi.org/10.1002/awwa.1124
 statDate: 2018
 definition: Ein Leitungswasserschaden ist ein Schaden durch Wasser, das bestimmungswidrig aus Leitungen, Heizungsanlagen oder angeschlossenen Geräten austritt. In der Wohngebäudeversicherung ist Leitungswasser eine eigene versicherte Gefahr.
 faq1q: Wie lassen sich Leitungswasserschäden am wirksamsten reduzieren?
-faq1a: Indem die Zeit verkürzt wird, die ein Leck läuft. Selbstbehalte und Besichtigungen wirken vor oder nach dem Schaden. Erkennung im Gebäude wirkt, während das Wasser läuft, und durchflussbasierte Erkennung an Steigleitungen und Versorgungsleitungen zielt auf die versteckten Lecks, die am längsten laufen.
+faq1a: Indem die Zeit verkürzt wird, die ein Leck läuft. Selbstbehalte und Besichtigungen wirken vor oder nach dem Schaden. Erkennung im Gebäude wirkt, während das Wasser läuft, und kontinuierliche Leitungsüberwachung an Steigleitungen und Versorgungsleitungen zielt auf die versteckten Lecks, die am längsten laufen.
 faq2q: Reduziert ein höherer Selbstbehalt die Leitungswasserschäden?
 faq2a: Er senkt, was der Versicherer pro Schaden zahlt, und nimmt kleine Schäden aus dem Bestand. Das Leck läuft genauso lange und richtet denselben Schaden an, und diese Kosten bleiben beim Eigentümer.
-faq3q: Was unterscheidet Punktsensoren von durchflussbasierter Leckageerkennung?
-faq3a: Ein Punktsensor meldet Wasser, das ihn am Boden erreicht hat. Durchflussbasierte Erkennung misst den Durchfluss am Rohr und erkennt deshalb ein Leck in einer Wand oder einem Schacht, solange das Wasser noch verborgen ist.
+faq3q: Was unterscheidet Punktsensoren von kontinuierlicher Leitungsüberwachung?
+faq3a: Ein Punktsensor meldet Wasser, das ihn am Boden erreicht hat. Kontinuierliche Leitungsüberwachung erfasst Messwerte am Rohr und erkennt deshalb ein Leck in einer Wand oder einem Schacht, solange das Wasser noch verborgen ist.
 faq4q: Wie bringt ein Versicherer Leckageerkennung in die versicherten Gebäude?
 faq4a: Am Anfang steht ein einzelner Bestand. Wir wählen die Gebäude mit Ihnen aus, legen gemeinsam fest, was Sie brauchen, und die Sensoren kommen an die Rohre.
 ---
@@ -46,7 +46,7 @@ Ein Versicherer hat fünf Hebel, um Leitungswasserschäden zu reduzieren. Zwei l
 | Besichtigungen und Risikoprüfungen | Die Risikoauswahl. Bekannte Mängel werden vor einem Schaden behoben. | Eine Besichtigung zeigt einen einzigen Tag. Eine Verbindung, die eine Woche später zu tropfen beginnt, steht in keinem Bericht. |
 | Automatische Absperrventile | Ein Rohrbruch an der geschützten Leitung wird gestoppt. | In der Regel braucht ein Ventil einen Installateur, einen Rohrschnitt und eine Wasserabstellung. Ein langsames Leck ist oft zu klein, um das Ventil zu schliessen. |
 | Punktsensoren | Wasser an der Stelle des Sensors wird gemeldet. | Lecks in Wänden und Schächten, deren Wasser keinen Sensor erreicht. |
-| Durchflussbasierte Erkennung in den versicherten Gebäuden | Versteckte Lecks in Steigleitungen und Versorgungsleitungen können früh erkannt und geortet werden. | Sie braucht einen Sensor an jeder Steigleitung und Versorgungsleitung, und die Reparatur steht weiterhin an. |
+| Kontinuierliche Leitungsüberwachung in den versicherten Gebäuden | Versteckte Lecks in Steigleitungen und Versorgungsleitungen können früh erkannt und geortet werden. | Sie braucht einen Sensor an jeder Steigleitung und Versorgungsleitung, und die Reparatur steht weiterhin an. |
 
 Die ersten vier behalten ihren Platz. In der Regel beobachtet keiner davon ein verstecktes Leck in den Wochen, in denen es läuft.
 
@@ -68,11 +68,11 @@ Ein verstecktes Leck beginnt zwischen zwei Besuchen, und die Besichtigung kann e
 
 Beide wirken dort, wo sie eingebaut sind. Ein Ventil stoppt einen Rohrbruch an der Leitung, in der es sitzt, und ein Punktsensor meldet Wasser am Boden neben sich.
 
-Die Schäden, bei denen das Wasser lange läuft, beginnen woanders, als langsames Leck in einer Wand oder einem Schacht. Sein Durchfluss ist oft zu klein, um ein Ventil zu schliessen, und sein Wasser erreicht unter Umständen wochenlang keinen Sensor am Boden. Mehr zum Ventil steht in [Absperrventil oder Leckageerkennung](/de/blog/absperrventil-oder-leckageerkennung/), und der [Leitfaden zur Leckageerkennung für Gebäude](/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/) vergleicht alle sechs Methoden.
+Die Schäden, bei denen das Wasser lange läuft, beginnen woanders, als langsames Leck in einer Wand oder einem Schacht. Ein solches Leck ist oft zu klein, um ein Ventil zu schliessen, und sein Wasser erreicht unter Umständen wochenlang keinen Sensor am Boden. Mehr zum Ventil steht in [Absperrventil oder Leckageerkennung](/de/blog/absperrventil-oder-leckageerkennung/), und der [Leitfaden zur Leckageerkennung für Gebäude](/de/blog/leckageerkennung-fuer-gebaeude-methoden-im-vergleich/) vergleicht alle sechs Methoden.
 
-### Durchflussbasierte Erkennung
+### Kontinuierliche Leitungsüberwachung
 
-Sensoren an Steigleitungen und Versorgungsleitungen messen den Durchfluss rund um die Uhr. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den individuellen Wasserverbrauch des Gebäudes an.
+Sensoren an Steigleitungen und Versorgungsleitungen erfassen rund um die Uhr Messwerte. Hydraulische Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und das System passt sich an den individuellen Wasserverbrauch des Gebäudes an.
 
 Ein digitaler Zwilling der Rohrinstallation ortet das Leck bis zur Steigleitung und zu den zuerst zu prüfenden Stockwerken, am selben Tag statt nach Wochen oder Monaten. Dieser Hebel wirkt bei versteckten Lecks auf die Schadendauer. In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €.
 
@@ -86,7 +86,7 @@ Alarme gehen direkt in das Gebäude- oder Property-Management-System, das der Ei
 
 - **Kürzere Schadendauer.** Weniger Tage mit austretendem Wasser bedeuten weniger Folgeschäden und einen kleineren Schadenfall.
 - **Einen früheren Beginn der Schadenbearbeitung.** Ein Alarm kann den Schadenprozess anstossen, solange der Schaden noch klein ist.
-- **Ein Live-Risikosignal.** Aggregierte Durchflussdaten pro Gebäude geben dem Underwriting ein Signal, das ihm heute fehlt. Was geteilt wird und mit wessen Zustimmung, steht in [Wie Sachversicherer Live-Wasserdaten aus Gebäuden nutzen](/de/blog/wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen/).
+- **Ein Live-Risikosignal.** Aggregierte Wasserdaten pro Gebäude geben dem Underwriting ein Signal, das ihm heute fehlt. Was geteilt wird und mit wessen Zustimmung, steht in [Wie Sachversicherer Live-Wasserdaten aus Gebäuden nutzen](/de/blog/wie-sachversicherer-wasserdaten-aus-gebaeuden-nutzen/).
 
 ## Ein Bestand zum Einstieg
 

@@ -44,7 +44,7 @@ Jeder Posten auf dieser Liste wächst mit der Zeit. Ein Leck, das am ersten Tag 
 
 ## Warum die Zeit am meisten zählt
 
-Deshalb zählt die Schadendauer mehr als fast alles andere. Der Durchfluss an einer undichten Verbindung ist gering. Teuer wird sie durch die Zahl der Tage, an denen sie unbemerkt tropft. In einem Gebäude ohne Live-Wasserdaten bestimmt der Zufall diese Zahl: wann ein Mieter etwas bemerkt, wann ein Fleck erscheint, wann jemand im Keller an der richtigen Stelle vorbeigeht.
+Deshalb zählt die Schadendauer mehr als fast alles andere. An einer undichten Verbindung tritt nur wenig Wasser aus. Teuer wird sie durch die Zahl der Tage, an denen sie unbemerkt tropft. In einem Gebäude ohne Live-Wasserdaten bestimmt der Zufall diese Zahl: wann jemand im Gebäude etwas bemerkt, wann ein Fleck erscheint, wann jemand im Keller an der richtigen Stelle vorbeigeht.
 
 Überwachung verändert diese Variable. Unsere hydraulischen Modelle erkennen Lecks und andere Anomalien in den Live-Wasserdaten, und der Defekt wird auf den Rohrabschnitt genau geortet. Die Haustechnik erfährt, welche Steigleitung und welche Stockwerke zuerst zu prüfen sind, am selben Tag statt nach Wochen oder Monaten.
 
@@ -56,8 +56,8 @@ Ein Eigentümer vergleicht die Überwachung eines Gebäudes mit einem Bruchteil 
 
 Nehmen Sie ein Gebäude, in dem an einem Montag eine Verbindung an einer Steigleitung zu tropfen beginnt. Das ist ein Beispiel zur Veranschaulichung, kein gemessener Fall.
 
-- **Gefunden an Tag 3** durch eine nächtliche Durchflussabweichung: ein Installateur, ein Ersatzteil, ein getrocknetes Stück Unterboden hinter einer Revisionsöffnung.
-- **Gefunden an Tag 24** durch einen Fleck in der Wohnung darunter: zwei Wohnungen mit nassem Trockenbau, ein Unterboden, der ersetzt werden muss, eine Decke, die geöffnet und wieder geschlossen wird, ein Mieter, der für die Arbeiten ausziehen muss, und drei Vor-Ort-Termine, um die Quelle zu finden, bevor irgendetwas davon beginnt.
+- **Gefunden an Tag 3** durch eine nächtliche Abweichung: ein Installateur, ein Ersatzteil, ein getrocknetes Stück Unterboden hinter einer Revisionsöffnung.
+- **Gefunden an Tag 24** durch einen Fleck in der Wohnung darunter: zwei Wohnungen mit nassem Trockenbau, ein Unterboden, der ersetzt werden muss, eine Decke, die geöffnet und wieder geschlossen wird, ein Haushalt, der für die Arbeiten ausziehen muss, und drei Vor-Ort-Termine, um die Quelle zu finden, bevor irgendetwas davon beginnt.
 
 Dieselbe Verbindung, dasselbe Rinnsal. Überwachung macht Rohre nicht robuster. Der Unterschied zwischen den beiden Rechnungen ist die Zeit, die das Wasser lief, und das ist die einzige Variable, die Überwachung verändert.
 

@@ -23,7 +23,7 @@ definition: Multifamily leak detection is water leak detection for buildings wit
 faq1q: What is the best water leak detection for apartment buildings?
 faq1a: It depends on where your risk sits. For the shared network, look for a system that watches the risers and supply lines, looks for slow leaks and names the place to check. Spot sensors and unit meters cover the apartments.
 faq2q: Can leak detection be installed in an occupied apartment building?
-faq2a: Yes. AquaShield's sensors clamp onto the outside of risers and supply lines in two minutes each. No pipe is cut, and the water stays on for every tenant.
+faq2a: Yes. AquaShield's sensors clamp onto the outside of risers and supply lines in two minutes each. No pipe is cut, and the water stays on for every unit.
 faq3q: Do smart water meters replace multifamily leak detection?
 faq3a: No. A unit meter counts what each apartment uses. Water that escapes from a riser never passes a unit meter.
 faq4q: How fast does a maintenance team know where the leak is?

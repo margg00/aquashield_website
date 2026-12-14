@@ -28,7 +28,7 @@ faq3a: Ja. Eine Renovation, ein neuer Abzweig oder ein versetzter Sensor wird im
 ---
 ## Warum die Suche so lange dauert
 
-Beim Wasser sehen Sie nur die höhere Wasserrechnung, den Anruf eines verärgerten Mieters oder einen Fleck an der Decke. Ein Fleck zeigt, wo das Wasser ankommt, und das ist oft nicht dort, wo das Leck ist. Die Haustechnik arbeitet sich von dort aus zurück, und jede falsche Vermutung bedeutet einen weiteren Vor-Ort-Termin und eine weitere geöffnete Wand.
+Beim Wasser sehen Sie nur die höhere Wasserrechnung, einen verärgerten Anruf oder einen Fleck an der Decke. Ein Fleck zeigt, wo das Wasser ankommt, und das ist oft nicht dort, wo das Leck ist. Die Haustechnik arbeitet sich von dort aus zurück, und jede falsche Vermutung bedeutet einen weiteren Vor-Ort-Termin und eine weitere geöffnete Wand.
 
 Ein verstecktes Leck läuft, bis es jemand bemerkt, und jeder weitere Tag bringt Folgeschäden.
 

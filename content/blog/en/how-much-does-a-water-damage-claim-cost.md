@@ -44,7 +44,7 @@ Every item on that list grows with time. A leak stopped on day one touches a sub
 
 ## Why time matters most
 
-That is why loss duration matters more than almost anything else. The water flow rate of a weeping joint is small. What makes it expensive is the number of days it runs unseen. In a building without a live view of its water, that number is set by chance: when a tenant notices, when a stain appears, when someone walks past the right spot in the basement.
+That is why loss duration matters more than almost anything else. A weeping joint releases only a little water. What makes it expensive is the number of days it runs unseen. In a building without a live view of its water, that number is set by chance: when someone in the building notices, when a stain appears, when someone walks past the right spot in the basement.
 
 Monitoring changes the variable. Our hydraulic models detect leaks and other anomalies in the live water data, and the defect is localized to the pipe section. The team gets the riser and the floors to check first, the same day instead of weeks or months.
 
@@ -56,8 +56,8 @@ An owner compares the monitoring of a building with a fraction of one claim at t
 
 Take a building where a riser joint begins to weep on a Monday. This is an illustration, not a measured case.
 
-- **Found on day 3** by a flow deviation at night: a plumber, a part, one dried subfloor section behind an access panel.
-- **Found on day 24** by a stain in the apartment below: two apartments with wet drywall, a subfloor to replace, a ceiling to open and close, a tenant moved out for the works, and three site visits to find the source before any of it.
+- **Found on day 3** by a deviation at night: a plumber, a part, one dried subfloor section behind an access panel.
+- **Found on day 24** by a stain in the apartment below: two apartments with wet drywall, a subfloor to replace, a ceiling to open and close, a household moved out for the works, and three site visits to find the source before any of it.
 
 Same joint, same trickle. Monitoring does not make pipes stronger. The difference between the two bills is the time the water ran, and that is the only variable monitoring changes.
 

@@ -43,7 +43,7 @@ A leak costs more the longer it runs. In a US study of homes with smart meters, 
 
 A system that shows its alerts only in its own dashboard asks the team to open one more tool. A dashboard works while somebody looks at it. On a busy day nobody does, and at night nobody is there.
 
-Take a made-up case. On a Friday evening the night flow on one riser stops returning to its usual level, and the alert appears in a dashboard that nobody opens before Monday. The detection worked, and the leak still ran through the weekend.
+Take a made-up case. On a Friday evening the night reading on one riser stops returning to its usual level, and the alert appears in a dashboard that nobody opens before Monday. The detection worked, and the leak still ran through the weekend.
 
 The second problem is ownership. The maintenance work of a building is planned in the system where requests come in and jobs are assigned. An alert that never reaches that system has no owner and no due date, so it is on nobody's list.
 

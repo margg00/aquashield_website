@@ -32,7 +32,7 @@ faq4a: Er nennt die Steigleitung und die zuerst zu prüfenden Stockwerke. Ein di
 
 Ein Leckalarm spart nur dann Geld, wenn jemand handelt. Ein Leitungswasserschaden kostet in Deutschland im Durchschnitt 4.669 € (GDV, 2025). Die Kosten eines versteckten Lecks wachsen mit jedem Tag, an dem das Wasser läuft.
 
-Angenommen, an einem Samstagmorgen trifft ein Alarm ein, der eine Steigleitung und drei Stockwerke nennt. Ob am selben Tag jemand in diesem Schacht steht oder ob ein Mieter das Wasser am Montag findet, hängt davon ab, was das Team vorher vereinbart hat.
+Angenommen, an einem Samstagmorgen trifft ein Alarm ein, der eine Steigleitung und drei Stockwerke nennt. Ob am selben Tag jemand in diesem Schacht steht oder ob das Wasser am Montag zufällig gefunden wird, hängt davon ab, was das Team vorher vereinbart hat.
 
 Der folgende Plan ist für ein eigenes Haustechnik-Team geschrieben. Er passt auf eine Seite. Er ersetzt nicht die Notfallabläufe Ihres Gebäudes. Wenn Wasser in grosser Menge austritt oder elektrische Anlagen erreicht hat, gelten diese zuerst.
 
@@ -49,7 +49,7 @@ Klären Sie diese Punkte, bevor ein Alarm eintrifft.
 
 1. **Alarm übernehmen.** Die diensthabende Person für das Gebäude übernimmt den Auftrag und teilt das mit, damit niemand sonst denselben Auftrag beginnt.
 2. **Genannte Steigleitung und Stockwerke prüfen.** Ein Alarm von AquaShield nennt die Steigleitung und die zuerst zu prüfenden Stockwerke. Gehen Sie zuerst dorthin. Öffnen Sie die Revisionsklappen des Schachts und sehen Sie sich die Räume neben der Steigleitung und die Decke darunter an. Liegt ein Raum in einer Mietwohnung, kündigen Sie den Besuch vorher an und holen Sie die Zustimmung ein, wie es Ihr Mietvertrag und das örtliche Recht verlangen, ausser es ist ein Notfall.
-3. **Quelle bestätigen.** Suchen Sie nach nassem Material und hören Sie auf Fliessgeräusche. Berühren Sie keine nassen Flächen in der Nähe elektrischer Anlagen. Wenn Wasser Kabel, Steckdosen oder einen Verteilerkasten erreicht hat, halten Sie Abstand und rufen Sie eine Elektrofachkraft. Ordnen Sie dann ein, was Sie gefunden haben. Entweder ist ein Rohr oder eine Verbindung undicht, oder der ungewöhnliche Durchfluss hat eine andere Ursache, etwa eine Armatur, die ununterbrochen läuft.
+3. **Quelle bestätigen.** Suchen Sie nach nassem Material und hören Sie auf Fliessgeräusche. Berühren Sie keine nassen Flächen in der Nähe elektrischer Anlagen. Wenn Wasser Kabel, Steckdosen oder einen Verteilerkasten erreicht hat, halten Sie Abstand und rufen Sie eine Elektrofachkraft. Ordnen Sie dann ein, was Sie gefunden haben. Entweder ist ein Rohr oder eine Verbindung undicht, oder die Abweichung hat eine andere Ursache, etwa eine Armatur, die ununterbrochen läuft.
 4. **Reparieren.** Wenn Wasser austritt, schliesst eine geschulte Person das Ventil für diesen Abschnitt. Prüfen Sie vorher, dass es nicht den Brandschutz oder die Heizung versorgt. Informieren Sie die Mieter, die der Abschnitt versorgt, bevor das Wasser abgestellt wird, oder direkt danach, wenn keine Zeit bleibt. Danach repariert der Installateur das Rohr oder die Verbindung.
 5. **Abschliessen.** Halten Sie fest, was gefunden wurde, wo es war und was getan wurde. Schliessen Sie den Auftrag in Ihrem Management-System ab, damit das Protokoll vollständig ist.
 
