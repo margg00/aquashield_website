@@ -92,4 +92,4 @@ Alarme gehen direkt in das Gebäude- oder Property-Management-System, das der Ei
 
 Am Anfang steht ein einzelner Bestand. Wir wählen die Gebäude mit Ihnen aus, legen gemeinsam fest, was Sie brauchen, und die Sensoren kommen an die Rohre.
 
-AquaShield ist in 25+ Gebäuden in Europa und den USA live, mit 100+ installierten Sensoren. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).
+AquaShield ist in 25+ Gebäuden in Europa und den USA live, mit 200+ installierten Sensoren. Mehr auf der [Seite für Versicherungen](/de/versicherungen/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/?for=insurance).

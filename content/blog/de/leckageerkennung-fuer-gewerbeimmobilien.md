@@ -76,7 +76,7 @@ Ein Gerät, das in die Leitung eingebaut wird, braucht jedes Mal einen Installat
 - **Keine Wasserabstellung.** Der Einbau dauert zwei Minuten pro Sensor. Kein Rohrschnitt, und das Wasser bleibt an.
 - **Jedes Gebäude.** Das System passt sich an den individuellen Wasserverbrauch des Gebäudes an.
 - **Ihr System.** AquaShield lässt sich in das Gebäude- oder Property-Management-System integrieren, das Sie bereits nutzen, zum Beispiel RealPage. Alarme gehen direkt dorthin.
-- **Heute im Einsatz.** AquaShield läuft in 25+ Gebäuden in Europa und den USA, mit 100+ installierten Sensoren.
+- **Heute im Einsatz.** AquaShield läuft in 25+ Gebäuden in Europa und den USA, mit 200+ installierten Sensoren.
 
 In unseren Simulationen sinken die Kosten pro Leckereignis von 76.000 € auf 1.700 €.
 

@@ -76,7 +76,7 @@ A device that is cut into the pipe needs a plumber and a shutdown every time. A 
 - **No shutdown.** Installation takes two minutes per sensor. No pipe cutting, and the water stays on.
 - **Each building.** The system adapts to the building's specific water usage.
 - **Your system.** AquaShield integrates with the Building or Property Management System you already use, for example RealPage. Alerts go directly into it.
-- **Live today.** AquaShield runs in 25+ buildings in Europe and the US, with 100+ sensors installed.
+- **Live today.** AquaShield runs in 25+ buildings in Europe and the US, with 200+ sensors installed.
 
 In our simulations, the cost per leak event falls from $89k to $2k.
 

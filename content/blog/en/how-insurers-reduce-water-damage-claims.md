@@ -92,4 +92,4 @@ Alerts go directly into the Building or Property Management System the owner alr
 
 The start is one book of business. We select the buildings with you, agree on what you need, and the sensors go on.
 
-AquaShield is live in 25+ buildings in Europe and the US, with 100+ sensors installed. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).
+AquaShield is live in 25+ buildings in Europe and the US, with 200+ sensors installed. See the [insurance page](/insurance/), or [book a 30-minute call](/book-a-call/?for=insurance).
