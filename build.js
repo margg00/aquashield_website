@@ -47,6 +47,28 @@ const ROUTES = {
 
 const LEGAL_PAGES = ["privacy", "terms"];
 
+// --- Hidden for now ------------------------------------------------------
+// Pages and blog segments listed here stay in the repository but are not built, not linked and not in the
+// sitemap. Their finished pages are removed from the output on every build.
+// To publish them again: empty both lists and run the build. Nothing else has to change.
+// Data centers hidden on 14 December 2026 (Felix).
+const HIDDEN_PAGES = ["data-centers"];
+const HIDDEN_SEGMENTS = ["data-centers"];
+// Topics in the company description (structured data) that belong to a hidden page.
+const HIDDEN_TOPICS = HIDDEN_PAGES.includes("data-centers") ? [/liquid cooling/i, /flüssig/i] : [];
+const isHidden = (key) => HIDDEN_PAGES.includes(key) || HIDDEN_SEGMENTS.includes(key);
+// Text that only makes sense while a page is public is wrapped like this, on one line, in posts and in src/llms.txt:
+//   <!--only:data-centers-->For liquid cooling, see ...<!--/only-->
+// While the page is hidden the wrapped text is left out. Otherwise only the markers are removed.
+function applyOnly(text) {
+  return text.split("\n").map((line) => {
+    const whole = line.match(/^\s*<!--only:([a-z-]+)-->(.*)<!--\/only-->\s*$/);
+    if (whole) return isHidden(whole[1]) ? null : whole[2];
+    const out = line.replace(/ ?<!--only:([a-z-]+)-->(.*?)<!--\/only-->/g, (m, key, inner) => (isHidden(key) ? "" : (m.startsWith(" ") ? " " : "") + inner));
+    return /^<!--only:/.test(line) ? out.replace(/^ +/, "") : out;
+  }).filter((line) => line !== null).join("\n");
+}
+
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const exists = (p) => fs.existsSync(path.join(ROOT, p));
 
@@ -330,7 +352,7 @@ function organizationLd(t, lang) {
       { "@type": "PostalAddress", streetAddress: "Technoparkstrasse 1", postalCode: "8005", addressLocality: lang === "de" ? "Zürich" : "Zurich", addressCountry: "CH" }
     ],
     areaServed: AREA_SERVED,
-    knowsAbout: t.service.topics
+    knowsAbout: t.service.topics.filter((topic) => !HIDDEN_TOPICS.some((re) => re.test(topic)))
   };
 }
 
@@ -532,19 +554,25 @@ function postHeadMeta(html, post) {
     .replace(/<meta property="og:image" content="[^"]*">/, tags);
 }
 
+// Output folders of hidden pages and posts, removed at the end of the build.
+const hiddenOutputs = [];
+
 function loadPosts(lang) {
   const dir = path.join(ROOT, "content", "blog", lang);
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
-    const { meta, body } = parseFrontMatter(fs.readFileSync(path.join(dir, f), "utf8"));
+    const parsed = parseFrontMatter(fs.readFileSync(path.join(dir, f), "utf8"));
+    const meta = parsed.meta;
+    const body = applyOnly(parsed.body);
     const slug = meta.slug || f.replace(/\.md$/, "");
+    if (HIDDEN_SEGMENTS.includes(meta.segment)) { hiddenOutputs.push(`${lang === DEFAULT_LANG ? "" : lang + "/"}${ROUTES.blog[lang]}/${slug}`); return null; }
     const html = markdownToHtml(body);
     const faq = [];
     for (let i = 1; i <= 5; i++) {
       if (meta[`faq${i}q`]) faq.push({ q: meta[`faq${i}q`], a: meta[`faq${i}a`] });
     }
     return { ...meta, slug, html, faq, words: body.split(/\s+/).length };
-  }).sort((a, b) =>
+  }).filter(Boolean).sort((a, b) =>
     // Newest first. Posts of the same day follow their "order" number, then the address,
     // so the list comes out the same on every build.
     String(b.date).localeCompare(String(a.date)) ||
@@ -651,6 +679,8 @@ function build() {
       site: { url: SITE_URL, year: new Date().getFullYear(), buildDate: new Date().toISOString().slice(0, 10) },
       root: lang === DEFAULT_LANG ? "/" : `/${lang}/`,
       urls: Object.fromEntries(Object.keys(ROUTES).map((k) => [k, urlFor(k, lang)])),
+      // {{#if show.dataCenters}} in the templates: false while the page is hidden (HIDDEN_PAGES)
+      show: Object.fromEntries(Object.keys(ROUTES).map((k) => [camel(k), !HIDDEN_PAGES.includes(k)])),
       heroBuilding: heroBuildingSvg(t),
       twinSvg: heroBuildingSvg(t, { twin: true }),
       installSvg: visuals.installSvg(t),
@@ -717,6 +747,7 @@ function build() {
       const key = file.replace(/\.html$/, "");
       if (key === "blog-post") return;
       if (!ROUTES[key]) throw new Error(`No route for page ${key}`);
+      if (HIDDEN_PAGES.includes(key)) { hiddenOutputs.push(urlFor(key, lang).replace(/^\/|\/$/g, "")); return; }
       const extra = {};
       if (t[camel(key)] && t[camel(key)].faq) { extra.faq = t[camel(key)].faq; extra.faqName = t[camel(key)].faqTitle; }
       if (key === "team") extra.people = t.team.people;
@@ -747,7 +778,7 @@ function build() {
   if (posts[DEFAULT_LANG] && fs.existsSync(path.join(ROOT, "src", "llms.txt"))) {
     const list = posts[DEFAULT_LANG].slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))
       .map((p) => `- [${p.title}](${SITE_URL}${urlFor("blog", DEFAULT_LANG, `${ROUTES.blog[DEFAULT_LANG]}/${p.slug}`)}): ${p.description}`).join("\n");
-    writeOut("llms.txt", read("src/llms.txt").replace("{{posts}}", list));
+    writeOut("llms.txt", applyOnly(read("src/llms.txt")).replace("{{posts}}", list));
   }
 
   // sitemaps
@@ -761,6 +792,12 @@ function build() {
       return `  <url>\n    <loc>${e.url}</loc>${mod}\n${alts}${img}\n  </url>`;
     }).join("\n");
     writeOut(`sitemap-${l}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
+  });
+
+  // Hidden pages and posts: take their finished pages out of the output, so nothing stale stays published.
+  hiddenOutputs.filter(Boolean).forEach((rel) => {
+    const file = path.join(OUT, rel, "index.html");
+    if (fs.existsSync(file)) { fs.rmSync(file); if (!fs.readdirSync(path.dirname(file)).length) fs.rmdirSync(path.dirname(file)); }
   });
 
   if (PREVIEW) copyStatic();

@@ -148,3 +148,11 @@ Run `node build.js` after adding files, then commit.
 - Do the whole request, check it, then report briefly: what changed, what was checked, what needs a decision.
 - For bigger rounds, split the work into parts that touch different files and run them in parallel, then merge, rebuild and run all checks once.
 - Commit and push after every finished round with a clear message.
+
+## Hidden pages (14 December 2026)
+
+The Data centers page and the two data center blog posts are hidden: kept in the repository, not built, not linked, not in the sitemap or `llms.txt`. Felix asked for this on 14 December 2026.
+
+- The switch is at the top of `build.js`: `HIDDEN_PAGES` and `HIDDEN_SEGMENTS`. To publish again, empty both lists and run `node build.js`. Menu, footer, Home list, sitemap and the cross-links in other posts come back on their own.
+- Sentences in other posts that point to the hidden posts are wrapped in `<!--only:data-centers-->` and `<!--/only-->`. They are left out while the page is hidden.
+- Still visible: the "Data centers" tile in the building types section on Real estate (a building type, no link).

@@ -98,7 +98,7 @@ A spot sensor is a small device on the floor, under a sink or next to a water he
 
 ### Leak cable
 
-A leak cable is a sensing rope laid on the floor that closes a circuit when liquid touches it. It detects liquid that has already left the pipe and reached the floor. See [leak detection in liquid-cooled data centers](/blog/liquid-cooling-leak-detection-in-data-centers/).
+A leak cable is a sensing rope laid on the floor that closes a circuit when liquid touches it. It detects liquid that has already left the pipe and reached the floor. <!--only:data-centers-->See [leak detection in liquid-cooled data centers](/blog/liquid-cooling-leak-detection-in-data-centers/).<!--/only-->
 
 ### Smart water meter
 

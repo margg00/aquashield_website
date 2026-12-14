@@ -62,7 +62,7 @@ A sensing rope laid along a floor or under a raised floor. It reports when liqui
 
 - **Sees:** liquid on the floor along the cable.
 - **Misses:** the leak itself. The cable reacts after the water has left the pipe and reached the floor.
-- **Fits:** server rooms and archives. For liquid cooling, see [how to detect a leak in a liquid-cooled data center](/blog/liquid-cooling-leak-detection-in-data-centers/).
+- **Fits:** server rooms and archives. <!--only:data-centers-->For liquid cooling, see [how to detect a leak in a liquid-cooled data center](/blog/liquid-cooling-leak-detection-in-data-centers/).<!--/only-->
 
 ### 3. Smart water meters
 

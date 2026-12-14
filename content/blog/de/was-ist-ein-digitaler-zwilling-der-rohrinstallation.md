@@ -44,4 +44,4 @@ Sie schicken uns den Leitungsplan oder führen uns einmal an den Steigleitungen 
 
 ## Wie es weitergeht
 
-Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, modelliert [einen Kühlkreislauf im Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/): Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig. Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).
+<!--only:data-centers-->Derselbe Zwilling, der eine Steigleitung im Wohngebäude abbildet, modelliert [einen Kühlkreislauf im Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/): Vorlauf, Rücklauf, Abzweige pro Rack, Sensoren pro Abzweig.<!--/only--> Lesen Sie, [wie AquaShield funktioniert](/de/produkt/), oder [buchen Sie ein 30-minütiges Gespräch](/de/gespraech-buchen/).

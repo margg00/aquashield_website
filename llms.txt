@@ -10,7 +10,6 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 
 - Real estate portfolios of all sizes with in-house maintenance: every building monitored, and the leak found before the damage happens.
 - Property insurers: shorter loss duration, lower water damage claim severity, and live building data for risk scoring.
-- Data center operators with liquid cooling: flow sensing on every rack branch, so a cooling-loop leak is seen before the outage.
 
 ## Facts
 
@@ -36,7 +35,6 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [What we do](https://aquashieldai.com/product/): installed in minutes, every building monitored around the clock, a clear location for every leak, alerts in the tools you already use, FAQ
 - [Real estate](https://aquashieldai.com/real-estate/): leak detection for apartment and office portfolios, sample alert, the risk in numbers, FAQ
 - [Insurance](https://aquashieldai.com/insurance/): claim severity, the risk in numbers
-- [Data centers](https://aquashieldai.com/data-centers/): leak detection for liquid cooling, per rack branch
 - [Team](https://aquashieldai.com/team/): founders, team and offices
 - [Blog](https://aquashieldai.com/blog/): leak detection, water damage and building data
 - [Book a call](https://aquashieldai.com/book-a-call/): 30-minute discovery call with a founder
@@ -45,7 +43,6 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 
 - [Water leak detection for apartment buildings: a buyer's checklist](https://aquashieldai.com/blog/water-leak-detection-for-apartment-buildings/): Eight questions to ask any vendor of water leak detection for apartment buildings, and why each one matters for a multifamily portfolio.
 - [How do property insurers reduce water damage claims?](https://aquashieldai.com/blog/how-insurers-reduce-water-damage-claims/): Deductibles, risk surveys, shutoff valves, spot sensors and flow-based detection compared. Which lever shortens the time a leak runs, and with it the claim.
-- [Leak cable or flow sensing: which one protects a liquid-cooled data center?](https://aquashieldai.com/blog/leak-cable-or-flow-sensing-in-data-centers/): A leak cable confirms liquid on the floor. Flow sensing per rack branch sees the loop. The two methods side by side for liquid-cooled data centers.
 - [What is the business case for water leak detection?](https://aquashieldai.com/blog/business-case-for-water-leak-detection/): A leak costs more than the repair. Six cost blocks, who carries each one, what early detection changes, and the figures you need to build your own case.
 - [What causes hidden water leaks in buildings, and what are the signs?](https://aquashieldai.com/blog/signs-and-causes-of-hidden-water-leaks/): The causes of a hidden water leak, the signs of a water leak in a building, and why almost every sign shows up after the damage has started.
 - [What should your team do when a leak alert arrives?](https://aquashieldai.com/blog/what-to-do-when-a-leak-alert-arrives/): A one-page plan for a maintenance team: who takes the leak alert, where to look first, how to confirm, repair and close.
@@ -53,7 +50,6 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [Automatic shutoff valves or leak detection: which does a large building need?](https://aquashieldai.com/blog/shutoff-valves-or-leak-detection/): An automatic shutoff valve stops a burst on one line. Leak detection finds the slow hidden leak in the shared network. What each needs, and where each fits.
 - [Water leak detection glossary: the terms explained](https://aquashieldai.com/blog/water-leak-detection-glossary/): Eighteen terms of water leak detection in plain words, from riser and clamp-on sensor to loss duration and tap-water damage, each defined in one or two sentences.
 - [How do you roll out leak detection across a real estate portfolio?](https://aquashieldai.com/blog/how-to-roll-out-leak-detection-across-a-portfolio/): Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all of them.
-- [How do you detect a leak in a liquid-cooled data center before the outage?](https://aquashieldai.com/blog/liquid-cooling-leak-detection-in-data-centers/): Floor leak cables fire after the water is on the floor. Clamp-on flow sensing per rack sees the deviation in the loop itself.
 - [How can property insurers use live building water data?](https://aquashieldai.com/blog/how-can-insurers-use-building-water-data/): Four ways a carrier can work with leak detection, from subsidized hardware to a claims-response trigger, and what the data can and cannot be used for.
 - [Water leak detection for buildings: six methods compared](https://aquashieldai.com/blog/water-leak-detection-for-buildings/): Spot sensors, leak cables, smart meters, shutoff valves, acoustic search and flow-based detection. What each method sees, what it misses, and which one fits a large portfolio.
 - [What does riser-level leak localization mean?](https://aquashieldai.com/blog/what-does-riser-level-localization-mean/): Detection says that something is wrong. Localization says where. Why naming the riser and the floors to check first changes the search.
@@ -72,7 +68,6 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [Was wir tun](https://aquashieldai.com/de/produkt/)
 - [Immobilien](https://aquashieldai.com/de/immobilien/)
 - [Versicherungen](https://aquashieldai.com/de/versicherungen/)
-- [Rechenzentren](https://aquashieldai.com/de/rechenzentren/)
 - [Team](https://aquashieldai.com/de/team/)
 - [Blog](https://aquashieldai.com/de/blog/)
 - [Gespräch buchen](https://aquashieldai.com/de/gespraech-buchen/)

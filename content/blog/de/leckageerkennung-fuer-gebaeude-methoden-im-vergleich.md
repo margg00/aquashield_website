@@ -63,7 +63,7 @@ Ein Sensorkabel, das auf dem Boden oder unter einem Doppelboden liegt. Es schlä
 
 - **Sieht:** Flüssigkeit auf dem Boden entlang des Kabels.
 - **Übersieht:** das Leck selbst. Das Kabel reagiert, nachdem das Wasser das Rohr verlassen und den Boden erreicht hat.
-- **Passt zu:** Serverräumen und Archiven. Zur Flüssigkeitskühlung lesen Sie, [wie Sie ein Leck im flüssigkeitsgekühlten Rechenzentrum erkennen](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/).
+- **Passt zu:** Serverräumen und Archiven. <!--only:data-centers-->Zur Flüssigkeitskühlung lesen Sie, [wie Sie ein Leck im flüssigkeitsgekühlten Rechenzentrum erkennen](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/).<!--/only-->
 
 ### 3. Intelligente Wasserzähler
 

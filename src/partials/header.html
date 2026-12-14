@@ -16,7 +16,8 @@
             <ul class="nav-drop" id="nav-sectors" aria-labelledby="nav-sectors-label">
               <li><a href="{{urls.real-estate}}" {{#if page.isRealEstate}}aria-current="page"{{/if}}>{{nav.realEstate}}</a></li>
               <li><a href="{{urls.insurance}}" {{#if page.isInsurance}}aria-current="page"{{/if}}>{{nav.insurance}}</a></li>
-              <li><a href="{{urls.data-centers}}" {{#if page.isDataCenters}}aria-current="page"{{/if}}>{{nav.dataCenters}}</a></li>
+{{#if show.dataCenters}}              <li><a href="{{urls.data-centers}}" {{#if page.isDataCenters}}aria-current="page"{{/if}}>{{nav.dataCenters}}</a></li>
+{{/if}}
             </ul>
           </li>
           <li><a href="{{urls.team}}" {{#if page.isTeam}}aria-current="page"{{/if}}>{{nav.team}}</a></li>

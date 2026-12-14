@@ -42,4 +42,4 @@ A portfolio sends the plumbing plan, or walks us through the risers once. Sensor
 
 ## Where this goes next
 
-The same twin that models a residential riser models [a cooling loop in a data center](/blog/liquid-cooling-leak-detection-in-data-centers/): supply, return, branches per rack, sensors per branch. See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).
+<!--only:data-centers-->The same twin that models a residential riser models [a cooling loop in a data center](/blog/liquid-cooling-leak-detection-in-data-centers/): supply, return, branches per rack, sensors per branch.<!--/only--> See [how AquaShield works](/product/) or [book a 30-minute call](/book-a-call/).

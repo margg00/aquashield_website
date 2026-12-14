@@ -10,7 +10,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 
 - Real estate portfolios of all sizes with in-house maintenance: every building monitored, and the leak found before the damage happens.
 - Property insurers: shorter loss duration, lower water damage claim severity, and live building data for risk scoring.
-- Data center operators with liquid cooling: flow sensing on every rack branch, so a cooling-loop leak is seen before the outage.
+<!--only:data-centers-->- Data center operators with liquid cooling: flow sensing on every rack branch, so a cooling-loop leak is seen before the outage.<!--/only-->
 
 ## Facts
 
@@ -36,7 +36,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [What we do](https://aquashieldai.com/product/): installed in minutes, every building monitored around the clock, a clear location for every leak, alerts in the tools you already use, FAQ
 - [Real estate](https://aquashieldai.com/real-estate/): leak detection for apartment and office portfolios, sample alert, the risk in numbers, FAQ
 - [Insurance](https://aquashieldai.com/insurance/): claim severity, the risk in numbers
-- [Data centers](https://aquashieldai.com/data-centers/): leak detection for liquid cooling, per rack branch
+<!--only:data-centers-->- [Data centers](https://aquashieldai.com/data-centers/): leak detection for liquid cooling, per rack branch<!--/only-->
 - [Team](https://aquashieldai.com/team/): founders, team and offices
 - [Blog](https://aquashieldai.com/blog/): leak detection, water damage and building data
 - [Book a call](https://aquashieldai.com/book-a-call/): 30-minute discovery call with a founder
@@ -51,7 +51,7 @@ AquaShield (legal entity AquaShield AI Inc.) has offices at 500 Sansome Street, 
 - [Was wir tun](https://aquashieldai.com/de/produkt/)
 - [Immobilien](https://aquashieldai.com/de/immobilien/)
 - [Versicherungen](https://aquashieldai.com/de/versicherungen/)
-- [Rechenzentren](https://aquashieldai.com/de/rechenzentren/)
+<!--only:data-centers-->- [Rechenzentren](https://aquashieldai.com/de/rechenzentren/)<!--/only-->
 - [Team](https://aquashieldai.com/de/team/)
 - [Blog](https://aquashieldai.com/de/blog/)
 - [Gespräch buchen](https://aquashieldai.com/de/gespraech-buchen/)

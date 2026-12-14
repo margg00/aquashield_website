@@ -99,7 +99,7 @@ Ein Punktsensor ist ein kleines Gerät auf dem Boden, unter einem Waschbecken od
 
 ### Leckagekabel
 
-Ein Leckagekabel ist ein Sensorkabel am Boden, das einen Stromkreis schliesst, sobald Flüssigkeit es berührt. Es erkennt Flüssigkeit, die das Rohr bereits verlassen und den Boden erreicht hat. Siehe [Leckageerkennung im flüssigkeitsgekühlten Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/).
+Ein Leckagekabel ist ein Sensorkabel am Boden, das einen Stromkreis schliesst, sobald Flüssigkeit es berührt. Es erkennt Flüssigkeit, die das Rohr bereits verlassen und den Boden erreicht hat. <!--only:data-centers-->Siehe [Leckageerkennung im flüssigkeitsgekühlten Rechenzentrum](/de/blog/leck-im-fluessigkeitsgekuehlten-rechenzentrum-erkennen/).<!--/only-->
 
 ### Intelligenter Wasserzähler
 
