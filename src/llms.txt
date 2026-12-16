@@ -38,13 +38,13 @@ AquaShield (legal entity AquaShield AI Inc.) has its office at Technoparkstrasse
 - [Insurance](https://aquashieldai.com/insurance/): claim severity, the risk in numbers
 <!--only:data-centers-->- [Data centers](https://aquashieldai.com/data-centers/): leak detection for liquid cooling, per rack branch<!--/only-->
 - [Team](https://aquashieldai.com/team/): founders, team and offices
-- [Blog](https://aquashieldai.com/blog/): leak detection, water damage and building data
+<!--only:blog-->- [Blog](https://aquashieldai.com/blog/): leak detection, water damage and building data<!--/only-->
 - [Book a call](https://aquashieldai.com/book-a-call/): 30-minute discovery call with a founder
 
-## Blog posts
-
-{{posts}}
-
+<!--only:blog-->## Blog posts<!--/only-->
+<!--only:blog--><!--/only-->
+<!--only:blog-->{{posts}}<!--/only-->
+<!--only:blog--><!--/only-->
 ## German pages
 
 - [Start](https://aquashieldai.com/de/)
@@ -53,7 +53,7 @@ AquaShield (legal entity AquaShield AI Inc.) has its office at Technoparkstrasse
 - [Versicherungen](https://aquashieldai.com/de/versicherungen/)
 <!--only:data-centers-->- [Rechenzentren](https://aquashieldai.com/de/rechenzentren/)<!--/only-->
 - [Team](https://aquashieldai.com/de/team/)
-- [Blog](https://aquashieldai.com/de/blog/)
+<!--only:blog-->- [Blog](https://aquashieldai.com/de/blog/)<!--/only-->
 - [Gespräch buchen](https://aquashieldai.com/de/gespraech-buchen/)
 
 ## Languages

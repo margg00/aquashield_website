@@ -179,3 +179,12 @@ Paul's comment, passed on by Felix on 14 December 2026: the site was far too foc
 - Building types on Real estate: Commercial is first, Residential is last.
 - Figures from residential sources keep their true labels and must never be relabelled as commercial: NAA (cost per apartment), NMHC (apartment firms), Fannie Mae Multifamily Guide, Schultz et al. (homes with smart meters), GDV Wohngebäudeversicherung. Replacing them with commercial figures needs verified sources and Felix's yes.
 - Do not claim that AquaShield runs in a specific kind of building (hotel, hospital, office) unless Felix confirms it.
+
+## Blog archived (16 December 2026)
+
+Felix asked on 16 December 2026 to remove the blog posts from the site and archive them. Nothing was deleted.
+
+- All posts are still in `content/blog/en` and `content/blog/de`, and their cover pictures are still in `assets/img/blog`.
+- The switch is `HIDDEN_PAGES` at the top of `build.js`, which now has `"blog"`. While it is there, the build makes no blog overview and no post pages, the menu and footer have no Blog entry, the "Read more" rows on the main pages are gone, and the sitemap and `llms.txt` list no posts.
+- To bring the blog back: take `"blog"` out of `HIDDEN_PAGES` and run `node build.js`. Everything above comes back on its own.
+- Before bringing it back, read the posts again. They were last reworked on 14 December 2026 (no flow wording, fewer tenants, commercial examples).

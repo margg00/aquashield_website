@@ -13,7 +13,8 @@
 {{#if show.dataCenters}}          <li><a href="{{urls.data-centers}}">{{nav.dataCenters}}</a></li>
 {{/if}}
           <li><a href="{{urls.team}}">{{nav.team}}</a></li>
-          <li><a href="{{urls.blog}}">{{nav.blog}}</a></li>
+{{#if show.blog}}          <li><a href="{{urls.blog}}">{{nav.blog}}</a></li>
+{{/if}}
           <li><a href="{{urls.book-a-call}}">{{cta.label}}</a></li>
         </ul>
       </div>

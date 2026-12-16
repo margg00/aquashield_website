@@ -52,7 +52,7 @@ const LEGAL_PAGES = ["privacy", "terms"];
 // sitemap. Their finished pages are removed from the output on every build.
 // To publish them again: empty both lists and run the build. Nothing else has to change.
 // Data centers hidden on 14 December 2026 (Felix).
-const HIDDEN_PAGES = ["data-centers"];
+const HIDDEN_PAGES = ["data-centers", "blog"];
 const HIDDEN_SEGMENTS = ["data-centers"];
 // Topics in the company description (structured data) that belong to a hidden page.
 const HIDDEN_TOPICS = HIDDEN_PAGES.includes("data-centers") ? [/liquid cooling/i, /flüssig/i] : [];
@@ -661,7 +661,14 @@ function build() {
   LANGS.forEach((l) => { if (exists(`locales/${l}.json`)) locales[l] = JSON.parse(read(`locales/${l}.json`)); });
   const langsBuilt = Object.keys(locales);
   const posts = {};
-  langsBuilt.forEach((l) => { posts[l] = loadPosts(l); });
+  langsBuilt.forEach((l) => {
+    posts[l] = loadPosts(l);
+    // Blog archived (HIDDEN_PAGES has "blog"): the posts stay in content/blog, but none is built, listed or linked.
+    if (HIDDEN_PAGES.includes("blog")) {
+      posts[l].forEach((p) => hiddenOutputs.push(`${l === DEFAULT_LANG ? "" : l + "/"}${ROUTES.blog[l]}/${p.slug}`));
+      posts[l] = [];
+    }
+  });
   attachCovers(posts);
 
   const pageFiles = fs.readdirSync(path.join(ROOT, "src", "pages")).filter((f) => f.endsWith(".html"));
