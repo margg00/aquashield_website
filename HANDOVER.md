@@ -198,5 +198,5 @@ A review-only pass on 17 December 2026 (animations, loading jumps, phone behavio
 - Home, three figure tiles: while the band is pinned, a tile's number rests at 45 percent strength (`NUM_REST` in `script.js`) and comes to full strength when the tile is in focus. It is never invisible, so a visitor who stops where the band pins sees all three figures.
 - Phone menu: links are white, the current page is blue.
 - Footer on phones and touch screens: every link is at least 44px high.
-- Book a call on phones (below 640px): "Pick a time" sits straight under the card's headline, the "You leave with" list follows it. Visual order only (`src/css/book.css`), the markup, the button and its Calendly link are unchanged. Reason: a phone browser shows about 664px of height, not the 812px of the screen.
+- Book a call on phones (below 640px): "Pick a time" sits straight under the card's headline, the "You leave with" list follows it. Visual order only (`src/css/book.css`), the markup, the button and its Calendly link are unchanged. Reason: a phone browser shows about 664px of height, not the 812px of the screen. Felix confirmed this order on 17 December 2026 ("Keep it").
 - Not changed on purpose: the count-up of "200+" under the hero still runs while the value fades in.
