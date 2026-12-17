@@ -1,0 +1,82 @@
+    <section class="page-hero page-hero-split">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">{{home.hero.eyebrow}}</p>
+          <h1>{{product.h1}}</h1>
+          <p class="lead">{{product.lead}}</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="{{urls.book-a-call}}">{{cta.label}}</a>
+            <p class="cta-line">{{cta.home}}</p>
+          </div>
+        </div>
+        <div class="hero-visual hero-visual-chart">
+          <div class="media media-vis media-chart">
+            {{{productHeroSvg}}}
+          </div>
+          <p class="chart-legend"><span class="chart-legend-item"><i class="dot-ok"></i>{{product.hero.visual.legendOk}}</span><span class="chart-legend-item"><i class="dot-bad"></i>{{product.hero.visual.legendAlert}}</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="install-title">
+      <div class="container split">
+        <div>
+          <div class="section-head">
+            <h2 id="install-title">{{product.install.h2}}</h2>
+            <p>{{product.install.text}}</p>
+          </div>
+        </div>
+        <div>
+          <div class="media media-4x3 media-vis">
+            {{{installSvg}}}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="data-title">
+      <div class="container split split-reverse">
+        <div>
+          <div class="section-head">
+            <h2 id="data-title">{{product.data.h2}}</h2>
+            <p>{{product.data.text}}</p>
+          </div>
+        </div>
+        <div>
+          <div class="media media-4x3 media-vis">
+            {{{mlSvg}}}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt twin-model" aria-labelledby="twin-model-title">
+      <div class="container twin-model-grid">
+        <div class="twin-model-copy">
+          <h2 id="twin-model-title">{{product.twinModel.h2}}</h2>
+          <p>{{product.twinModel.caption}}</p>
+        </div>
+        <figure class="twin-model-figure" data-reveal>
+          {{{twinModelSvg}}}
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="integrate-title">
+      <div class="container split split-reverse">
+        <div>
+          <div class="section-head">
+            <h2 id="integrate-title">{{product.integrate.h2}}</h2>
+            <p>{{product.integrate.text}}</p>
+          </div>
+        </div>
+        <div>
+{{> alert-card}}
+        </div>
+      </div>
+    </section>
+
+{{> read-more}}
+{{> faq}}
+
+{{> cta}}

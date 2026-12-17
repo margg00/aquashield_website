@@ -1,0 +1,74 @@
+    <section class="page-hero page-hero-split">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">{{realEstate.eyebrow}}</p>
+          <h1>{{realEstate.h1}}</h1>
+          <p class="lead">{{realEstate.lead}}</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="{{urls.book-a-call}}{{page.ctaQuery}}">{{cta.label}}</a>
+            <p class="cta-line">{{cta.realEstate}}</p>
+          </div>
+        </div>
+        <div class="hero-visual hero-visual-chart">
+          <div class="media media-vis media-chart">
+            {{{portfolioSvg}}}
+          </div>
+          <p class="chart-legend"><span class="chart-legend-item"><i class="dot-ok"></i>{{realEstate.visual.legendOk}}</span><span class="chart-legend-item"><i class="dot-bad"></i>{{realEstate.visual.legendAlert}}</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt re-black" aria-labelledby="story-title">
+      <div class="container split">
+        <div>
+          <div class="section-head">
+            <h2 id="story-title">{{realEstate.story.h2}}</h2>
+            <p>{{realEstate.story.text}}</p>
+          </div>
+        </div>
+        <div>
+{{> alert-card}}
+          <p class="live-line"><span class="live-dot" aria-hidden="true"></span>{{realEstate.live}}</p>
+        </div>
+      </div>
+    </section>
+
+{{> snapshot}}
+
+    <section class="section anchor-band re-black" aria-labelledby="anchor-title">
+      <div class="anchor-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head">
+          <h2 id="anchor-title">{{realEstate.anchor.h2}}</h2>
+        </div>
+        <div class="anchor-grid">
+{{#each realEstate.anchor.items}}          <div class="anchor-stat" data-reveal>
+            <p class="anchor-value stat-value">{{value}}</p>
+            <div class="anchor-bar" aria-hidden="true"><span></span></div>
+            <p class="anchor-label">{{label}}</p>
+            {{#if source}}<p class="stat-source">{{common.source}}: {{#if sourceUrl}}<a class="source-link" href="{{sourceUrl}}" target="_blank" rel="noopener">{{source}}</a>{{/if}}{{#unless sourceUrl}}{{source}}{{/unless}}</p>{{/if}}
+          </div>
+{{/each}}        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt re-path" aria-labelledby="path-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="path-title">{{realEstate.path.h2}}</h2>
+        </div>
+        <ol class="timeline">
+{{#each realEstate.path.steps}}          <li data-reveal>
+            <h3>{{name}}</h3>
+            <p>{{text}}</p>
+          </li>
+{{/each}}        </ol>
+      </div>
+    </section>
+
+{{> building-types}}
+
+{{> read-more}}
+{{> faq}}
+
+{{> cta}}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="{{meta.htmlLang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page.title}}</title>
+  <meta name="description" content="{{page.description}}">
+{{#if page.is404}}  <meta name="robots" content="noindex">
+{{/if}}  <link rel="canonical" href="{{page.url}}">
+{{#each alternates}}  <link rel="alternate" hreflang="{{lang}}" href="{{url}}">
+{{/each}}  <link rel="alternate" hreflang="x-default" href="{{xDefault}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AquaShield">
+  <meta property="og:title" content="{{page.title}}">
+  <meta property="og:description" content="{{page.description}}">
+  <meta property="og:url" content="{{page.url}}">
+  <meta property="og:image" content="{{site.url}}/assets/img/og-default.png">
+  <meta property="og:locale" content="{{meta.locale}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{page.title}}">
+  <meta name="twitter:description" content="{{page.description}}">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="{{base}}favicon.ico" sizes="48x48">
+  <link rel="icon" href="{{base}}favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="{{base}}favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="{{base}}apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="{{base}}assets/fonts/inter-latin.woff2" crossorigin>
+  <style>{{{inlineCss}}}</style>
+  <script type="application/ld+json">{{{jsonLd}}}</script>
+  <!-- Analytics slot. Cookieless only (Plausible or Umami). Off until agreed.
+  <script defer data-domain="aquashieldai.com" src="https://plausible.io/js/script.js"></script>
+  -->
+  <!-- LinkedIn Insight Tag slot. Consent-gated. Off by default. Enable only when retargeting ads start. -->
+</head>
+<body class="page-{{page.key}}">
+  <script>/* Start states before the first paint, see "Before the first paint" in script.js */(function(w,d){try{if(!("IntersectionObserver" in w)||w.matchMedia("(prefers-reduced-motion: reduce)").matches)return;var c=d.body.classList;c.add("has-reveal","pre-arm");w.setTimeout(function(){if(!w.aqsStarted){w.aqsLate=true;c.remove("has-reveal","pre-arm")}},3000)}catch(e){}})(window,document)</script>
+  <a class="skip-link" href="#main">{{common.skip}}</a>
+{{> header}}
+  <main id="main" tabindex="-1">
+{{{content}}}
+  </main>
+{{> footer}}
+  <script src="{{base}}script.js" defer></script>
+</body>
+</html>

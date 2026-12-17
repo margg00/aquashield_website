@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "langName": "English",
+    "locale": "en_US",
+    "htmlLang": "en"
+  },
+  "canonical": "AquaShield detects and localizes leaks in complex pipe networks using non-invasive sensors, proprietary hydraulic models and our own trained machine learning models.",
+  "tagline": "The smoke detector for your building's water system.",
+  "service": {
+    "name": "AquaShield leak detection and localization",
+    "type": "AI leak detection and localization for buildings",
+    "topics": [
+      "water leak detection",
+      "leak localization",
+      "non-invasive leak detection",
+      "clamp-on sensors for water pipes",
+      "water damage in buildings",
+      "digital twin of building plumbing",
+      "liquid cooling leak detection"
+    ]
+  },
+  "nav": {
+    "home": "Home",
+    "product": "What we do",
+    "realEstate": "Real estate",
+    "insurance": "Insurance",
+    "dataCenters": "Data centers",
+    "team": "Team",
+    "blog": "Blog",
+    "cta": "Book a call",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "sectors": "Sectors"
+  },
+  "cta": {
+    "label": "Book a 30-min discovery call",
+    "bandLabel": "Get in touch with one of our founders!",
+    "home": "Let's find your ideal solution together.",
+    "realEstate": "A setup tailored to your portfolio's operational needs.",
+    "insurance": "Let's work out how we can cut water claims together.",
+    "dataCenters": "Let's find the right setup for your cooling loop together.",
+    "fallback": "Or email",
+    "email": "founders@aquashieldai.com",
+    "titles": {
+      "home": "Catch the next leak early.",
+      "realEstate": "Get your first buildings monitored.",
+      "insurance": "Shorten loss duration and lower claim severity.",
+      "dataCenters": "Catch the next leak before the outage."
+    },
+    "closing": {
+      "home": "Thirty minutes with a founder, about your buildings.",
+      "realEstate": "Thirty minutes with a founder, about your portfolio.",
+      "insurance": "Thirty minutes with a founder, about your book of business.",
+      "dataCenters": "Thirty minutes with a founder, about your cooling loop."
+    }
+  },
+  "common": {
+    "skip": "Skip to content",
+    "sample": "Sample alert, anonymized",
+    "readMore": "Read",
+    "learnMore": "See how AquaShield works",
+    "toConfirm": "To confirm",
+    "backHome": "Back to home",
+    "load3d": "Load the 3D view",
+    "load3dNote": "Loads a 3D scene (about 600 KB).",
+    "by": "By",
+    "updated": "Updated",
+    "minutes": "min read",
+    "source": "Source",
+    "and": "and"
+  },
+  "footer": {
+    "about": "AquaShield detects and localizes leaks in complex pipe networks using non-invasive sensors, proprietary hydraulic models and our own trained machine learning models.",
+    "locations": [
+      {
+        "city": "San Francisco",
+        "address": ""
+      },
+      {
+        "city": "Zurich",
+        "address": "Technoparkstrasse 1, 8005 Zurich, Switzerland"
+      }
+    ],
+    "legal": "AquaShield AI Inc.",
+    "legalNote": "",
+    "imprint": "Imprint",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "linkedin": "LinkedIn",
+    "email": "founders@aquashieldai.com",
+    "rights": "All rights reserved."
+  },
+  "proofStrip": {
+    "title": "Proof",
+    "to": "to",
+    "items": [
+      {
+        "from": "$89k",
+        "to": "$2k",
+        "label": "Estimated cost per leak event",
+        "line": "when the leak is caught early"
+      },
+      {
+        "value": "Weeks earlier",
+        "label": "Leak detection",
+        "line": "than anyone notices it"
+      },
+      {
+        "value": "2 min",
+        "label": "Per sensor",
+        "line": "clamp-on install, no pipe cutting"
+      },
+      {
+        "value": "200+",
+        "label": "Sensors installed",
+        "line": "in Europe and the\u00a0US",
+        "count": true
+      }
+    ]
+  },
+  "alert": {
+    "label": "Sample alert, anonymized",
+    "building": "Building 14",
+    "riser": "Riser B",
+    "severityLabel": "Severity",
+    "severity": "High",
+    "line": "38 percent above the night baseline for 6 hours.",
+    "checkLabel": "Check first",
+    "check": "Riser B, floors 3 to 5. Shut-off valve on floor 3.",
+    "statusLabel": "Status",
+    "status": "Reviewed with the maintenance team",
+    "time": "Today, 07:10"
+  },
+  "building": {
+    "riser": "Riser B",
+    "floor": "floor 3",
+    "sensor": "Clamp-on sensor",
+    "listening": "Analyzing the live water data",
+    "located": "Leak located: riser B, floor 3",
+    "monitored": "Monitored building",
+    "portfolio": "Building with a leak"
+  },
+  "logos": {
+    "backed": "Backed by",
+    "yc": "Y Combinator",
+    "openai": "OpenAI",
+    "mit": "MIT",
+    "harvard": "Harvard",
+    "epfl": "EPFL",
+    "researchers": "Built by researchers from",
+    "rwth": "RWTH Aachen",
+    "tsinghua": "Tsinghua",
+    "nvidia": "NVIDIA"
+  },
+  "pages": {
+    "404": {
+      "title": "Page not found | AquaShield",
+      "description": "That page is not here."
+    },
+    "home": {
+      "title": "AquaShield: AI water leak detection for buildings",
+      "description": "AI water leak detection for large building portfolios. AquaShield detects and localizes leaks with clamp-on sensors, no pipe cutting, down to the riser."
+    },
+    "product": {
+      "title": "What we do: non-invasive water leak detection | AquaShield",
+      "description": "AquaShield monitors the water in every building of your portfolio and localizes leaks to the pipe section. Clamp-on sensors, no plumber, no pipe cutting."
+    },
+    "real-estate": {
+      "title": "Water leak detection for real estate portfolios | AquaShield",
+      "description": "AI water leak detection for commercial real estate portfolios. Clamp-on sensors and riser-level localization. Live in 25+ buildings in Europe and the US."
+    },
+    "insurance": {
+      "title": "Leak detection for property insurers | AquaShield",
+      "description": "Earlier leak detection shortens loss duration and lowers water damage claim severity. Live building data for risk scoring, built for property insurers."
+    },
+    "data-centers": {
+      "title": "Liquid cooling leak detection for data centers | AquaShield",
+      "description": "Leak detection for liquid-cooled data centers. Clamp-on flow sensing on every rack branch catches the cooling-loop leak before the outage."
+    },
+    "team": {
+      "title": "Team: researchers and engineers | AquaShield",
+      "description": "Meet the AquaShield team: robotics researchers and engineers building AI leak detection in Zurich. Join us."
+    },
+    "blog": {
+      "title": "Water leak detection blog | AquaShield",
+      "description": "Leak detection, water damage and building data, written by the AquaShield team. One post every two weeks."
+    },
+    "book-a-call": {
+      "title": "Book a 30-min discovery call | AquaShield",
+      "description": "Book a 30-minute call with the AquaShield founders. Let's find your ideal solution together. No commitment."
+    },
+    "imprint": {
+      "title": "Imprint | AquaShield",
+      "description": "Legal information for AquaShield AI Inc. and AquaShield AG, with company addresses and contact details."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Non-invasive water leak detection",
+      "h1": "Leak detection for large portfolios.",
+      "visualAlt": "A water pipe with a clamp-on sensor on the outside. The view pulls back to a glass building where riser B lights up at floor 3, then to a city block of monitored buildings.",
+      "sub": "Localize leaks before damage happens."
+    },
+    "problem": {
+      "eyebrow": "The problem",
+      "h2": "Water is the only building system <br>you cannot see.",
+      "stats": [
+        {
+          "value": "$89k",
+          "label": "Average commercial water claim",
+          "source": "Chubb, 2020",
+          "sourceUrl": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf",
+          "confirm": false
+        },
+        {
+          "value": "Up to 5",
+          "label": "Site visits to find one hidden leak, a wall opened each time. In a US study, household leaks lasted 29 days.",
+          "source": "29 days: Schultz et al., 2018",
+          "sourceUrl": "https://doi.org/10.1002/awwa.1124",
+          "confirm": false
+        },
+        {
+          "value": "+55%",
+          "label": "Rise in insurance cost per US apartment, 2021 to 2024",
+          "source": "NAA, National Apartment Association, 2021 to 2024",
+          "sourceUrl": "https://naahq.org/premium-pulse-national-multifamily-insurance-cost-acceleration",
+          "confirm": false
+        }
+      ],
+      "line": "Electricity, gas and HVAC have dashboards. With water, you only see the increase in the water bill, an angry call or a ceiling stain."
+    },
+    "how": {
+      "h2": "From pipe to alert in three steps.",
+      "steps": [
+        {
+          "name": "Clamp on",
+          "text": "Sensors clamp onto your pipes in strategic locations in two minutes, without a plumber or pipe cutting.",
+          "alt": "A sensor clamps onto the outside of a pipe."
+        },
+        {
+          "name": "Learn",
+          "text": "Our hydraulic models detect leaks and other anomalies in the live water data. The system adapts to your building's specific water usage.",
+          "alt": "A calm waveform moves inside a soft band: the building's normal rhythm."
+        },
+        {
+          "name": "Locate & Integrate",
+          "text": "Those are localized to the pipe section for efficient maintenance and repair. Alerts go directly to your integrated Building or Property Management System.",
+          "alt": "A glass model of a tower with its risers and sensors. One sensor turns red, the riser segment above it lights up, the floors around it are marked and a pin drops on it."
+        }
+      ]
+    },
+    "who": {
+      "h2": "Who AquaShield is for.",
+      "items": [
+        {
+          "name": "Real estate portfolios",
+          "text": "Every building monitored in your own platform.",
+          "key": "real-estate"
+        },
+        {
+          "name": "Insurers",
+          "text": "Lower claim severity and live risk data across insured buildings.",
+          "key": "insurance"
+        },
+        {
+          "name": "Data centers",
+          "text": "Sensing per rack for liquid cooling.",
+          "key": "data-centers"
+        }
+      ]
+    },
+    "portfolio": {
+      "h2": "Your whole portfolio, monitored from one place.",
+      "line": "Start with one site and add buildings as you go.",
+      "play": "Watch the video",
+      "videoTitle": "AquaShield video",
+      "videoAlt": "Not playing? Watch it on YouTube",
+      "building": "Building 14",
+      "detail": "Riser B · floors 9 to 11",
+      "alt": "A city block drawn in thin lines, dim at first. One building lights up with blue sensors on its risers, then more buildings follow in waves until the whole block is watched. At the end one riser in Building 14 turns red and an alert card names riser B, floors 9 to 11.",
+      "transcriptTitle": "Read the video transcript",
+      "transcriptNote": "",
+      "transcript": [
+        "You don't know this yet, but somewhere in one of your buildings, a water disaster is already forming. It starts small, a crack, a pinhole. Weeks pass, the damage compounds, and by the time it's visible, it's already a six-figure event.",
+        "AquaShield monitors in real time every pipe in every building. The moment something starts to fail, we know where it is, and maintenance is already on the way.",
+        "Test in 10 buildings, scale across thousands. Every asset class, every building type, one solution. Protect every building for a fraction of one major claim."
+      ],
+      "videoDesc": "AquaShield launch video: how a hidden leak grows into a six-figure water damage event, and how AquaShield monitors every building and tells maintenance where to go.",
+      "videoLink": "Watch the video on YouTube"
+    },
+    "proof": {
+      "line": "Research with MIT and EPFL facilities.",
+      "team": {
+        "h2": "Built by researchers and engineers.",
+        "line": "Robotics and machine learning people from MIT, Harvard, EPFL, RWTH Aachen and Tsinghua, building in Zurich.",
+        "link": "Meet the team"
+      }
+    },
+    "final": {
+      "h2": "Get your first buildings monitored.",
+      "line": "Thirty minutes with a founder about where water worries you today."
+    },
+    "video": {
+      "h2": "See it in two minutes",
+      "label": "AquaShield launch video"
+    }
+  },
+  "product": {
+    "h1": "We detect your leaks.",
+    "lead": "We monitor the water in every building of your portfolio. When we detect a leak, your team receives a clear location for the repair.",
+    "hero": {
+      "visual": {
+        "sensor": "Clamp-on sensor",
+        "live": "Live data",
+        "baseline": "Normal range",
+        "twin": "Digital twin",
+        "alert": "Alert: riser B",
+        "legendOk": "Normal",
+        "legendAlert": "Deviation",
+        "alt": "Diagram: a clamp-on sensor on a pipe sends readings into a live chart with its learned baseline, a deviation is placed on the building's digital twin and raised as an alert.",
+        "steps": [
+          "Install",
+          "Detect",
+          "Localize"
+        ]
+      }
+    },
+    "install": {
+      "h2": "Installed in minutes, with no disruption.",
+      "text": "Sensors clamp onto your pipes in two minutes each, without a plumber or pipe cutting. The water stays on, and your own team can roll them out across the portfolio.",
+      "visualAlt": "Diagram: clamp-on sensors on a riser and on a branch.",
+      "labels": {
+        "riser": "Riser",
+        "ultrasonic": "Clamp-on sensor",
+        "supply": "Branch"
+      }
+    },
+    "data": {
+      "h2": "Every building monitored, around the clock.",
+      "text": "We watch the water in each building and learn what normal looks like there. You see your whole portfolio in one view.",
+      "chart": {
+        "baseline": "Normal range",
+        "actual": "Live data"
+      }
+    },
+    "ml": {
+      "h2": "Live water data",
+      "visualAlt": "Six buildings, each with its normal range and its live water data. One leaves its normal range and is flagged.",
+      "tile": "Building"
+    },
+    "twin": {
+      "h2": "The digital twin",
+      "text": "The digital twin: a model of the building's plumbing that turns a deviation into a place to look."
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does the install interrupt the water supply?",
+        "a": "No. Sensors clamp onto the outside of the pipe and the water stays on."
+      },
+      {
+        "q": "How long does a rollout take?",
+        "a": "A building is live in a day. Each sensor clamps on in two minutes with no shutdown, and your own team can install them, so many buildings go live in parallel."
+      },
+      {
+        "q": "Who sees the data?",
+        "a": "You and the people you name. We do not sell data, see the privacy policy."
+      },
+      {
+        "q": "Does it work with the systems we already use?",
+        "a": "Yes. AquaShield integrates with the Building or Property Management System you already use, for example RealPage. Alerts go directly into it."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "Priced per building and measuring point, a fraction of one claim. We quote from your plumbing plan.",
+        "bookLink": "Book a call for a quote."
+      }
+    ],
+    "twinModel": {
+      "h2": "A clear location for every leak.",
+      "caption": "When a leak starts, we localize it to the pipe section. Your team knows where to repair the same day, instead of searching for weeks or months.",
+      "alt": "3D drawing of a glass tower with its risers, the branches on every floor and clamp-on sensors on the risers. One riser segment and the floors around it are marked red."
+    },
+    "integrate": {
+      "h2": "Alerts in the tools you already use.",
+      "text": "Alerts go directly into your Building or Property Management System. Each one names the building and the pipe section, so your team can act right away."
+    }
+  },
+  "realEstate": {
+    "eyebrow": "Water leak detection for real estate",
+    "h1": "Detect leaks before damage happens.",
+    "lead": "For portfolios of all sizes, with in-house maintenance.",
+    "visual": {
+      "alt": "Six buildings of a portfolio, each watched by a riser sensor. One building shows a deviation on riser B and an alert names the floors to look at.",
+      "legendOk": "Watched",
+      "legendAlert": "Alert"
+    },
+    "story": {
+      "h2": "Most leaks are found by a tenant or months later in the water bill.",
+      "text": "Usually days or weeks after the leak started. AquaShield watches every riser and sends your team an alert like this one."
+    },
+    "anchor": {
+      "h2": "One claim pays for the monitoring.",
+      "items": [
+        {
+          "value": "$89k",
+          "label": "Average commercial water claim",
+          "source": "Chubb, 2020",
+          "sourceUrl": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/business-insurance/preventing-water-damage/documents/pdf/water-damage-external-v12.pdf"
+        },
+        {
+          "value": "+55%",
+          "label": "Rise in insurance cost per US apartment, 2021 to 2024",
+          "source": "NAA, National Apartment Association, 2021 to 2024",
+          "sourceUrl": "https://naahq.org/premium-pulse-national-multifamily-insurance-cost-acceleration"
+        }
+      ],
+      "confirm": ""
+    },
+    "path": {
+      "h2": "From plan to first alert.",
+      "steps": [
+        {
+          "name": "Map",
+          "text": "Send us the plumbing plan. We place the sensors and build the twin."
+        },
+        {
+          "name": "Install",
+          "text": "Two minutes per sensor while the water stays on."
+        },
+        {
+          "name": "Learn",
+          "text": "The model learns the building's normal pattern."
+        },
+        {
+          "name": "Detect",
+          "text": "Alerts are ranked by severity and name the riser."
+        }
+      ]
+    },
+    "faqTitle": "Questions from portfolio teams",
+    "faq": [
+      {
+        "q": "We have smart water meters. Is this the same?",
+        "a": "No. Meters count use per unit, while AquaShield learns what is normal at the riser and catches leaks no single meter sees."
+      },
+      {
+        "q": "Do we need to open walls?",
+        "a": "No. Sensors clamp onto accessible pipe in risers and basements."
+      },
+      {
+        "q": "What does our maintenance team have to do?",
+        "a": "Clamp on the sensors, or let us do it. Then act on the alerts, each one names a riser and the floors."
+      },
+      {
+        "q": "How many buildings to start?",
+        "a": "One. Roll out when you have seen it work."
+      },
+      {
+        "q": "How long does installation take?",
+        "a": "About two minutes per sensor, without a plumber or pipe cutting. The water stays on."
+      },
+      {
+        "q": "Can we install in occupied buildings?",
+        "a": "Yes. Sensors go on without shutting off the water."
+      },
+      {
+        "q": "Does it work with the systems we already use?",
+        "a": "Yes. AquaShield integrates with the Building or Property Management System you already use, for example RealPage. Alerts go directly into it."
+      }
+    ],
+    "live": "Live in 25+ buildings in Europe and the US. Research with MIT and EPFL facilities."
+  },
+  "insurance": {
+    "eyebrow": "Water leak detection for insurers",
+    "h1": "Shorter loss duration. Lower claim severity.",
+    "lead": "For property underwriters and claims teams who want fewer losses and better risk data.",
+    "story": {
+      "h2": "Severity is driven by time.",
+      "lead": "A hidden leak runs until someone notices, and every extra day adds secondary damage.",
+      "timeline": {
+        "alt": "Timeline. Without monitoring, a hidden leak runs for weeks. It reaches the subfloor, the drywall, the floor below and business interruption before anyone discovers it. With AquaShield, a deviation is flagged early, the leak is fixed and the rest of the loss is avoided.",
+        "ticks": [
+          "Leak starts",
+          "Days",
+          "Weeks"
+        ],
+        "without": "Without monitoring",
+        "with": "With AquaShield",
+        "flagged": "Deviation flagged",
+        "located": "Leak fixed",
+        "avoided": "Loss avoided"
+      },
+      "levers": [
+        {
+          "name": "Lever 1: shorter loss duration",
+          "text": "Fewer days of water mean less secondary damage and a smaller claim."
+        },
+        {
+          "name": "Lever 2: a live risk signal",
+          "text": "Water data per riser gives underwriting a signal it does not have today."
+        }
+      ]
+    },
+    "book": {
+      "h2": "Start with one book of business.",
+      "steps": [
+        {
+          "name": "Pick the book",
+          "text": "We select the buildings with you."
+        },
+        {
+          "name": "Pick the model",
+          "text": "We agree on what you need."
+        },
+        {
+          "name": "Go live",
+          "text": "Sensors go on and alerts reach your claims team."
+        }
+      ],
+      "line": "Live with owners in Europe and the US today.",
+      "visual": {
+        "alt": "A book of business shown as 40 buildings. A block of 12 is selected and the buildings are monitored one after another. One of them shows a leak, which is caught early.",
+        "book": "One book of business",
+        "selected": "Selected buildings",
+        "legendMonitored": "Monitored",
+        "legendCaught": "Leak caught early"
+      }
+    },
+    "visual": {
+      "title": "Claim severity over loss duration",
+      "axis": "Days the leak runs",
+      "severity": "Severity",
+      "detected": "Detected by AquaShield",
+      "discovered": "Discovered weeks later",
+      "milestones": [
+        "Subfloor",
+        "Drywall",
+        "Floor below",
+        "Business interruption"
+      ],
+      "alt": "Chart: claim severity rises steeply the longer a leak runs. A leak detected early stops at a low severity. One discovered weeks later has reached subfloor, drywall, the floor below and business interruption.",
+      "legendGood": "Detected early",
+      "legendBad": "Discovered late"
+    }
+  },
+  "dataCenters": {
+    "eyebrow": "Leak detection for liquid cooling",
+    "h1": "Detect the leak before the outage happens.",
+    "lead": "For operations leads running liquid cooling, where the real cost is the outage.",
+    "visual": {
+      "alt": "Diagram: a row of liquid-cooled racks on one cooling loop, a clamp-on flow sensor on every rack branch, one branch showing a flow deviation.",
+      "supply": "Supply",
+      "returnLine": "Return",
+      "deviation": "Flow deviation, rack 3",
+      "sensor": "Flow sensing per rack"
+    },
+    "story": {
+      "h2": "Floor leak cables tell you after the fact.",
+      "lead": "A leak cable fires once water reaches the floor and a rack has already lost cooling. AquaShield watches the loop itself.",
+      "cable": {
+        "title": "Leak cable",
+        "tag": "After the fact",
+        "steps": [
+          "A leak starts in the loop.",
+          "Coolant travels unseen.",
+          "Water reaches the floor. The cable fires.",
+          "The rack has already lost cooling."
+        ]
+      },
+      "aqua": {
+        "title": "AquaShield",
+        "tag": "In the loop",
+        "steps": [
+          "A leak starts in the loop.",
+          "Flow on one branch stops matching its neighbors.",
+          "The alert names the rack and the branch.",
+          "You act before the rack loses cooling."
+        ]
+      }
+    },
+    "how": {
+      "h2": "How it works on a cooling loop.",
+      "steps": [
+        {
+          "name": "Clamp on",
+          "text": "Sensors clamp onto every rack branch while the loop keeps running."
+        },
+        {
+          "name": "Learn the loop",
+          "text": "The model learns how each branch flows, alone and next to its neighbors."
+        },
+        {
+          "name": "Flag the branch",
+          "text": "When one branch drifts, the alert names its rack."
+        }
+      ],
+      "visual": {
+        "learned": "Learned normal, four branches"
+      }
+    },
+    "status": {
+      "h2": "From residential risers to liquid cooling.",
+      "text": "The sensors and models that watch residential risers today go onto your cooling loop. First sites in Switzerland.",
+      "live": "Live in 25+ buildings in Europe and the US.",
+      "visual": {
+        "alt": "Diagram: a residential building with flow sensors on its risers and a rack row on a cooling loop, both feeding one model.",
+        "residential": "Residential risers",
+        "loop": "Cooling loop",
+        "model": "One model"
+      }
+    }
+  },
+  "team": {
+    "eyebrow": "Team",
+    "h1": "Researchers and engineers building deep tech for water.",
+    "lead": "We bring robotics and machine learning research to the most undermonitored system in every building, from Zurich.",
+    "join": {
+      "title": "Join us",
+      "line": "We're always looking for talented engineers and builders. Want to join our team?",
+      "button": "Contact us here"
+    },
+    "story": {
+      "h2": "How we got here",
+      "chapters": [
+        {
+          "place": "Cambridge, Massachusetts",
+          "title": "Started at MIT",
+          "text": "AquaShield starts at MIT, out of robotics research and work with MIT Facilities. Paul and Marguerite clamp the first sensors onto pipes in a campus building.",
+          "alt": "Paul Beckers and Marguerite Benoist in front of the Great Dome at MIT."
+        },
+        {
+          "place": "San Francisco",
+          "title": "Y Combinator",
+          "text": "Y Combinator is the startup program behind Airbnb, Stripe and Dropbox, and it accepts only a small share of the companies that apply. Spring 2026, months of building at full speed among people doing the same. That pace never left us, and part of us still lives in San Francisco.",
+          "alt": "Marguerite Benoist and Paul Beckers behind the Y Combinator sign in San Francisco."
+        },
+        {
+          "place": "Zurich",
+          "title": "The team",
+          "text": "Today we build from Zurich, one of Europe's strongest hubs for robotics and machine learning. Our models get sharper with every building, and the team grows with people who want to build them.",
+          "alt": "The AquaShield team around a table of laptops in the Zurich office."
+        }
+      ]
+    },
+    "spirit": {
+      "h2": "How we work",
+      "items": [
+        {
+          "name": "Driven",
+          "text": "We move faster and work harder than most teams, and we do it on purpose."
+        },
+        {
+          "name": "Think big, ship fast",
+          "text": "US mentality in a European team. We decide quickly and deliver for practical use."
+        },
+        {
+          "name": "Loyal",
+          "text": "We back each other, most of all when it gets hard."
+        },
+        {
+          "name": "Smart and efficient",
+          "text": "The best idea wins, whoever it comes from, and then we take the shortest path to it."
+        },
+        {
+          "name": "Open and transparent",
+          "text": "We raise problems early and give each other direct feedback, in both directions."
+        },
+        {
+          "name": "Out of the lab",
+          "text": "We go into the field early, side by side with the people who use our product."
+        }
+      ]
+    },
+    "work": {
+      "h2": "What you would work on",
+      "items": [
+        {
+          "name": "Hardware in the field",
+          "text": "Sensors and firmware that survive real plant rooms."
+        },
+        {
+          "name": "Machine learning on physical signals",
+          "text": "Models that learn each building's normal pattern."
+        },
+        {
+          "name": "Digital twins of real buildings",
+          "text": "A live model of the plumbing that turns a deviation into a place to look."
+        }
+      ],
+      "line": "You own your work from the first commit to live data from a real building."
+    },
+    "peopleTitle": "The team",
+    "people": [
+      {
+        "id": "paul-beckers",
+        "name": "Paul Beckers",
+        "role": "Co-Founder & CEO",
+        "alumni": [
+          "MIT",
+          "RWTH Aachen",
+          "Tsinghua"
+        ],
+        "line": "Robotics researcher. Built digital twins for robotic arms at MIT and a robotic glove for BMW assembly workers."
+      },
+      {
+        "id": "marguerite-benoist",
+        "name": "Marguerite Benoist",
+        "role": "Co-Founder & CTO",
+        "alumni": [
+          "EPFL",
+          "Harvard"
+        ],
+        "line": "Robotics and machine learning. Built anomaly detection for drones and an autonomous Mars rover from scratch."
+      },
+      {
+        "id": "tim-baumeister",
+        "name": "Tim Baumeister",
+        "role": "Founding Engineer, Head of Hardware and Operations",
+        "alumni": [
+          "RWTH Aachen",
+          "Tsinghua"
+        ],
+        "line": "Runs hardware and installs every site we go live in."
+      },
+      {
+        "id": "neil-cecchi",
+        "name": "Neil Cecchi",
+        "role": "Founding Engineer, Head of IoT",
+        "alumni": [
+          "EPFL"
+        ],
+        "line": "Owns the sensor network, from the pipe to the cloud."
+      },
+      {
+        "id": "rithvik-golthi",
+        "name": "Rithvik Golthi",
+        "role": "Founding Software Engineer",
+        "alumni": [
+          "University of Texas"
+        ],
+        "line": "Builds AquaShield’s software end to end, from sensor data and cloud systems to AI-powered insights and alerts."
+      }
+    ],
+    "intern": {
+      "name": "Our interns",
+      "role": "This could be you",
+      "line": "Interns own real work from the first week, in hardware, software and sales.",
+      "apply": "Apply now",
+      "subject": "Internship%20application"
+    },
+    "advisorsTitle": "Advisors",
+    "advisors": [],
+    "backing": {
+      "line": "Research collaboration with EPFL. Developed with MIT Facilities."
+    },
+    "final": {
+      "h2": "Build it with us.",
+      "line": "Write to us if you want your work running in real buildings.",
+      "button": "Introduce yourself"
+    },
+    "mapLink": "Open in Google Maps",
+    "mapShow": "Show map",
+    "mapNote": "Loads Google Maps",
+    "mapTitle": "Map of our office in",
+    "offices": [
+      {
+        "city": "Zurich",
+        "line": "Technoparkstrasse 1, 8005 Zurich, Switzerland",
+        "map": "https://www.google.com/maps/search/?api=1&query=Technoparkstrasse+1+8005+Zurich",
+        "embed": "https://maps.google.com/maps?q=Technoparkstrasse+1+8005+Zurich&z=15&output=embed"
+      }
+    ],
+    "field": {
+      "h2": "From the lab and the field"
+    }
+  },
+  "blog": {
+    "h1": "Blog",
+    "lead": "Notes on finding leaks early, from the people building AquaShield. One post every two weeks.",
+    "empty": "The first post is being written.",
+    "segments": {
+      "real-estate": "Real estate",
+      "insurance": "Insurance",
+      "data-centers": "Data centers"
+    },
+    "faqTitle": "Questions",
+    "definitionLabel": "Definition",
+    "allPosts": "All posts",
+    "crumbsLabel": "Breadcrumb",
+    "relatedTitle": "Related articles",
+    "readMoreTitle": "Read more"
+  },
+  "book": {
+    "h1": "Book a 30-min discovery call",
+    "lead": "Tell us where water worries you today.",
+    "outcomesIntro": "You leave with",
+    "outcomes": [
+      "A live look at how AquaShield works",
+      "Where it fits in your buildings or your book",
+      "A clear next step"
+    ],
+    "pick": "Pick a time",
+    "pickFail": "The calendar did not load.",
+    "pickOpen": "Open the booking page in a new tab",
+    "or": "Or send us a few lines and we get back to you within 24h.",
+    "privacyNote": "The calendar is provided by Calendly and the form by Formspree. How we handle your details:",
+    "privacyLink": "Privacy policy",
+    "form": {
+      "name": "Name",
+      "email": "Work email",
+      "company": "Company",
+      "size": "Portfolio or book size",
+      "type": "Building type",
+      "country": "Country",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending",
+      "success": "Thanks. We reply within two working days.",
+      "error": "Something went wrong. Email founders@aquashieldai.com and we will sort it out.",
+      "invalid": "Please fill in your name and a work email."
+    },
+    "confirm": "",
+    "founders": {
+      "line": "You'll talk to Paul, Marguerite or Tim for half an hour about what you need and how we can help you.",
+      "paulAlt": "Paul Beckers, co-founder and CEO",
+      "margueriteAlt": "Marguerite Benoist, co-founder and CTO",
+      "timAlt": "Tim Baumeister, Founding Engineer and Head of Hardware and Operations"
+    }
+  },
+  "imprint": {
+    "h1": "Imprint",
+    "blocks": [
+      {
+        "title": "AquaShield AI Inc.",
+        "lines": [
+          "A Delaware corporation, USA",
+          "500 Sansome Street, San Francisco, CA 94111, United States",
+          "Represented by: Paul Beckers, Marguerite Benoist"
+        ]
+      },
+      {
+        "title": "AquaShield AG",
+        "lines": [
+          "Technoparkstrasse 1",
+          "8005 Zurich, Switzerland",
+          "Represented by: Paul Beckers",
+          "Commercial Register of the Canton of Zurich, UID CHE-388.780.232"
+        ]
+      },
+      {
+        "title": "Contact",
+        "lines": [
+          "founders@aquashieldai.com",
+          "Phone: +41 76 689 70 43"
+        ]
+      }
+    ],
+    "privacyLink": "Privacy policy",
+    "lawyer": ""
+  },
+  "notFound": {
+    "h1": "That page is not here.",
+    "line": "The link may be old. Try the home page, or email founders@aquashieldai.com."
+  },
+  "snapshot": {
+    "h2": "The risk in numbers.",
+    "items": [
+      {
+        "value": "70%",
+        "label": "of US apartment firms filed a water damage claim in a single year, making it their top claim",
+        "source": "NMHC survey of 160 apartment firms, 2023",
+        "sourceUrl": "https://www.multifamilydive.com/news/top-reasons-for-multifamily-property-claims/686724/",
+        "feature": true
+      },
+      {
+        "value": "61%",
+        "label": "of apartment firms raised their deductibles to keep cover affordable",
+        "source": "NMHC survey, 2023",
+        "sourceUrl": "https://naahq.org/joint-testimony-subcommittee-housing-insurance-advance-hearing-factors-influencing-high-cost"
+      },
+      {
+        "value": "$250k",
+        "label": "is the highest deductible per occurrence that lenders allow, so one leak can stay fully with the owner",
+        "source": "Fannie Mae Multifamily Guide",
+        "sourceUrl": "https://mfguide.fanniemae.com/node/4226"
+      },
+      {
+        "value": "29 days",
+        "label": "average length of a household leak in a US study",
+        "source": "Schultz et al., 2018",
+        "sourceUrl": "https://doi.org/10.1002/awwa.1124"
+      }
+    ],
+    "note": "Survey figures come from the NMHC survey of 160 US apartment firms, published in 2023."
+  },
+  "buildingTypes": {
+    "h2": "One system for every building type.",
+    "line": "The sensors clamp onto the pipes you already have. No pipe cutting, the water stays on.",
+    "items": [
+      {
+        "name": "Commercial",
+        "text": "Offices and retail, where one leak reaches several floors."
+      },
+      {
+        "name": "Hotels",
+        "text": "Guest floors where one leak takes several rooms out of service."
+      },
+      {
+        "name": "Hospitals",
+        "text": "Wards and operating rooms that have to stay open."
+      },
+      {
+        "name": "Logistics",
+        "text": "Large halls where a leak runs unseen above stored goods."
+      },
+      {
+        "name": "Manufacturing",
+        "text": "Plants where a leak stops the production line."
+      },
+      {
+        "name": "Data centers",
+        "text": "Liquid cooling loops, monitored per rack."
+      },
+      {
+        "name": "Pharmaceuticals",
+        "text": "Clean rooms and labs where water damage halts a batch."
+      },
+      {
+        "name": "Residential",
+        "text": "Apartment buildings with many homes on shared risers."
+      }
+    ]
+  }
+}

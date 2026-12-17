@@ -1,387 +1,106 @@
 # AquaShield Website Editing Guide
 
-This guide is for a non-technical maintainer who wants to update the website without digging through the whole codebase.
+For a non-technical maintainer. One rule above all: **change the source, then run the build, then commit both.**
 
-## Where Things Live
+```bash
+node build.js
+```
 
-Main page files:
+If you only want to change words, you never leave the `locales/` folder.
 
-- [index.html](index.html)
-  All main website text and section structure.
-- [styles.css](styles.css)
-  Spacing, layout, responsiveness, and section styling.
-- [theme.css](theme.css)
-  Colors, typography, and shared design tokens.
-- [script.js](script.js)
-  Contact form behavior, smooth scrolling, and reveal effects.
+## Change words on any page
 
-Asset folders:
+1. Open `locales/en.json` (English) or `locales/de.json` (German).
+2. Find the text. The file is grouped by page: `home`, `product`, `realEstate`, `insurance`, `dataCenters`, `team`, `blog`, `book`, `imprint`. Shared text is under `nav`, `cta`, `footer`, `counter`, `alert`, `building` (the labels inside the hero animation) and `logos`.
+3. Change the text between the quotes. Keep the quotes. Keep the key on the left unchanged.
+4. Run `node build.js`. Open the page. Commit.
 
-- [logos](logos)
-  All logo files used on the site.
-- [animations](animations)
-  Standalone animated scenes embedded into the page.
+Change the same text in both files, or the languages drift apart.
 
-If you only want to change words, stay in `index.html`.
-
-## Before You Edit
-
-1. Change one section at a time.
-2. Refresh the page after every change.
-3. If mobile looks wrong, the fix is usually in `styles.css`.
-4. Only edit files in `animations/` if the problem is inside the animation itself.
-
-## Website Order
-
-1. Header
-2. Hero
-3. Logo band
-4. Solution section, top row
-5. Solution section, bottom row
-6. Pilot and contact section
-7. Footer
-
-## 1. Header
-
-Files:
-
-- [index.html](index.html)
-- [styles.css](styles.css)
-- [new_logo.svg](logos/new_logo.svg)
-
-What you can change:
-
-- the top-left AquaShield logo, which is rendered through the `.brand` background image
-- the `Get in touch` button text
-
-Where to edit:
-
-- in `index.html`, inside `<header class="site-header"...>`
-- in `styles.css`, inside `.brand`, for the current logo file, crop, and size
-
-If the header height or spacing feels wrong:
-
-- edit `.nav-shell`
-- edit `.brand`
-- edit `.nav-cta`
-
-Note: the header backdrop blur is on `.site-header::before`, not the header itself. This avoids browser rendering bugs.
+Marking something as unconfirmed: write `[TO CONFIRM: what and who]` inside the text. It shows as an amber chip on the page until you remove it.
 
 Prompt for AI:
 
 ```text
-Update the header section of my AquaShield website only. The files are index.html and styles.css. Keep the rest of the page unchanged. I want you to [describe the header change], and if the logo changes, use files from the logos folder.
+Change the wording on the AquaShield website. The text lives in locales/en.json and de.json. Change [describe the text] to [new text] in both languages, run node build.js, and show me the result at 390px and 1440px.
 ```
 
-## 2. Hero
+## Change the numbers under the hero and in "The risk in numbers"
 
-Files:
+The four figures under the hero are in the locale files under `proofStrip`. The four tiles of "The risk in numbers" (Real estate and Insurance pages) are under `snapshot`. Every tile needs a source. Only use figures listed in `CLAIMS.md`, and add new ones there first.
 
-- [index.html](index.html)
-- [styles.css](styles.css)
-- [house_anomaly.html](animations/house_anomaly.html) (embedded with `?hero=1`)
-- [Y_Combinator_logo.svg](logos/Y_Combinator_logo.svg)
+## Add or change a blog post
 
-What you can change:
+1. Copy an existing file in `content/blog/en/` and rename it. The file name becomes the URL.
+2. Fill the front matter at the top: `id` (same across languages for the same post), `slug`, `title`, `description`, `date`, `author`, `authorId` (one of `paul-beckers`, `marguerite-benoist`, `tim-baumeister`), `segment` and `segmentLabel`, `answer` (the direct answer, under 60 words), the sourced statistic (`statValue`, `statLabel`, `statSource`, `statDate`), `definition`, and up to five FAQ pairs (`faq1q`, `faq1a`, ...). Use the real day of writing for `date`, and set `updated` whenever the text changes. `order` is optional: posts of the same day are listed by it, lowest first.
+   Optional: `metaTitle` (at most 60 characters) and `metaDescription` (70 to 160 characters) are shown in search results and link previews when the headline or the description is too long. The page itself keeps showing `title` and `description`.
+3. Write the body in Markdown: `##` headings, paragraphs, lists, links.
+4. For German, add the same post under `content/blog/de/` with the same `id`.
+5. Run `node build.js`.
 
-- eyebrow text
-- main title
-- tagline ("The smoke detector for your building's water system")
-- subtitle
-- main CTA text
-- `Backed by Y Combinator` line
+## Change a picture
 
-Where to edit:
+Web-sized pictures live in `assets/img/`. Replace a file with one of the same name and size (the photos are 1200px wide WebP with 600px and 900px variants), then run the build. Where each picture is used:
 
-- in `index.html`, inside `<section class="hero"...>`
+| File | Used on |
+| --- | --- |
+| `team.webp` | Team page. |
+| `twin-ui.webp` | Product, machine learning section (real dashboard view). |
+| `logo-wordmark.webp` | Header and footer. |
+| `og-default.png` | Link previews on LinkedIn and chat apps. |
 
-If you want to change the animation itself:
+Team photos live in `assets/img/team/people/`. Save a square WebP (240 by 240, under 20 KB) named after the person's `id` in the locale file, for example `paul-beckers.webp`, then run the build: the photo replaces that person's initials, and anyone without a photo keeps the initials.
+| `clamp-on-sensor.webp`, `pipe-network.webp`, `assets/video/twin.*` | Kept in the repo, not on any page right now. |
 
-- edit [house_anomaly.html](animations/house_anomaly.html)
+Drawn visuals (sharp at any size, animated, every label from the locale file) live in code, not in image files:
 
-If you want to resize or reposition the animation on the page:
+| Visual | File | Used on |
+| --- | --- | --- |
+| Hero building, the 18-second story loop | `src/hero.js` | Home hero. Same drawing in a still "twin" variant on Product (localization) and Team. |
+| The clamp-on sensor (one look everywhere) | `src/sensor-kit.js` | Used by the Product drawings below and drawn the same way in Home step 1 (`src/visuals/home.js`). |
+| Clamp-on sensors on a riser and its supply line | `src/visuals.js`, `installSvg` | Product install, Team. |
+| Sensor close-up | `src/visuals.js`, `sensorSvg` | Product, "The sensor". |
+| Rack row on a cooling loop | `src/visuals.js`, `rackSvg` | Data centers. |
+| Baseline and deviation charts | inline in `src/pages/home.html` and `product.html` | Home steps 2 and 3, Product data section. |
 
-- edit `.hero-visual`
-- edit `.blob-shell`
-- edit the hero mobile rules near `@media (max-width: 520px)` in [styles.css](styles.css)
+To change a label inside a drawing, edit the `building`, `product.install.labels`, `product.sensors.visual` or `dataCenters.visual` block in the locale files.
 
-Prompt for AI:
+## Add the launch video
 
-```text
-Update only the hero section of my AquaShield website. The main files are index.html and styles.css, and the embedded animation is animations/house_anomaly.html (loaded with ?hero=1). Keep the rest of the page unchanged. I want you to [describe the hero copy or layout change]. If the request is mobile-specific, make the fix in styles.css rather than changing the animation camera unless that is absolutely necessary.
-```
+Save the video as `assets/video/launch.mp4` and a still frame as `assets/video/launch-poster.webp` (16:9, about 1600 by 900, under 200 KB), then run the build. The home page then shows a section "See it in two minutes" right under the row of four figures, with a player that loads nothing until the visitor presses play. Without `launch.mp4` the section is simply not on the page. The heading is `home.video.h2` in the locale files.
 
-## 3. Logo Band
+## Add photos from the lab and the field
 
-Files:
+Save each photo as a WebP in `assets/img/field/`, named with a number and a short caption, for example `01-test-bench.webp` or `02-riser-in-basement.webp` (about 1200px wide, under 200 KB), then run the build. They appear in that number order in a section "From the lab and the field" on the Team page, above the people cards, and the caption is made from the file name ("Riser in basement"). The caption is the same in both languages. With no photos in the folder the section is not on the page.
 
-- [index.html](index.html)
-- [styles.css](styles.css)
-- [MIT_logo.svg](logos/MIT_logo.svg)
-- [EPGL_logo.svg](logos/EPGL_logo.svg)
-- [Y_Combinator_logo_cutout.svg](logos/Y_Combinator_logo_cutout.svg)
+## Search engines and AI assistants
 
-What you can change:
+Page titles and descriptions are in the locale files under `pages`. The plan behind them (who we want to reach, which keywords belong to which page) is in `SEO.md`.
 
-- the text above the logos
-- logo order
-- which logos are shown
-- logo sizes
+`llms.txt` is the summary that AI assistants read. Edit `src/llms.txt`, never the `llms.txt` in the main folder. The build adds the list of blog posts and writes the final file.
 
-Where to edit:
+## Change colours or type
 
-- in `index.html`, inside `<section class="proof-strip"...>`
+`theme.css` holds the tokens (`--accent`, `--bg-primary`, text colours, radii). `styles.css` holds the components. Both are inlined into every page by the build, so run `node build.js` after any change.
 
-If a logo size feels off:
+## Styles and drawings for one page
 
-- edit `.proof-logos img`
-- edit `.proof-logo-mit img`
-- edit `.proof-logo-yc img`
+Styles for a single page go in `src/css/<page>.css`. Drawings for a single page go in `src/visuals/<page>.js`. One file per page means two people never edit the same file. The build picks them up on its own. Run `node build.js` after any change.
 
-If the logos break on mobile:
+## Change the layout of a page
 
-- start in the `@media (max-width: 520px)` block in [styles.css](styles.css)
+Templates are in `src/pages/`, one per page. Shared pieces in `src/partials/`. The page shell in `src/layout.html`. Templates use `{{key}}` for a string from the locale file, `{{> name}}` for a partial, `{{#each list}} ... {{/each}}` for a list.
 
-Note: the YC logo in the proof strip has `filter: none` to avoid Safari blur issues. Do not add CSS filters to the YC logo.
+## Check before showing anyone
 
-Prompt for AI:
+Look at the page at phone width (390px) and laptop width (1440px). No sideways scrolling, no cut-off headlines, every To-confirm chip is one you expect.
 
-```text
-Update only the social proof logo band on my AquaShield website. The files are index.html and styles.css, and the logo assets are in the logos folder. Keep all other sections unchanged. I want you to [describe the logo/text/order/mobile change].
-```
+## Where things do not live
 
-## 4. Solution Section, Top Row
+- Legal text: `privacy-policy.html` and `terms.html` are not touched by the build. Marguerite owns them.
+- The contact form posts to Formspree, the booking button opens Calendly. Both links are in `src/pages/book-a-call.html`. Change them only when Felix confirms the founders' link.
+- Analytics: a commented slot in `src/layout.html`. Off until agreed.
 
-This is the row with the pipe animation on the left and "Full visibility. Zero disruption." on the right.
+## Privacy policy and terms
 
-Files:
-
-- [index.html](index.html)
-- [styles.css](styles.css)
-- [pipe_network.html](animations/pipe_network.html)
-
-What you can change:
-
-- kicker text
-- title
-- paragraph
-- page-level sizing of the embedded animation
-
-Where to edit:
-
-- in `index.html`, inside `<div class="solution-top"...>`
-
-If you want to change the animation scene itself:
-
-- edit [pipe_network.html](animations/pipe_network.html)
-
-If you only want the embed bigger or smaller on the page:
-
-- edit `.solution-panel-embed`
-- edit `.pipe-network-frame`
-
-Note: the animation auto-rotates and has zoom/rotate/pan disabled so it does not interfere with page scrolling.
-
-Prompt for AI:
-
-```text
-Update only the top row of the solution section on my AquaShield website. The files are index.html and styles.css, and the embedded animation is animations/pipe_network.html. Keep the rest of the page unchanged. I want you to [describe the copy, layout, or sizing change]. If this is a mobile issue, prefer fixing the page layout in styles.css before changing the animation file.
-```
-
-## 5. Solution Section, Bottom Row
-
-This is the row with "Catch leaks before they turn catastrophic" and the house/dashboard animation.
-
-Files:
-
-- [index.html](index.html)
-- [styles.css](styles.css)
-- [house_anomaly.html](animations/house_anomaly.html)
-
-What you can change:
-
-- kicker text
-- title
-- paragraph
-- embed size on the page
-- chart content inside the embedded animation
-
-Where to edit:
-
-- in `index.html`, inside `<div class="solution-bottom"...>`
-
-Important:
-
-- the chart labels, plot lines, anomaly button, and building overlay all live inside [house_anomaly.html](animations/house_anomaly.html)
-- the page shell around that embed lives in [styles.css](styles.css)
-- the animation auto-rotates and has zoom/rotate/pan disabled
-
-Prompt for AI:
-
-```text
-Update only the bottom row of the solution section on my AquaShield website. The files are index.html and styles.css, and the embedded animation is animations/house_anomaly.html. Keep the rest of the page unchanged. I want you to [describe the text, layout, or chart change]. If the issue is only that the embed sits wrong on the page, fix styles.css. If the issue is inside the chart or scene, edit house_anomaly.html.
-```
-
-## 6. Pilot And Contact Section
-
-This is the bottom section with the heading, description paragraph, and contact form.
-
-Files:
-
-- [index.html](index.html)
-- [styles.css](styles.css)
-- [script.js](script.js)
-
-What you can change:
-
-- kicker
-- title ("Never miss a leak again")
-- description paragraph
-- form labels
-- field list
-- submit button text ("Request a pilot")
-
-Where to edit:
-
-- in `index.html`, inside `<section class="contact-section"...>`
-
-Form delivery:
-
-- the form submits to `https://formspree.io/f/mqeyjeqn`
-- that URL is set on the `<form>` tag in [index.html](index.html)
-
-If you want to add or remove fields:
-
-- edit the form markup in `index.html`
-- use `required` only on fields that must be mandatory
-
-If you want to change validation or submission messages:
-
-- edit [script.js](script.js)
-
-Prompt for AI:
-
-```text
-Update only the pilot and contact section of my AquaShield website. The main files are index.html, styles.css, and script.js. Keep the rest of the page unchanged. I want you to [describe the copy, form, or layout change]. Do not change the Formspree endpoint unless I explicitly ask.
-```
-
-## 7. Footer
-
-Files:
-
-- [index.html](index.html)
-- [styles.css](styles.css)
-
-What you can change:
-
-- copyright text
-- social links (currently email and LinkedIn)
-
-Where to edit:
-
-- in `index.html`, inside `<footer class="site-footer"...>`
-
-Note: the footer does not use scroll-reveal animations. It is always visible. Social links are styled with `.footer-social`.
-
-Current links:
-
-- Email: founders@aquashieldai.com
-- LinkedIn: https://www.linkedin.com/company/aquashieldinc/
-
-Prompt for AI:
-
-```text
-Update only the footer of my AquaShield website. The files are index.html and styles.css. Keep the rest of the page unchanged. I want you to [describe the footer link or text change].
-```
-
-## Colors, Fonts, And Global Design
-
-Files:
-
-- [theme.css](theme.css)
-- [styles.css](styles.css)
-
-If you want to change colors:
-
-- open `theme.css`
-- edit the values under `:root`
-
-The most important tokens are:
-
-- `--accent`
-- `--accent-bright`
-- `--text-primary`
-- `--text-secondary`
-- `--bg-primary`
-
-If you want to change the main font:
-
-- the site currently uses `Inter`
-- the font is loaded in [index.html](index.html)
-- embedded animations are separate pages, so text inside them may need separate font handling
-
-Prompt for AI:
-
-```text
-Update the global design system of my AquaShield website. The key files are theme.css and styles.css, with index.html only if font loading needs to change. Keep the content and section structure unchanged. I want you to [describe the color, font, or spacing system change].
-```
-
-## Mobile Changes
-
-Most mobile fixes belong in [styles.css](styles.css).
-
-Look near the bottom for:
-
-- `@media (max-width: 1080px)` — hero stacks vertically
-- `@media (max-width: 768px)` — mobile layout
-- `@media (max-width: 520px)` — narrow phone tweaks
-
-Good mobile fixes:
-
-- stacking sections vertically
-- adjusting spacing
-- resizing logos
-- resizing embedded frames
-- centering or tightening text blocks
-
-Use caution before changing animation cameras or chart drawing logic just for mobile.
-
-Prompt for AI:
-
-```text
-I need a mobile-only fix for my AquaShield website. Start in styles.css and keep desktop unchanged. Only touch files inside the animations folder if the problem is clearly inside the embedded scene rather than the page layout. The issue is: [describe the mobile problem].
-```
-
-## Quick Reference
-
-Change homepage text:
-
-- [index.html](index.html)
-
-Change colors and font tokens:
-
-- [theme.css](theme.css)
-
-Change spacing, layout, and mobile rules:
-
-- [styles.css](styles.css)
-
-Change form behavior:
-
-- [script.js](script.js)
-
-Change hero animation:
-
-- [house_anomaly.html](animations/house_anomaly.html) (loaded with `?hero=1`)
-
-Change top solution animation:
-
-- [pipe_network.html](animations/pipe_network.html)
-
-Change bottom solution animation:
-
-- [house_anomaly.html](animations/house_anomaly.html)
-
-Swap logo files:
-
-- [logos](logos)
+The texts are in `content/legal/en/` and `content/legal/de/` (`privacy.md`, `terms.md`), written like a blog post. Change the date in `updatedLabel` with every change. The English pages keep the addresses `/privacy-policy.html` and `/terms.html`, because they are registered with the SMS provider. Do not change the SMS sections without checking with whoever handles that registration. Legal text needs a review by a lawyer before it goes live.

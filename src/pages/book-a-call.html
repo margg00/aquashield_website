@@ -1,0 +1,46 @@
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">{{nav.cta}}</p>
+        <h1>{{book.h1}}</h1>
+        <p class="lead" data-for-line data-line-real-estate="{{cta.realEstate}}" data-line-insurance="{{cta.insurance}}"{{#if show.dataCenters}} data-line-data-centers="{{cta.dataCenters}}"{{/if}}>{{cta.home}}</p>
+        <div class="book-founders">
+          <span class="book-faces"><img src="{{base}}assets/img/team/people/paul-beckers.webp" alt="{{book.founders.paulAlt}}" width="64" height="64" decoding="async"><img src="{{base}}assets/img/team/people/marguerite-benoist.webp" alt="{{book.founders.margueriteAlt}}" width="64" height="64" decoding="async"><img src="{{base}}assets/img/team/people/tim-baumeister.webp" alt="{{book.founders.timAlt}}" width="64" height="64" decoding="async"></span>
+          <p>{{book.founders.line}}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container book-grid">
+        <div class="book-card">
+          <h2>{{book.lead}}</h2>
+          <p class="book-outcomes-intro">{{book.outcomesIntro}}</p>
+          <ul class="book-outcomes">
+{{#each book.outcomes}}            <li>{{this}}</li>
+{{/each}}          </ul>
+          <button type="button" class="btn btn-primary btn-lg btn-block" data-calendly="https://calendly.com/tbaumeister-aquashieldai/aquashield-demo" data-calendly-fail="{{book.pickFail}}" data-calendly-open="{{book.pickOpen}}">{{book.pick}}</button>
+          <p class="book-note">{{cta.fallback}} <a href="mailto:{{cta.email}}">{{cta.email}}</a></p>
+        </div>
+        <div class="book-card">
+          <h2>{{book.or}}</h2>
+          <form class="form" action="https://formspree.io/f/mqeyjeqn" method="POST" novalidate data-form data-msg-invalid="{{book.form.invalid}}" data-msg-sending="{{book.form.sending}}" data-msg-success="{{book.form.success}}" data-msg-error="{{book.form.error}}">
+            <div class="form-row">
+              <label>{{book.form.name}}<input type="text" name="name" autocomplete="name" required></label>
+              <label>{{book.form.email}}<input type="email" name="email" autocomplete="email" required></label>
+            </div>
+            <label>{{book.form.company}}<input type="text" name="company" autocomplete="organization"></label>
+            <div class="form-row">
+              <label>{{book.form.size}}<input type="text" name="size"></label>
+              <label>{{book.form.type}}<input type="text" name="building_type"></label>
+            </div>
+            <label>{{book.form.country}}<input type="text" name="country" autocomplete="country-name"></label>
+            <label>{{book.form.message}}<textarea name="message" rows="4"></textarea></label>
+            <label class="honeypot" aria-hidden="true">Leave empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+            <input type="hidden" name="_subject" value="Discovery call request from aquashieldai.com">
+            <button type="submit" class="btn btn-secondary btn-lg">{{book.form.send}}</button>
+            <p class="form-note" data-form-note aria-live="polite"></p>
+          </form>
+        </div>
+        <p class="book-privacy">{{book.privacyNote}} <a href="{{urls.privacy}}">{{book.privacyLink}}</a></p>
+      </div>
+    </section>

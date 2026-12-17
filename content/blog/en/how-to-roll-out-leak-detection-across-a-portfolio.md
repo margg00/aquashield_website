@@ -1,0 +1,69 @@
+---
+id: rollout
+slug: how-to-roll-out-leak-detection-across-a-portfolio
+title: How do you roll out leak detection across a real estate portfolio?
+description: Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all of them.
+metaTitle: How to roll out leak detection across a portfolio
+metaDescription: Plan, install, learn, detect. The four steps from the plumbing plan to the first alert, and why starting with one building is faster than planning for all.
+date: 2026-12-07
+updated: 2026-12-14
+order: 2
+author: Tim Baumeister
+authorId: tim-baumeister
+segment: real-estate
+segmentLabel: Real estate
+coverAlt: Isometric skyline of building blocks with connected nodes lighting up across the portfolio.
+answer: In four steps per building. Map: send the plumbing plan, AquaShield places the sensors and builds the digital twin. Install: two minutes per sensor, no pipe cutting. Learn: the system adapts to the building's specific water usage over the first weeks. Detect: deviations are ranked and localized to the riser. Start with one building and roll out at your pace.
+statValue: 25+ buildings
+statLabel: live with AquaShield in Europe and the US.
+statSource: AquaShield sites
+statDate: 2026
+definition: A measuring point is a sensor position on the shared plumbing, usually a riser or a supply line. A building typically needs far fewer measuring points than it has units.
+faq1q: Which building first?
+faq1a: The one that has cost you the most in water damage, or the one with the most units on the fewest risers. Both are the quickest way to see the system at work.
+faq2q: How many measuring points does a building need?
+faq2a: It depends on the number of risers and supply lines, not the number of units.
+faq3q: What does our team have to do during rollout?
+faq3a: Send the plan, give access to the risers, and act on the alerts. After the first building, the team can clamp on the sensors itself.
+---
+## Why one building first
+
+Portfolio rollouts often stall when they start with a portfolio-wide plan. Procurement, legal and IT all get involved before anyone has seen an alert. The faster route is one building, chosen for proof, with everything else decided after the first alert has landed on a maintenance manager's screen.
+
+## Step 1: Map
+
+Send the plumbing plan, or walk us through the risers once. From the plan, AquaShield places the measuring points and builds the [digital twin of the plumbing](/blog/what-is-a-digital-twin-of-a-buildings-plumbing/). A building typically needs far fewer measuring points than it has units.
+
+## Step 2: Install
+
+Two minutes per sensor. The sensors clamp onto the outside of existing pipes, so there is no pipe cutting and no shutdown. A typical building is a day. Tenants typically do not notice.
+
+## Step 3: Learn
+
+Over the first weeks, the system adapts to the building's specific water usage. No alerts yet. An alert before normal is known would be a guess.
+
+## Step 4: Detect
+
+Detection runs around the clock. Deviations are ranked by severity and localized by the twin to the riser and the floors to check first. The maintenance team gets a place to go.
+
+## Then roll out
+
+After the first building, the portfolio's own team can clamp on the sensors. The plan for each next building is made the same way, the twin is generated, and the dashboard grows building by building, at your pace.
+
+## A rollout checklist
+
+Before the first building:
+
+- The plumbing plan, or one walk through the risers.
+- Access to shafts and plant rooms on install day.
+- The names of the people who should receive alerts.
+
+After the first alert:
+
+- The order of the next buildings, usually by water-damage history.
+- Whether the portfolio's own team installs from building two, or AquaShield does.
+- Whether [the insurer should see aggregate data](/blog/how-can-insurers-use-building-water-data/), which is the owner's decision.
+
+Nothing on the list needs a portfolio-wide procurement process to finish before the first building starts. The contract and the data agreement for that one building come first.
+
+AquaShield is live in 25+ buildings in Europe and the US. See the [real estate page](/real-estate/), or [book a 30-minute call](/book-a-call/?for=real-estate).

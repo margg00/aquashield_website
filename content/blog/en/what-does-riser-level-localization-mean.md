@@ -1,0 +1,46 @@
+---
+id: riser-level
+slug: what-does-riser-level-localization-mean
+title: What does riser-level leak localization mean?
+description: Detection says that something is wrong. Localization says where. Why naming the riser and the floors to check first changes the search.
+date: 2026-11-30
+updated: 2026-12-14
+order: 5
+author: Marguerite Benoist
+authorId: marguerite-benoist
+segment: product
+segmentLabel: Product
+coverAlt: Vertical water risers receding in depth, with one segment between two floors lit up.
+answer: Riser-level localization means the alert names the riser, and the floors on it to check first. Detection says that water is going where it should not. Localization says which vertical pipe and which part of the building, so the search starts there instead of behind the first wet wall.
+statValue: 25+ buildings
+statLabel: live with AquaShield in Europe and the US.
+statSource: AquaShield sites
+statDate: 2026
+definition: A riser is the vertical pipe that carries water up through a building and feeds the branches on each floor. Most buildings have several. Riser-level means the alert identifies which one.
+faq1q: Why not localize to the exact pipe segment?
+faq1a: The riser and the floors are enough to send the team to the right shaft instead of searching the whole building. From there the team finds the segment on site.
+faq2q: Does more sensors mean better localization?
+faq2a: Yes. More measuring points narrow the search to a smaller section of the building.
+faq3q: What does the maintenance team receive?
+faq3a: The building, the riser, how far the readings are from normal and for how long, and what to check first.
+---
+## Detection is not localization
+
+Many systems can tell you that a building is using more water than it should. That is detection, and on its own it starts a search of the whole building. Localization is the part that makes the alert useful, because it tells the team where to go.
+
+## Why riser-level is the right level
+
+A riser serves a column of units. Narrowing a leak to a riser and a few floors can turn a building-wide search into a visit to one shaft. The team opens the right access panel instead of the wrong wall. The repair itself is the same as it ever was, a plumber and a part. What changes is how long it takes to get the plumber to the right spot.
+
+## What the alert says
+
+The alert names the building, the riser and the floors to check first. The building and riser say where. [How far the readings are from normal](/blog/what-is-a-baseline-in-leak-detection/), and for how long, says how serious. The check-first line says what to do in the first ten minutes on site. Alerts go directly to your integrated Building or Property Management System.
+
+## What changes on the day of an alert
+
+Without localization, an alert that says "the building is using too much water" starts a process the maintenance team knows well: walk the basement, check the obvious joints, wait for a stain. With riser-level localization, the first hour looks different.
+
+1. Say the alert names riser B and floors 3 to 5. The team opens the shaft access on floor 3, not the ceiling under the first stain.
+2. Say the check-first line points to floor 3. If the joint is found there, the team can isolate that riser section and keep the outage for the floors above short.
+
+See [how AquaShield works](/product/), or [book a 30-minute call](/book-a-call/).

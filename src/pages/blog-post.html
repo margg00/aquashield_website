@@ -1,0 +1,46 @@
+    <article class="post">
+      <header class="post-header">
+        <nav class="post-crumbs" aria-label="{{blog.crumbsLabel}}">
+          <a href="{{urls.blog}}">{{nav.blog}}</a>
+          <svg class="post-crumbs-chevron" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>{{page.post.segmentLabel}}</span>
+        </nav>
+        <div class="post-meta">
+          <span class="post-tag">{{page.post.segmentLabel}}</span>
+          <time datetime="{{page.post.dateIso}}">{{page.post.date}}</time>
+          {{#if page.post.updated}}<span>{{common.updated}} <time datetime="{{page.post.updatedIso}}">{{page.post.updated}}</time></span>{{/if}}
+          <span>{{page.post.minutes}} {{common.minutes}}</span>
+        </div>
+        <h1>{{page.post.displayTitle}}</h1>
+        <p class="direct-answer">{{page.post.answer}}</p>
+        <p class="post-byline">{{common.by}} <a href="{{urls.team}}#{{page.post.authorId}}">{{page.post.author}}</a>{{#if page.post.authorRole}}, {{page.post.authorRole}}{{/if}}</p>
+      </header>
+      {{#if page.post.cover}}<figure class="post-cover">
+        <img src="{{page.post.cover.src}}" srcset="{{page.post.cover.src800}} 800w, {{page.post.cover.src}} 1600w" sizes="(min-width: 980px) 920px, calc(100vw - 32px)" width="1600" height="900" alt="{{page.post.cover.alt}}" fetchpriority="high" decoding="async">
+      </figure>{{/if}}
+      <div class="post-body">
+        {{#if page.post.statValue}}<div class="stat-callout">
+          <p class="stat-value">{{page.post.statValue}}</p>
+          <p>{{page.post.statLabel}} <span class="muted">({{common.source}}: {{#if page.post.statSourceUrl}}<a class="source-link" href="{{page.post.statSourceUrl}}" target="_blank" rel="noopener">{{page.post.statSource}}</a>{{/if}}{{#unless page.post.statSourceUrl}}{{page.post.statSource}}{{/unless}}, {{page.post.statDate}})</span></p>
+        </div>{{/if}}
+        {{#if page.post.definition}}<div class="definition"><strong>{{blog.definitionLabel}}</strong>{{page.post.definition}}</div>{{/if}}
+        <div class="prose">
+{{{page.post.html}}}
+        </div>
+        {{#if page.post.faq}}<div class="article-faq">
+          <h2>{{blog.faqTitle}}</h2>
+          <div class="faq">
+{{#each page.post.faq}}            <details class="faq-item"><summary>{{q}}</summary><p>{{a}}</p></details>
+{{/each}}          </div>
+        </div>{{/if}}
+        {{#if page.related}}<nav class="post-related" aria-labelledby="related-title">
+          <h2 id="related-title">{{blog.relatedTitle}}</h2>
+          <ul class="post-related-list">
+{{#each page.related}}            <li><a class="post-related-link" href="{{url}}"><span class="post-related-name">{{displayTitle}}</span><span class="post-related-arrow" aria-hidden="true">&rarr;</span></a></li>
+{{/each}}          </ul>
+        </nav>{{/if}}
+        <p class="post-back"><a class="link-arrow" href="{{urls.blog}}">{{blog.allPosts}}</a></p>
+      </div>
+    </article>
+
+{{> cta}}

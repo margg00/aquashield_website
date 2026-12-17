@@ -1,0 +1,68 @@
+    <section class="page-hero page-hero-split">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">{{insurance.eyebrow}}</p>
+          <h1>{{insurance.h1}}</h1>
+          <p class="lead">{{insurance.lead}}</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="{{urls.book-a-call}}{{page.ctaQuery}}">{{cta.label}}</a>
+            <p class="cta-line">{{cta.insurance}}</p>
+          </div>
+        </div>
+        <div class="hero-visual hero-visual-chart">
+          <div class="media media-vis media-chart">
+            {{{severitySvg}}}
+          </div>
+          <p class="chart-legend"><span class="chart-legend-item"><i class="dot-good"></i>{{insurance.visual.legendGood}}</span><span class="chart-legend-item"><i class="dot-bad"></i>{{insurance.visual.legendBad}}</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section anchor-band ins-time" aria-labelledby="story-title">
+      <div class="anchor-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head ins-time-head">
+          <h2 id="story-title">{{insurance.story.h2}}</h2>
+          <p class="lead">{{insurance.story.lead}}</p>
+        </div>
+        <div class="ins-glass ins-timeline" data-reveal>
+          <div class="ins-timeline-wide">{{{lossTimelineSvg}}}</div>
+          <div class="ins-timeline-narrow">{{{lossTimelineSvgMobile}}}</div>
+        </div>
+        <div class="ins-levers">
+          <div class="ins-lever" data-reveal>
+            <h3>{{insurance.story.levers.0.name}}</h3>
+            <p>{{insurance.story.levers.0.text}}</p>
+          </div>
+          <div class="ins-lever" data-reveal>
+            <h3>{{insurance.story.levers.1.name}}</h3>
+            <p>{{insurance.story.levers.1.text}}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{{> snapshot}}
+
+    <section class="section section-alt" aria-labelledby="book-title">
+      <div class="container ins-book">
+        <div class="ins-book-copy">
+          <h2 id="book-title">{{insurance.book.h2}}</h2>
+          <ol class="ins-steps">
+            <li><h3>{{insurance.book.steps.0.name}}</h3><p>{{insurance.book.steps.0.text}}</p></li>
+            <li><h3>{{insurance.book.steps.1.name}}</h3><p>{{insurance.book.steps.1.text}}</p></li>
+            <li><h3>{{insurance.book.steps.2.name}}</h3><p>{{insurance.book.steps.2.text}}</p></li>
+          </ol>
+          <p class="ins-book-line"><i class="live-dot" aria-hidden="true"></i> {{insurance.book.line}}</p>
+        </div>
+        <div class="ins-book-visual" data-reveal>
+          <div class="media media-vis media-chart ins-book-media">
+            {{{bookSvg}}}
+          </div>
+          <p class="chart-legend"><span class="chart-legend-item"><i class="dot-good"></i>{{insurance.book.visual.legendMonitored}}</span><span class="chart-legend-item"><i class="dot-bad"></i>{{insurance.book.visual.legendCaught}}</span></p>
+        </div>
+      </div>
+    </section>
+
+{{> read-more}}
+{{> cta}}

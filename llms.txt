@@ -1,0 +1,53 @@
+# AquaShield
+
+> AquaShield detects and localizes leaks in complex pipe networks using non-invasive sensors, proprietary hydraulic models and our own trained machine learning models.
+
+AquaShield is AI water leak detection for large building portfolios. Sensors clamp onto the outside of existing pipes in two minutes each, without a plumber or pipe cutting, and the water stays on. AquaShield's hydraulic models detect leaks and other anomalies in the live water data, and the system adapts to each building's specific water usage. A leak is localized to the pipe section, so the maintenance team knows where to repair the same day. Alerts go directly into the Building or Property Management System the customer already uses.
+
+AquaShield (legal entity AquaShield AI Inc.) has its office at Technoparkstrasse 1, 8005 Zurich. Founded by Paul Beckers (CEO) and Marguerite Benoist (CTO). Tim Baumeister is Founding Engineer, Head of Hardware and Operations. Backed by Y Combinator (spring 2026) and OpenAI. Research with MIT and EPFL facilities. Live in 25+ buildings, with 200+ sensors installed, in Europe and the US.
+
+## Who it is for
+
+- Real estate portfolios of all sizes with in-house maintenance: every building monitored, and the leak found before the damage happens.
+- Property insurers: shorter loss duration, lower water damage claim severity, and live building data for risk scoring.
+
+## Facts
+
+- Product: non-invasive clamp-on sensors, proprietary hydraulic models and AquaShield's own trained machine learning models
+- Install: two minutes per sensor, no plumber, no pipe cutting, the water stays on
+- Sensors installed: 200+ in Europe and the US
+- Buildings live: 25+ in Europe and the US
+- Time to localize a leak: same day, instead of weeks or months
+- Localization: to the pipe section
+- Integration: alerts go directly into the customer's Building or Property Management System, for example RealPage
+- Estimated cost per leak event: $89k down to $2k when the leak is caught early, in AquaShield's simulations
+- Without monitoring: finding one hidden leak takes up to 5 site visits, a wall opened each time. In a US study of homes with smart meters, a leak lasted 29 days on average (Schultz et al., 2018).
+- Market context, US: Chubb puts the mean commercial water damage loss in its own claims data at $89k (Chubb, 2020). In NAA's national sample, insurance cost per apartment rose 55% from 2021 to 2024 (NAA).
+- Risk in numbers, US: 70% of US apartment firms filed a water damage claim in a single year, and 61% raised their deductibles to keep cover affordable (NMHC survey of 160 apartment firms, 2023). $250k is the highest deductible per occurrence that lenders allow (Fannie Mae Multifamily Guide).
+- Market context, Germany: insurers paid €5.18bn for tap-water damage in residential buildings in 2025, at €4,669 per claim on average (GDV).
+- Risk in numbers, Germany: a portfolio of 20 buildings has a 68% chance of at least one tap-water claim in a year, and 1 in 18 insured residential buildings reports one per year (AquaShield's own calculation from GDV figures for 2025). Tap water accounts for 49% of claims cost in residential building insurance (GDV, 2005 to 2024).
+- Launch video (45 seconds): https://www.youtube.com/watch?v=v_sXY5t6ih8
+- Contact: founders@aquashieldai.com
+
+## Pages
+
+- [Home](https://aquashieldai.com/): what AquaShield does and who it is for
+- [What we do](https://aquashieldai.com/product/): installed in minutes, every building monitored around the clock, a clear location for every leak, alerts in the tools you already use, FAQ
+- [Real estate](https://aquashieldai.com/real-estate/): leak detection for commercial real estate portfolios, sample alert, the risk in numbers, FAQ
+- [Insurance](https://aquashieldai.com/insurance/): claim severity, the risk in numbers
+- [Team](https://aquashieldai.com/team/): founders, team and offices
+- [Book a call](https://aquashieldai.com/book-a-call/): 30-minute discovery call with a founder
+
+## German pages
+
+- [Start](https://aquashieldai.com/de/)
+- [Was wir tun](https://aquashieldai.com/de/produkt/)
+- [Immobilien](https://aquashieldai.com/de/immobilien/)
+- [Versicherungen](https://aquashieldai.com/de/versicherungen/)
+- [Team](https://aquashieldai.com/de/team/)
+- [Gespräch buchen](https://aquashieldai.com/de/gespraech-buchen/)
+
+## Languages
+
+- English: https://aquashieldai.com/
+- German: https://aquashieldai.com/de/
