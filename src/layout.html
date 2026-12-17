@@ -33,6 +33,7 @@
   <!-- LinkedIn Insight Tag slot. Consent-gated. Off by default. Enable only when retargeting ads start. -->
 </head>
 <body class="page-{{page.key}}">
+  <script>/* Start states before the first paint, see "Before the first paint" in script.js */(function(w,d){try{if(!("IntersectionObserver" in w)||w.matchMedia("(prefers-reduced-motion: reduce)").matches)return;var c=d.body.classList;c.add("has-reveal","pre-arm");w.setTimeout(function(){if(!w.aqsStarted){w.aqsLate=true;c.remove("has-reveal","pre-arm")}},3000)}catch(e){}})(window,document)</script>
   <a class="skip-link" href="#main">{{common.skip}}</a>
 {{> header}}
   <main id="main" tabindex="-1">

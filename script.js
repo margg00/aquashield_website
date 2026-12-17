@@ -4,6 +4,15 @@
 
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // ---------- Before the first paint ----------
+  // A short inline script at the top of <body> (src/layout.html) sets has-reveal and pre-arm before anything is
+  // painted, so what fades in later starts hidden and never shows first and vanishes when this file arrives.
+  // If this file has not started 3 seconds later, that script takes both classes off again (everything shows)
+  // and sets aqsLate. The page then stays as the visitor has already seen it: nothing is hidden again to fade
+  // in, and no figure counts up again (startedLate below).
+  window.aqsStarted = true;
+  var startedLate = Boolean(window.aqsLate);
+
   // ---------- Language by browser ----------
   // There is no language switch in the header. On a visitor's first page view (no stored choice), an English
   // page with a German or French translation (its own hreflang alternate links) sends a visitor whose browser
@@ -64,6 +73,8 @@
   try { fromOwnSite = Boolean(document.referrer) && new URL(document.referrer).origin === window.location.origin; } catch (err) { fromOwnSite = false; }
   var toTop = function () {
     if (navType !== "navigate" || window.location.hash) return;
+    // The script can arrive well after the first paint. A visitor who has already scrolled stays where they are.
+    if (window.pageYOffset > 0) return;
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     if (framed && fromOwnSite && document.documentElement.scrollIntoView) {
       document.documentElement.scrollIntoView({ block: "start", inline: "nearest", behavior: "instant" });
@@ -378,7 +389,8 @@
   };
   if ("IntersectionObserver" in window) {
     // Proof strip: its values stay hidden until it plays (CSS keys on is-armed), so only when the play can run.
-    if (!reducedMotion) document.querySelectorAll(".proof-strip").forEach(function (el) { el.classList.add("is-armed"); });
+    if (!reducedMotion && !startedLate) document.querySelectorAll(".proof-strip").forEach(function (el) { el.classList.add("is-armed"); });
+    document.body.classList.remove("pre-arm");
     var items = [];
     PLAYS.forEach(function (pair) {
       document.querySelectorAll(pair[0]).forEach(function (el) {
@@ -389,7 +401,7 @@
       });
     });
     var heroCounts = [];
-    if (!reducedMotion) {
+    if (!reducedMotion && !startedLate) {
       document.querySelectorAll(".stat-value, [data-count]").forEach(function (el) {
         if (el.closest("[data-scrub]")) return;
         if (inHero(el)) heroCounts.push(el);
@@ -549,6 +561,7 @@
     // Desktop and tablet: tiles in one row, staggered. Phones: the tiles slide sideways, one in focus at a time.
     // Story: a spotlight moves from tile 1 to tile 2 to tile 3, the tile in focus draws and counts across its
     // whole share, then all three return to full strength while the closing line lights up word by word, a hold.
+    var NUM_REST = 0.45;
     var bandTile = function (put, t, q) {
       q = r4(q);
       if (q === t.q) return;
@@ -583,12 +596,13 @@
       for (i = 0; i < t.bars.length; i++) { r = smooth(i * 0.055, i * 0.055 + 0.4, q); put(t.bars[i], "strokeDashoffset", String(r4(1 - r))); }
       var done = q >= 1, it = t.it;
       if (done !== it.done) { it.done = done; it.el.classList.toggle("is-done", done); }
-      // the tile's number is invisible until the tile comes into focus, then fades in
+      // the tile's number rests dimmed and comes to full strength when the tile comes into focus. It is never
+      // invisible: a visitor who stops right where the band pins sees all three figures, not empty tiles.
       it.nums.forEach(function (n) {
-        // a sourced figure always shows its real value: scrolling only fades it in, it never counts through other numbers
+        // a sourced figure always shows its real value: scrolling only brightens it, it never counts through other numbers
         var text = n.parsed.text;
         if (text !== n.shown) { n.shown = text; n.el.textContent = text; }
-        put(n.el, "opacity", String(r2(smooth(0.04, 0.3, q))));
+        put(n.el, "opacity", String(r2(NUM_REST + (1 - NUM_REST) * smooth(0.04, 0.3, q))));
       });
     };
     var bandKind = {
@@ -880,7 +894,7 @@
 
   // ---------- Reveal ----------
   var reveals = document.querySelectorAll("[data-reveal]");
-  if (reveals.length && "IntersectionObserver" in window && !reducedMotion) {
+  if (reveals.length && "IntersectionObserver" in window && !reducedMotion && !startedLate) {
     document.body.classList.add("has-reveal");
     var ro = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -888,6 +902,8 @@
       });
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.1 });
     reveals.forEach(function (el) { ro.observe(el); });
+  } else {
+    document.body.classList.remove("has-reveal");
   }
   // ---------- Risk in numbers: on touch screens, the tile in the middle of the screen lights up blue (hover does it on desktop) ----------
   var snapTiles = document.querySelectorAll(".snap-tile");

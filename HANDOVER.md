@@ -188,3 +188,15 @@ Felix asked on 16 December 2026 to remove the blog posts from the site and archi
 - The switch is `HIDDEN_PAGES` at the top of `build.js`, which now has `"blog"`. While it is there, the build makes no blog overview and no post pages, the menu and footer have no Blog entry, the "Read more" rows on the main pages are gone, and the sitemap and `llms.txt` list no posts.
 - To bring the blog back: take `"blog"` out of `HIDDEN_PAGES` and run `node build.js`. Everything above comes back on its own.
 - Before bringing it back, read the posts again. They were last reworked on 14 December 2026 (no flow wording, fewer tenants, commercial examples).
+
+## Loading and phone fixes after the review (17 December 2026)
+
+A review-only pass on 17 December 2026 (animations, loading jumps, phone behaviour) found seven things a visitor notices. Felix asked to fix those seven. The smaller findings of that review were not changed.
+
+- No jump back to the top: `script.js` no longer scrolls a freshly opened page to the top when the visitor has already scrolled (the script can arrive after the first paint).
+- Nothing shows first and then vanishes: a short inline script at the top of `<body>` in `src/layout.html` sets `has-reveal` and `pre-arm` before the first paint, so everything that fades in later starts hidden. `script.js` takes over from there. If `script.js` has not started after 3 seconds, the inline script removes both classes again and the page stays static (no fade-in, no count-up). Keep the two in step when either changes.
+- Home, three figure tiles: while the band is pinned, a tile's number rests at 45 percent strength (`NUM_REST` in `script.js`) and comes to full strength when the tile is in focus. It is never invisible, so a visitor who stops where the band pins sees all three figures.
+- Phone menu: links are white, the current page is blue.
+- Footer on phones and touch screens: every link is at least 44px high.
+- Book a call on phones (below 640px): "Pick a time" sits straight under the card's headline, the "You leave with" list follows it. Visual order only (`src/css/book.css`), the markup, the button and its Calendly link are unchanged. Reason: a phone browser shows about 664px of height, not the 812px of the screen.
+- Not changed on purpose: the count-up of "200+" under the hero still runs while the value fades in.
